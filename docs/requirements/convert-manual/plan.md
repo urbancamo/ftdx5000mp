@@ -97,7 +97,8 @@ embedded. Each run's tokens and list-price cost go to `usageLog`. Ask embeds the
 fuses the top 16 vector hits (cosine ≥ `MIN_VECTOR_SCORE`) with the top 16 keyword hits by reciprocal rank fusion
 (k = 60), keeping 8. Its embedding tokens and cost are recorded in `askLog`. If embedding fails, it falls back to
 keyword search. The search page stays keyword-only, which is free. Not done yet: the official-manual boost (only one
-source so far), and calibrating `MIN_VECTOR_SCORE` against real questions. Changing the model means deleting the
+source so far). `MIN_VECTOR_SCORE` = 0.32, calibrated with `embeddings:probe`: the top hit for manual questions
+scored 0.34–0.71, for off-topic questions 0.15–0.30. The gap is narrow, so it needs re-checking with real questions. Changing the model means deleting the
 `embeddings` rows and running `embedMissing` again.
 
 ### 4.3 Scheduled ingest agent

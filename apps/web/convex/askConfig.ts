@@ -38,5 +38,9 @@ export const EMBED_MAX_RETRIES = 30;
 /** Candidates taken from each retriever before fusing them into RETRIEVE_CHUNKS passages. */
 export const VECTOR_CANDIDATES = 16;
 export const KEYWORD_CANDIDATES = 16;
-/** Vector hits scoring below this (cosine similarity) are treated as unrelated. To calibrate against real questions. */
-export const MIN_VECTOR_SCORE = 0.3;
+/**
+ * Vector hits scoring below this (cosine similarity) are treated as unrelated. Calibrated 2026-12-06 with
+ * `embeddings:probe` (voyage-4): manual questions scored 0.34–0.71 at the top hit, off-topic ones 0.15–0.30.
+ * Re-check when the model or the corpus changes.
+ */
+export const MIN_VECTOR_SCORE = 0.32;
