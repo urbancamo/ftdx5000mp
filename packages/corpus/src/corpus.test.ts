@@ -25,8 +25,8 @@ describe('parseInline', () => {
 });
 
 const doc: Document = {
-  id: 'manual/x', source: 'manual', authority: 'official', path: ['Chapter'],
-  attribution: { author: { name: 'Yaesu' }, url: '/manual/x', title: 'Manual — X' },
+  id: 'operating-manual/x', source: 'manual', authority: 'official', collection: 'operating-manual', path: ['Chapter'],
+  attribution: { author: { name: 'Yaesu' }, url: '/library/operating-manual/x', title: 'Manual — X' },
   blocks: [
     { type: 'p', text: 'Intro.', page: 1 },
     { type: 'heading', level: 2, id: 'a', text: 'A **one**', page: 1 },

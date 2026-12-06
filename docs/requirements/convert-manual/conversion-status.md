@@ -4,7 +4,7 @@ Updated: 2026-12-06 · Branch: `manual-conversion-trial` · Earlier trial: [`tri
 
 ## Coverage
 
-All **58 sections** of the operating manual are converted into `packages/manual/content/` (section map:
+All **58 sections** of the operating manual are converted into `packages/library/content/operating-manual/` (section map:
 `packages/manual-convert/src/sections.ts`). Every printed page from 0 to 145 is covered except, deliberately:
 
 | Pages | Why left out |
@@ -40,3 +40,10 @@ verifier with the typecheck and tests (content tests cover all 58 sections).
   `transcribed`.
 - Small decorative insets (button close-ups beside steps) are left out; every labelled drawing is kept with alt text that
   includes its labels.
+
+
+## CAT Operation Reference Book (added 2026-12-06)
+
+All **8 sections** (printed pp. 1–18) are converted into `packages/library/content/cat-reference/`: 98 commands, the
+CTCSS tone chart and the EX menu Tables 1–3. `verify` is clean, with reading-order findings checked and accepted. Not
+yet reviewed by a person. See [`../library/plan.md`](../library/plan.md).

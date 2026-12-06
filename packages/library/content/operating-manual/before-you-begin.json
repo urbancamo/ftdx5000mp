@@ -1,0 +1,254 @@
+{
+  "id": "operating-manual/before-you-begin",
+  "source": "manual",
+  "authority": "official",
+  "collection": "operating-manual",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/operating-manual/before-you-begin",
+    "title": "FTDX5000 Operating Manual — Before You Begin",
+    "container": {
+      "title": "FTDX5000 Series Operating Manual (EH036H207)",
+      "url": "/library/operating-manual"
+    }
+  },
+  "path": [],
+  "pages": [
+    6,
+    7
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/front-feet-extend.png": {
+      "page": 6,
+      "box": [
+        294,
+        203,
+        527,
+        392
+      ]
+    },
+    "figures/front-feet-retract.png": {
+      "page": 6,
+      "box": [
+        294,
+        416,
+        527,
+        592
+      ]
+    },
+    "figures/tuning-dial-torque.png": {
+      "page": 6,
+      "box": [
+        323,
+        632,
+        520,
+        801
+      ]
+    },
+    "figures/reset-memories.png": {
+      "page": 7,
+      "box": [
+        321,
+        92,
+        554,
+        189
+      ]
+    },
+    "figures/reset-menu.png": {
+      "page": 7,
+      "box": [
+        321,
+        251,
+        554,
+        347
+      ]
+    },
+    "figures/reset-full.png": {
+      "page": 7,
+      "box": [
+        321,
+        408,
+        554,
+        511
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "connecting-ac-power",
+      "text": "Connecting AC Power",
+      "page": 6
+    },
+    {
+      "type": "p",
+      "text": "The FTDX5000 is equipped with a universal power supply supporting 100 V to 264 V AC.",
+      "page": 6
+    },
+    {
+      "type": "p",
+      "text": "Therefore, the FTDX5000 will operate on a voltage range from 100V to 264 V without changing a voltage select switch. Just use the power plug that matches your wall outlet.",
+      "page": 6
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "extending-the-front-feet",
+      "text": "Extending the Front Feet",
+      "page": 6
+    },
+    {
+      "type": "p",
+      "text": "In order to elevate the front panel for easy viewing, the front left and right feet of the bottom case may be extended.",
+      "page": 6
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Pull the front legs outward from the bottom panel.",
+        "Rotate the legs counter-clockwise to lock them in the extended position. Be sure the legs have locked securely in place, because the transceiver is quite heavy and an unlocked leg could result in damage, should the transceiver move suddenly."
+      ],
+      "page": 6
+    },
+    {
+      "type": "figure",
+      "src": "figures/front-feet-extend.png",
+      "alt": "A front foot under the panel, with arrows: ① pull the leg outward, ② rotate it to lock it in the extended position.",
+      "page": 6
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "retracting-the-front-feet",
+      "text": "Retracting the Front Feet",
+      "page": 6
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Rotate the legs clockwise, and push them inward while rotating to the right.",
+        "The front feet should now be locked in the retracted position."
+      ],
+      "page": 6
+    },
+    {
+      "type": "figure",
+      "src": "figures/front-feet-retract.png",
+      "alt": "A front foot under the panel, with arrows: ① rotate the leg, ② push it inward to retract it.",
+      "page": 6
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "adjusting-the-main-tuning-dial-torque",
+      "text": "Adjusting the Main Tuning Dial Torque",
+      "page": 6
+    },
+    {
+      "type": "p",
+      "text": "The torque (drag) of the Main Tuning Dial knob may be adjusted according to your preferences. Simply hold down the rear skirt of the knob, and while holding it in place rotate the knob itself to the right to reduce the drag or to the left to increase the drag.",
+      "page": 6
+    },
+    {
+      "type": "figure",
+      "src": "figures/tuning-dial-torque.png",
+      "alt": "The Main Tuning Dial seen from the front: “Hold the Skirt” points to the outer rim; a double arrow across the knob is marked TIGHTEN on the left and LOOSE on the right.",
+      "page": 6
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "resetting-the-microprocessor",
+      "text": "Resetting the Microprocessor",
+      "page": 7
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "resetting-memories-only",
+      "text": "Resetting Memories (Only)",
+      "page": 7
+    },
+    {
+      "type": "p",
+      "text": "Use this procedure to reset (clear out) the previously stored Memory channels, without affecting any configuration changes you may have made to the Menu settings.",
+      "page": 7
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the front panel **[POWER]** switch to turn the transceiver off.",
+        "Press and hold in the **[A►M]** button; while holding it in, press and hold in the front panel **[POWER]** switch to turn the transceiver on. Once the transceiver comes on, release the buttons."
+      ],
+      "page": 7
+    },
+    {
+      "type": "figure",
+      "src": "figures/reset-memories.png",
+      "alt": "Front panel outline showing the [POWER] Switch and the [A►M] Button.",
+      "page": 7
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-resetting",
+      "text": "Menu Resetting",
+      "page": 7
+    },
+    {
+      "type": "p",
+      "text": "Use this procedure to restore the Menu settings to their factory defaults, without affecting the memories you have programmed.",
+      "page": 7
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the front panel **[POWER]** switch to turn the transceiver off.",
+        "Press and hold in the **[MENU]** button; while holding it in, press and hold in the front panel **[POWER]** switch to turn the transceiver on. Once the transceiver comes on, release the buttons."
+      ],
+      "page": 7
+    },
+    {
+      "type": "figure",
+      "src": "figures/reset-menu.png",
+      "alt": "Front panel outline showing the [POWER] Switch and the [MENU] Button.",
+      "page": 7
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "full-reset",
+      "text": "Full Reset",
+      "page": 7
+    },
+    {
+      "type": "p",
+      "text": "Use this procedure to restore all Menu and Memory settings to their original factory defaults. All Memories will be cleared out by this procedure.",
+      "page": 7
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the front panel **[POWER]** switch to turn the transceiver off.",
+        "Press and hold in the **[FAST]** and **[LOCK]** buttons; while holding them in, press and hold in the front panel **[POWER]** switch to turn the transceiver on. Once the transceiver comes on, release the switches."
+      ],
+      "page": 7
+    },
+    {
+      "type": "figure",
+      "src": "figures/reset-full.png",
+      "alt": "Front panel outline showing the [POWER] Switch and the [FAST] / [LOCK] Button.",
+      "page": 7
+    }
+  ]
+}

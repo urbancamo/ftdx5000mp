@@ -3,8 +3,8 @@ import { buildRequest, estimateCostUsd, fuse, parseAnswer, type Passage } from "
 import { ASK_MODEL } from "./askConfig";
 
 const passage = (n: number): Passage => ({
-  chunkId: `manual/x#${n}`, title: "FTDX5000 Operating Manual — X", heading: ["FTDX5000 Operating Manual — X", `H${n}`],
-  text: `X › H${n}\nbody ${n}`, url: "/manual/x", anchor: `h${n}`, pages: [10 + n], authorName: "Yaesu Musen Co., Ltd.", authority: "official",
+  chunkId: `operating-manual/x#${n}`, title: "FTDX5000 Operating Manual — X", heading: ["FTDX5000 Operating Manual — X", `H${n}`],
+  text: `X › H${n}\nbody ${n}`, url: "/library/operating-manual/x", anchor: `h${n}`, pages: [10 + n], authorName: "Yaesu Musen Co., Ltd.", authority: "official", containerTitle: "FTDX5000 Series Operating Manual (EH036H207)", containerUrl: "/library/operating-manual",
 });
 
 const message = (content: unknown[], stop_reason = "end_turn") =>
@@ -31,7 +31,7 @@ describe("parseAnswer", () => {
       { type: "text", text: " Done.", citations: null },
     ]), [passage(0), passage(1)]);
     expect(a.status).toBe("answered");
-    expect(a.sources.map((s) => s.chunkId)).toEqual(["manual/x#1", "manual/x#0"]);
+    expect(a.sources.map((s) => s.chunkId)).toEqual(["operating-manual/x#1", "operating-manual/x#0"]);
     expect(a.segments).toEqual([{ text: "Use braid ", cites: [0] }, { text: "to the rod.", cites: [1, 0] }, { text: " Done.", cites: [] }]);
   });
 
@@ -49,7 +49,7 @@ describe("parseAnswer", () => {
 describe("fuse", () => {
   it("ranks passages found by both retrievers first, then interleaves", () => {
     const [a, b, c, d] = [0, 1, 2, 3].map(passage);
-    expect(fuse([[a!, b!], [c!, b!, d!]], 3).map((p) => p.chunkId)).toEqual(["manual/x#1", "manual/x#0", "manual/x#2"]);
+    expect(fuse([[a!, b!], [c!, b!, d!]], 3).map((p) => p.chunkId)).toEqual(["operating-manual/x#1", "operating-manual/x#0", "operating-manual/x#2"]);
     expect(fuse([[], []], 8)).toEqual([]);
   });
 });

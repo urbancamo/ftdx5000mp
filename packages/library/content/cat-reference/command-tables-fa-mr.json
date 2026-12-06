@@ -1,0 +1,2502 @@
+{
+  "id": "cat-reference/command-tables-fa-mr",
+  "source": "manual",
+  "authority": "official",
+  "collection": "cat-reference",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/cat-reference/command-tables-fa-mr",
+    "title": "FTDX5000 CAT Reference — Control Command Tables (FA–MR)",
+    "container": {
+      "title": "FTDX5000 Series CAT Operation Reference Book (1907-D)",
+      "url": "/library/cat-reference"
+    }
+  },
+  "path": [
+    "Control Command Tables"
+  ],
+  "pages": [
+    10,
+    11,
+    12
+  ],
+  "reviewed": false,
+  "accepted": [
+    "… [lm] load message…",
+    "… [mg] mic gain…",
+    "…0 p b [recording stop 1 p b recording start] …",
+    "…band receiver off [2 main vfoa] band receiver rx…",
+    "…band receiver rx [sub vfob band receiver off 1] main vfoa band…",
+    "…main vfoa band [receiver mute] sub vfob band…",
+    "…md [operating] mode…",
+    "…mk mode [key] …",
+    "…p1l 101 p1u [~] 116 p9l 117…",
+    "…recording start stop [when] p1 1 0…",
+    "…sub vfob band [receiver rx] …"
+  ],
+  "figures": {},
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "control-command-tables",
+      "text": "Control Command Tables",
+      "page": 10
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "**FA** FREQUENCY VFO-A",
+      "id": "fa",
+      "page": 10
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Set",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "F",
+          "A",
+          "P1",
+          "P1",
+          "P1",
+          "P1",
+          "P1",
+          "P1",
+          "P1",
+          "P1"
+        ],
+        [
+          "",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20"
+        ],
+        [
+          "",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Read",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "F",
+          "A",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Answer",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "F",
+          "A",
+          "P1",
+          "P1",
+          "P1",
+          "P1",
+          "P1",
+          "P1",
+          "P1",
+          "P1"
+        ],
+        [
+          "",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20"
+        ],
+        [
+          "",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "page": 10
+    },
+    {
+      "type": "p",
+      "text": "P1 00030000 - 60000000 (Hz)",
+      "page": 10
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "**FB** FREQUENCY VFO-B",
+      "id": "fb",
+      "page": 10
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Set",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "F",
+          "B",
+          "P1",
+          "P1",
+          "P1",
+          "P1",
+          "P1",
+          "P1",
+          "P1",
+          "P1"
+        ],
+        [
+          "",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20"
+        ],
+        [
+          "",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Read",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "F",
+          "B",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Answer",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "F",
+          "B",
+          "P1",
+          "P1",
+          "P1",
+          "P1",
+          "P1",
+          "P1",
+          "P1",
+          "P1"
+        ],
+        [
+          "",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20"
+        ],
+        [
+          "",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "page": 10
+    },
+    {
+      "type": "p",
+      "text": "P1 00030000 - 60000000 (Hz)",
+      "page": 10
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "**FR** FUNCTION RX",
+      "id": "fr",
+      "page": 10
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Set",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "F",
+          "R",
+          "P1",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Read",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "F",
+          "R",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Answer",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "F",
+          "R",
+          "P1",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "page": 10
+    },
+    {
+      "type": "p",
+      "text": "P1 0: Main (VFO-A) Band Receiver: RX, Sub (VFO-B) Band Receiver: “OFF”\n1: Main (VFO-A) Band Receiver: Mute, Sub (VFO-B) Band Receiver: “OFF”\n2: Main (VFO-A) Band Receiver: RX, Sub (VFO-B) Band Receiver: RX\n3: Main (VFO-A) Band Receiver: Mute, Sub (VFO-B) Band Receiver: RX",
+      "page": 10
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "**FS** FAST STEP",
+      "id": "fs",
+      "page": 10
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Set",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "F",
+          "S",
+          "P1",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Read",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "F",
+          "S",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Answer",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "F",
+          "S",
+          "P1",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "page": 10
+    },
+    {
+      "type": "p",
+      "text": "P1 0: VFO A “OFF” (SET Only)\n1: VFO A “ON” (SET Only)\n2: VFO B “OFF” (SET Only)\n3: VFO B “ON” (SET Only)\n4: VFO A “OFF”, VFO B “OFF”\n5: VFO A “ON”, VFO B “OFF”\n6: VFO A “OFF”, VFO B “ON”\n7: VFO A “ON”, VFO B “ON”",
+      "page": 10
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "**FT** FUNCTION TX",
+      "id": "ft",
+      "page": 10
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Set",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "F",
+          "T",
+          "P1",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Read",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "F",
+          "T",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Answer",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "F",
+          "T",
+          "P2",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "page": 10
+    },
+    {
+      "type": "p",
+      "text": "P1 0: TX Band = Main (VFO-A) Band ↔ Sub (VFO-B) Band (Toggle)\n1: TX Band = Sub (VFO-B) Band ↔ Main (VFO-A) Band (Toggle)\n2: TX Band = Main (VFO-A) Band\n3: TX Band = Sub (VFO-B) Band",
+      "page": 10
+    },
+    {
+      "type": "p",
+      "text": "P2 0: TX Band = Main (VFO-A) Band\n1: TX Band = Sub (VFO-B) Band",
+      "page": 10
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "**GT** AGC FUNCTION",
+      "id": "gt",
+      "page": 10
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Set",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "G",
+          "T",
+          "P1",
+          "P2",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Read",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "G",
+          "T",
+          "P1",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Answer",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "G",
+          "T",
+          "P1",
+          "P3",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "page": 10
+    },
+    {
+      "type": "p",
+      "text": "P1 0: Main (VFO-A) Band\n1: Sub (VFO-B) Band",
+      "page": 10
+    },
+    {
+      "type": "p",
+      "text": "P2 0: AGC “OFF”\n1: AGC “FAST”\n2: AGC “MID”\n3: AGC “SLOW”\n4: AGC “AUTO”",
+      "page": 10
+    },
+    {
+      "type": "p",
+      "text": "P3 0: AGC “OFF”\n1: AGC “FAST”\n2: AGC “MID”\n3: AGC “SLOW”\n4: AGC “AUTO-FAST”\n5: AGC “AUTO-MID”\n6: AGC “AUTO-SLOW”",
+      "page": 10
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "**ID** IDENTIFICATION",
+      "id": "id",
+      "page": 10
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Set",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "Read",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "I",
+          "D",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Answer",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "I",
+          "D",
+          "P1",
+          "P1",
+          "P1",
+          "P1",
+          ";",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "page": 10
+    },
+    {
+      "type": "p",
+      "text": "P1 0362: FTDX5000",
+      "page": 10
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "**IF** INFORMATION",
+      "id": "if",
+      "page": 11
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Set",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "Read",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "I",
+          "F",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Answer",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "I",
+          "F",
+          "P1",
+          "P1",
+          "P1",
+          "P2",
+          "P2",
+          "P2",
+          "P2",
+          "P2"
+        ],
+        [
+          "",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20"
+        ],
+        [
+          "",
+          "P2",
+          "P2",
+          "P2",
+          "P3",
+          "P3",
+          "P3",
+          "P3",
+          "P3",
+          "P4",
+          "P5"
+        ],
+        [
+          "",
+          "21",
+          "22",
+          "23",
+          "24",
+          "25",
+          "26",
+          "27",
+          "28",
+          "29",
+          "30"
+        ],
+        [
+          "",
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P9",
+          "P10",
+          ";",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "page": 11
+    },
+    {
+      "type": "p",
+      "text": "P1 001-117 (Memory Channel)",
+      "page": 11
+    },
+    {
+      "type": "p",
+      "text": "P2 VFO-A Frequency (Hz)",
+      "page": 11
+    },
+    {
+      "type": "p",
+      "text": "P3 Clarifier Direction +: Plus Shift, --: Minus Shift\nClarifier Offset: 0000 - 9999 (Hz)",
+      "page": 11
+    },
+    {
+      "type": "p",
+      "text": "P4 0: RX CLAR “OFF”\n1: RX CLAR “ON”",
+      "page": 11
+    },
+    {
+      "type": "p",
+      "text": "P5 0: TX CLAR “OFF”\n1: TX CLAR “ON”",
+      "page": 11
+    },
+    {
+      "type": "p",
+      "text": "P6 MODE 1: LSB\n2: USB\n3: CW\n4: FM\n5: AM\n6: FSK (RTTY-LSB)\n7: CW-R 8: PKT-L\n9: FSK-R (RTTY-USB)\nA: PKT-FM\nB: FM-N C: PKT-U",
+      "page": 11
+    },
+    {
+      "type": "p",
+      "text": "P7 0: VFO 1: Memory 2: Memory Tune 3: Quick Memory Bank (QMB) 4: QMB-MT",
+      "page": 11
+    },
+    {
+      "type": "p",
+      "text": "P8 0: CTCSS “OFF”\n1: CTCSS ENC/DEC\n2: CTCSS ENC",
+      "page": 11
+    },
+    {
+      "type": "p",
+      "text": "P9: Tone Number (See Page 5: “CTCSS Tone Chart”) 00 ~ 49",
+      "page": 11
+    },
+    {
+      "type": "p",
+      "text": "P10 0: Simplex 1: Plus Shift\n2: Minus Shift",
+      "page": 11
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "**IS** IF-SHIFT",
+      "id": "is",
+      "page": 11
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Set",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "I",
+          "S",
+          "P1",
+          "-/+",
+          "P2",
+          "P2",
+          "P2",
+          "P2",
+          ";",
+          ""
+        ],
+        [
+          "Read",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "I",
+          "S",
+          "P1",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Answer",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "I",
+          "S",
+          "P1",
+          "-/+",
+          "P2",
+          "P2",
+          "P2",
+          "P2",
+          ";",
+          ""
+        ]
+      ],
+      "page": 11
+    },
+    {
+      "type": "p",
+      "text": "P1 0:Main (VFO-A) Band Receiver\n1: Sub (VFO-B) Band Receiver",
+      "page": 11
+    },
+    {
+      "type": "p",
+      "text": "P2 --1000 ~ +1000 Hz",
+      "page": 11
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "**KM** KEYER MEMORY",
+      "id": "km",
+      "page": 11
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Set",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "~",
+          "53",
+          "**"
+        ],
+        [
+          "",
+          "K",
+          "M",
+          "P1",
+          "P2",
+          "P2",
+          "P2",
+          "P2",
+          "~",
+          "P2",
+          ";"
+        ],
+        [
+          "Read",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "K",
+          "M",
+          "P1",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Answer",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "~",
+          "53",
+          "**"
+        ],
+        [
+          "",
+          "K",
+          "M",
+          "P1",
+          "P2",
+          "P2",
+          "P2",
+          "P2",
+          "~",
+          "P2",
+          ";"
+        ]
+      ],
+      "page": 11
+    },
+    {
+      "type": "p",
+      "text": "P1 1 - 5 : Keyer Memory Channel Number",
+      "page": 11
+    },
+    {
+      "type": "p",
+      "text": "P2 Message Characters (up to 50 characters)",
+      "page": 11
+    },
+    {
+      "type": "p",
+      "text": "When the message is complete, add the \" } \" character at the end to signify the termination of the message.\nex. KM CQ }_ _  ~ _ ; ( _ : space)",
+      "page": 11
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "**KP** KEY PITCH",
+      "id": "kp",
+      "page": 11
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Set",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "K",
+          "P",
+          "P1",
+          "P1",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Read",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "K",
+          "P",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Answer",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "K",
+          "P",
+          "P1",
+          "P1",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "page": 11
+    },
+    {
+      "type": "p",
+      "text": "P1 00 ~75: 300 Hz ~ 1050 Hz (10 Hz Step)",
+      "page": 11
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "**KR** KEYER",
+      "id": "kr",
+      "page": 11
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Set",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "K",
+          "R",
+          "P1",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Read",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "K",
+          "R",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Answer",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "K",
+          "R",
+          "P1",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "page": 11
+    },
+    {
+      "type": "p",
+      "text": "P1 0: KEYER “OFF”\n1: KEYER “ON”",
+      "page": 11
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "**KS** KEY SPEED",
+      "id": "ks",
+      "page": 11
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Set",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "K",
+          "S",
+          "P1",
+          "P1",
+          "P1",
+          ";",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Read",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "K",
+          "S",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Answer",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "K",
+          "S",
+          "P1",
+          "P1",
+          "P1",
+          ";",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "page": 11
+    },
+    {
+      "type": "p",
+      "text": "P1 004 - 060 (WPM)",
+      "page": 11
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "**KY** CW KEYING",
+      "id": "ky",
+      "page": 11
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Set",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "K",
+          "Y",
+          "P1",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Read",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "Answer",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ]
+      ],
+      "page": 11
+    },
+    {
+      "type": "p",
+      "text": "P1 1: Keyer Memory “1” Playback\n2: Keyer Memory “2” Playback\n3: Keyer Memory “3” Playback\n4: Keyer Memory “4” Playback\n5: Keyer Memory “5” Playback\n6: Message Keyer “1” Playback\n7: Message Keyer “2” Playback\n8: Message Keyer “3” Playback\n9: Message Keyer “4” Playback\nA: Message Keyer “5” Playback",
+      "page": 11
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "**LK** LOCK",
+      "id": "lk",
+      "page": 11
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Set",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "L",
+          "K",
+          "P1",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Read",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "L",
+          "K",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Answer",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "L",
+          "K",
+          "P1",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "page": 11
+    },
+    {
+      "type": "p",
+      "text": "P1 0: VFO A “OFF” (SET Only)\n1: VFO A “ON” (SET Only)\n2: VFO B “OFF” (SET Only)\n3: VFO B “ON” (SET Only)\n4: VFO A “OFF”, VFO B “OFF”\n5: VFO A “ON”, VFO B “OFF”\n6: VFO A “OFF”, VFO B “ON”\n7: VFO A “ON”, VFO B “ON”",
+      "page": 11
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "**LM** LOAD MESSAGE",
+      "id": "lm",
+      "page": 12
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Set",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "L",
+          "M",
+          "P1",
+          "P2",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Read",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "L",
+          "M",
+          "P1",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Answer",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "L",
+          "M",
+          "P1",
+          "P2",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "P1 0: DVS\n1: P. B",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "P2 When P1=0\n0: DVS (Recording Stop)\n1: DVS (CH “1” Recording Start/Stop)\n2: DVS (CH “2” Recording Start/Stop)\n3: DVS (CH “3” Recording Start/Stop)\n4: DVS (CH “4” Recording Start/Stop)\n5: DVS (CH “5” Recording Start/Stop)\nWhen P1=1\n0: P.B (Recording Stop)\n1: P.B (Recording Start)",
+      "page": 12
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "**MA** MEMORY CHANNEL TO VFO-A",
+      "id": "ma",
+      "page": 12
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Set",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "M",
+          "A",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Read",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "Answer",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ]
+      ],
+      "page": 12
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "**MC** MEMORY CHANNEL",
+      "id": "mc",
+      "page": 12
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Set",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "M",
+          "C",
+          "P1",
+          "P1",
+          "P1",
+          ";",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Read",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "M",
+          "C",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Answer",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "M",
+          "C",
+          "P1",
+          "P1",
+          "P1",
+          ";",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "P1 001 - 117: Memory Channel Number\n001 - 099: Regular Memory Channel\n100: P1L\n101: P1U\n~\n116: P9L\n117: P9U",
+      "page": 12
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "**MD** OPERATING MODE",
+      "id": "md",
+      "page": 12
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Set",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "M",
+          "D",
+          "P1",
+          "P2",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Read",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "M",
+          "D",
+          "P1",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Answer",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "M",
+          "D",
+          "P1",
+          "P2",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "P1 0: Main (VFO-A) Band\n1: Sub (VFO-B) Band",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "P2 MODE 1: LSB\n2: USB\n3: CW\n4: FM\n5: AM\n6: FSK (RTTY-LSB)\n7: CW-R 8: PKT-L\n9: FSK-R (RTTY-USB)\nA: PKT-FM\nB: FM-N C: PKT-U",
+      "page": 12
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "**MG** MIC GAIN",
+      "id": "mg",
+      "page": 12
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Set",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "M",
+          "G",
+          "P1",
+          "P1",
+          "P1",
+          ";",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Read",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "M",
+          "G",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Answer",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "M",
+          "G",
+          "P1",
+          "P1",
+          "P1",
+          ";",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "P1 000 - 255",
+      "page": 12
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "**MK** MODE KEY",
+      "id": "mk",
+      "page": 12
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Set",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "M",
+          "K",
+          "P1",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Read",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "Answer",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ]
+      ],
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "P1 KEY\n0: LSB\n1: USB\n2: CW\n3: AM / FM\n4: FM / FM\n5: RTTY\n6: PKT",
+      "page": 12
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "**ML** MONITOR LEVEL",
+      "id": "ml",
+      "page": 12
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Set",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "M",
+          "L",
+          "P1",
+          "P2",
+          "P2",
+          "P2",
+          ";",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Read",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "M",
+          "L",
+          "P1",
+          ";",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Answer",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "M",
+          "L",
+          "P1",
+          "P2",
+          "P2",
+          "P2",
+          ";",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "P1 0: MONI “ON/OFF”\n1: MONI Level",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "P2 When P1=0\n000: MONI “OFF”\n001: MONI “ON”\nWhen P1=1\n001 - 255",
+      "page": 12
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "**MR** MEMORY CHANNEL READ",
+      "id": "mr",
+      "page": 12
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Set",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "Read",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "M",
+          "R",
+          "P1",
+          "P1",
+          "P1",
+          ";",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Answer",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "M",
+          "R",
+          "P1",
+          "P1",
+          "P1",
+          "P2",
+          "P2",
+          "P2",
+          "P2",
+          "P2"
+        ],
+        [
+          "",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20"
+        ],
+        [
+          "",
+          "P2",
+          "P2",
+          "P2",
+          "P3",
+          "P3",
+          "P3",
+          "P3",
+          "P3",
+          "P4",
+          "P5"
+        ],
+        [
+          "",
+          "21",
+          "22",
+          "23",
+          "24",
+          "25",
+          "26",
+          "27",
+          "28",
+          "29",
+          "30"
+        ],
+        [
+          "",
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P9",
+          "P10",
+          ";",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "P1 Memory Channel Number",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "P2 Memory Channel Frequency (Hz)",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "P3 Clarifier Direction +: Plus Shift, --: Minus Shift\nClarifier Offset: 0000 - 9999 (Hz)",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "P4 0: RX CLAR “OFF”\n1: RX CLAR “ON”",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "P5 0: TX CLAR “OFF”\n1: TX CLAR “ON”",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "P6 MODE 1: LSB\n2: USB\n3: CW\n4: FM\n5: AM\n6: FSK (RTTY-LSB)\n7: CW-R 8: PKT-L\n9: FSK-R (RTTY-USB)\nA: PKT-FM\nB: FM-N C: PKT-U",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "P7 0: VFO\n1: Memory",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "P8 0: CTCSS “OFF”\n1: CTCSS ENC/DEC\n2: CTCSS ENC",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "P9: Tone Number (See Page 5: “CTCSS Tone Chart”) 00 ~ 49",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "P10 0: Simplex 1: Plus Shift\n2: Minus Shift",
+      "page": 12
+    }
+  ]
+}

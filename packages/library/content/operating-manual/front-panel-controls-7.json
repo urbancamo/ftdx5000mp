@@ -1,0 +1,237 @@
+{
+  "id": "operating-manual/front-panel-controls-7",
+  "source": "manual",
+  "authority": "official",
+  "collection": "operating-manual",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/operating-manual/front-panel-controls-7",
+    "title": "FTDX5000 Operating Manual — Front Panel Controls & Switches (66–81)",
+    "container": {
+      "title": "FTDX5000 Series Operating Manual (EH036H207)",
+      "url": "/library/operating-manual"
+    }
+  },
+  "path": [
+    "Front Panel Controls & Switches"
+  ],
+  "pages": [
+    28,
+    29
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/front-panel-callouts-66-81.png": {
+      "page": 28,
+      "box": [
+        37,
+        58,
+        526,
+        376
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "figure",
+      "src": "figures/front-panel-callouts-66-81.png",
+      "alt": "The right side of the front panel with numbered callouts on the two rows of DSP buttons and SELECT knobs: VFO-A 〔66〕 NOTCH, 〔67〕 WIDTH, 〔68〕 RESET, 〔69〕 DNR, 〔70〕 SELECT knob and 〔71〕 DNF; 〔72〕 SUB DISPLAY-III; VFO-B 〔73〕 VRF, 〔74〕 SHIFT, 〔75〕 CONT/APF, 〔76〕 NOTCH, 〔77〕 WIDTH, 〔78〕 RESET, 〔79〕 DNR, 〔80〕 SELECT knob and 〔81〕 DNF.",
+      "page": 28
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-a-notch-switch",
+      "text": "〔66〕 **(VFO-A)[NOTCH]** Switch",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "This button turns the VFO-A receiver IF notch filter “on” and “off”, and allows you to adjust the center frequency of the notch filter with the **(VFO-A)[SELECT]** knob. When the notch filter is activated, the red LED in this button will light up.",
+      "page": 28
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-a-width-switch",
+      "text": "〔67〕 **(VFO-A)[WIDTH]** Switch",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "Pressing this button allows you to adjust the overall bandwidth of the VFO-A receiver IF DSP filter with the **(VFO-A)[SELECT]** knob. When the bandwidth is set to other than the factory default, the red LED in this button will light up. When the bandwitdh is set to default, the red LED in this button turns off.",
+      "page": 28
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-a-reset-switch",
+      "text": "〔68〕 **(VFO-A)[RESET]** Switch",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "Pressing this button will reset the function selected by the five buttons located above and left of the button to the factory default function.",
+      "page": 28
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-a-dnr-switch",
+      "text": "〔69〕 **(VFO-A)[DNR]** Switch",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "This button toggles the VFO-A Receiver Digital Noise Reduction circuit “on” and “off”, and allows you to adjust the noise reduction level with the **(VFO-A)[SELECT]** knob. When the Digital Noise Reduction is activated, the red LED in the button will light up.",
+      "page": 28
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-a-select-knob",
+      "text": "〔70〕 **(VFO-A)[SELECT]** Knob",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "This knob is used to adjust status of the functions selected by the five buttons located above the knob.",
+      "page": 28
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-a-dnf-switch",
+      "text": "〔71〕 **(VFO-A)[DNF]** Switch",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "This button toggles the VFO-A Receiver Digital Notch Filter “on” and “off”. When the Digital Notch Filter is activated, the red LED in the button will light up. This is an automatic circuit, and there is no adjustment knob for the DNF.",
+      "page": 28
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "sub-display-iii",
+      "text": "〔72〕 **SUB DISPLAY-III**",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "This OLED (Organic Light Emitting Diode) display shows the characteristics of the VFO-B Receiver DSP functions selected by the five buttons located below of the display. Use the **(VFO-B)[SELECT]** knob located below this window to adjust the function displayed in the window. Alternately, when the Menu Mode is activated, this OLED displays the current menu selection.",
+      "page": 28
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-b-vrf-switch",
+      "text": "〔73〕 **(VFO-B)[VRF]** Switch",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "This button turns the VFO-B Receiver VRF Filter “on” and “off”, and permits adjustment of the VRF Filter center frequency, using the **(VFO-B)[SELECT]** knob. While activated, the orange LED in the button will light up, and the “`VRF`” icon will appear in the FLT column of the Block Diagram Display.",
+      "page": 28
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-b-shift-switch",
+      "text": "〔74〕 **(VFO-B)[SHIFT]** Switch",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "Pressing this button allows you to move the IF DSP bandwidth of VFO-B “higher” or “lower” with the **(VFO-B)[SELECT]** knob. When the IF passband is shifted, the orange LED in the button will light up. Alternately, when the IF passband is centered, the LED in the button turns off.",
+      "page": 28
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-b-cont-apf-switch",
+      "text": "〔75〕 **(VFO-B)[CONT/APF]** Switch",
+      "page": 29
+    },
+    {
+      "type": "p",
+      "text": "***In the SSB, AM, and FM modes***, this button turns the VFO-B Receiver Contour Filter “on” and “off”, and enables adjustment of the Contour Filter center frequency with the **(VFO-B)[SELECT]** knob. When the Contour Filter is activated, the orange LED in the button will light up.\n***In the CW mode***, this button turns the VFO-B Receiver APF (Audio Peak Filter) “on” and “off”, and allows you to adjust the bandwidth of the APF filter with the **(VFO-B)[SELECT]** knob. When the APF filter is activated, the orange LED in the button will light up.",
+      "page": 29
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-b-notch-switch",
+      "text": "〔76〕 **(VFO-B)[NOTCH]** Switch",
+      "page": 29
+    },
+    {
+      "type": "p",
+      "text": "This button turns the VFO-B Receiver IF notch filter “on” and “off”, and enables adjustment of the notch filter center frequency with the **(VFO-B)[SELECT]** knob. When the notch filter is activated, the orange LED in the button will light up.",
+      "page": 29
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-b-width-switch",
+      "text": "〔77〕 **(VFO-B)[WIDTH]** Switch",
+      "page": 29
+    },
+    {
+      "type": "p",
+      "text": "Pressing this button allows you to adjust the overall bandwidth of the VFO-B receiver IF DSP filter with the **(VFO-B)[SELECT]** knob. When the bandwidth is set to other than the factory default, the orange LED in the button will light up. Alternately, when the bandwidth is set to default, the orange LED in the button turns off.",
+      "page": 29
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-b-reset-switch",
+      "text": "〔78〕 **(VFO-B)[RESET]** Switch",
+      "page": 29
+    },
+    {
+      "type": "p",
+      "text": "Pressing this button will reset the function selected by the five buttons above and left of the button to factory default.",
+      "page": 29
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-b-dnr-switch",
+      "text": "〔79〕 **(VFO-B)[DNR]** Switch",
+      "page": 29
+    },
+    {
+      "type": "p",
+      "text": "This button toggles the VFO-B Receiver Digital Noise Reduction circuit “on” and “off”, and allows you to adjust the noise reduction level with the **(VFO-B)[SELECT]** knob. When the Digital Noise Reduction is activated, the orange LED in the button will light up.",
+      "page": 29
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-b-select-knob",
+      "text": "〔80〕 **(VFO-B)[SELECT]** Knob",
+      "page": 29
+    },
+    {
+      "type": "p",
+      "text": "This knob is used to adjust status of the functions selected by the five buttons located above the knob.",
+      "page": 29
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-b-dnf-switch",
+      "text": "〔81〕 **(VFO-A)[DNF]** Switch",
+      "page": 29
+    },
+    {
+      "type": "p",
+      "text": "This button toggles the VFO-A Receiver Digital Notch Filter “on” and “off”. When the Digital Notch Filter is activated, the orange LED in the button will light up. This is an automatic circuit, and there is no adjustment knob for the DNF.",
+      "page": 29
+    }
+  ]
+}

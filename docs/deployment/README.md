@@ -13,7 +13,8 @@ reproduced without the permission of YAESU MUSEN CO., LTD."; see [`../CATALOG.md
   site later, add a `dev` branch and enable it as sorcerers-cave does.
 - SPA routes rewrite to `index.html`. Hashed `assets/` are cached for a year. The response headers set a strict CSP (scripts from the
   site itself, network access only to `*.convex.cloud`), `nosniff`, `DENY` framing and a restrictive permissions policy.
-- The build copies the manual's figures (`packages/manual/content/figures`, **Git LFS**) to `public/manual/figures`. `vercel`
+- The build copies each publication's figures (`packages/library/content/<id>/figures`, **Git LFS**) to
+  `public/library/<id>/figures`. `vercel`
   from the CLI uploads your working tree, so run `git lfs pull` first. A Git-triggered build would need LFS enabled in the
   Vercel project settings.
 
@@ -22,7 +23,7 @@ reproduced without the permission of YAESU MUSEN CO., LTD."; see [`../CATALOG.md
 | | Convex | Notes |
 |---|---|---|
 | Dev | `pleasant-crab-673` (`npx convex dev`, `.env.local`) | used by local development |
-| Production | not created yet | create it in the Convex dashboard |
+| Production | `careful-fish-904` (eu-west-1) | the live site, https://ftdx5000mp.vercel.app |
 
 ## First deploy (checklist)
 
@@ -31,7 +32,7 @@ reproduced without the permission of YAESU MUSEN CO., LTD."; see [`../CATALOG.md
 3. Production settings: `cd apps/web && npx convex env set ANTHROPIC_API_KEY --prod -- '<key>'` (a key of its own, in a
    workspace with a Console spend limit), and `npx convex env set VOYAGE_API_KEY --prod -- '<key>'` for embeddings.
 4. `pnpm release 0.1.0` (see below), then load the corpus into the production index:
-   `cd apps/web && npx convex run ingest:syncManual --prod` (this also builds the vector index).
+   `cd apps/web && npx convex run ingest:syncLibrary --prod` (this also builds the vector index).
 5. Check: a section page, search (`ground`), and one Ask question with its cited sources.
 
 ## Releasing
@@ -44,7 +45,7 @@ pnpm release minor            # or patch, or an exact version; --dry-run to prev
 `apps/web/package.json`, then commits and tags it locally and runs `vercel --prod`. If the deploy fails, it removes the commit
 and tag. If the deploy succeeds, it pushes `main` and the tag together and creates a GitHub Release. You need the Vercel CLI and `gh`.
 
-After a release that changes manual content, run `npx convex run ingest:syncManual --prod` (from `apps/web`) so the index
+After a release that changes library content, run `npx convex run ingest:syncLibrary --prod` (from `apps/web`) so the index
 matches.
 
 The backend deploys a moment before the new front end goes live. Make schema and function changes compatible with the live front

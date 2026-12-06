@@ -1,0 +1,227 @@
+{
+  "id": "operating-manual/dual-receive",
+  "source": "manual",
+  "authority": "official",
+  "collection": "operating-manual",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/operating-manual/dual-receive",
+    "title": "FTDX5000 Operating Manual — Dual Receive",
+    "container": {
+      "title": "FTDX5000 Series Operating Manual (EH036H207)",
+      "url": "/library/operating-manual"
+    }
+  },
+  "path": [
+    "Convenience Features"
+  ],
+  "pages": [
+    42,
+    43,
+    44
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/dual-receive-controls.png": {
+      "page": 42,
+      "box": [
+        297,
+        119,
+        526,
+        246
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dual-receive",
+      "text": "Dual Receive",
+      "page": 42
+    },
+    {
+      "type": "p",
+      "text": "The FTDX5000 is capable of simultaneous reception, using the VFO-A and VFO-B receivers, in what is called the “Dual Receive” mode. This is especially useful for DX work, here is the operating procedure for Dual Receive operation.",
+      "page": 42
+    },
+    {
+      "type": "figure",
+      "src": "figures/dual-receive-controls.png",
+      "alt": "Front panel outline with the Dual Receive controls labelled: (VFO-B)[SQL] Knob, (VFO-A)[SQL] Knob, [A] / [B] Buttons, SUB DISPLAY-I, [BAND] Buttons, [MODE] Buttons, (VFO-B)[AF GAIN] Knob, (VFO-A)[AF GAIN] Knob, (VFO-B)[RX] Button, [A/B] Button and [CLAR(VFO-B)] Knob.",
+      "page": 42
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "While receiving on VFO-A, engage the VFO-B receiver by pressing the **(VFO-B)[RX]** button, located to the upper left of the **[CLAR(VFO-B)]** knob. You will now be receiving on the two frequencies shown on the LCD display (for VFO-A) and **SUB DISPLAY-I** (for VFO-B).",
+        "Adjusting the volume:\nTo adjust the VFO-A audio level, rotate the **(VFO-A)[AF GAIN]** knob. To adjust the VFO-B audio level, rotate the **(VFO-B)[AF GAIN]** knob. In both cases, clockwise rotation of the knob will increase the volume level.",
+        "Press the **[B]** button, located to the upper left of the Main Tuning Dial knob. The **[B]** button will glow orange, and you may now change the operating mode of the VFO-B receiver by pressing the appropriate **[MODE]** selection button.",
+        "You may also press the **[BAND]** buttons to select the operating band for the VFO-B receiver.",
+        "To return the mode and band selections to VFO-A, press the **[A]** button, located to the left of the **[B]** button. The **[A]** button will glow red, and you may now change the operating mode and band of the VFO-A receiver.",
+        "Rotate the Main Tuning Dial knob to adjust the Main VFO-A frequency, and rotate the **[CLAR(VFO-B)]** knob to adjust the VFO-B frequency."
+      ],
+      "page": 42
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "If the VFO-B frequency does not change, check to see if the orange LED in the **[A/B]** button is illuminated. If not, pressing the **[A/B]** button will cause the **[A/B]** button to glow orange. Now, rotate the **[CLAR(VFO-B)]** knob to adjust the VFO-B frequency.",
+      "page": 42
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "To cancel Dual Receive operation, and receive only on the VFO-A receiver, press the **(VFO-B)[RX]** button; the imbedded green LED will go out, and monoband operation on the VFO-A receiver will resume."
+      ],
+      "start": 7,
+      "page": 42
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "Remember that, while the **[B]** button glows orange, any mode or band changes will still be applied to the VFO-B receiver, whether or not Dual Receive is engaged.",
+      "page": 42
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Quick Point",
+      "text": "By convention in the amateur bands, LSB is used on the 7 MHz and lower bands (with the exception of 60 meters), while USB is utilized on the 14 MHz and higher bands.",
+      "page": 42
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "When operating in Dual Receive, the manner in which the audio is fed to the left and right headphones (Stereo, Monaural, or Mixed) may be configured using Menu item “**108 ROUT HEADPHN**” (see page 130).",
+        "When changing modes from SSB to CW, you will observe a frequency shift on the display. This shift represents the BFO offset between the “zero beat” frequency and the audible CW pitch (tone) you can hear (the pitch is programmed by the **[PITCH]** knob), even though the actual tone that you hear is not changing. If you do not want this frequency shift to appear when changing modes, you may change the BFO offset setting in Menu item “**066 A1A FRQ DISP**”, described on page 127.",
+        "When operating on the FM mode on the VFO-B receiver, rotate the **(VFO-B)[SQL]** knob clockwise just to the point where the background noise is silenced. This is the point of maximum sensitivity to weak signals. Excessive advancement of the **(VFO-B)[SQL]** knob will degrade the ability of the receiver to detect weak signals. Adjustment of the VFO-A squelch is accomplished using the **(VFO-A)[SQL]** knob."
+      ],
+      "page": 42
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "using-headphones-for-dual-receive",
+      "text": "Using Headphones for Dual Receive",
+      "page": 43
+    },
+    {
+      "type": "p",
+      "text": "To take advantage of dual reception, you will want to connect stereo headphones to the **PHONES** jack. In addition to the AF GAIN controls, headphone audio mixing can also be configured as desired from Menu item “**108 ROUT HEADPHN**”. Three audio mixing schemes are selectable as follows:",
+      "page": 43
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**SEPARETE**: Audio from the VFO-A receiver is heard only in the left ear, and VFO-B receiver audio solely in the right ear.",
+        "**CONBINE1**: Audio from both VFO-A and VFO-B receivers can be heard in both ears, but VFO-B audio is attenuated in the left ear and VFO-A audio is attenuated in the right ear.",
+        "**CONBINE2**: Audio from both VFO-A and VFO-B receivers are combined and heard equally in both ears (“Monaural” mode)."
+      ],
+      "page": 43
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "vfo-tracking-feature",
+      "text": "VFO Tracking Feature",
+      "page": 43
+    },
+    {
+      "type": "p",
+      "text": "You may lock VFO-B to track in unison with VFO-A when the main tuning dial is adjusted. See page 84 for details.",
+      "page": 43
+    },
+    {
+      "type": "p",
+      "text": "Go to Menu item “**038 GENE TRACK**” to set the tracking function as follows:",
+      "page": 43
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**OFF**: VFO-A and VFO-B tune independently (Default)",
+        "**BAND**: Band Change operations will be applied to VFO-A and VFO-B simultaneously.",
+        "**FREQ**: VFO-A and VFO-B tune in unison when The Main Tuning dial is adjusted. However, VFO-B may be adjusted separately."
+      ],
+      "page": 43
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "sideband-diversity-reception",
+      "text": "Sideband Diversity Reception",
+      "page": 43
+    },
+    {
+      "type": "p",
+      "text": "Here you receive a single AM signal through the two receivers, each receiving the opposite sideband. Skywave-propagated signals often show phase distortion in this mode, but it gives you a view of the entire passband, from which you can then select the best sideband for listening (or for SWL Dx’ing, you may want to listen to both sidebands at the same time, to get the best copy). On groundwave signals, where the phase of the sidebands is likely to be the same, there is an interesting sense of depth to the signal.",
+      "page": 43
+    },
+    {
+      "type": "p",
+      "text": "To tune in a signal using this mode, you should have stereo headphones connected to the front panel **PHONES** jack.",
+      "page": 43
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Set VFO-A to either LSB or USB mode, and tune for zero beat on the desired signal.",
+        "Press the **[A►B]** button to copy this mode and frequency into VFO-B, then press the **[MODE]** button to select the opposite sideband for VFO-A.",
+        "If using headphones, set the headphone mixing scheme to the “**CONBINE1**” mode via Menu item “**108 ROUT HEADPHN**”, and activate dual reception.",
+        "Adjust the **[AF GAIN]** knob(s) to balance the volume of the two receivers.",
+        "If interference is present on one of the channels, you may have to turn its **[AF GAIN]** knob to suppress that channel (or press the green **[RX]** button to disable the receiver with the sideband experiencing interference). Otherwise, try changing the headphone audio mixing scheme to “**CONBINE2**” or “**SEPARETE**” in the Menu item “**108 ROUT HEADPHN**”, for different effects (or try settings with similar effects, if you use an external audio amplifier). Although you don’t get the “stereophonic” effect in the monaural mode, the two signals are still mixed, offering the potential for much better copy than in regular AM or even single-sideband ECSS modes."
+      ],
+      "page": 43
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "bandwidth-diversity-reception",
+      "text": "Bandwidth Diversity Reception",
+      "page": 44
+    },
+    {
+      "type": "p",
+      "text": "This mode involves receiving the same signal through two different bandpass filters. The frequency and mode of both VFO-A and VFO-B are the same. VFO-A can be set up for a wide bandpass, using the **[WIDTH]** knobs, and VFO-B for a narrow bandpass, resulting in a spatial perception of the channel. Although any mode (except FM) can be used, CW offers the widest array of choices, and perhaps the most startling effects on crowded channels.",
+      "page": 44
+    },
+    {
+      "type": "p",
+      "text": "Stereo headphones or external stereo speakers are recommended for this mode. To set up the transceiver for bandwidth diversity reception:",
+      "page": 44
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Select the desired mode on VFO-A.",
+        "Tune to the signal of interest.",
+        "Press the **[A►B]** button to copy this mode and frequency into the VFO-B.",
+        "If using headphones, set the headphone mixing scheme to the “**CONBINE1**” mode via Menu item “**108 ROUT HEADPHN**”, and activate dual reception.",
+        "Adjust the **[AF GAIN]** knob(s) to balance the volume of the two receivers.",
+        "Now try manipulating the **[SHIFT]** and **[WIDTH]** knobs to observe the interesting effects of bandwidth diversity."
+      ],
+      "page": 44
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Polarity Diversity",
+      "text": "Similar in concept to the bandwidth diversity just described, another interesting capability of the FTDX5000 dual reception, is the ability to use two different antennas on the same frequency. For example, you might have a horizontal Yagi on the main band, and a vertical antenna on the sub band, then lock the two frequencies together and engage dual reception.\nFrequently, the fading observed on the HF bands is not so much a change in ionization level, but rather a shift in the polarization of the signal as it travels to and from the ionosphere. Having an opposite-polarization antenna available can fill in the signal during deep fades. You may then transmit on whichever antenna is providing the strongest signal at the moment (see the discussion below on Split Frequency operation).",
+      "page": 44
+    }
+  ]
+}

@@ -1,0 +1,954 @@
+{
+  "id": "operating-manual/menu-items-052-177",
+  "source": "manual",
+  "authority": "official",
+  "collection": "operating-manual",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/operating-manual/menu-items-052-177",
+    "title": "FTDX5000 Operating Manual — Menu Items 052–177",
+    "container": {
+      "title": "FTDX5000 Series Operating Manual (EH036H207)",
+      "url": "/library/operating-manual"
+    }
+  },
+  "path": [
+    "Menu Mode"
+  ],
+  "pages": [
+    118,
+    119,
+    120
+  ],
+  "reviewed": false,
+  "figures": {},
+  "blocks": [
+    {
+      "type": "table",
+      "header": [
+        "No.",
+        "Group",
+        "Menu Function",
+        "Available Values",
+        "Default Setting"
+      ],
+      "rows": [
+        [
+          "052",
+          "A3E",
+          "MIC SEL",
+          "FRONT / DATA / PC",
+          "FRONT"
+        ],
+        [
+          "053",
+          "A1A",
+          "LCUT FRQ",
+          "OFF / 100Hz ~ 1000Hz (50Hz step)",
+          "300"
+        ],
+        [
+          "054",
+          "A1A",
+          "LCUT SLP",
+          "6dB/oct / 18dB/oct",
+          "18dB/oct"
+        ],
+        [
+          "055",
+          "A1A",
+          "HCUT FRQ",
+          "700Hz ~ 4000Hz / OFF (50Hz step)",
+          "1000"
+        ],
+        [
+          "056",
+          "A1A",
+          "HCUT SLP",
+          "6dB/oct / 18dB/oct",
+          "6dB/oct"
+        ],
+        [
+          "057",
+          "A1A",
+          "F-TYPE",
+          "OFF / BUG / ELEKEY / ACS",
+          "ELEKEY"
+        ],
+        [
+          "058",
+          "A1A",
+          "F-REV",
+          "NOR / REV",
+          "NOR"
+        ],
+        [
+          "059",
+          "A1A",
+          "R-TYPE",
+          "OFF / BUG / ELEKEY / ACS",
+          "ELEKEY"
+        ],
+        [
+          "060",
+          "A1A",
+          "R-REV",
+          "NOR / REV",
+          "NOR"
+        ],
+        [
+          "061",
+          "A1A",
+          "CW AUTO",
+          "OFF / 50M / ON",
+          "OFF"
+        ],
+        [
+          "062",
+          "A1A",
+          "BFO",
+          "USB / LSB / AUTO",
+          "USB"
+        ],
+        [
+          "063",
+          "A1A",
+          "BK-IN",
+          "SEMI / FULL",
+          "SEMI"
+        ],
+        [
+          "064",
+          "A1A",
+          "SHAPE",
+          "1ms / 2ms / 4ms / 6ms (msec)",
+          "4ms"
+        ],
+        [
+          "065",
+          "A1A",
+          "WEIGHT",
+          "2.5 ~ 4.5",
+          "3.0"
+        ],
+        [
+          "066",
+          "A1A",
+          "FRQ DISP",
+          "FREQ / PITCH",
+          "PITCH"
+        ],
+        [
+          "067",
+          "A1A",
+          "PC KYNG",
+          "DISABLE / ENABLE",
+          "DISABLE"
+        ],
+        [
+          "068",
+          "A1A",
+          "QSK TIME",
+          "15ms / 20ms / 25ms / 30ms (msec)",
+          "15ms"
+        ],
+        [
+          "069",
+          "DATA",
+          "DATA IN",
+          "DATA / PC",
+          "DATA"
+        ],
+        [
+          "070",
+          "DATA",
+          "DT GAIN",
+          "0 ~ 100",
+          "50"
+        ],
+        [
+          "071",
+          "DATA",
+          "DT OUT",
+          "VFO-A / VFO-B",
+          "VFO-A"
+        ],
+        [
+          "072",
+          "DATA",
+          "OUT LVL",
+          "0 ~ 100",
+          "50"
+        ],
+        [
+          "073",
+          "DATA",
+          "VOX DLY",
+          "30ms ~ 3000ms (10msec step)",
+          "300ms"
+        ],
+        [
+          "074",
+          "DATA",
+          "VOX GAIN",
+          "0 ~ 100",
+          "50"
+        ],
+        [
+          "075",
+          "F3E",
+          "LCUT FRQ",
+          "OFF / 100Hz ~ 1000Hz (50Hz step)",
+          "250Hz"
+        ],
+        [
+          "076",
+          "F3E",
+          "LCUT SLP",
+          "6dB/oct / 18dB/oct",
+          "18dB/oct"
+        ],
+        [
+          "077",
+          "F3E",
+          "HCUT FRQ",
+          "700Hz ~ 4000Hz / OFF (50Hz step)",
+          "OFF"
+        ],
+        [
+          "078",
+          "F3E",
+          "HCUT SLP",
+          "6dB/oct / 18dB/oct",
+          "6dB/oct"
+        ],
+        [
+          "079",
+          "F3E",
+          "MIC GAIN",
+          "MCVR / 0 ~ 100",
+          "50"
+        ],
+        [
+          "080",
+          "F3E",
+          "MIC SEL",
+          "FRONT / DATA / PC",
+          "FRONT"
+        ],
+        [
+          "081",
+          "F3E",
+          "28 RPT",
+          "0kHz ~ 1000kHz (10kHz step)",
+          "100kHz"
+        ],
+        [
+          "082",
+          "F3E",
+          "50 RPT",
+          "0kHz ~ 4000kHz (10kHz step)",
+          "1000kHz"
+        ],
+        [
+          "083",
+          "PKT",
+          "LCUT FRQ",
+          "OFF / 100Hz ~ 1000Hz",
+          "300Hz"
+        ],
+        [
+          "084",
+          "PKT",
+          "LCUT SLP",
+          "6dB/oct / 18dB/oct",
+          "18dB/oct"
+        ],
+        [
+          "085",
+          "PKT",
+          "HCUT FRQ",
+          "700Hz ~ 4000Hz / OFF",
+          "3000Hz"
+        ],
+        [
+          "086",
+          "PKT",
+          "HCUT SLP",
+          "6dB/oct / 18dB/oct",
+          "18dB/oct"
+        ],
+        [
+          "087",
+          "PKT",
+          "PKT DISP",
+          "-3000 ~ +3000Hz (10 Hz step)",
+          "0Hz"
+        ],
+        [
+          "088",
+          "PKT",
+          "PKT SFT",
+          "-3000 ~ +3000Hz (10 Hz step)",
+          "1000Hz"
+        ],
+        [
+          "089",
+          "RTTY",
+          "LCUT FRQ",
+          "OFF / 100Hz ~ 1000Hz (50Hz step)",
+          "300Hz"
+        ],
+        [
+          "090",
+          "RTTY",
+          "LCUT SLP",
+          "6dB/oct / 18dB/oct",
+          "18dB/oct"
+        ],
+        [
+          "091",
+          "RTTY",
+          "HCUT FRQ",
+          "700Hz ~ 4000Hz / OFF (50Hz step)",
+          "3000Hz"
+        ],
+        [
+          "092",
+          "RTTY",
+          "HCUT SLP",
+          "6dB/oct / 18dB/oct",
+          "18dB/oct"
+        ],
+        [
+          "093",
+          "RTTY",
+          "R PLRTY",
+          "NOR / REV",
+          "NOR"
+        ],
+        [
+          "094",
+          "RTTY",
+          "T PLRTY",
+          "NOR / REV",
+          "NOR"
+        ],
+        [
+          "095",
+          "RTTY",
+          "RTTY OUT",
+          "VFO-A / VFO-B",
+          "VFO-A"
+        ],
+        [
+          "096",
+          "RTTY",
+          "OUT LVL",
+          "0 ~ 100",
+          "50"
+        ],
+        [
+          "097",
+          "RTTY",
+          "SHIFT",
+          "170Hz / 200Hz / 425Hz / 850Hz",
+          "170Hz"
+        ],
+        [
+          "098",
+          "RTTY",
+          "TONE",
+          "1275Hz / 2125Hz",
+          "2125Hz"
+        ],
+        [
+          "099",
+          "A3J",
+          "LCUT FRQ",
+          "OFF / 100Hz ~ 1000Hz (50Hz step)",
+          "100Hz"
+        ],
+        [
+          "100",
+          "A3J",
+          "LCUT SPL",
+          "6dB/oct / 18dB/oct",
+          "6dB/oct"
+        ],
+        [
+          "101",
+          "A3J",
+          "HCUT FRQ",
+          "700Hz ~ 4000Hz / OFF (50Hz step)",
+          "3000Hz"
+        ],
+        [
+          "102",
+          "A3J",
+          "HCUT SPL",
+          "6dB/oct / 18dB/oct",
+          "6dB/oct"
+        ],
+        [
+          "103",
+          "A3J",
+          "MIC SEL",
+          "FRONT / DATA / PC",
+          "FRONT"
+        ],
+        [
+          "104",
+          "A3J",
+          "TX BPF",
+          "50-3000 / 100-2900 / 200-2800 /300-2700 /400-2600 / 3000WB",
+          "300-2700"
+        ],
+        [
+          "105",
+          "A3J",
+          "LSB CAR",
+          "-200Hz ~ 200Hz (10Hz step)",
+          "0Hz"
+        ]
+      ],
+      "page": 118
+    },
+    {
+      "type": "table",
+      "header": [
+        "No.",
+        "Group",
+        "Menu Function",
+        "Available Values",
+        "Default Setting"
+      ],
+      "rows": [
+        [
+          "106",
+          "A3J",
+          "USB CAR",
+          "-200Hz ~ 200Hz (10Hz step)",
+          "0Hz"
+        ],
+        [
+          "107",
+          "ROUT",
+          "AGC SLP",
+          "NORMAL / SLOPE",
+          "NORMAL"
+        ],
+        [
+          "108",
+          "ROUT",
+          "HEADPHN",
+          "SEPARATE / COMBINE1 / COMBINE2",
+          "SEPARATE"
+        ],
+        [
+          "109",
+          "RGEN",
+          "IF OUT",
+          "DISABLE / ENABLE",
+          "DISABLE"
+        ],
+        [
+          "110",
+          "RGEN",
+          "MNB LVL",
+          "0 ~ 100",
+          "50"
+        ],
+        [
+          "111",
+          "RGEN",
+          "MNB WDTH",
+          "0 ~ 100",
+          "50"
+        ],
+        [
+          "112",
+          "RDSP",
+          "APF WDTH",
+          "S.NARROW / NARROW / MEDIUM / WIDE",
+          "MEDIUM"
+        ],
+        [
+          "113",
+          "RDSP",
+          "CNTR LV",
+          "-40dB ~ 20dB",
+          "-15dB"
+        ],
+        [
+          "114",
+          "RDSP",
+          "CNTR WI",
+          "1 ~ 11",
+          "10"
+        ],
+        [
+          "115",
+          "RDSP",
+          "NOTCH WI",
+          "NARROW / WIDE",
+          "WIDE"
+        ],
+        [
+          "116",
+          "RDSP",
+          "HCW SHP",
+          "SOFT / SHARP",
+          "SHARP"
+        ],
+        [
+          "117",
+          "RDSP",
+          "HCW SLP",
+          "STEEP / MEDIUM / GENTLE",
+          "MEDIUM"
+        ],
+        [
+          "118",
+          "RDSP",
+          "HPKT SHP",
+          "SOFT / SHARP",
+          "SHARP"
+        ],
+        [
+          "119",
+          "RDSP",
+          "HPKT SLP",
+          "STEEP / MEDIUM / GENTLE",
+          "MEDIUM"
+        ],
+        [
+          "120",
+          "RDSP",
+          "HRTY SHP",
+          "SOFT / SHARP",
+          "SHARP"
+        ],
+        [
+          "121",
+          "RDSP",
+          "HRTY SLP",
+          "STEEP / MEDIUM / GENTLE",
+          "MEDIUM"
+        ],
+        [
+          "122",
+          "RDSP",
+          "HSSB SHP",
+          "SOFT / SHARP",
+          "SHARP"
+        ],
+        [
+          "123",
+          "RDSP",
+          "HSSB SLP",
+          "STEEP / MEDIUM / GENTLE",
+          "MEDIUM"
+        ],
+        [
+          "124",
+          "RDSP",
+          "VCW SHP",
+          "SOFT / SHARP",
+          "SHARP"
+        ],
+        [
+          "125",
+          "RDSP",
+          "VCW SLP",
+          "STEEP / MEDIUM / GENTLE",
+          "MEDIUM"
+        ],
+        [
+          "126",
+          "RDSP",
+          "VPKT SHP",
+          "SOFT / SHARP",
+          "SHARP"
+        ],
+        [
+          "127",
+          "RDSP",
+          "VPKT SLP",
+          "STEEP / MEDIUM / GENTLE",
+          "MEDIUM"
+        ],
+        [
+          "128",
+          "RDSP",
+          "VRTY SHP",
+          "SOFT / SHARP",
+          "SHARP"
+        ],
+        [
+          "129",
+          "RDSP",
+          "VRTY SLP",
+          "STEEP / MEDIUM / GENTLE",
+          "MEDIUM"
+        ],
+        [
+          "130",
+          "RDSP",
+          "VSSB SHP",
+          "SOFT / SHARP",
+          "SHARP"
+        ],
+        [
+          "131",
+          "RDSP",
+          "VSSB SLP",
+          "STEEP / MEDIUM / GENTLE",
+          "MEDIUM"
+        ],
+        [
+          "132",
+          "SCP",
+          "1.8 FIX¹",
+          "1800kHz ~ 1999kHz (1kHz step)",
+          "1800kHz"
+        ],
+        [
+          "133",
+          "SCP",
+          "3.5 FIX¹",
+          "3500kHz ~ 3999kHz (1kHz step)",
+          "3500kHz"
+        ],
+        [
+          "134",
+          "SCP",
+          "5.0 FIX¹",
+          "5250kHz ~ 5499kHz (1kHz step)",
+          "5250kHz"
+        ],
+        [
+          "135",
+          "SCP",
+          "7.0 FIX¹",
+          "7000kHz ~ 7299kHz (1kHz step)",
+          "7000kHz"
+        ],
+        [
+          "136",
+          "SCP",
+          "10.1 FIX¹",
+          "10100kHz ~ 10149kHz (1kHz step)",
+          "10100kHz"
+        ],
+        [
+          "137",
+          "SCP",
+          "14.0 FIX¹",
+          "14000kHz ~ 14349kHz (1kHz step)",
+          "14000kHz"
+        ],
+        [
+          "138",
+          "SCP",
+          "18.0 FIX¹",
+          "18000kHz ~ 18199kHz (1kHz step)",
+          "18068kHz"
+        ],
+        [
+          "139",
+          "SCP",
+          "21.0 FIX¹",
+          "21000kHz ~ 21449kHz (1kHz step)",
+          "21000kHz"
+        ],
+        [
+          "140",
+          "SCP",
+          "24.8 FIX¹",
+          "24800kHz ~ 24989kHz (1kHz step)",
+          "24890kHz"
+        ],
+        [
+          "141",
+          "SCP",
+          "28.0 FIX¹",
+          "28000kHz ~ 29699kHz (1kHz step)",
+          "28000kHz"
+        ],
+        [
+          "142",
+          "SCP",
+          "50.0 FIX¹",
+          "50000kHz ~ 53999kHz (1kHz step)",
+          "50000kHz"
+        ],
+        [
+          "143",
+          "TUN",
+          "DIAL STP",
+          "1Hz / 5Hz / 10Hz",
+          "10Hz"
+        ],
+        [
+          "144",
+          "TUN",
+          "CW FINE",
+          "DISABLE / ENABLE",
+          "DISABLE"
+        ],
+        [
+          "145",
+          "TUN",
+          "MHz SEL",
+          "1MHz / 100kHz",
+          "100kHz"
+        ],
+        [
+          "146",
+          "TUN",
+          "AM STEP",
+          "2.5kHz / 5kHz / 9kHz / 10kHz /12.5kHz",
+          "5kHz"
+        ],
+        [
+          "147",
+          "TUN",
+          "FM STEP",
+          "5kHz / 6.25kHz / 10kHz / 12.5kHz / 20kHz / 25kHz",
+          "5kHz"
+        ],
+        [
+          "148",
+          "TUN",
+          "AM D.LCK",
+          "DISABLE / ENABLE",
+          "DISABLE"
+        ],
+        [
+          "149",
+          "TUN",
+          "FM D.LCK",
+          "DISABLE / ENABLE",
+          "DISABLE"
+        ],
+        [
+          "150",
+          "TUN",
+          "FM DIAL",
+          "10Hz / 100Hz",
+          "100Hz"
+        ],
+        [
+          "151",
+          "TUN",
+          "MY BAND",
+          "1.8M ~ 50M / GEN / T14M / T28M / T50M",
+          "----"
+        ],
+        [
+          "152",
+          "TAUD",
+          "EQ1 FRQ",
+          "OFF / 100Hz ~ 700Hz (100 Hz step)",
+          "OFF"
+        ],
+        [
+          "153",
+          "TAUD",
+          "EQ1 LVL",
+          "-20 ~ 10",
+          "5"
+        ],
+        [
+          "154",
+          "TAUD",
+          "EQ1 BW",
+          "1 ~ 10",
+          "10"
+        ],
+        [
+          "155",
+          "TAUD",
+          "EQ2 FRQ",
+          "OFF / 700Hz ~ 1500Hz (100 Hz step)",
+          "OFF"
+        ],
+        [
+          "156",
+          "TAUD",
+          "EQ2 LVL",
+          "-20 ~ 10",
+          "5"
+        ],
+        [
+          "157",
+          "TAUD",
+          "EQ2 BW",
+          "1 ~ 10",
+          "10"
+        ],
+        [
+          "158",
+          "TAUD",
+          "EQ3 FRQ",
+          "OFF / 1500Hz ~ 3200Hz (100 Hz step)",
+          "OFF"
+        ],
+        [
+          "159",
+          "TAUD",
+          "EQ3 LVL",
+          "-20 ~ 10",
+          "5"
+        ]
+      ],
+      "footnotes": [
+        "¹ Requires optional DMU-2000 Data Management Unit."
+      ],
+      "page": 119
+    },
+    {
+      "type": "table",
+      "header": [
+        "No.",
+        "Group",
+        "Menu Function",
+        "Available Values",
+        "Default Setting"
+      ],
+      "rows": [
+        [
+          "160",
+          "TAUD",
+          "EQ3 BW",
+          "1 ~ 10",
+          "10"
+        ],
+        [
+          "161",
+          "TAUD",
+          "PE1 FRQ",
+          "OFF / 100Hz ~ 700Hz (100 Hz step)",
+          "200Hz"
+        ],
+        [
+          "162",
+          "TAUD",
+          "PE1 LVL",
+          "-20 ~ 10",
+          "0"
+        ],
+        [
+          "163",
+          "TAUD",
+          "PE1 BW",
+          "1 ~ 10",
+          "2"
+        ],
+        [
+          "164",
+          "TAUD",
+          "PE2 FRQ",
+          "OFF / 700Hz ~ 1500Hz (100 Hz step)",
+          "800Hz"
+        ],
+        [
+          "165",
+          "TAUD",
+          "PE2 LVL",
+          "-20 ~ 10",
+          "0"
+        ],
+        [
+          "166",
+          "TAUD",
+          "PE2 BW",
+          "1 ~ 10",
+          "1"
+        ],
+        [
+          "167",
+          "TAUD",
+          "PE3 FRQ",
+          "OFF / 1500Hz ~ 3200Hz (100 Hz step)",
+          "2100Hz"
+        ],
+        [
+          "168",
+          "TAUD",
+          "PE3 LVL",
+          "-20 ~ 10",
+          "0"
+        ],
+        [
+          "169",
+          "TAUD",
+          "PE3 BW",
+          "1 ~ 10",
+          "1"
+        ],
+        [
+          "170",
+          "TGEN",
+          "BIAS",
+          "1 ~ 100",
+          "100"
+        ],
+        [
+          "171",
+          "TGEN",
+          "MAX PWR",
+          "20W / 50W / 100W / 200W",
+          "200W"
+        ],
+        [
+          "172",
+          "TGEN",
+          "PWR CTRL",
+          "ALL MODE / CARRIER",
+          "ALL MODE"
+        ],
+        [
+          "173",
+          "TGEN",
+          "ETX-GND",
+          "DISABLE / ENABLE",
+          "DISABLE"
+        ],
+        [
+          "174",
+          "TGEN",
+          "TUN PWR",
+          "20W / 50W / 100W / 200W",
+          "100W"
+        ],
+        [
+          "175",
+          "TGEN",
+          "VOX SEL",
+          "MIC / DATA",
+          "MIC"
+        ],
+        [
+          "176",
+          "TGEN",
+          "ANTI VOX",
+          "0 ~ 100",
+          "50"
+        ],
+        [
+          "177",
+          "TGEN",
+          "EMRGNCY",
+          "DISABLE / ENABLE",
+          "DISABLE"
+        ]
+      ],
+      "page": 120
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "operating-manual/cw-keyer-weight-mode",
+  "source": "manual",
+  "authority": "official",
+  "collection": "operating-manual",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/operating-manual/cw-keyer-weight-mode",
+    "title": "FTDX5000 Operating Manual — Keyer Weight and Keyer Operating Mode",
+    "container": {
+      "title": "FTDX5000 Series Operating Manual (EH036H207)",
+      "url": "/library/operating-manual"
+    }
+  },
+  "path": [
+    "CW Mode Operation"
+  ],
+  "pages": [
+    90
+  ],
+  "reviewed": false,
+  "accepted": [
+    "missing:e",
+    "missing:ing",
+    "missing:morse",
+    "missing:spacacs",
+    "missing:t",
+    "…available selections are [off] the builtin electronic…",
+    "…except that the [spacing] between characters is…",
+    "…straight key mode [bug] dots will be…",
+    "…use your paddle [acs] same as elekey…"
+  ],
+  "figures": {
+    "figures/keyer-weight-controls.png": {
+      "page": 90,
+      "box": [
+        296,
+        168,
+        513,
+        277
+      ]
+    },
+    "figures/keyer-mode-controls.png": {
+      "page": 90,
+      "box": [
+        296,
+        400,
+        513,
+        508
+      ]
+    },
+    "figures/acs-timing.png": {
+      "page": 90,
+      "box": [
+        297,
+        522,
+        513,
+        621
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "using-the-built-in-electronic-keyer",
+      "text": "Using the Built-in Electronic Keyer",
+      "page": 90
+    },
+    {
+      "type": "p",
+      "text": "A number of interesting and useful features are available during Electronic Keyer operation.",
+      "page": 90
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "keyer-weight",
+      "text": "Setting the Keyer Weight (Dot/Space:Dash) Ratio",
+      "page": 90
+    },
+    {
+      "type": "p",
+      "text": "The Menu may be used to adjust the Weight for the built-in Electronic Keyer. The default weighting is 3:1 (a dash is three times longer than a dot or space).",
+      "page": 90
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[MENU]** button briefly, to enter the Menu mode.",
+        "Rotate the **(VFO-A)[SELECT]** knob to select Menu item “**065 A1A WEIGHT**”.",
+        "Rotate the **(VFO-B)[SELECT]** knob to set the weight to the desired value. The available adjustment range is for a Dot/Space:Dash ratio of “2.5” ~ “4.5” (default value: “3.0”).",
+        "When you are finished, press and hold in the **[MENU]** button for two seconds to save the new setting and exit to normal operation."
+      ],
+      "page": 90
+    },
+    {
+      "type": "figure",
+      "src": "figures/keyer-weight-controls.png",
+      "alt": "Front panel outline showing the (VFO-A)[SELECT] Knob, [MENU] Button and (VFO-B)[SELECT] Knob.",
+      "page": 90
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "keyer-operating-mode",
+      "text": "Selecting the Keyer Operating Mode",
+      "page": 90
+    },
+    {
+      "type": "p",
+      "text": "The configuration of the Electronic Keyer may be customized independently for the front and rear **KEY** jacks of the FTDX5000. This permits utilization of Automatic Character Spacing (ACS), if desired, as well as the use of the electronic keyer via the front jack and a straight key or computer-driven keying line via the rear panel.",
+      "page": 90
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[MENU]** button briefly, to enter the Menu mode.",
+        "Rotate the **(VFO-A)[SELECT]** knob to select Menu item “**057 A1A F-TYPE**” (for the front **KEY** jack) or “**059 A1A R-TYPE**” (for the rear-panel **KEY** jack).",
+        "Rotate the **(VFO-B)[SELECT]** knob to set the keyer to the desired mode. The available selections are:\n**OFF**: The built-in Electronic Keyer is turned off (“straight key” mode).\n**BUG**: Dots will be generated automatically by the keyer, but dashes must be sent manually.\n**ELEKEY**: Both dots and dashes will be generated automatically when you use your paddle.\n**ACS**: Same as “**ELEKEY**” except that the spacing between characters is precisely set by the keyer to be the same length as a dash (three dots in length)",
+        "When you are finished, press and hold in the **[MENU]** button for two seconds to save the new setting and exit to normal operation."
+      ],
+      "page": 90
+    },
+    {
+      "type": "figure",
+      "src": "figures/keyer-mode-controls.png",
+      "alt": "Front panel outline showing the (VFO-A)[SELECT] Knob, [MENU] Button and (VFO-B)[SELECT] Knob.",
+      "page": 90
+    },
+    {
+      "type": "figure",
+      "src": "figures/acs-timing.png",
+      "alt": "Timing diagram of Morse “E” & “T” sent with ACS “OFF”, where the inter-character spacing is too short, and with ACS “ON”, where the keyer stretches the gap between characters to the length of a dash.",
+      "page": 90
+    }
+  ]
+}

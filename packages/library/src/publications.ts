@@ -1,0 +1,51 @@
+// The publications in the library: one entry per converted work. To add one: catalogue it in docs/CATALOG.md, add it
+// here, add its PDF settings and sections in packages/manual-convert/src/publications.ts, convert into
+// content/<id>/, then `build-index`. The site, search and Ask pick it up from this list.
+import type { Author } from '@ftdx5000/corpus';
+
+export interface Publication {
+  /** URL segment, collection id and content folder: `/library/<id>/…`, `content/<id>/`. */
+  id: string;
+  /** Its ID in docs/CATALOG.md. */
+  catalogId: string;
+  /** As printed on the cover. */
+  title: string;
+  /** Prefix of its section titles: "FTDX5000 Operating Manual — Split Operation". */
+  shortTitle: string;
+  /** Publisher's document code. */
+  edition: string;
+  year: number;
+  publisher: Author;
+  /** One or two sentences for the library page. */
+  description: string;
+}
+
+const YAESU: Author = { name: 'Yaesu Musen Co., Ltd.', url: 'https://www.yaesu.com' };
+
+export const PUBLICATIONS: Publication[] = [
+  {
+    id: 'operating-manual',
+    catalogId: 'om',
+    title: 'FTDX5000 Series Operating Manual',
+    shortTitle: 'FTDX5000 Operating Manual',
+    edition: 'EH036H207',
+    year: 2013,
+    publisher: YAESU,
+    description: 'The complete operating manual: installation, controls, every operating mode, the menu system, maintenance and specifications.',
+  },
+  {
+    id: 'cat-reference',
+    catalogId: 'cat',
+    title: 'FTDX5000 Series CAT Operation Reference Book',
+    shortTitle: 'FTDX5000 CAT Reference',
+    edition: '1907-D',
+    year: 2019,
+    publisher: YAESU,
+    description: 'Computer control (CAT): the serial connection, the command format, and every command with its parameters.',
+  },
+];
+
+export const publicationById = (id: string): Publication | undefined => PUBLICATIONS.find((p) => p.id === id);
+
+/** How a publication is cited: "FTDX5000 Series Operating Manual (EH036H207)". */
+export const citationTitle = (p: Publication): string => `${p.title} (${p.edition})`;

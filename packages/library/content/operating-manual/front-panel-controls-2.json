@@ -1,0 +1,268 @@
+{
+  "id": "operating-manual/front-panel-controls-2",
+  "source": "manual",
+  "authority": "official",
+  "collection": "operating-manual",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/operating-manual/front-panel-controls-2",
+    "title": "FTDX5000 Operating Manual — Front Panel Controls & Switches (14–21)",
+    "container": {
+      "title": "FTDX5000 Series Operating Manual (EH036H207)",
+      "url": "/library/operating-manual"
+    }
+  },
+  "path": [
+    "Front Panel Controls & Switches"
+  ],
+  "pages": [
+    18,
+    19
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/front-panel-callouts-14-21.png": {
+      "page": 18,
+      "box": [
+        79,
+        71,
+        526,
+        376
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "figure",
+      "src": "figures/front-panel-callouts-14-21.png",
+      "alt": "The left-centre part of the front panel with numbered callouts: ⑭ ATT, ⑮ IPO, ⑯ R.FLT and ⑰ AGC switches; ⑱ METER switch, ⑲ MONI/PROC knobs, ⑳ VFO-B NB/SQL knobs and ㉑ VFO-A NB/SQL knobs.",
+      "page": 18
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "att-switch",
+      "text": "⑭ **[ATT]** Switch",
+      "page": 18
+    },
+    {
+      "type": "p",
+      "text": "Move this knob up or down to select the degree of Attenuation to be applied to the receiver input. Available selections are “–6 dB”, “–12 dB”, “–18 dB”, or “OFF”. The selected attenuation level appears in the ATT column of the Block Diagram Display.",
+      "page": 18
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "Press this knob in briefly, to quickly turn the attenuation level off.",
+        "The Attenuator may be used in conjunction with the **[IPO]** switch to provide additional gain reduction when an extremely strong signal is being received."
+      ],
+      "page": 18
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ipo-switch",
+      "text": "⑮ **[IPO]** (Intercept Point Optimization) Switch",
+      "page": 18
+    },
+    {
+      "type": "p",
+      "text": "Move this knob up or down to select the optimum front end characteristics of the receiver circuit. Available selections are “AMP 1”, “AMP 2”, “IPO 1”, or “IPO 2”.",
+      "page": 18
+    },
+    {
+      "type": "p",
+      "text": "Normally, IPO is set to “AMP1”. If you want to increase the sensitivity, use “AMP2”. When set to “IPO1”, the IPO performance of the receivers is improved. When set to “IPO2”, the RF preamplifier is bypassed, yielding direct feed to the first mixer. As a result, the IPO is improved more.",
+      "page": 18
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "Press this knob in briefly to quickly select the “AMP1” IPO setting.",
+        "“IPO 2” can not be selected for VFO-B."
+      ],
+      "page": 18
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "r-flt-switch",
+      "text": "⑯ **[R.FLT]** Switch",
+      "page": 18
+    },
+    {
+      "type": "p",
+      "text": "Move this knob up or down to select the bandwidth of the first IF Roofing Filter. Available selections are “300 Hz”, “600 Hz”, “3 kHz”, “6 kHz”, “15 kHz”, or “AUTO” (“300 Hz” and “600 Hz” are available only in VFO-A. The “300 Hz” filter is optional, except in the MP version). The selected bandwidth appears in the R.FLT column of the Block Diagram Display.",
+      "page": 18
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "Press this knob in briefly to quickly select “AUTO”.",
+        "Because the roofing filter is in the first IF, the protection it provides against interference is quite significant. When set to “AUTO”, the SSB bandwidth is 6 kHz, CW is 3 kHz, and FM/RTTY are 15 kHz. However, on a crowded SSB band, you may wish to select the 3 kHz filter, for the maximum possible interference rejection."
+      ],
+      "page": 18
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "agc-switch",
+      "text": "⑰ **[AGC]** Switch",
+      "page": 19
+    },
+    {
+      "type": "p",
+      "text": "Move this knob up and down to select the receiver AGC characteristics (receiver-recovery time). Available selections are FAST, MID, SLOW, or AUTO, and the selected receiver-recovery time appears in the AGC column of the Block Diagram Display.",
+      "page": 19
+    },
+    {
+      "type": "p",
+      "text": "Hold this knob up or down for two seconds to disable the AGC (for testing or weak-signal reception).",
+      "page": 19
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "Press this knob in briefly to quickly select “AUTO”.",
+        "If the AGC is disabled by holding the **[AGC]** knob up or down, the S-meter will no longer deflect. Additionally, you will likely encounter distortion on stronger signals, as the IF amplifiers and the following stages may be overloaded."
+      ],
+      "page": 19
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "meter-switch",
+      "text": "⑱ **[METER]** Switch",
+      "page": 19
+    },
+    {
+      "type": "p",
+      "text": "This control switch determines the function of the meter during transmission.",
+      "page": 19
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**COMP**: Indicates the speech compression level (SSB mode only).",
+        "**ALC**: Indicates the relative ALC voltage.",
+        "**PO**: Indicates the average power output level.",
+        "**SWR**: Indicates the Standing Wave Ratio (Forward: Reflected).",
+        "**ID**: Indicates the final amplifier drain current.",
+        "**VDD**: Indicates the final amplifier drain voltage."
+      ],
+      "page": 19
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "moni-proc-knobs",
+      "text": "⑲ **[MONI]**/**[PROC]** Knobs",
+      "page": 19
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "moni-knob",
+      "text": "**[MONI]** Knob",
+      "page": 19
+    },
+    {
+      "type": "p",
+      "text": "The inner **[MONI]** knob adjusts the audio level of the transmit RF monitor during transmission (relative to the AF GAIN control), when activated by the **[MONI]** button.",
+      "page": 19
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "proc-knob",
+      "text": "**[PROC]** Knob",
+      "page": 19
+    },
+    {
+      "type": "p",
+      "text": "The outer **[PROC]** knob sets the compression (input) level of the transmitter Speech Processor in the SSB, AM, and FM modes, when activated by the **[PROC]** button.",
+      "page": 19
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "The relative compression level of the Speech Processor will show for 3-seconds in the lower right corner of the Main Display whenever the outer **[PROC]** knob is turned.\nAlternately, the 3-second display feature may be changed to show in the **SUB DISPLAY-III** window via Menu item “**018 DISP INDI**”. Additionally, you may disable the 3-second display feature via Menu item “**017 DISP LVL IND**” See page 122 for details.",
+      "page": 19
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-b-nb-sql-knobs",
+      "text": "⑳ **(VFO-B) [NB]**/**[SQL]** Knobs",
+      "page": 19
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "vfo-b-nb-knob",
+      "text": "**[NB]** Knob",
+      "page": 19
+    },
+    {
+      "type": "p",
+      "text": "The inner **[NB]** knob adjusts the noise blanking level when the VFO-B (analog) IF noise blanker is activated by pressing the **[NB]** button.",
+      "page": 19
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "vfo-b-sql-knob",
+      "text": "**[SQL]** Knob",
+      "page": 19
+    },
+    {
+      "type": "p",
+      "text": "The outer **[SQL]** knob sets the signal level threshold at which the VFO-B receiver audio is muted, in all modes. The squelch is very useful during local rag-chews, to eliminate noise between incoming transmissions. This control is normally kept fully counter-clockwise (off), except when scanning and during FM operation.",
+      "page": 19
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-a-nb-sql-knobs",
+      "text": "㉑ **(VFO-A) [NB]**/**[SQL]** Knobs",
+      "page": 19
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "vfo-a-nb-knob",
+      "text": "**[NB]** Knob",
+      "page": 19
+    },
+    {
+      "type": "p",
+      "text": "The inner **[NB]** knob adjusts the noise blanking level when the VFO-A (analog) IF noise blanker is activated by pressing the **[NB]** button.",
+      "page": 19
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "vfo-a-sql-knob",
+      "text": "**[SQL]** Knob",
+      "page": 19
+    },
+    {
+      "type": "p",
+      "text": "The outer **[SQL]** knob sets the signal level threshold at which the VFO-A receiver audio is muted, in all modes. The squelch is very useful during local rag-chews, to eliminate noise between incoming transmissions. This control is normally kept fully counter-clockwise (off), except when scanning and during FM operation.",
+      "page": 19
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "operating-manual/roofing-filter-installation",
+  "source": "manual",
+  "authority": "official",
+  "collection": "operating-manual",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/operating-manual/roofing-filter-installation",
+    "title": "FTDX5000 Operating Manual — Installation of the Optional Roofing Filter",
+    "container": {
+      "title": "FTDX5000 Series Operating Manual (EH036H207)",
+      "url": "/library/operating-manual"
+    }
+  },
+  "path": [],
+  "pages": [
+    140
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/roofing-filter-figure-1.png": {
+      "page": 140,
+      "box": [
+        295,
+        63,
+        529,
+        261
+      ]
+    },
+    "figures/roofing-filter-figure-2.png": {
+      "page": 140,
+      "box": [
+        295,
+        277,
+        529,
+        379
+      ]
+    },
+    "figures/roofing-filter-figure-3.png": {
+      "page": 140,
+      "box": [
+        295,
+        391,
+        529,
+        494
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Turn the front panel **[POWER]** switch “off,” then turn the rear panel’s **[POWER]** switch “off.”",
+        "Disconnect all the cables from the transceiver.",
+        "Referring to Figure 1, remove the three screws from each side of the transceiver and four screws from the top of the transceiver, then remove the top cover.",
+        "Refer to Figure 2, there is the metal plate on the right side of the transceiver. A mounting position of the optional filter is inside of this. Remove the three screws affixing the metal plate, then remove the metal plate.",
+        "Refer to Figure 3, position the filter so that its connectors are aligned with the mounting pins on the board, and push it into place.",
+        "Replace the metal plate and its three screws.",
+        "Replace the top cover and its ten screws.",
+        "Filter installation is now complete.",
+        "Connect the all cables to the transceiver."
+      ],
+      "page": 140
+    },
+    {
+      "type": "figure",
+      "src": "figures/roofing-filter-figure-1.png",
+      "alt": "Top view of the transceiver with arrows marking the four screws on the top cover and the three screws on each side.",
+      "caption": "Figure 1",
+      "page": 140
+    },
+    {
+      "type": "figure",
+      "src": "figures/roofing-filter-figure-2.png",
+      "alt": "Right side of the transceiver with the top cover removed, showing the metal plate and its three screws.",
+      "caption": "Figure 2",
+      "page": 140
+    },
+    {
+      "type": "figure",
+      "src": "figures/roofing-filter-figure-3.png",
+      "alt": "Right side of the transceiver with the metal plate removed, showing the filter mounting position on the board.",
+      "caption": "Figure 3",
+      "page": 140
+    }
+  ]
+}

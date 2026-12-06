@@ -17,7 +17,7 @@
     "@anthropic-ai/sdk": "^1.17.0",
     "@convex-dev/rate-limiter": "^0.4.3",
     "@ftdx5000/corpus": "workspace:*",
-    "@ftdx5000/manual": "workspace:*",
+    "@ftdx5000/library": "workspace:*",
     "convex": "^1.51.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",

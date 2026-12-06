@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@ftdx5000/corpus": "workspace:*",
-    "@ftdx5000/manual": "workspace:*"
+    "@ftdx5000/library": "workspace:*"
   },
   "devDependencies": {
     "@types/node": "^25.9.3",

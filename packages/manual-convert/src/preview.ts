@@ -1,11 +1,13 @@
 // A local review page: each converted section rendered from its blocks, beside the original PDF pages.
 // Writes work/preview/index.html (local only: the manual is Yaesu's copyright, so this is not published).
-// Usage: node src/preview.ts   (run extract first, so work/pages/*.png exist)
+// Usage: node src/preview.ts [publication]   (run extract first, so work/<publication>/pages/*.png exist)
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import type { Block, Inline } from '@ftdx5000/corpus';
-import { CONTENT, WORK } from './pdf.ts';
-import { loadSection, sectionSlugs } from './content.ts';
+import { WORK } from './pdf.ts';
+import { contentDir, loadSection, sectionSlugs } from './content.ts';
+import { select } from './publications.ts';
+import { shortTitle } from '@ftdx5000/library';
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const inline = (t: Inline) => esc(t)
@@ -15,8 +17,9 @@ const inline = (t: Inline) => esc(t)
   .replace(/`(.+?)`/g, '<code class="icon">$1</code>')
   .replace(/\n/g, '<br>');
 
-const out = join(WORK, 'preview');
-const img = (src: string) => relative(out, join(CONTENT, src));
+const { pub } = select(process.argv.slice(2).slice(0, 1))[0]!;
+const out = join(WORK, pub.id, 'preview');
+const img = (src: string) => relative(out, join(contentDir(pub.id), src));
 const flag = (b: Block) => (b.transcribed ? ' <span class="flag">transcribed</span>' : '');
 
 function block(b: Block): string {
@@ -35,17 +38,17 @@ function block(b: Block): string {
 }
 
 mkdirSync(out, { recursive: true });
-const sections = sectionSlugs().map(loadSection);
+const sections = sectionSlugs(pub.id).map((slug) => loadSection(pub.id, slug));
 const body = sections.map((s) => `
 <section>
-  <h1>${esc(s.attribution.title.replace(/^FTDX5000 Operating Manual — /, ''))} <small>pp. ${s.pages.join(', ')} · ${s.reviewed ? 'reviewed' : 'not reviewed'}</small></h1>
+  <h1>${esc(shortTitle(s))} <small>pp. ${s.pages.join(', ')} · ${s.reviewed ? 'reviewed' : 'not reviewed'}</small></h1>
   <div class="cols">
     <article>${s.blocks.map(block).join('\n')}</article>
     <div class="pdf">${s.pages.map((p) => `<img src="../pages/p${String(p).padStart(3, '0')}.png" alt="PDF page ${p}">`).join('')}</div>
   </div>
 </section>`).join('\n');
 
-writeFileSync(join(out, 'index.html'), `<!doctype html><meta charset="utf-8"><title>Manual conversion preview</title>
+writeFileSync(join(out, 'index.html'), `<!doctype html><meta charset="utf-8"><title>Conversion preview: ${esc(pub.id)}</title>
 <style>
 body{font:15px/1.5 system-ui,sans-serif;margin:0;color:#1a1a1a;background:#fafafa}
 section{padding:24px;border-bottom:4px solid #ddd}

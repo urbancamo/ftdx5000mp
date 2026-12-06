@@ -20,8 +20,8 @@ function setup() {
 }
 
 const doc = (hash: string, texts: string[]) => ({
-  doc: { docId: "manual/x", source: "manual" as const, authority: "official" as const, title: "X", url: "/manual/x", authorName: "Yaesu Musen Co., Ltd.", path: [], pages: [9], hash },
-  chunks: texts.map((text, i) => ({ chunkId: `manual/x#${i}`, heading: ["X"], text, pages: [9] })),
+  doc: { docId: "operating-manual/x", source: "manual" as const, authority: "official" as const, collection: "operating-manual", title: "X", url: "/library/operating-manual/x", authorName: "Yaesu Musen Co., Ltd.", path: [], pages: [9], hash },
+  chunks: texts.map((text, i) => ({ chunkId: `operating-manual/x#${i}`, heading: ["X"], text, pages: [9] })),
 });
 
 function fakeVoyage() {

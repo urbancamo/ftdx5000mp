@@ -1,8 +1,7 @@
 // Parse the Menu Mode table (printed pp. 117–120) from the PDF's layout text, so its ~177 rows are read by machine
 // rather than retyped. Columns are cut at the header's positions; a line with no item number continues the row above.
 // Usage: node src/menu-table.ts <printed page> → JSON table block on stdout.
-import { execFileSync } from 'node:child_process';
-import { PDF, pdfPage } from './pdf.ts';
+import { select } from './publications.ts';
 
 export interface MenuRow { no: string; group: string; fn: string; values: string; dflt: string }
 
@@ -47,7 +46,7 @@ function markFootnote(fn: string): string {
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   const printed = Number(process.argv[2]);
-  const layout = execFileSync('pdftotext', ['-f', String(pdfPage(printed)), '-l', String(pdfPage(printed)), '-layout', '-enc', 'UTF-8', PDF, '-'], { encoding: 'utf8' });
+  const layout = select(['operating-manual'])[0]!.pdf.pageLayoutText(printed);
   const { rows, footnotes } = parseMenuPage(layout);
   console.log(JSON.stringify({
     type: 'table', page: printed, header: ['No.', 'Group', 'Menu Function', 'Available Values', 'Default Setting'],

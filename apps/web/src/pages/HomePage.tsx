@@ -1,29 +1,47 @@
+import { useEffect } from "react";
 import { Link } from "react-router";
-import { OUTLINE, shortTitle, slugOf } from "@ftdx5000/manual/outline";
+import { infoById, shortTitle } from "@ftdx5000/library/outline";
+import { FrontPanel } from "../home/FrontPanel";
+import { PublicationCards } from "../library/PublicationCards";
 
-const QUICK = ["front-panel-controls-1", "menu-mode-using", "menu-items-052-177", "connector-pinouts", "specifications", "split-operation"];
+const QUICK = [
+  "operating-manual/menu-mode-using",
+  "operating-manual/split-operation",
+  "operating-manual/connector-pinouts",
+  "operating-manual/specifications",
+  "cat-reference/control-command",
+  "cat-reference/control-command-list",
+];
 
 export function HomePage() {
-  const quick = QUICK.flatMap((slug) => OUTLINE.filter((s) => slugOf(s) === slug));
+  useEffect(() => { document.title = "FTDX5000MP Information Repository"; }, []);
+  const quick = QUICK.flatMap((id) => infoById(id) ?? []);
   return (
     <article className="prose home">
-      <h1>FTDX5000 Operating Manual</h1>
+      <h1>FTDX5000MP Information Repository</h1>
       <p className="lede">
-        The operating manual for the Yaesu FTDX5000, FTDX5000D and FTDX5000MP HF/50 MHz transceivers, online and searchable.
-        Every page is converted from Yaesu’s manual and keeps its printed page numbers, so you can always check the original.
+        Information on the Yaesu FTDX5000, FTDX5000D and FTDX5000MP HF/50 MHz transceivers, in one place: Yaesu’s
+        manuals in full and searchable, and answers to your questions drawn from them, each linked to the page it came from.
       </p>
-      <h2>Start here</h2>
+      <p className="home-actions">
+        <Link to="/ask" className="button">Ask a question</Link>
+        <Link to="/library" className="button button-quiet">Browse the library</Link>
+      </p>
+
+      <FrontPanel />
+
+      <h2>The library</h2>
+      <p>Each publication is converted from Yaesu’s PDF with its printed page numbers, so you can always check the original.</p>
+      <PublicationCards />
+
+      <h2>Popular pages</h2>
       <ul className="cards">
         {quick.map((s) => (
-          <li key={s.id}>
-            <Link to={`/manual/${slugOf(s)}`}>{shortTitle(s)}</Link>
-          </li>
+          <li key={s.id}><Link to={s.attribution.url}>{shortTitle(s)}</Link></li>
         ))}
       </ul>
-      <p>Browse the full contents in the sidebar, or search for a control, menu item or feature.</p>
       <p className="muted">
-        Source: Yaesu Musen Co., Ltd., FTDX5000 Series Operating Manual (EH036H207), © 2013 Yaesu Musen Co., Ltd.
-        See <Link to="/about">About &amp; sources</Link>.
+        Sources: Yaesu Musen Co., Ltd. publications, credited on every page. See <Link to="/about">About &amp; sources</Link>.
       </p>
     </article>
   );

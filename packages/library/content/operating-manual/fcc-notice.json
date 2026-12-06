@@ -1,0 +1,81 @@
+{
+  "id": "operating-manual/fcc-notice",
+  "source": "manual",
+  "authority": "official",
+  "collection": "operating-manual",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/operating-manual/fcc-notice",
+    "title": "FTDX5000 Operating Manual — FCC Notice",
+    "container": {
+      "title": "FTDX5000 Series Operating Manual (EH036H207)",
+      "url": "/library/operating-manual"
+    }
+  },
+  "path": [],
+  "pages": [
+    144
+  ],
+  "reviewed": false,
+  "figures": {},
+  "blocks": [
+    {
+      "type": "p",
+      "text": "This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation. This equipment generates, uses and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation.",
+      "page": 144
+    },
+    {
+      "type": "p",
+      "text": "If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one or more of the following measures:",
+      "page": 144
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Reorient or relocate the receiving antenna.",
+        "Increase the separation between the equipment and receiver.",
+        "Connect the equipment into an outlet on a circuit different from that to which the receiver is connected.",
+        "Consult the dealer or an experienced radio/TV technician for help."
+      ],
+      "page": 144
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Changes or modifications to this device not expressly approved by YAESU MUSEN could void the user’s authorization to operate this device.",
+        "This device complies with part 15 of the FCC Rules. Operation is subject to the following two conditions; (1) this device may not cause harmful interference, and (2) this device must accept any interference received, including interference that may cause undesired operation.",
+        "The scanning receiver in this equipment is incapable of tuning, or readily being altered, by the User to operate within the frequency bands allocated to the Domestic public Cellular Telecommunications Service in Part 22."
+      ],
+      "page": 144
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "declaration-by-manufacturer",
+      "text": "Declaration by Manufacturer",
+      "page": 144
+    },
+    {
+      "type": "p",
+      "text": "The scanner receiver is not a digital scanner and is incapable of being converted or modified to a digital scanner receiver by any user.",
+      "page": 144
+    },
+    {
+      "type": "note",
+      "tone": "warning",
+      "label": "Warning",
+      "text": "MODIFICATION OF THIS DEVICE TO RECEIVE CELLULAR RADIOTELEPHONE SERVICE SIGNALS IS PROHIBITED UNDER FCC RULES AND FEDERAL LAW.",
+      "page": 144
+    },
+    {
+      "type": "p",
+      "text": "This Class B digital apparatus complies with Canadian ICES-003.",
+      "page": 144
+    }
+  ]
+}

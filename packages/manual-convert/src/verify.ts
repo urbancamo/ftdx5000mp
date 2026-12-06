@@ -5,10 +5,13 @@
 //    `code` spans (display icons, drawn as pictures in the PDF) are left out of this check too.
 //  - "missing": PDF words found nowhere in the section, not even in figure alt text. Usually labels inside drawings;
 //    anything else is dropped content.
-// Usage: node src/verify.ts [slug…]   Exit code 1 if any section has invented words.
+// Usage: node src/verify.ts [publication] [slug…]   Exit code 1 if any section has invented words.
 import { blockText, plainInline } from '@ftdx5000/corpus';
 import { loadSection, sectionSlugs } from './content.ts';
-import { pageLayoutText, pageText, pdfPage } from './pdf.ts';
+import { select } from './publications.ts';
+
+/** The operating manual's running footer, the default for `bodyText`. */
+const OM_FURNITURE = [/^\s*Page \d+\s*$/, /^\s*FTDX5000 OPERATING MANUAL\s*$/];
 
 /** Lower-case word tokens; hyphens and soft line-break hyphenation are dropped so "PL-259" and "PL259" agree. */
 export function words(text: string): string[] {
@@ -26,8 +29,11 @@ export function words(text: string): string[] {
     .filter(Boolean);
 }
 
-/** A page's text without the running header (first line, in capitals) and footer ("Page n", "FTDX5000 OPERATING MANUAL"). */
-export function bodyText(raw: string, repeated: string[] = []): string {
+/**
+ * A page's text without the running header (first line, in capitals) and the publication's running footer lines
+ * (`furniture`; by default the operating manual's "Page n" and "FTDX5000 OPERATING MANUAL").
+ */
+export function bodyText(raw: string, repeated: string[] = [], furniture: RegExp[] = OM_FURNITURE): string {
   const lines = raw.split('\n');
   const first = lines.findIndex((l) => l.trim());
   if (first >= 0 && /^[A-Z0-9 &/().,:-]+$/.test(lines[first]!.trim())) lines.splice(first, 1);
@@ -35,7 +41,7 @@ export function bodyText(raw: string, repeated: string[] = []): string {
   const next = lines.findIndex((l) => l.trim());
   if (next >= 0 && repeated.some((h) => h.toUpperCase() === lines[next]!.trim().toUpperCase())) lines.splice(next, 1);
   return lines
-    .filter((l) => !/^\s*Page \d+\s*$/.test(l) && !/^\s*FTDX5000 OPERATING MANUAL\s*$/.test(l))
+    .filter((l) => !l.trim() || !furniture.some((f) => f.test(l)))
     .map((l) => l.replace(/^\s*\d+\.\s+/, '')) // procedure step numbers: our ordered lists number themselves
     .join('\n');
 }
@@ -91,14 +97,17 @@ export function unaligned(ours: string[], pdf: string[]): string[] {
  * the next row. Rows are found in order. Robust to cells that wrap onto several lines; catches any wrong value in a row.
  * Returns the rows that differ, or undefined when the rows cannot be located (the caller falls back to a sequence check).
  */
-export function keyedRowCheck(rows: string[][], layout: string): string[] | undefined {
+export function keyedRowCheck(rows: string[][], layout: string, opts: { furniture?: RegExp[]; after?: string } = {}): string[] | undefined {
   const keys = rows.map((r) => words(plainInline(r[0] ?? '')));
   if (keys.some((k) => k.length === 0)) return undefined;
-  const rawLines = bodyText(layout).split('\n');
+  const rawLines = bodyText(layout, [], opts.furniture).split('\n');
   const lines = rawLines.map((l) => words(l.replace(/\uf0f8/g, ' ')));
   const startsWith = (line: string[], key: string[]) => key.every((w, i) => line[i] === w);
   const starts: number[] = [];
-  let from = 0;
+  // Tables that repeat the same row keys (the CAT reference's Set/Read/Answer) are located after their own heading.
+  const after = opts.after ? words(opts.after) : [];
+  let from = after.length ? lines.findIndex((l) => startsWith(l, after)) + 1 : 0;
+  if (after.length && from === 0) return undefined;
   for (const key of keys) {
     const at = lines.findIndex((l, i) => i >= from && startsWith(l, key));
     if (at < 0) return undefined;
@@ -143,51 +152,55 @@ function rejoin(invented: string[], missing: string[]): { invented: string[]; mi
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   let failed = false;
-  const only = process.argv.slice(2);
-  for (const slug of only.length ? only : sectionSlugs()) {
-    const s = loadSection(slug);
-    const earlier = (p: number) => s.blocks.filter((b) => b.type === 'heading' && (b.page ?? p) < p).map((b) => blockText(b));
-    const pageWords = new Map(s.pages.map((p) => [p, words(bodyText(pageText(pdfPage(p)), earlier(p)))]));
-    // Tables are checked row by row against the layout text (the plain text layer reads a table column by column).
-    const layoutWords = new Map(s.pages.map((p) => [p, words(bodyText(pageLayoutText(pdfPage(p))))]));
-    const pdfWords = [...pageWords.values()].flat();
-    const pdf = bag(pdfWords);
-    const checked = s.blocks.filter((b) => !b.transcribed);
-    const transcribed = s.blocks.filter((b) => b.transcribed);
-    const oursWords = words(checked.map((b) => blockText(b, { dropCode: true })).join('\n'));
-    const ours = bag(oursWords);
-    // Word order is checked within each block, against its own page: the text layer's column order need not match ours.
-    const orderAll = checked.flatMap((b) => {
-      if (b.type === 'table' && b.page) {
-        const rowCheck = keyedRowCheck(b.rows, pageLayoutText(pdfPage(b.page)));
-        if (rowCheck) return rowCheck;
-        // Rows not locatable (cells printed over two lines, interleaved in the text): check each cell's own word order
-        // against either text stream, so a number swapped inside a cell is still caught.
-        const raw = pageWords.get(b.page) ?? pdfWords, lay = layoutWords.get(b.page) ?? pdfWords;
-        return [b.header, ...b.rows, b.footnotes ?? []].flat().flatMap((cell) => {
-          const w = words(plainInline(cell));
-          const a = unaligned(w, raw);
-          return a.length && unaligned(w, lay).length ? a.map((r) => `cell “${plainInline(cell)}”: ${r}`) : [];
-        });
-      }
-      const stream = b.page ? (b.type === 'table' ? layoutWords : pageWords).get(b.page) : undefined;
-      return unaligned(words(blockText(b, { dropCode: true })), stream ?? pdfWords);
-    });
-    const withAlt = bag(words(s.blocks.map((b) => blockText(b, { includeAlt: true })).join('\n')));
-    const accepted = new Set(s.accepted ?? []);
-    const rejoined = rejoin(minus(ours, pdf), minus(pdf, withAlt));
-    const invented = rejoined.invented.filter((w) => !accepted.has(`invented:${w}`));
-    const missing = rejoined.missing.filter((w) => !accepted.has(`missing:${w}`));
-    const order = orderAll.filter((r) => !accepted.has(r));
-    const suppressed = rejoined.invented.length + rejoined.missing.length + orderAll.length - invented.length - missing.length - order.length;
-    const total = [...pdf.values()].reduce((a, b) => a + b, 0);
-    const pct = (((total - missing.length) / total) * 100).toFixed(1);
-    if (invented.length || order.length) failed = true;
-    console.log(`\n${slug} (pp. ${s.pages.join(', ')}): ${pct}% of ${total} PDF words covered${suppressed ? ` (${suppressed} accepted finding(s) suppressed)` : ''}`);
-    console.log(`  invented (${invented.length}): ${invented.join(' ') || '—'}`);
-    console.log(`  out of sequence (${order.length})${order.map((r) => `\n    ${r}`).join('') || ': —'}`);
-    console.log(`  missing  (${missing.length}): ${missing.join(' ') || '—'}`);
-    if (transcribed.length) console.log(`  transcribed from drawings, check by eye (${transcribed.length}): ${transcribed.map((b) => `${b.type} “${blockText(b).split('\n')[0]?.slice(0, 40)}”`).join('; ')}`);
+  for (const { pub, pdf, slugs } of select(process.argv.slice(2))) {
+    const body = (raw: string, repeated: string[] = []) => bodyText(raw, repeated, pub.furniture);
+    for (const slug of slugs.length ? slugs : sectionSlugs(pub.id)) {
+      const s = loadSection(pub.id, slug);
+      const earlier = (p: number) => s.blocks.filter((b) => b.type === 'heading' && (b.page ?? p) < p).map((b) => blockText(b));
+      const pageWords = new Map(s.pages.map((p) => [p, words(body(pdf.pageText(p), earlier(p)))]));
+      // Tables are checked row by row against the layout text (the plain text layer reads a table column by column).
+      const layoutWords = new Map(s.pages.map((p) => [p, words(body(pdf.pageLayoutText(p)))]));
+      const pdfWords = [...pageWords.values()].flat();
+      const pdfBag = bag(pdfWords);
+      const checked = s.blocks.filter((b) => !b.transcribed);
+      const transcribed = s.blocks.filter((b) => b.transcribed);
+      const ours = bag(words(checked.map((b) => blockText(b, { dropCode: true })).join('\n')));
+      // Word order is checked within each block, against its own page: the text layer's column order need not match ours.
+      const orderAll = checked.flatMap((b) => {
+        if (b.type === 'table' && b.page) {
+          const heading = s.blocks.slice(0, s.blocks.indexOf(b)).reverse().find((h) => h.type === 'heading' && h.page === b.page);
+          const layout = pdf.pageLayoutText(b.page);
+          const rowCheck = (heading ? keyedRowCheck(b.rows, layout, { furniture: pub.furniture, after: blockText(heading) }) : undefined)
+            ?? keyedRowCheck(b.rows, layout, { furniture: pub.furniture });
+          if (rowCheck) return rowCheck;
+          // Rows not locatable (cells printed over two lines, interleaved in the text): check each cell's own word order
+          // against either text stream, so a number swapped inside a cell is still caught.
+          const raw = pageWords.get(b.page) ?? pdfWords, lay = layoutWords.get(b.page) ?? pdfWords;
+          return [b.header, ...b.rows, b.footnotes ?? []].flat().flatMap((cell) => {
+            const w = words(plainInline(cell));
+            const a = unaligned(w, raw);
+            return a.length && unaligned(w, lay).length ? a.map((r) => `cell “${plainInline(cell)}”: ${r}`) : [];
+          });
+        }
+        const stream = b.page ? (b.type === 'table' ? layoutWords : pageWords).get(b.page) : undefined;
+        return unaligned(words(blockText(b, { dropCode: true })), stream ?? pdfWords);
+      });
+      const withAlt = bag(words(s.blocks.map((b) => blockText(b, { includeAlt: true })).join('\n')));
+      const accepted = new Set(s.accepted ?? []);
+      const rejoined = rejoin(minus(ours, pdfBag), minus(pdfBag, withAlt));
+      const invented = rejoined.invented.filter((w) => !accepted.has(`invented:${w}`));
+      const missing = rejoined.missing.filter((w) => !accepted.has(`missing:${w}`));
+      const order = orderAll.filter((r) => !accepted.has(r));
+      const suppressed = rejoined.invented.length + rejoined.missing.length + orderAll.length - invented.length - missing.length - order.length;
+      const total = [...pdfBag.values()].reduce((a, b) => a + b, 0);
+      const pct = (((total - missing.length) / total) * 100).toFixed(1);
+      if (invented.length || order.length) failed = true;
+      console.log(`\n${pub.id}/${slug} (pp. ${s.pages.join(', ')}): ${pct}% of ${total} PDF words covered${suppressed ? ` (${suppressed} accepted finding(s) suppressed)` : ''}`);
+      console.log(`  invented (${invented.length}): ${invented.join(' ') || '—'}`);
+      console.log(`  out of sequence (${order.length})${order.map((r) => `\n    ${r}`).join('') || ': —'}`);
+      console.log(`  missing  (${missing.length}): ${missing.join(' ') || '—'}`);
+      if (transcribed.length) console.log(`  transcribed from drawings, check by eye (${transcribed.length}): ${transcribed.map((b) => `${b.type} “${blockText(b).split('\n')[0]?.slice(0, 40)}”`).join('; ')}`);
+    }
   }
   process.exit(failed ? 1 : 0);
 }

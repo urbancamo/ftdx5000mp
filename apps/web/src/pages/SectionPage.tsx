@@ -1,61 +1,61 @@
-import { useEffect, useState } from "react";
-import { Link, useLocation, useParams } from "react-router";
-import { infoBySlug, loadSection, OUTLINE, shortTitle, slugOf, type ManualSection } from "@ftdx5000/manual/outline";
-import { BlockView } from "../manual/Blocks";
-import { MANUAL_SOURCE, pageRange } from "../manual/citation";
+import { useEffect } from "react";
+import { Link, Navigate, useLocation, useParams } from "react-router";
+import { citationTitle, infoById, outlineOf, publicationById, shortTitle } from "@ftdx5000/library/outline";
+import { BlockView } from "../library/Blocks";
+import { pageRange } from "../library/citation";
+import { useSection } from "../library/useSection";
 import { NotFoundPage } from "./NotFoundPage";
 
-/** The section's content, loaded on demand; undefined while loading. */
-function useSection(slug: string): ManualSection | undefined {
-  const [loaded, setLoaded] = useState<{ slug: string; section: ManualSection | undefined }>();
-  useEffect(() => {
-    let live = true;
-    void loadSection(slug).then((section) => { if (live) setLoaded({ slug, section }); });
-    return () => { live = false; };
-  }, [slug]);
-  return loaded?.slug === slug ? loaded.section : undefined;
-}
-
 export function SectionPage() {
-  const { slug = "" } = useParams();
+  const { pub: pubId = "", slug = "" } = useParams();
   const { hash } = useLocation();
-  const info = infoBySlug(slug);
-  const section = useSection(slug);
+  const pub = publicationById(pubId);
+  const info = infoById(`${pubId}/${slug}`);
+  const section = useSection(`${pubId}/${slug}`);
 
   useEffect(() => {
-    if (info) document.title = `${shortTitle(info)} · FTDX5000 Manual`;
-  }, [info]);
+    if (info && pub) document.title = `${shortTitle(info)} · ${pub.shortTitle}`;
+  }, [info, pub]);
   useEffect(() => {
     if (!section) return;
     if (hash) document.getElementById(decodeURIComponent(hash.slice(1)))?.scrollIntoView();
     else window.scrollTo(0, 0);
   }, [section, hash]);
 
-  if (!info) return <NotFoundPage />;
-  const i = OUTLINE.indexOf(info);
-  const prev = OUTLINE[i - 1], next = OUTLINE[i + 1];
+  if (!info || !pub) return <NotFoundPage />;
+  const outline = outlineOf(pub.id);
+  const i = outline.indexOf(info);
+  const prev = outline[i - 1], next = outline[i + 1];
+  const base = `/library/${pub.id}/`;
 
   return (
     <article className="prose section">
       <nav className="breadcrumb" aria-label="Breadcrumb">
-        <Link to="/">Manual</Link>
+        <Link to="/library">Library</Link> › <Link to={`/library/${pub.id}`}>{pub.shortTitle}</Link>
         {info.path.map((p) => <span key={p}> › {p}</span>)}
       </nav>
       <h1>{shortTitle(info)}</h1>
       <p className="meta">
-        Printed {pageRange(info.pages)} of the operating manual
+        Printed {pageRange(info.pages)} of the {pub.title}
         {!info.reviewed && <span className="badge" title="Converted automatically and checked against the PDF text; not yet reviewed by a person.">not yet reviewed</span>}
       </p>
-      {section ? section.blocks.map((b, j) => <BlockView key={j} block={b} />) : <p className="muted" aria-busy="true">Loading…</p>}
+      {section ? section.blocks.map((b, j) => <BlockView key={j} block={b} base={base} />) : <p className="muted" aria-busy="true">Loading…</p>}
       <footer className="attribution">
         <p>
-          Source: <a href={info.attribution.author.url} rel="noopener">{info.attribution.author.name}</a>, {MANUAL_SOURCE}, {pageRange(info.pages)}.
+          Source: <a href={info.attribution.author.url} rel="noopener">{info.attribution.author.name}</a>, {citationTitle(pub)}, {pageRange(info.pages)}.
         </p>
       </footer>
       <nav className="pager" aria-label="Previous and next sections">
-        {prev ? <Link to={`/manual/${slugOf(prev)}`} rel="prev">← {shortTitle(prev)}</Link> : <span />}
-        {next ? <Link to={`/manual/${slugOf(next)}`} rel="next">{shortTitle(next)} →</Link> : <span />}
+        {prev ? <Link to={prev.attribution.url} rel="prev">← {shortTitle(prev)}</Link> : <span />}
+        {next ? <Link to={next.attribution.url} rel="next">{shortTitle(next)} →</Link> : <span />}
       </nav>
     </article>
   );
+}
+
+/** Old links (`/manual/<slug>`, before the library) go to the operating manual's section, keeping the anchor. */
+export function LegacyManualRedirect() {
+  const { slug = "" } = useParams();
+  const { hash } = useLocation();
+  return <Navigate to={`/library/operating-manual/${slug}${hash}`} replace />;
 }

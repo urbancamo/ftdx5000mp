@@ -26,9 +26,9 @@ importers:
       '@ftdx5000/corpus':
         specifier: workspace:*
         version: link:../../packages/corpus
-      '@ftdx5000/manual':
+      '@ftdx5000/library':
         specifier: workspace:*
-        version: link:../../packages/manual
+        version: link:../../packages/library
       convex:
         specifier: ^1.51.1
         version: 1.51.1(react@19.3.1)
@@ -94,7 +94,7 @@ importers:
         specifier: 5.0.0-rc.2
         version: 5.0.0-rc.2(@edge-runtime/vm@5.0.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.12)(jsdom@31.0.1)(vite@8.4.1(@types/node@25.9.12)(esbuild@0.27.0)(jiti@2.7.0))
 
-  packages/manual:
+  packages/library:
     dependencies:
       '@ftdx5000/corpus':
         specifier: workspace:*
@@ -115,9 +115,9 @@ importers:
       '@ftdx5000/corpus':
         specifier: workspace:*
         version: link:../corpus
-      '@ftdx5000/manual':
+      '@ftdx5000/library':
         specifier: workspace:*
-        version: link:../manual
+        version: link:../library
     devDependencies:
       '@types/node':
         specifier: ^25.9.3

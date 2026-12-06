@@ -1,0 +1,174 @@
+{
+  "id": "cat-reference/control-command",
+  "source": "manual",
+  "authority": "official",
+  "collection": "cat-reference",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/cat-reference/control-command",
+    "title": "FTDX5000 CAT Reference — Control Command",
+    "container": {
+      "title": "FTDX5000 Series CAT Operation Reference Book (1907-D)",
+      "url": "/library/cat-reference"
+    }
+  },
+  "path": [],
+  "pages": [
+    2
+  ],
+  "reviewed": false,
+  "figures": {},
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "control-command",
+      "text": "Control Command",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "A computer control command is composed of an alphabetical command, various parameters, and the terminator that signals the end of the control command.",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "***Example***: Set the main band (VFO-A) frequency to 14.250000 MHz.",
+      "page": 2
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "**FA**",
+          "**14250000**",
+          "**;**"
+        ],
+        [
+          "Command",
+          "Parameter",
+          "Terminator"
+        ]
+      ],
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "There is three for the **FTDX5000** Command as shown below:",
+      "page": 2
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "***Set*** command: Set a particular condition (to the **FTDX5000**)",
+        "***Read*** command: Reads an answer (from the **FTDX5000**)",
+        "***Answer*** command: Transmits a condition (from the **FTDX5000**)"
+      ],
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "For example, note the following in the case of the FA command (Set the main band (VFO-A) frequency):",
+      "page": 2
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "To set the main band (VFO-A) frequency to 14.250000 MHz, the following command is sent from the computer to the transceiver:\n“**FA14250000;**” (Set command)",
+        "To read the main band (VFO-A) frequency, the following command is sent from the computer to the transceiver:\n“**FA;**” (Read command)",
+        "When the Read command above has been sent, the following command is returned to the computer:\n“**FA14250000;**” (Answer command)"
+      ],
+      "page": 2
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "alphabetical-commands",
+      "text": "Alphabetical Commands",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "A command consists of 2 alphabetical characters.",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "You may use either lower or upper case characters. The commands available for this transceiver are listed in the “PC Control Command Tables” on the following pages.",
+      "page": 2
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parameters",
+      "text": "Parameters",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "Parameters are used to specify information necessary to implement the desired command.",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "The parameters to be used for each command are predetermined. The number of digits assigned to each parameter is also predetermined. Refer to the “Control Command List” and the “Control Command Tables” to configure the appropriate parameters.",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "When configuring parameters, be careful not to make the following mistakes.",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "***For example***, when correct parameter is “**IS0+1000**” (IF SHIFT):",
+      "page": 2
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "**IS01000**;",
+          "Not enough parameters specified (No direction (+) given for the IF shift)"
+        ],
+        [
+          "**IS0+100**;",
+          "Not enough digits (Only three frequency digits given)"
+        ],
+        [
+          "**IS0_+_1000**;",
+          "Unnecessary characters between parameters"
+        ],
+        [
+          "**IS0+10000**;",
+          "Too many digits (Five frequency digits given)"
+        ]
+      ],
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "***Note***: If a particular parameter is not applicable to the **FTDX5000**, the parameter digits should be filled using any character except the ASCII control codes (00 to 1Fh) and the terminator (**;**).",
+      "page": 2
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "terminator",
+      "text": "Terminator",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "To signal the end of a command, it is necessary to use a semicolon (**;**). The digit where this special character must appear differs depending on the command used.",
+      "page": 2
+    }
+  ]
+}

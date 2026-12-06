@@ -1,0 +1,329 @@
+{
+  "id": "operating-manual/cw-convenience",
+  "source": "manual",
+  "authority": "official",
+  "collection": "operating-manual",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/operating-manual/cw-convenience",
+    "title": "FTDX5000 Operating Manual — CW Convenience Features",
+    "container": {
+      "title": "FTDX5000 Series Operating Manual (EH036H207)",
+      "url": "/library/operating-manual"
+    }
+  },
+  "path": [],
+  "pages": [
+    91,
+    92,
+    93
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/spot-controls.png": {
+      "page": 91,
+      "box": [
+        323,
+        200,
+        556,
+        312
+      ]
+    },
+    "figures/spot-offset-indicator.png": {
+      "page": 91,
+      "box": [
+        94,
+        539,
+        289,
+        671
+      ]
+    },
+    "figures/cw-reverse-controls.png": {
+      "page": 92,
+      "box": [
+        296,
+        132,
+        527,
+        244
+      ]
+    },
+    "figures/cw-reverse-offset-indicator.png": {
+      "page": 92,
+      "box": [
+        66,
+        439,
+        261,
+        552
+      ]
+    },
+    "figures/cw-reverse-figures.png": {
+      "page": 92,
+      "box": [
+        332,
+        362,
+        526,
+        552
+      ]
+    },
+    "figures/apf-controls.png": {
+      "page": 92,
+      "box": [
+        296,
+        595,
+        527,
+        723
+      ]
+    },
+    "figures/cw-delay-controls.png": {
+      "page": 93,
+      "box": [
+        323,
+        146,
+        556,
+        259
+      ]
+    },
+    "figures/cw-pitch-control.png": {
+      "page": 93,
+      "box": [
+        323,
+        398,
+        556,
+        495
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cw-spotting",
+      "text": "CW Spotting (Zero-Beating)",
+      "page": 91
+    },
+    {
+      "type": "p",
+      "text": "“Spotting” (zeroing in on another CW station) is a handy technique for ensuring that you and the other station are precisely on the same frequency.",
+      "page": 91
+    },
+    {
+      "type": "p",
+      "text": "For everyday operation, the (CW) **[PITCH]** knob allows you to set the center of the receiver passband, as well as the offset pitch of your CW carrier signal, to the tone pitch you prefer to listen to.",
+      "page": 91
+    },
+    {
+      "type": "p",
+      "text": "The Tuning Offset Indicator in the display may also be moved so you can adjust your receiver frequency to center the incoming station on the pitch corresponding to that of your transmitted signal.",
+      "page": 91
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "using-the-spot-system",
+      "text": "Using the SPOT System",
+      "page": 91
+    },
+    {
+      "type": "p",
+      "text": "While pressing the front panel **[SPOT]** button, the spot tone will be heard in the speaker, and the spot tone frequency will show in the lower right corner of the Main Display. This tone corresponds to the pitch of your transmitted signal, and if you adjust the receiver frequency to match the pitch of the received CW signal to that of the spot tone, your transmitted signal will be precisely matched to that of the other station.",
+      "page": 91
+    },
+    {
+      "type": "p",
+      "text": "Release the **[SPOT]** button to turn the spot tone off.",
+      "page": 91
+    },
+    {
+      "type": "figure",
+      "src": "figures/spot-controls.png",
+      "alt": "Front panel outline showing the [SPOT] Button and a knob labelled [PICTH] Knob.",
+      "page": 91
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "In a tough DX pile-up, you may actually want to use the SPOT system to find a “gap” in the spread of calling stations, instead of zeroing in precisely on the last station being worked by the DX station. From the DX side, if a dozen or more operators (also using Yaesu’s SPOT system) all call precisely on the same frequency, their dots and dashes merge into a single, long tone that the DX station cannot decipher. In such situations, calling slightly higher or lower may get your call through.",
+        "The Tuning Offset Indicator in the display may be utilized for CW frequency adjustment, as well. Its configuration is set via Menu item “**012 DISP BAR SEL**” at the factory, and the Tuning Offset Indicator is already set to the “CW TUNE” selection."
+      ],
+      "page": 91
+    },
+    {
+      "type": "figure",
+      "src": "figures/spot-offset-indicator.png",
+      "alt": "Three Tuning Offset Indicator readings: Retune: Shift to Higher Frequency※ (bar right of centre), Zero-In (bar centred), and Retune: Shift to Lower Frequency※ (bar left of centre).",
+      "page": 91
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "text": "※: When the CW reversefeature is activated, the indicator of the Tuning Offset Indicator will also be reversed.",
+      "page": 91
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Quick Points",
+      "items": [
+        "The CW spotting process utilizes the spot tone or the Tuning Offset Indicator, with the actual offset pitch being set by the **[PITCH]** knob on the front panel. The offset pitch may be set to any frequency between 300 Hz and 1050 Hz, in 50 Hz steps, and you can either match tones audibly (using the **[SPOT]** button) or align the receiver frequency so that the central red bar on the Tuning Offset Indicator lights up. Note that there are 21 “dots” on the Tuning Offset Indicator, and depending on the resolution selected, the incoming CW signal may fall outside the visible range of the bar indicator, if you are not reasonably close to the proper alignment of tones.",
+        "The displayed frequency on CW, normally reflects the “zero beat” frequency of your offset carrier. That is, if you were to listen on USB on 14.100.70 MHz to a signal with a 700 Hz offset, the “zero beat” frequency of that CW carrier would be 14.000.70 MHz. The latter frequency is what the FTDX5000 displays, by default. However, you can change the display to be identical to what you would see on SSB by using Menu item “**066 A1A FRQ DISP**” and setting it to “**FREQ**” instead of its default “**PITCH**” setting."
+      ],
+      "page": 91
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "using-cw-reverse",
+      "text": "Using CW Reverse",
+      "page": 92
+    },
+    {
+      "type": "p",
+      "text": "If you experience a difficult interference situation, where an interfering station cannot readily be eliminated, you may wish to try receiving using the opposite sideband. This may move the interfering station’s frequency in a direction that may lend itself more readily to rejection.",
+      "page": 92
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "To start, let’s use a typical example where you have set the CW mode (using the default “USB” injection) on the VFO-A receiver.",
+        "Now be sure your mode selection is still set for the VFO-A register, and press the **[CW]** mode button once more. The “`CW`” and “`LSB`” icons will appear in the display, indicating that the “LSB” injection side has now been selected.",
+        "When using Dual Receive, press the **[B]** button, which is located to the upper left of the Main Tuning Dial knob. Then press the **[CW]** button to engage CW Reverse on the VFO-B receiver, in exactly the same way as for the VFO-A receiver.",
+        "Press the **[CW]** mode button once more to return to the normal (USB) injection side and cancel CW Reverse operation (the “`CW`” and “`USB`” icons will appear in the display)."
+      ],
+      "page": 92
+    },
+    {
+      "type": "figure",
+      "src": "figures/cw-reverse-controls.png",
+      "alt": "Front panel outline showing the [A], [B] Button, [CW] Button and a knob labelled [PICTH] Knob.",
+      "page": 92
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Notes",
+      "items": [
+        "When CW Reverse is engaged, the Tuning Offset Indicator action will concurrently be reversed.",
+        "When the incoming signal pitch tone is properly aligned, the central red marker lights up whether or not CW Reverse is engaged."
+      ],
+      "page": 92
+    },
+    {
+      "type": "figure",
+      "src": "figures/cw-reverse-offset-indicator.png",
+      "alt": "Three Tuning Offset Indicator readings with CW Reverse engaged: Retune: Shift to Lower Frequency, Zero-In, and Retune: Shift to Higher Frequency.",
+      "page": 92
+    },
+    {
+      "type": "p",
+      "text": "In the illustration, Figure “**A**” demonstrates the normal CW injection setup, using the USB side. In Figure “**B**”, CW Reverse has been engaged. LSB-side injection is being used to eliminate interference.",
+      "page": 92
+    },
+    {
+      "type": "p",
+      "text": "The beneficial effect of switching sidebands can be clearly seen in this example.",
+      "page": 92
+    },
+    {
+      "type": "figure",
+      "src": "figures/cw-reverse-figures.png",
+      "alt": "Two passband diagrams. A, Normal CW (USB): the Carrier and the wanted signal sit in the RX Passband with QRM inside it. B, CW Reverse (LSB): the Carrier is on the other side, the RX Passband is reversed, and the QRM falls outside it.",
+      "page": 92
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "audio-peak-filter",
+      "text": "Audio Peak Filter",
+      "page": 92
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Where you have set the CW mode on the VFO-A receiver, press the **(VFO-A)[CONT/APF]** button briefly, to activate the APF (Audio Peak Filter) which provides a very narrow audio bandwidth. The peak position of the APF will appear in the **SUB DISPLAY-II** window, and the **(VFO-A)[SELECT]** knob will now function as the APF knob.",
+        "Rotate the **(VFO-A)[SELECT]** knob to the left or right to reduce any interference.",
+        "To disable the APF, press the **(VFO-A)[CONT/APF]** button briefly, again.",
+        "To activate the APF (Audio Peak Filter) on VFO-B, press the **(VFO-B)[CONT/APF]** button briefly, and adjust the **(VFO-B)[SELECT]** knob to reduce any interference. The peak position of the APF will be indicated in the **SUB DISPLAY-III** window."
+      ],
+      "page": 92
+    },
+    {
+      "type": "figure",
+      "src": "figures/apf-controls.png",
+      "alt": "Front panel outline showing the (VFO-A)[CONT/APF] Button, (VFO-B)[CONT/APF] Button, (VFO-A)[SELECT] Knob and (VFO-B)[SELECT] Knob.",
+      "page": 92
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cw-delay-time-setting",
+      "text": "CW Delay Time Setting",
+      "page": 93
+    },
+    {
+      "type": "p",
+      "text": "During semi-break-in (not QSK) operation, the hang time of the transmitter, after you have finished sending, may be adjusted to a comfortable value consistent with your sending speed. This is the functional equivalent to the “VOX Delay” adjustment used on voice modes, and the delay may be varied anywhere between 20 milli-seconds with the (**[DELAY]** knob set fully counter-clockwise) and 5 seconds (fully clockwise).",
+      "page": 93
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[BK-IN]** button to enable CW transmission (Menu item “**063 A1A BK-IN**” must be set to “**SEMI**”).",
+        "Start sending, and adjust the **[DELAY]** knob so that the hang time is as you prefer for comfortable operation."
+      ],
+      "page": 93
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "The delay time will show for 3 seconds in the lower right corner of the Main Display whenever the outer **[DELAY]** knob is turned.\nAlternately, the 3-second display feature may be changed to show in the **SUB DISPLAY-III** window via Menu item “**018 DISP INDI**”. Additionally, you may disable the 3-second display feature via Menu item “**017 DISP LVL IND**” See page 122 for details.",
+      "page": 93
+    },
+    {
+      "type": "figure",
+      "src": "figures/cw-delay-controls.png",
+      "alt": "Front panel outline showing the [BK-IN] Button and [DELAY] Knob.",
+      "page": 93
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cw-pitch-adjustment",
+      "text": "CW Pitch Adjustment",
+      "page": 93
+    },
+    {
+      "type": "p",
+      "text": "Rotation of the front panel’s **[PITCH]** knob will allow adjustment of the center frequency of the receiver passband, as well as the pitch of your offset CW carrier, to the tone you prefer. The tone may be varied between 300 Hz and 1050 Hz, in 50 Hz steps.",
+      "page": 93
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "The spot tone frequency will show for 3 seconds in the lower right corner of the Main Display whenever the outer **[PROC]** knob is turned.\nAlternately, the 3-second display feature may be changed to show in the **SUB DISPLAY-III** window via Menu item “**018 DISP INDI**”. Additionally, you may disable the 3-second display feature via Menu item “**017 DISP LVL IND**” See page 122 for details.",
+      "page": 93
+    },
+    {
+      "type": "figure",
+      "src": "figures/cw-pitch-control.png",
+      "alt": "Front panel outline with a knob labelled [PICTH] Knob.",
+      "page": 93
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Terminology",
+      "text": "**CW Pitch**: If you tuned to an exact “zero beat” on an incoming CW signal, you could not copy it (“Zero beat” implies a 0 Hz tone). Therefore, the receiver is offset several hundred Hz (typically), to produce an audio tone your ear can detect. The BFO offset associated with this tuning (that produces the comfortable audio tone) is called the CW Pitch.",
+      "page": 93
+    }
+  ]
+}

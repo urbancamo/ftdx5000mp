@@ -14,13 +14,19 @@ export interface SearchHit {
   authorName: string;
   authority: "official" | "community";
   source: "manual" | "groupsio" | "web";
+  collection: string | null;
+  containerTitle: string | null;
+  containerUrl: string | null;
 }
 
 const MAX_RESULTS = 20;
 
 /** Full-text search over chunk text, each chunk paired with its document (hits without a document are dropped). */
-export async function searchChunks(ctx: QueryCtx, q: string, n: number): Promise<{ chunk: Doc<"chunks">; doc: Doc<"documents"> }[]> {
-  const chunks = await ctx.db.query("chunks").withSearchIndex("search_text", (s) => s.search("text", q)).take(n);
+export async function searchChunks(ctx: QueryCtx, q: string, n: number, collection?: string): Promise<{ chunk: Doc<"chunks">; doc: Doc<"documents"> }[]> {
+  const chunks = await ctx.db
+    .query("chunks")
+    .withSearchIndex("search_text", (s) => (collection ? s.search("text", q).eq("collection", collection) : s.search("text", q)))
+    .take(n);
   const docs = new Map<Id<"documents">, Doc<"documents"> | null>();
   const out: { chunk: Doc<"chunks">; doc: Doc<"documents"> }[] = [];
   for (const chunk of chunks) {
@@ -31,14 +37,17 @@ export async function searchChunks(ctx: QueryCtx, q: string, n: number): Promise
   return out;
 }
 
-/** Keyword search over the corpus. Every hit carries its document's attribution, so results can always be cited. */
+/**
+ * Keyword search over the corpus, optionally within one collection (a publication). Every hit carries its document's
+ * attribution, so results can always be cited.
+ */
 export const search = query({
-  args: { q: v.string(), limit: v.optional(v.number()) },
-  handler: async (ctx, { q, limit }): Promise<SearchHit[]> => {
+  args: { q: v.string(), limit: v.optional(v.number()), collection: v.optional(v.string()) },
+  handler: async (ctx, { q, limit, collection }): Promise<SearchHit[]> => {
     const text = q.trim().slice(0, 200);
     if (text.length < 2) return [];
     const n = Math.max(1, Math.min(limit ?? 10, MAX_RESULTS));
-    return (await searchChunks(ctx, text, n)).map(({ chunk: c, doc: d }) => {
+    return (await searchChunks(ctx, text, n, collection)).map(({ chunk: c, doc: d }) => {
       const body = c.text.slice(c.text.indexOf("\n") + 1);
       return {
         chunkId: c.chunkId,
@@ -52,6 +61,9 @@ export const search = query({
         authorName: d.authorName,
         authority: d.authority,
         source: d.source,
+        collection: d.collection ?? null,
+        containerTitle: d.containerTitle ?? null,
+        containerUrl: d.containerUrl ?? null,
       };
     });
   },

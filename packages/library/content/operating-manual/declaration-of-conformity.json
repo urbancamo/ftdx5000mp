@@ -1,0 +1,219 @@
+{
+  "id": "operating-manual/declaration-of-conformity",
+  "source": "manual",
+  "authority": "official",
+  "collection": "operating-manual",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/operating-manual/declaration-of-conformity",
+    "title": "FTDX5000 Operating Manual — Declaration of Conformity",
+    "container": {
+      "title": "FTDX5000 Series Operating Manual (EH036H207)",
+      "url": "/library/operating-manual"
+    }
+  },
+  "path": [],
+  "pages": [
+    145
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/weee-symbol.png": {
+      "page": 145,
+      "box": [
+        472,
+        691,
+        526,
+        763
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "declaration-of-conformity",
+      "text": "Declaration of Conformity",
+      "page": 145
+    },
+    {
+      "type": "p",
+      "text": "We, YAESU UK LTD. declare under our sole responsibility that the following equipment complies with the essential requirements of the Directive 1999/5/EC and 2011/65/EU.",
+      "page": 145
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Type of Equipment:",
+          "HF Transceiver"
+        ],
+        [
+          "Brand Name:",
+          "YAESU"
+        ],
+        [
+          "Model Number:",
+          "FT DX 5000, FT DX 5000D, FT DX 5000MP"
+        ],
+        [
+          "Manufacturer:",
+          "Yaesu Musen Co., Ltd."
+        ],
+        [
+          "Address of Manufacturer:",
+          "Tennozu Parkside Building, 2-5-8 Higashi-Shinagawa, Shinagawa-ku, Tokyo, 140-0002, Japan"
+        ]
+      ],
+      "page": 145
+    },
+    {
+      "type": "p",
+      "text": "Applicable Standards:\nThis equipment is tested and conforms to the essential requirements of directive, as included in following standards.",
+      "page": 145
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Radio Standard:",
+          "EN 301 783-02 V1.2.1"
+        ],
+        [
+          "EMC Standard:",
+          "EN 301 489-01 V1.9.2\nEN 301 489-15 V1.2.1"
+        ],
+        [
+          "Safety Standard:",
+          "EN 60950-1: 2006 + A12:2011"
+        ],
+        [
+          "RoHS2 Standard:",
+          "EN 50581: 2012"
+        ]
+      ],
+      "page": 145
+    },
+    {
+      "type": "p",
+      "text": "The technical documentation as required by the Conformity Assessment procedures is kept at the following address:",
+      "page": 145
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Company:",
+          "YAESU UK LTD."
+        ],
+        [
+          "Address:",
+          "Unit 12, Sun Valley Business Park, Winnall Close Winchester, Hampshire, SO23 0LB, U.K."
+        ]
+      ],
+      "page": 145
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "attention-in-case-of-use",
+      "text": "Attention in case of use",
+      "page": 145
+    },
+    {
+      "type": "p",
+      "text": "This transceiver works on frequencies which are not generally permitted.\nAs for the actual usage, the user has to possess an amateur radio licence.\nUsage is allowed only in the frequency bands which are allocated for amateur radios.",
+      "page": 145
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "AT",
+          "BE",
+          "BG",
+          "CY",
+          "CZ",
+          "DE"
+        ],
+        [
+          "DK",
+          "ES",
+          "EE",
+          "FI",
+          "FR",
+          "GB"
+        ],
+        [
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IT",
+          "LT"
+        ],
+        [
+          "LU",
+          "LV",
+          "MT",
+          "NL",
+          "PL",
+          "PT"
+        ],
+        [
+          "RO",
+          "SK",
+          "SI",
+          "SE",
+          "CH",
+          "IS"
+        ],
+        [
+          "LI",
+          "NO",
+          "–",
+          "–",
+          "–",
+          "–"
+        ]
+      ],
+      "caption": "List of national codes",
+      "page": 145
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "disposal",
+      "text": "Disposal of your Electronic and Electric Equipment",
+      "page": 145
+    },
+    {
+      "type": "p",
+      "text": "Products with the symbol (crossed-out wheeled bin) cannot be disposed as household waste.",
+      "page": 145
+    },
+    {
+      "type": "p",
+      "text": "Electronic and Electric Equipment should be recycled at a facility capable of handling these items and their waste byproducts.",
+      "page": 145
+    },
+    {
+      "type": "p",
+      "text": "In EU countries, please contact your local equipment supplier representative or service center for information about the waste collection system in your country.",
+      "page": 145
+    },
+    {
+      "type": "figure",
+      "src": "figures/weee-symbol.png",
+      "alt": "The crossed-out wheeled bin symbol.",
+      "page": 145
+    }
+  ]
+}

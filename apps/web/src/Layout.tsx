@@ -1,8 +1,6 @@
 import { useEffect, useState, type FormEvent } from "react";
 import { Link, NavLink, Outlet, useLocation, useNavigate, useSearchParams } from "react-router";
-import { chapters, OUTLINE, shortTitle, slugOf } from "@ftdx5000/manual/outline";
-
-const CHAPTERS = chapters(OUTLINE);
+import { chapters, outlineOf, PUBLICATIONS, shortTitle } from "@ftdx5000/library/outline";
 
 export function Layout() {
   const [navOpen, setNavOpen] = useState(false);
@@ -15,12 +13,14 @@ export function Layout() {
         <button className="nav-toggle" onClick={() => setNavOpen((o) => !o)} aria-expanded={navOpen} aria-controls="toc">
           Contents
         </button>
-        <Link to="/" className="brand">FTDX5000 <span>Manual</span></Link>
+        <Link to="/" className="brand">FTDX5000MP <span>Information Repository</span></Link>
         <SearchBox />
-        <nav className="toplinks"><NavLink to="/ask">Ask</NavLink> <NavLink to="/about">About &amp; sources</NavLink></nav>
+        <nav className="toplinks">
+          <NavLink to="/library">Library</NavLink> <NavLink to="/ask">Ask</NavLink> <NavLink to="/about">About &amp; sources</NavLink>
+        </nav>
       </header>
       <div className="body">
-        <aside id="toc" className={`toc ${navOpen ? "open" : ""}`} aria-label="Manual contents">
+        <aside id="toc" className={`toc ${navOpen ? "open" : ""}`} aria-label="Library contents">
           <TableOfContents />
         </aside>
         <main className="main">
@@ -41,26 +41,40 @@ function SearchBox() {
   };
   return (
     <form role="search" className="searchbox" onSubmit={submit}>
-      <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search the manual…" aria-label="Search the manual" />
+      <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search the library…" aria-label="Search the library" />
     </form>
   );
 }
 
+/** Every publication; the one being read (from the URL) is expanded to its full contents. */
 export function TableOfContents() {
+  const { pathname } = useLocation();
+  const current = /^\/library\/([^/]+)/.exec(pathname)?.[1];
   return (
     <ol className="toc-list">
-      {CHAPTERS.map((ch) => (
+      {PUBLICATIONS.map((p) => (
+        <li key={p.id} className="toc-pub">
+          <NavLink to={`/library/${p.id}`} end className="toc-pub-link">{p.shortTitle}</NavLink>
+          {current === p.id && <PublicationToc id={p.id} />}
+        </li>
+      ))}
+    </ol>
+  );
+}
+
+function PublicationToc({ id }: { id: string }) {
+  return (
+    <ol className="toc-pub-contents">
+      {chapters(outlineOf(id)).map((ch) => (
         <li key={ch.title}>
           {ch.sections.length === 1 && ch.sections[0]!.path.length === 0 ? (
-            <NavLink to={`/manual/${slugOf(ch.sections[0]!)}`}>{ch.title}</NavLink>
+            <NavLink to={ch.sections[0]!.attribution.url}>{ch.title}</NavLink>
           ) : (
             <>
               <span className="toc-chapter">{ch.title}</span>
               <ol>
                 {ch.sections.map((s) => (
-                  <li key={s.id}>
-                    <NavLink to={`/manual/${slugOf(s)}`}>{shortTitle(s)}</NavLink>
-                  </li>
+                  <li key={s.id}><NavLink to={s.attribution.url}>{shortTitle(s)}</NavLink></li>
                 ))}
               </ol>
             </>

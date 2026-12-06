@@ -1,0 +1,592 @@
+{
+  "id": "operating-manual/menu-groups-4",
+  "source": "manual",
+  "authority": "official",
+  "collection": "operating-manual",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/operating-manual/menu-groups-4",
+    "title": "FTDX5000 Operating Manual — Menu Group Descriptions: MODE-SSB, RX AUDIO, RX GNRL, RX DSP and SCOPE (105–136)",
+    "container": {
+      "title": "FTDX5000 Series Operating Manual (EH036H207)",
+      "url": "/library/operating-manual"
+    }
+  },
+  "path": [
+    "Menu Mode"
+  ],
+  "pages": [
+    130,
+    131,
+    132
+  ],
+  "reviewed": false,
+  "accepted": [
+    "missing:group",
+    "missing:modessb"
+  ],
+  "figures": {
+    "figures/agc-slope-graph.png": {
+      "page": 130,
+      "box": [
+        103,
+        393,
+        273,
+        485
+      ]
+    },
+    "figures/dsp-filter-shape.png": {
+      "page": 131,
+      "box": [
+        130,
+        693,
+        241,
+        799
+      ]
+    },
+    "figures/dsp-filter-passband.png": {
+      "page": 131,
+      "box": [
+        379,
+        668,
+        500,
+        799
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-105",
+      "text": "**105 A3J LSB CAR**",
+      "page": 130
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Adjusts the receiver carrier point for the LSB mode.\n**Available Values**: –200 Hz ~ 200 Hz (10 Hz/steps)\n**Default Setting**: 0 Hz",
+      "page": 130
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-106",
+      "text": "**106 A3J USB CAR**",
+      "page": 130
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Adjusts the receiver carrier point for the USB mode.\n**Available Values**: –200 Hz ~ 200 Hz (10 Hz/step)\n**Default Setting**: 0 Hz",
+      "page": 130
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "rx-audio-group",
+      "text": "RX AUDIO Group",
+      "page": 130
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-107",
+      "text": "**107 ROUT AGC SLP**",
+      "page": 130
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the gain curve of the AGC amplifier.\n**Available Values**: NORMAL / SLOPE\n**Default Setting**: NORMAL",
+      "page": 130
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**NORMAL**: The AGC output level will follow a linear response to the antenna input level, while AGC is activated.",
+        "**SLOPE**: The AGC output level will increase at 1/10 the rate of the antenna input level, while AGC is activated."
+      ],
+      "page": 130
+    },
+    {
+      "type": "figure",
+      "src": "figures/agc-slope-graph.png",
+      "alt": "Graph of Audio Output against Input Signal: above the AGC threshold the NORMAL response is flat, while the SLOPE response keeps rising gently.",
+      "page": 130
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-108",
+      "text": "**108 ROUT HEADPHN**",
+      "page": 130
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects one of three audio mixing modes when using headphones during Dual Receive operation.\n**Available Values**: SEPARATE / COMBINE1 / COMBINE2\n**Default Setting**: SEPARATE",
+      "page": 130
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**SEPARATE**: Audio from the VFO-A receiver is heard only in the left ear, and VFO-B receiver audio solely in the right ear.",
+        "**COMBINE1**: Audio from both VFO-A and VFO-B receivers can be heard in both ears, but VFO-B audio is attenuated in the left ear and VFO-A audio is attenuated in the right ear.",
+        "**COMBINE2**: Audio from both VFO-A and VFO-B receivers is combined and heard equally in both ears."
+      ],
+      "page": 130
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "rx-gnrl-group",
+      "text": "RX GNRL Group",
+      "page": 130
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-109",
+      "text": "**109 RGEN IF OUT**",
+      "page": 130
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Enables/Disables the 9 MHz RX IF signal from the rear panel **IF OUT** jack.\n**Available Values**: DISABLE / ENABLE\n**Default Setting**: DISABLE",
+      "page": 130
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-110",
+      "text": "**110 RGEN MNB LVL**",
+      "page": 130
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Adjusts the noise blanking level of the VFO-A IF noise Blanker.\n**Available Values**: 0 ~ 100\n**Default Setting**: 50",
+      "page": 130
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-111",
+      "text": "**111 RGEN MNB WDTH**",
+      "page": 130
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Adjusts the bandwidth for the longer-duration pulse noise of the VFO-A IF noise Blanker.\n**Available Values**: 0 ~ 100\n**Default Setting**: 50",
+      "page": 130
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "rx-dsp-group",
+      "text": "RX DSP Group",
+      "page": 131
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-112",
+      "text": "**112 RDSP APF WDTH**",
+      "page": 131
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the Bandwidth of the Audio Peak Filter.\n**Available Values**: S.NARROW/NARROW/MEDIUM/WIDE\n**Default Setting**: MEDIUM",
+      "page": 131
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-113",
+      "text": "**113 RDSP CNTR LV**",
+      "page": 131
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Adjusts the gain of the Contour filter.\n**Available Values**: –40 ~ 20 dB\n**Default Setting**: –15 dB",
+      "page": 131
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-114",
+      "text": "**114 RDSP CNTR WI**",
+      "page": 131
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Adjusts the Q-factor of the Contour filter.\n**Available Values**: 1 ~ 11\n**Default Setting**: 10",
+      "page": 131
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-115",
+      "text": "**115 RDSP NOTCH WI**",
+      "page": 131
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the bandwidth of the DSP NOTCH filter\n**Available Values**: NARROW / WIDE\n**Default Setting**: WIDE",
+      "page": 131
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-116",
+      "text": "**116 RDSP HCW SHP**",
+      "page": 131
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the passband characteristics of the DSP filter for the CW mode on the HF band.\n**Available Values**: SOFT / SHARP\n**Default Setting**: SHARP",
+      "page": 131
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**SOFT**: Primary importance is attached to the phase of the filter factor.",
+        "**SHARP**: Primary importance is attached to the amplitude of the filter factor."
+      ],
+      "page": 131
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-117",
+      "text": "**117 RDSP HCW SLP**",
+      "page": 131
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the shape factor of the DSP filter for the CW mode on the HF band.\n**Available Values**: STEEP / MEDIUM / GENTLE\n**Default Setting**: MEDIUM",
+      "page": 131
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-118",
+      "text": "**118 RDSP HPKT SHP**",
+      "page": 131
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the passband characteristics of the DSP filter for the PKT mode on the HF band.\n**Available Values**: SOFT / SHARP\n**Default Setting**: SHARP",
+      "page": 131
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**SOFT**: Primary importance is attached to the phase of the filter factor.",
+        "**SHARP**: Primary importance is attached to the amplitude of the filter factor."
+      ],
+      "page": 131
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-119",
+      "text": "**119 RDSP HPKT SLP**",
+      "page": 131
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the shape factor of the DSP filter for the PKT mode on the HF band.\n**Available Values**: STEEP / MEDIUM / GENTLE\n**Default Setting**: MEDIUM",
+      "page": 131
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-120",
+      "text": "**120 RDSP HRTY SHP**",
+      "page": 131
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the passband characteristics of the DSP filter for the RTTY mode on the HF band.\n**Available Values**: SOFT / SHARP\n**Default Setting**: SHARP",
+      "page": 131
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**SOFT**: Primary importance is attached to the phase of the filter factor.",
+        "**SHARP**: Primary importance is attached to the amplitude of the filter factor."
+      ],
+      "page": 131
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-121",
+      "text": "**121 RDSP HRTY SLP**",
+      "page": 131
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the shape factor of the DSP filter for the RTTY mode on the HF band.\n**Available Values**: STEEP / MEDIUM / GENTLE\n**Default Setting**: MEDIUM",
+      "page": 131
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-122",
+      "text": "**122 RDSP HSSB SHP**",
+      "page": 131
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the passband characteristics of the DSP filter for the SSB mode on the HF band.\n**Available Values**: SOFT / SHARP\n**Default Setting**: SHARP",
+      "page": 131
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**SOFT**: Primary importance is attached to the phase of the filter factor.",
+        "**SHARP**: Primary importance is attached to the amplitude of the filter factor."
+      ],
+      "page": 131
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-123",
+      "text": "**123 RDSP HSSB SLP**",
+      "page": 131
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the shape factor of the DSP filter for the SSB mode on the HF band.\n**Available Values**: STEEP / MEDIUM / GENTLE\n**Default Setting**: MEDIUM",
+      "page": 131
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-124",
+      "text": "**124 RDSP VCW SHP**",
+      "page": 131
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the passband characteristics of the DSP filter for the CW mode on the 50 MHz band.\n**Available Values**: SOFT / SHARP\n**Default Setting**: SHARP",
+      "page": 131
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**SOFT**: Primary importance is attached to the phase of the filter factor.",
+        "**SHARP**: Primary importance is attached to the amplitude of the filter factor."
+      ],
+      "page": 131
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-125",
+      "text": "**125 RDSP VCW SLP**",
+      "page": 131
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the shape factor of the DSP filter for the CW mode on the 50 MHz band.\n**Available Values**: STEEP / MEDIUM / GENTLE\n**Default Setting**: MEDIUM",
+      "page": 131
+    },
+    {
+      "type": "figure",
+      "src": "figures/dsp-filter-shape.png",
+      "alt": "A filter passband outline comparing the SHARP and SOFT settings: SHARP has squarer corners, SOFT more rounded ones.",
+      "caption": "DSP Filter Shape",
+      "page": 131
+    },
+    {
+      "type": "figure",
+      "src": "figures/dsp-filter-passband.png",
+      "alt": "Three nested filter skirts labelled STEEP, MEDIUM and GENTLE, from the narrowest to the widest skirt.",
+      "caption": "DSP Filter Passband",
+      "page": 131
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-126",
+      "text": "**126 RDSP VPKT SHP**",
+      "page": 132
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the passband characteristics of the DSP filter for the PKT mode on the 50 MHz band.\n**Available Values**: SOFT / SHARP\n**Default Setting**: SHARP",
+      "page": 132
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**SOFT**: Primary importance is attached to the phase of the filter factor.",
+        "**SHARP**: Primary importance is attached to the amplitude of the filter factor."
+      ],
+      "page": 132
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-127",
+      "text": "**127 RDSP VPKT SLP**",
+      "page": 132
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the shape factor of the DSP filter for the PKT mode on the 50 MHz band.\n**Available Values**: STEEP / MEDIUM / GENTLE\n**Default Setting**: MEDIUM",
+      "page": 132
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-128",
+      "text": "**128 RDSP VRTY SHP**",
+      "page": 132
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the passband characteristics of the DSP filter for the RTTY mode on the 50 MHz band.\n**Available Values**: SOFT / SHARP\n**Default Setting**: SHARP",
+      "page": 132
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**SOFT**: Primary importance is attached to the phase of the filter factor.",
+        "**SHARP**: Primary importance is attached to the amplitude of the filter factor."
+      ],
+      "page": 132
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-129",
+      "text": "**129 RDSP VRTY SLP**",
+      "page": 132
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the shape factor of the DSP filter for the RTTY mode on the 50 MHz band.\n**Available Values**: STEEP / MEDIUM / GENTLE\n**Default Setting**: MEDIUM",
+      "page": 132
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-130",
+      "text": "**130 RDSP VSSB SHP**",
+      "page": 132
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the passband characteristics of the DSP filter for the SSB mode on the 50 MHz band.\n**Available Values**: SOFT / SHARP\n**Default Setting**: SHARP",
+      "page": 132
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**SOFT**: Primary importance is attached to the phase of the filter factor.",
+        "**SHARP**: Primary importance is attached to the amplitude of the filter factor."
+      ],
+      "page": 132
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-131",
+      "text": "**131 RDSP VSSB SLP**",
+      "page": 132
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the shape factor of the DSP filter for the SSB mode on the 50 MHz band.\n**Available Values**: STEEP / MEDIUM / GENTLE\n**Default Setting**: MEDIUM",
+      "page": 132
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "scope-group",
+      "text": "SCOPE Group",
+      "page": 132
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "This group’s adjustment has no effect, if the optional **DMU-2000** Data Management Unit is not connected.",
+      "page": 132
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-132",
+      "text": "**132 SCP 1.8 FIX**",
+      "page": 132
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the scan start frequency of the FIX mode Spectrum Scope while monitoring on the 160 m amateur band.\n**Available Values**: 1800kHz ~ 1999kHz (1 kHz/step)\n**Default Setting**: 1800kHz",
+      "page": 132
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-133",
+      "text": "**133 SCP 3.5 FIX**",
+      "page": 132
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the scan start frequency of the FIX mode Spectrum Scope while monitoring on the 80 m amateur band.\n**Available Values**: 3500kHz ~ 3999kHz (1 kHz/step)\n**Default Setting**: 3500kHz",
+      "page": 132
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-134",
+      "text": "**134 SCP 5.0 FIX**",
+      "page": 132
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the scan start frequency of the FIX mode Spectrum Scope while monitoring on the 60 m amateur band.\n**Available Values**: 5250kHz ~ 5499kHz (1 kHz/step)\n**Default Setting**: 5250kHz",
+      "page": 132
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-135",
+      "text": "**135 SCP 7.0 FIX**",
+      "page": 132
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the scan start frequency of the FIX mode Spectrum Scope while monitoring on the 40 m amateur band.\n**Available Values**: 7000kHz ~ 7299kHz (1 kHz/step)\n**Default Setting**: 7000kHz",
+      "page": 132
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-136",
+      "text": "**136 SCP 10.1 FIX**",
+      "page": 132
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the scan start frequency of the FIX mode Spectrum Scope while monitoring on the 30 m amateur band.\n**Available Values**: 10100kHz ~ 10149 kHz (1 kHz steps)\n**Default Setting**: 10100kHz",
+      "page": 132
+    }
+  ]
+}

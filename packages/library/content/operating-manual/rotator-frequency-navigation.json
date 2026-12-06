@@ -1,0 +1,282 @@
+{
+  "id": "operating-manual/rotator-frequency-navigation",
+  "source": "manual",
+  "authority": "official",
+  "collection": "operating-manual",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/operating-manual/rotator-frequency-navigation",
+    "title": "FTDX5000 Operating Manual — Rotator Control and Frequency Navigation",
+    "container": {
+      "title": "FTDX5000 Series Operating Manual (EH036H207)",
+      "url": "/library/operating-manual"
+    }
+  },
+  "path": [
+    "Convenience Features"
+  ],
+  "pages": [
+    48,
+    49
+  ],
+  "reviewed": false,
+  "accepted": [
+    "invented:fast",
+    "invented:key",
+    "missing:1",
+    "missing:180°",
+    "missing:2",
+    "missing:e",
+    "missing:fa",
+    "missing:k",
+    "missing:s",
+    "missing:t",
+    "missing:y",
+    "…set to 180° [if not set] properly the ftdx5000…",
+    "…when the microphone [fast key] is pressed the…"
+  ],
+  "figures": {
+    "figures/rotator-panel-controls.png": {
+      "page": 48,
+      "box": [
+        296,
+        121,
+        527,
+        243
+      ]
+    },
+    "figures/rotator-keys.png": {
+      "page": 48,
+      "box": [
+        355,
+        251,
+        487,
+        377
+      ]
+    },
+    "figures/rotator-connection.png": {
+      "page": 48,
+      "box": [
+        67,
+        485,
+        527,
+        793
+      ]
+    },
+    "figures/mh-31-microphone.png": {
+      "page": 49,
+      "box": [
+        453,
+        315,
+        554,
+        498
+      ]
+    },
+    "figures/fh-2-arrows.png": {
+      "page": 49,
+      "box": [
+        480,
+        585,
+        551,
+        714
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "rotator-control-functions",
+      "text": "Rotator Control Functions",
+      "page": 48
+    },
+    {
+      "type": "p",
+      "text": "When using a YAESU model **G-800DXA**, **G-1000DXA**, **G-2800DXA** (for USA/EXP market) or **G-800DXC**, **G-1000DXC**, **G-2800DXC** (for European market) Antenna Rotator (not supplied), it is possible to control it from the front panel of the FTDX5000.",
+      "page": 48
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press and hold in the **[ENT]** button (one of the **[BAND]** buttons) for two seconds. The **SUB DISPLAY** windows will change, and display the “Rotator Control” configuration.",
+        "Press either the **[3.5(2)]** button or the **[7.0(3)]** button to rotate the antenna. Pressing the **[3.5(2)]** button will cause rotation to the left (counter-clockwise), while pressing the **[7.0(3)]** button will cause rotation to the right (clockwise).",
+        "Press the **[14(5)]** button or the **[18(6)]** button to control the speed of rotation. Pressing the **[14(5)]** button will cause slower rotation, while pressing the **[18(6)]** button will speed up rotation. Usually, you will be using the “100%” setting."
+      ],
+      "page": 48
+    },
+    {
+      "type": "p",
+      "text": "When you are through exercising rotator control, press the **[ENT]** button briefly. The **SUB DISPLAY** windows will return to the normal display.",
+      "page": 48
+    },
+    {
+      "type": "figure",
+      "src": "figures/rotator-panel-controls.png",
+      "alt": "Front panel outline showing the [3.5(2)], [7(3)] Button and [14(5)], [18(6)] Button keys and the [ENT] Button.",
+      "page": 48
+    },
+    {
+      "type": "figure",
+      "src": "figures/rotator-keys.png",
+      "alt": "The band keypad: the 3.5 and 7.0 keys give Counter-clockwise Rotation and Clockwise Rotation; the 14 and 18 keys give Speed Down and Speed Up.",
+      "page": 48
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "Important Note",
+      "items": [
+        "Set the FTDX5000 to match the starting point of your rotator control indicator needle via Menu item “**014 DISP RTR STU**”. The default setting is “**0°**” (north). If your controller starting point is south, the Menu item “**014 DISP RTR STU**” must be set to “**180°**”. If not set properly the FTDX5000 display will not show the correct direction.",
+        "When the rotator control indicator needle does not indicate the precise antenna direction, adjust the indicator needle precisely to the antenna direction via Menu item “**015 DISP RTR ADJ**”."
+      ],
+      "page": 48
+    },
+    {
+      "type": "figure",
+      "src": "figures/rotator-connection.png",
+      "alt": "The transceiver connected to a rotator controller: the transceiver’s ROTATOR jack (ROT) connects by the OPTIONAL CONNECTION CABLE (T9101556) to the controller’s EXT CONTROL jack; the controller also has a REMOTE CONTROL connector, its own ~AC IN, an OPERATION switch, ADJ . MODE, MODE SELECT SWITCH, FULL SCALE ADJ, OVERLAP LED ADJ (A, B), OUT VOL ADJ and PRESET ADJ controls, and an EXT CONTROL socket. The transceiver’s ANT 1 and ANT 2 feed the rotated beam antenna.",
+      "page": 48
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "more-frequency-navigation-techniques",
+      "text": "More Frequency Navigation Techniques",
+      "page": 49
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "keyboard-frequency-entry",
+      "text": "Keyboard Frequency Entry",
+      "page": 49
+    },
+    {
+      "type": "p",
+      "text": "You may enter operating frequencies, for either the VFO-A or VFO-B bands, using the front panel band/frequency selection keys.",
+      "page": 49
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "keyboard-entry-example-1",
+      "text": "Example 1: Enter 14.250.000 MHz into VFO-A",
+      "page": 49
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[ENT]** button to engage the direct frequency entry process. Now, beginning with the “10 MHz” digit of the frequency (the leftmost digit), we will enter the required digits of the frequency.",
+        "Press, in order, the digits of the operating frequency, using the **[BAND]** buttons (which have the frequency-entry digit or decimal point on the right side of the slash bar). In this example, enter\n**[1.8/1]** → **[10/4]** → **[GEN/.]** → **[3.5/2]** → **[14/5]** → **[50/0]** → **[50/0]** → **[50/0]** → **[50/0]**\nThe decimal point after the “MHz” portion of the frequency must be entered, but no decimal point is required after the “kHz” portion.",
+        "Press the **[ENT]** button once more. A short “beep” will confirm that the frequency entry was successful, and the new operating frequency will appear on the Main (VFO-A) frequency display fields."
+      ],
+      "page": 49
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "keyboard-entry-example-2",
+      "text": "Example 2: Enter 7.100.000 MHz into VFO-B",
+      "page": 49
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[B]** button, located to the upper left of the Main Tuning Dial knob. The **[B]** button will glow orange.",
+        "Press the **[ENT]** button to engage the direct frequency entry process. Now, beginning with the “10 MHz” digit of the frequency (the leftmost digit), we will enter the required digits of the frequency to be entered into the VFO-B register.",
+        "Press, in order, the digits of the operating frequency, using the **[BAND]** buttons (which have the frequency-entry digit or decimal point on the right side of the slash bar). In this example, enter\n**[21/7]** → **[GEN/.]** → **[1.8/1]** → **[50/0]** → **[50/0]** → **[50/0]** → **[50/0]** → **[50/0]**",
+        "Press the **[ENT]** button once more. A short “beep” will confirm that the frequency entry was successful, and the new operating frequency will appear on the VFO-B frequency display, **SUB DISPLAY-I** window."
+      ],
+      "page": 49
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "If you attempt to enter a frequency outside the operating range of 30 kHz ~ 60 MHz, the microprocessor will ignore the attempt, and you will be returned to your previous operating frequency. If this happens, please try again, taking care not to repeat the error in the frequency entry process.",
+      "page": 49
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "using-the-down-up-buttons",
+      "text": "Using the **[▼(DOWN)]**/**[▲(UP)]** Buttons",
+      "page": 49
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "To tune the VFO-A frequency in 100 kHz step. Press the **[▲(UP)]** or **[▼(DOWN)]** button.",
+        "To tune the VFO-B frequency in 100 kHz step. Press the **[B]** button first (The **[B]** button will glow orange), then press the **[▲(UP)]** or **[▼(DOWN)]** button."
+      ],
+      "page": 49
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "You may change the tuning step of the **[▲(UP)]**/**[▼(DOWN)]** buttons to 1 MHz via the Menu item “**145 TUN MHz SEL**”. See page 133.",
+      "page": 49
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "using-the-microphone-up-dwn-switches",
+      "text": "Using the **[UP]**/**[DWN]** Switches of the Supplied MH-31B8 Hand Microphone",
+      "page": 49
+    },
+    {
+      "type": "p",
+      "text": "The **[UP]**/**[DWN]** switches on the supplied **MH-31B8** Hand Microphone may also be used for manually scanning upward or downward in frequency.",
+      "page": 49
+    },
+    {
+      "type": "p",
+      "text": "The microphone **[UP]**/**[DWN]** switches utilize the tuning steps of the Main Tuning Dial knob; moreover, when the microphone **[FAST]** key is pressed, the tuning rate will change to 100 Hz, similar to the effect of the transceiver front-panel **[FAST]** button.",
+      "page": 49
+    },
+    {
+      "type": "figure",
+      "src": "figures/mh-31-microphone.png",
+      "alt": "The MH-31 hand microphone (marked DYNAMIC MICROPHONE MH-31), with its top keys labelled DWN, FST and UP: the [DWN] Button, [FST] Button and [UP] Button.",
+      "page": 49
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "In the AM and FM modes, you may independently set the tuning steps when using the **[UP]**/**[DWN]** switches. To set new tuning steps, use Menu items “**146 TUN AM STEP**” and “**147 TUN FM STEP**”.",
+      "page": 49
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "using-the-fh-2-arrow-switches",
+      "text": "Using the **[◄]**/**[►]**/**[▲]**/**[▼]** Switches of the Supplied FH-2 Remote Control Keypad",
+      "page": 49
+    },
+    {
+      "type": "p",
+      "text": "The **[◄]**/**[►]**/**[▲]**/**[▼]** switches on the supplied **FH-2** Remote Control Keypad may also be used for manually changing of the VFO-A frequency.",
+      "page": 49
+    },
+    {
+      "type": "p",
+      "text": "Press the **[▲]**/**[▼]** buttons to change the frequency in the same increments as the microphone **[UP]**/**[DWN]** switches. Press the **[◄]**/**[►]** buttons to change the frequency by 100 kHz steps.",
+      "page": 49
+    },
+    {
+      "type": "figure",
+      "src": "figures/fh-2-arrows.png",
+      "alt": "The FH-2 keypad (LOCK switch ON/OFF) with its four arrow keys.",
+      "page": 49
+    }
+  ]
+}

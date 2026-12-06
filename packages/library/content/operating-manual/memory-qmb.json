@@ -1,0 +1,164 @@
+{
+  "id": "operating-manual/memory-qmb",
+  "source": "manual",
+  "authority": "official",
+  "collection": "operating-manual",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/operating-manual/memory-qmb",
+    "title": "FTDX5000 Operating Manual — Memory Operation and QMB",
+    "container": {
+      "title": "FTDX5000 Series Operating Manual (EH036H207)",
+      "url": "/library/operating-manual"
+    }
+  },
+  "path": [
+    "Memory Operation"
+  ],
+  "pages": [
+    100,
+    101
+  ],
+  "reviewed": false,
+  "accepted": [
+    "missing:3"
+  ],
+  "figures": {
+    "figures/qmb-sto-control.png": {
+      "page": 101,
+      "box": [
+        323,
+        128,
+        554,
+        225
+      ]
+    },
+    "figures/qmb-rcl-controls.png": {
+      "page": 101,
+      "box": [
+        323,
+        313,
+        554,
+        426
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "convenient-memory-functions",
+      "text": "Convenient Memory functions",
+      "page": 100
+    },
+    {
+      "type": "p",
+      "text": "The FTDX5000 contains ninety-nine regular memories, labeled “**01**” through “**99**”; nine specialy programmed limit memory pairs, labeled “**P1L/P1U**” through “**P9L/P9U**”; and five QMB (Quick Memory Bank) memories, labeled “**C-1**” through “**C-5**”. Each memory location not only stores the VFO-A frequency and mode, but also stores the various settings shown below. By default the 99 regular memories are contained in one group. However, they can be arranged in up to six separate groups, if desired.",
+      "page": 100
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Quick Point",
+      "text": "The FTDX5000’s memory channels store the following data (in addition to the operating frequency):",
+      "items": [
+        "Frequency",
+        "Mode",
+        "Clarifier status and its Offset Frequency",
+        "ANT status",
+        "ATT status",
+        "IPO status",
+        "VRF status",
+        "Roofing filter status and its Bandwidth",
+        "Noise Blanker status",
+        "CONTOUR status and its Peak Frequency",
+        "DSP Noise Reduction (DNR) status and its Reduction algorithm selection.",
+        "DSP Notch filter (NOTCH) status",
+        "NAR bandwidth status",
+        "DSP Auto Notch filter (DNF) status",
+        "Repeater Shift Direction and CTCSS Tone Frequency"
+      ],
+      "page": 100
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "Impotant Note",
+      "text": "On rare occasions the stored data may become corrupted by miss operation, or static electricity. When repairs are made, the memory data may be lost.\nPlease write down or record the memory information so you will be able to restore it if needed.",
+      "page": 100
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "qmb",
+      "text": "QMB (Quick Memory Bank)",
+      "page": 101
+    },
+    {
+      "type": "p",
+      "text": "The Quick Memory Bank consists of five memories (labeled “**C-1**” through “**C-5**.”) independent from the regular and PMS memories. These can quickly store operating parameters for later recall.",
+      "page": 101
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "qmb-channel-storage",
+      "text": "QMB Channel Storage",
+      "page": 101
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Tune to the desired frequency on VFO-A.",
+        "Press the blue **[STO]** button briefly. The “beep” will confirm that the contents of VFO-A have been written to the currently available QMB memory.",
+        "If you repeatedly press the **[STO]** button, the QMB memories will be written in the following order:\n**C-2** → **C-3** → **C-4** → **C-5** → **C-1** ......"
+      ],
+      "page": 101
+    },
+    {
+      "type": "figure",
+      "src": "figures/qmb-sto-control.png",
+      "alt": "Front panel outline showing the [STO] Button.",
+      "page": 101
+    },
+    {
+      "type": "p",
+      "text": "Once all five QMB memories have data in them, previous data (starting with channel “**C-1**”) will be over-written, on a first-in, first-out basis.",
+      "page": 101
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "qmb-channel-recall",
+      "text": "QMB Channel Recall",
+      "page": 101
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the blue **[RCL]** button briefly. The current QMB channel data will be shown on the VFO-A frequency display field, and the QMB memory channel number will appear in the small window at the lower right corner of the display.",
+        "Repeatedly pressing the **[RCL]** button will rotate through the QMB channels:\n**C-2** → **C-3** → **C-4** → **C-5** → **C-1** ......",
+        "Press the **[V/M]** button briefly, to return to the VFO or Memory mode."
+      ],
+      "page": 101
+    },
+    {
+      "type": "figure",
+      "src": "figures/qmb-rcl-controls.png",
+      "alt": "Front panel outline showing the [RCL] Button and [V/M] Button.",
+      "page": 101
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "Rotating the Main Tuning Dial knob, or changing the operating mode will place the transceiver in the “Memory Tune” mode. This is a temporary “pseudo-VFO” method of tuning off of a stored memory channel. If you do not over-write the contents of the current memory channel, the original contents will not be disturbed by the initiation of Memory Tune operation.",
+      "page": 101
+    }
+  ]
+}

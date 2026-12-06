@@ -1,4 +1,4 @@
-// The knowledge corpus as source-agnostic data. The official manual is the first source; groups.io and other
+// The knowledge corpus as source-agnostic data. Yaesu's manuals are the first sources; groups.io and other
 // web sources arrive later as further `SourceKind`s with their own adapters. Nothing here may know about one
 // particular source beyond its kind: the search, the Ask flow and the UI treat every document the same way.
 //
@@ -6,6 +6,7 @@
 // points back to its Document, so any answer can cite who said what, and where.
 
 /** Where content came from. Add a kind when a new adapter is written. */
+/** `manual`: a manufacturer's publication converted from its PDF (operating manual, CAT reference, accessory manuals). */
 export type SourceKind = 'manual' | 'groupsio' | 'web';
 
 /** How much weight a reader should give it: the manufacturer's text, or the community's experience. */
@@ -19,8 +20,10 @@ export interface Author {
 /** A citation target: always a link a reader can follow. */
 export interface Attribution {
   author: Author;
-  url: string;           // the page, post or manual section (site-relative for our own pages: `/manual/<slug>`)
+  url: string;           // the page, post or manual section (site-relative for our own pages: `/library/<publication>/<slug>`)
   title: string;
+  /** The work this is part of, cited with it: a publication, a forum group, a web site. */
+  container?: { title: string; url: string };
   publishedAt?: string;  // ISO 8601
   updatedAt?: string;    // ISO 8601
 }
@@ -31,7 +34,7 @@ export interface Attribution {
  */
 export type Inline = string;
 
-/** One unit of content. Paged sources (the manual) record the printed page each block came from. */
+/** One unit of content. Paged sources (manuals) record the printed page each block came from. */
 export type Block = (
   | { type: 'heading'; level: 2 | 3 | 4; text: Inline; id: string }
   | { type: 'p'; text: Inline }
@@ -50,9 +53,14 @@ export type Block = (
 
 /** One citable thing: a manual section, a forum topic or post, a web page. */
 export interface Document {
-  id: string;            // stable: `manual/<section-slug>`, `groupsio/<group>/<topic-id>`, …
+  id: string;            // stable: `<publication>/<section-slug>`, `groupsio/<group>/<topic-id>`, …
   source: SourceKind;
   authority: Authority;
+  /**
+   * The collection it belongs to, for browsing and filtering: a publication (`operating-manual`, `cat-reference`), a
+   * forum group, a web site. Sources add collections without code changes elsewhere.
+   */
+  collection: string;
   attribution: Attribution;
   /** Heading path for context in chunks and search results: ["Operation", "CW", "Keyer"]. */
   path: string[];

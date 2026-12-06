@@ -4,16 +4,18 @@ Project guidance for AI agents working in this repository.
 
 ## What this is
 
-The definitive online manual for the Yaesu **FTDX5000** series (FTDX5000, FTDX5000D, FTDX5000MP) HF transceiver:
-the official operating manual converted to a web site, plus a public "Ask" feature where Claude answers questions
-from a search index of that content, citing and hyperlinking every source.
+The **FTDX5000MP Information Repository**: information on the Yaesu **FTDX5000** series (FTDX5000, FTDX5000D,
+FTDX5000MP) HF transceiver. Yaesu's publications are converted into a **library** on the web site (today the operating
+manual and the CAT operation reference, each readable in full), with search across all of them and a public "Ask"
+feature where Claude answers questions from a search index of that content, citing and hyperlinking every source.
 
-Requirements and plan: `docs/requirements/convert-manual/` (`requirements.md`, `plan.md`).
-Source PDF: `docs/assets/FTDX5000_OM_ENG_EH036H207.pdf` (Git LFS). Every source we use — documents in `docs/assets/`
+Requirements and plans: `docs/requirements/convert-manual/` (the manual conversion, search and Ask) and
+`docs/requirements/library/` (the multi-publication library, the CAT reference, the front-panel explorer).
+Source PDFs are in `docs/assets/` (Git LFS). Every source we use — documents in `docs/assets/`
 and online sources — is listed with its attribution in [`docs/CATALOG.md`](docs/CATALOG.md). **Catalogue a source
 before converting, ingesting or indexing anything from it.**
 
-**Current phase: the manual only.** External sources (groups.io first, then other web sources) come later through
+**Current phase: Yaesu's publications.** More publications are added as library entries (see below). External sources (groups.io first, then other web sources) come later through
 a scheduled ingest. Build everything so that adding a source is a new adapter, not a redesign — see
 "Source-agnostic core" below.
 
@@ -23,13 +25,21 @@ A pnpm + Turborepo monorepo, the same framework as `~/code/sorcerers-cave`:
 
 - `packages/corpus` — the source-agnostic contract: `Document`, `Block`, `Chunk`, `Attribution`, plus pure helpers
   (chunking, inline-text parsing). Pure TypeScript, no I/O.
-- `packages/manual` — the converted manual as reviewed `Document`s (`content/`, figures beside them) and a typed loader.
-- `packages/manual-convert` — the PDF → `Document` pipeline (Node scripts; scratch output goes to the ignored `work/`).
-- `apps/web` — React 19 + Vite + Tailwind 4 SPA (manual viewer, search) with a co-located Convex backend in
-  `apps/web/convex` (corpus tables, full-text search; later the Ask action, rate limits, ingest crons). Dev deployment:
-  `pleasant-crab-673`. After changing manual content: `pnpm --filter @ftdx5000/manual-convert build-index`, deploy, then
-  `npx convex run ingest:syncManual` (from `apps/web`), which also re-embeds changed chunks for the vector index
-  (Voyage AI; needs `VOYAGE_API_KEY` in the Convex environment).
+- `packages/library` — the converted publications as reviewed `Document`s: the registry in `src/publications.ts`, and
+  `content/<publication>/<slug>.json` with figures in `content/<publication>/figures`; a typed loader (`LIBRARY`) and a
+  light outline (`@ftdx5000/library/outline`, sections load on demand). Section ids are `<publication>/<slug>`, pages
+  are `/library/<publication>/<slug>`, and `collection` is the publication id.
+- `packages/manual-convert` — the PDF → `Document` pipeline for every publication (`src/publications.ts`: PDF, page
+  offset, furniture, section map). Scratch output goes to the ignored `work/<publication>/`.
+- `apps/web` — React 19 + Vite + Tailwind 4 SPA (home page with the front-panel explorer, library, search, Ask) with a
+  co-located Convex backend in `apps/web/convex` (corpus tables, full-text and vector search, the Ask action, rate
+  limits). Dev deployment: `pleasant-crab-673`. After changing library content:
+  `pnpm --filter @ftdx5000/manual-convert build-index`, deploy, then `npx convex run ingest:syncLibrary` (from
+  `apps/web`), which also re-embeds changed chunks for the vector index (Voyage AI; needs `VOYAGE_API_KEY` in the Convex
+  environment).
+- To add a publication: catalogue it, add it to `packages/library/src/publications.ts` and
+  `packages/manual-convert/src/publications.ts`, convert into `content/<id>/`, `build-index`, `syncLibrary`. The site,
+  search and Ask pick it up with no other changes.
 - Future source adapters go in their own packages (e.g. `packages/source-groupsio`), each producing corpus `Document`s.
 - `docs/` — `requirements/<topic>/` (requirements + plan per piece of work), `specs/`, `assets/`, `deployment/`
   (Vercel + Convex, `pnpm release`; see `docs/deployment/README.md`).
@@ -41,10 +51,12 @@ pnpm install
 pnpm test          # all packages via turbo
 pnpm typecheck
 pnpm check         # typecheck + tests + verify every converted section; run before committing
-# manual conversion (packages/manual-convert; see docs/requirements/convert-manual/trial-report.md):
-pnpm --filter @ftdx5000/manual-convert extract [slug…]   # page text + renders into work/
-pnpm --filter @ftdx5000/manual-convert crop [slug…]      # cut figures from the PDF
-pnpm --filter @ftdx5000/manual-convert verify [slug…]    # check sections against the PDF text layer
+# conversion (packages/manual-convert; see docs/requirements/convert-manual/trial-report.md). Each command takes an
+# optional publication id (operating-manual, cat-reference) then slugs; with none it runs over every publication.
+pnpm --filter @ftdx5000/manual-convert extract [pub] [slug…]   # page text + renders into work/<pub>/
+pnpm --filter @ftdx5000/manual-convert crop [pub] [slug…]      # cut figures from the PDF
+pnpm --filter @ftdx5000/manual-convert verify [pub] [slug…]    # check sections against the PDF text layer
+pnpm --filter @ftdx5000/manual-convert build-index             # regenerate the library index and outline
 node packages/manual-convert/src/preview.ts              # local side-by-side review page
 # once apps/web exists:
 pnpm --filter web convex   # Convex dev deployment, keeps functions in sync
@@ -70,8 +82,8 @@ manual text: it is a separate `Document`, optionally linked to manual sections v
 
 ### Manual fidelity
 
-`packages/manual/content` is the source of truth for the site. Its wording must match the PDF; every block keeps its
-printed `page` (PDF page = printed page + 2). Once a section has been reviewed by a human it is marked reviewed and the pipeline must not overwrite it —
+`packages/library/content` is the source of truth for the site. Its wording must match the PDF; every block keeps its
+printed `page` (PDF page = printed page + the publication's `printedOffset`: 2 for the operating manual, 1 for the CAT reference). Once a section has been reviewed by a human it is marked reviewed and the pipeline must not overwrite it —
 re-running conversion produces a diff to inspect, not a silent replacement. Corrections and errata are added as
 attributed notes, not by changing Yaesu's text. Add no headings or captions the manual does not print. Content read
 from a drawing (pin labels, etc.) is marked `transcribed`. `verify` must report nothing invented or out of sequence

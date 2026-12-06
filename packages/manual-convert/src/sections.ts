@@ -1,5 +1,5 @@
-// Which printed pages make up each manual section being converted. The full map comes from the table of contents
-// (printed pp. 2–3); for now it holds the conversion-trial sections.
+// Which printed pages make up each section of each publication. The operating manual's map follows its table of
+// contents (printed pp. 2–3); the CAT reference's follows its headings.
 
 export interface SectionSpec {
   slug: string;
@@ -10,9 +10,9 @@ export interface SectionSpec {
   printed: [number, number];
 }
 
-// Printed pages 2–3 (contents) and 142–143 (index) are left out: the site has its own navigation and search.
-// Printed page 0 is “About This Manual” (PDF p. 2); 145 is the Declaration of Conformity (PDF p. 147).
-export const SECTIONS: SectionSpec[] = [
+// Operating manual. Printed pages 2–3 (contents) and 142–143 (index) are left out: the site has its own navigation and
+// search. Printed page 0 is “About This Manual” (PDF p. 2); 145 is the Declaration of Conformity (PDF p. 147).
+export const OM_SECTIONS: SectionSpec[] = [
   { slug: 'about-this-manual', title: 'About This Manual', path: [], printed: [0, 0] },
   { slug: 'general-description', title: 'General Description', path: [], printed: [1, 1] },
   { slug: 'accessories-options', title: 'Accessories & Options', path: [], printed: [4, 4] },
@@ -71,6 +71,20 @@ export const SECTIONS: SectionSpec[] = [
   { slug: 'roofing-filter-installation', title: 'Installation of the Optional Roofing Filter', path: [], printed: [140, 140] },
   { slug: 'fcc-notice', title: 'FCC Notice', path: [], printed: [144, 144] },
   { slug: 'declaration-of-conformity', title: 'Declaration of Conformity', path: [], printed: [145, 145] },
+];
+
+// CAT Operation Reference Book (printed pp. 1–18; PDF p. 1 is the cover, p. 20 the back cover).
+// Printed p. 1–3 are the introduction and the command list; the command tables (pp. 4–18) are split into page groups,
+// each named by the commands it covers, as the operating manual's front panel sections are.
+export const CAT_SECTIONS: SectionSpec[] = [
+  { slug: 'overview', title: 'Overview and CAT Jack', path: [], printed: [1, 1] },
+  { slug: 'control-command', title: 'Control Command', path: [], printed: [2, 2] },
+  { slug: 'control-command-list', title: 'Control Command List', path: [], printed: [3, 3] },
+  { slug: 'command-tables-ab-ed', title: 'Control Command Tables (AB–ED)', path: ['Control Command Tables'], printed: [4, 6] },
+  { slug: 'command-tables-eu-ex', title: 'Control Command Tables (EU–EX, Menu Tables)', path: ['Control Command Tables'], printed: [7, 9] },
+  { slug: 'command-tables-fa-mr', title: 'Control Command Tables (FA–MR)', path: ['Control Command Tables'], printed: [10, 12] },
+  { slug: 'command-tables-ms-rm', title: 'Control Command Tables (MS–RM)', path: ['Control Command Tables'], printed: [13, 15] },
+  { slug: 'command-tables-ro-xt', title: 'Control Command Tables (RO–XT)', path: ['Control Command Tables'], printed: [16, 18] },
 ];
 
 export function printedPages(s: SectionSpec): number[] {

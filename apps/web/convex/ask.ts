@@ -10,7 +10,7 @@ import { rateLimiter } from "./rateLimits";
 import { searchChunks } from "./search";
 
 /** A cited source as the client sees it (no passage text: the client links to the section). */
-export interface AskSource { title: string; heading: string[]; url: string; anchor: string | null; pages: number[]; authorName: string; authority: "official" | "community" }
+export interface AskSource { title: string; heading: string[]; url: string; anchor: string | null; pages: number[]; authorName: string; authority: "official" | "community"; containerTitle: string | null; containerUrl: string | null }
 export type AskResult =
   | { kind: "answer"; status: "answered" | "refused" | "truncated"; segments: AnswerSegment[]; sources: AskSource[] }
   | { kind: "no_passages" }
@@ -31,6 +31,8 @@ function toPassage(chunk: Doc<"chunks">, doc: Doc<"documents">): Passage {
     pages: chunk.pages,
     authorName: doc.authorName,
     authority: doc.authority,
+    containerTitle: doc.containerTitle ?? null,
+    containerUrl: doc.containerUrl ?? null,
   };
 }
 
@@ -136,7 +138,7 @@ export async function answer(ctx: ActionCtx, rawQuestion: string, sessionId: str
       kind: "answer",
       status: result.status,
       segments: result.segments,
-      sources: result.sources.map(({ title, heading, url, anchor, pages, authorName, authority }) => ({ title, heading, url, anchor, pages, authorName, authority })),
+      sources: result.sources.map(({ title, heading, url, anchor, pages, authorName, authority, containerTitle, containerUrl }) => ({ title, heading, url, anchor, pages, authorName, authority, containerTitle, containerUrl })),
     };
   } catch (e) {
     const message = e instanceof Error ? e.message.slice(0, 300) : String(e);

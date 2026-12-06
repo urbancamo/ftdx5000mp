@@ -6,10 +6,10 @@ import { api, internal } from "./_generated/api";
 const modules = import.meta.glob("./**/*.ts");
 
 const doc = (hash: string) => ({
-  docId: "manual/x", source: "manual" as const, authority: "official" as const, title: "FTDX5000 Operating Manual — X",
-  url: "/manual/x", authorName: "Yaesu Musen Co., Ltd.", path: [], pages: [8], hash,
+  docId: "operating-manual/x", source: "manual" as const, authority: "official" as const, collection: "operating-manual", title: "FTDX5000 Operating Manual — X",
+  url: "/library/operating-manual/x", authorName: "Yaesu Musen Co., Ltd.", path: [], pages: [8], hash,
 });
-const chunk = (n: number, text: string) => ({ chunkId: `manual/x#${n}`, heading: ["FTDX5000 Operating Manual — X", "Grounding"], text, anchor: "grounding", pages: [9] });
+const chunk = (n: number, text: string) => ({ chunkId: `operating-manual/x#${n}`, heading: ["FTDX5000 Operating Manual — X", "Grounding"], text, anchor: "grounding", pages: [9] });
 
 describe("corpus", () => {
   it("ingests a document and finds it by keyword, with its attribution", async () => {
@@ -17,7 +17,18 @@ describe("corpus", () => {
     expect(await t.mutation(internal.ingest.upsertDocument, { doc: doc("a"), chunks: [chunk(0, "X › Grounding\nUse a heavy braided cable")] })).toBe("inserted");
     const hits = await t.query(api.search.search, { q: "braided" });
     expect(hits).toHaveLength(1);
-    expect(hits[0]).toMatchObject({ docId: "manual/x", authorName: "Yaesu Musen Co., Ltd.", url: "/manual/x", anchor: "grounding", pages: [9], snippet: "Use a heavy braided cable" });
+    expect(hits[0]).toMatchObject({ docId: "operating-manual/x", authorName: "Yaesu Musen Co., Ltd.", url: "/library/operating-manual/x", anchor: "grounding", pages: [9], snippet: "Use a heavy braided cable" });
+  });
+
+  it("narrows keyword search to one collection", async () => {
+    const t = convexTest(schema, modules);
+    await t.mutation(internal.ingest.upsertDocument, { doc: doc("a"), chunks: [chunk(0, "X › Grounding\nUse a heavy braided cable")] });
+    const cat = { ...doc("a"), docId: "cat-reference/y", collection: "cat-reference", url: "/library/cat-reference/y", containerTitle: "FTDX5000 Series CAT Operation Reference Book (1907-D)", containerUrl: "/library/cat-reference" };
+    await t.mutation(internal.ingest.upsertDocument, { doc: cat, chunks: [{ ...chunk(0, "Y › FA\nbraided frequency command"), chunkId: "cat-reference/y#0" }] });
+    expect(await t.query(api.search.search, { q: "braided" })).toHaveLength(2);
+    const hits = await t.query(api.search.search, { q: "braided", collection: "cat-reference" });
+    expect(hits.map((h) => h.docId)).toEqual(["cat-reference/y"]);
+    expect(hits[0]).toMatchObject({ collection: "cat-reference", containerTitle: "FTDX5000 Series CAT Operation Reference Book (1907-D)", containerUrl: "/library/cat-reference" });
   });
 
   it("skips an unchanged document and replaces the chunks of a changed one", async () => {
@@ -32,7 +43,7 @@ describe("corpus", () => {
   it("removes documents that are no longer in the source", async () => {
     const t = convexTest(schema, modules);
     await t.mutation(internal.ingest.upsertDocument, { doc: doc("a"), chunks: [chunk(0, "X\ngone soon")] });
-    expect(await t.mutation(internal.ingest.removeMissing, { source: "manual", keep: [] })).toBe(1);
+    expect(await t.mutation(internal.ingest.removeMissing, { source: "manual", keep: [], max: 5 })).toBe(1);
     expect(await t.query(api.search.search, { q: "gone" })).toHaveLength(0);
   });
 

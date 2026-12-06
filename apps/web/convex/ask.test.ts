@@ -16,9 +16,9 @@ function setup() {
 
 async function seed(t: ReturnType<typeof setup>) {
   await t.mutation(internal.ingest.upsertDocument, {
-    doc: { docId: "manual/x", source: "manual", authority: "official", title: "FTDX5000 Operating Manual — Grounding", url: "/manual/x",
+    doc: { docId: "operating-manual/x", source: "manual", authority: "official", collection: "operating-manual", title: "FTDX5000 Operating Manual — Grounding", url: "/library/operating-manual/x",
       authorName: "Yaesu Musen Co., Ltd.", path: [], pages: [9], hash: "h" },
-    chunks: [{ chunkId: "manual/x#0", heading: ["FTDX5000 Operating Manual — Grounding", "Grounding"], text: "Grounding\nUse a heavy braided cable to the ground rod", anchor: "grounding", pages: [9] }],
+    chunks: [{ chunkId: "operating-manual/x#0", heading: ["FTDX5000 Operating Manual — Grounding", "Grounding"], text: "Grounding\nUse a heavy braided cable to the ground rod", anchor: "grounding", pages: [9] }],
   });
 }
 
@@ -61,11 +61,11 @@ describe("ask", () => {
     const r = await t.action(api.ask.ask, { question: "What cable should I use for the ground rod?", sessionId: SESSION });
     expect(r).toMatchObject({ kind: "answer", status: "answered", segments: [{ text: "Use heavy braided cable.", cites: [0] }] });
     if (r.kind !== "answer") throw new Error();
-    expect(r.sources[0]).toMatchObject({ url: "/manual/x", anchor: "grounding", pages: [9], authorName: "Yaesu Musen Co., Ltd." });
+    expect(r.sources[0]).toMatchObject({ url: "/library/operating-manual/x", anchor: "grounding", pages: [9], authorName: "Yaesu Musen Co., Ltd." });
     expect(requests[0].messages[0].content[0]).toMatchObject({ type: "document", citations: { enabled: true } });
     const log = await t.run((ctx) => ctx.db.query("askLog").collect());
     expect(log).toHaveLength(1);
-    expect(log[0]).toMatchObject({ status: "answered", inputTokens: 1500, outputTokens: 100, chunkIds: ["manual/x#0"] });
+    expect(log[0]).toMatchObject({ status: "answered", inputTokens: 1500, outputTokens: 100, chunkIds: ["operating-manual/x#0"] });
     expect(log[0]!.costUsd).toBeCloseTo(0.008);
   });
 
@@ -79,7 +79,7 @@ describe("ask", () => {
     expect(await t.action(api.ask.ask, question)).toMatchObject({ kind: "answer", sources: [{ anchor: "grounding" }] });
     expect(requests).toHaveLength(1);
     const log = await t.run((ctx) => ctx.db.query("askLog").collect());
-    expect(log.at(-1)).toMatchObject({ status: "answered", embedTokens: 10, chunkIds: ["manual/x#0"] });
+    expect(log.at(-1)).toMatchObject({ status: "answered", embedTokens: 10, chunkIds: ["operating-manual/x#0"] });
   });
 
   it("falls back to keyword search when embedding fails", async () => {

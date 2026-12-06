@@ -8,7 +8,7 @@ import { EMBED_BATCH, EMBED_BATCH_CHARS, EMBED_MAX_RETRIES, EMBED_RETRY_MS } fro
 import { authority, sourceKind } from "./schema";
 import { embedCostUsd, RateLimitedError, voyageEmbed, type EmbedCall } from "./voyage";
 
-const missingChunk = v.object({ chunk: v.id("chunks"), text: v.string(), source: sourceKind, authority });
+const missingChunk = v.object({ chunk: v.id("chunks"), text: v.string(), source: sourceKind, authority, collection: v.optional(v.string()) });
 
 /** One page of chunks, keeping those without a vector. */
 export const missingPage = internalQuery({
@@ -18,7 +18,7 @@ export const missingPage = internalQuery({
     const missing = [];
     for (const c of page.page) {
       const has = await ctx.db.query("embeddings").withIndex("by_chunk", (q) => q.eq("chunk", c._id)).first();
-      if (!has) missing.push({ chunk: c._id, text: c.text, source: c.source, authority: c.authority });
+      if (!has) missing.push({ chunk: c._id, text: c.text, source: c.source, authority: c.authority, ...(c.collection ? { collection: c.collection } : {}) });
     }
     return { missing, continueCursor: page.continueCursor, isDone: page.isDone };
   },
@@ -26,7 +26,7 @@ export const missingPage = internalQuery({
 
 /** Store vectors; skips chunks deleted or embedded meanwhile. */
 export const store = internalMutation({
-  args: { model: v.string(), items: v.array(v.object({ chunk: v.id("chunks"), source: sourceKind, authority, embedding: v.array(v.float64()) })) },
+  args: { model: v.string(), items: v.array(v.object({ chunk: v.id("chunks"), source: sourceKind, authority, collection: v.optional(v.string()), embedding: v.array(v.float64()) })) },
   handler: async (ctx, { model, items }): Promise<number> => {
     let stored = 0;
     for (const item of items) {
@@ -91,7 +91,7 @@ export async function indexEmbeddings(ctx: ActionCtx, embed: EmbedCall): Promise
     model = result.model;
     embedded += await ctx.runMutation(internal.embeddings.store, {
       model: result.model,
-      items: batch.map((c, i) => ({ chunk: c.chunk, source: c.source, authority: c.authority, embedding: result.vectors[i]! })),
+      items: batch.map((c, i) => ({ chunk: c.chunk, source: c.source, authority: c.authority, ...(c.collection ? { collection: c.collection } : {}), embedding: result.vectors[i]! })),
     });
   };
   let cursor: string | null = null;

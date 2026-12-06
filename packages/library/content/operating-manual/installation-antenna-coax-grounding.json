@@ -1,0 +1,174 @@
+{
+  "id": "operating-manual/installation-antenna-coax-grounding",
+  "source": "manual",
+  "authority": "official",
+  "collection": "operating-manual",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/operating-manual/installation-antenna-coax-grounding",
+    "title": "FTDX5000 Operating Manual — Antenna Considerations, Coaxial Cable and Grounding",
+    "container": {
+      "title": "FTDX5000 Series Operating Manual (EH036H207)",
+      "url": "/library/operating-manual"
+    }
+  },
+  "path": [
+    "Installation and Interconnections"
+  ],
+  "pages": [
+    8,
+    9
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/pl259-installation.png": {
+      "page": 8,
+      "box": [
+        42,
+        362,
+        524,
+        603
+      ]
+    },
+    "figures/ground-proper.png": {
+      "page": 9,
+      "box": [
+        86,
+        482,
+        283,
+        569
+      ]
+    },
+    "figures/ground-improper.png": {
+      "page": 9,
+      "box": [
+        343,
+        482,
+        535,
+        569
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "antenna-considerations",
+      "text": "Antenna Considerations",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "page": 8,
+      "text": "The FTDX5000 is designed for use with any antenna system providing a 50 Ohm resistive impedance at the desired operating frequency. While minor excursions from the 50-Ohm specification are of no consequence, if the Standing Wave Ratio (SWR) present at the Antenna jack is greater than 3:1, the Antenna Tuner may not be able to reduce the impedance mismatch to an acceptable value."
+    },
+    {
+      "type": "p",
+      "page": 8,
+      "text": "It is very important, therefore, to ensure that the impedance of the antenna system utilized with the FTDX5000 be as close as possible to the specified 50-Ohm value."
+    },
+    {
+      "type": "p",
+      "page": 8,
+      "text": "Note that the “G5RV” type antenna does not provide a 50-Ohm impedance on all HF Amateur bands, and an external wide range antenna coupler must be used with this antenna type."
+    },
+    {
+      "type": "p",
+      "page": 8,
+      "text": "Any antenna to be used with the FTDX5000 must, ultimately, be fed with 50 Ohm coaxial cable. Therefore, when using a “balanced” antenna such as a dipole, remember that a balun or other matching/balancing device must be used to ensure proper antenna performance."
+    },
+    {
+      "type": "p",
+      "page": 8,
+      "text": "The same precautions apply to any additional (receive-only) antennas connected to the RX ANT jack; if your receive-only antennas do not have an impedance near 50 Ohms at the operating frequency, you may need to install an external antenna tuner to obtain optimum performance."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "about-coaxial-cable",
+      "text": "About Coaxial Cable",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "page": 8,
+      "text": "Use high-quality 50-Ohm coaxial cable for the lead-in to your FTDX5000 transceiver. All efforts at providing an efficient antenna system will be wasted if poor quality, lossy coaxial cable is used. This transceiver utilizes standard “M” (“PL-259”) type connectors, except for the “RX OUT” BNC connector."
+    },
+    {
+      "type": "figure",
+      "page": 8,
+      "src": "figures/pl259-installation.png",
+      "caption": "Typical PL-259 Installation",
+      "alt": "Five drawings of a PL-259 plug being fitted to coaxial cable. Left, three stages without an adapter: the cable end prepared with dimensions 1/16” (2 mm), 3/4” (20 mm) and 1 1/8” (30 mm) marked; the plug body fitted; the completed plug. Right, two stages with an Adapter: 3/4” (20 mm) of braid exposed beyond the adapter; then the braid folded back, with 3/8” (10 mm), 1/8” (3 mm) and 5/8” (15 mm) marked."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "grounding",
+      "text": "Grounding",
+      "page": 9
+    },
+    {
+      "type": "p",
+      "page": 9,
+      "text": "The FTDX5000 transceiver, like any other HF communications apparatus, requires an effective ground system for maximum electrical safety and best communications effectiveness. A good ground system can contribute to station efficiency in a number of ways:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "page": 9,
+      "items": [
+        "It can minimize the possibility of electrical shock to the operator.",
+        "It can minimize RF currents flowing on the shield of the coaxial cable and the chassis of the transceiver; such currents may lead to radiation which can cause interference to home entertainment devices or laboratory test equipment.",
+        "It can minimize the possibility of erratic transceiver/accessory operation caused by RF feedback and/or improper current flow through logic devices."
+      ]
+    },
+    {
+      "type": "p",
+      "page": 9,
+      "text": "An effective earth ground system may take several forms; for a more complete discussion, see an appropriate RF engineering text. The information below is intended only as a guideline."
+    },
+    {
+      "type": "p",
+      "page": 9,
+      "text": "Typically, the ground connection consists of one or more copper-clad steel rods, driven into the ground. If multiple ground rods are used, they should be positioned in a “V” configuration, and bonded together at the apex of the “V” which is nearest the station location. Use a heavy, braided cable (such as the discarded shield from type RG-213 coaxial cable) and strong cable clamps to secure the braided cable(s) to the ground rods. Be sure to weatherproof the connections to ensure many years of reliable service. Use the same type of heavy, braided cable for the connections to the station ground bus (described below)."
+    },
+    {
+      "type": "p",
+      "page": 9,
+      "text": "Inside the station, a common ground bus consisting of a copper pipe of at least 25 mm (1”) diameter should be used. An alternative station ground bus may consist of a wide copper plate (single-sided circuit board material is ideal) secured to the bottom of the operating desk. Grounding connections from individual devices such as transceivers, power supplies, and data communications devices (TNCs, etc.) should be made directly to the ground bus using a heavy, braided cable."
+    },
+    {
+      "type": "p",
+      "page": 9,
+      "text": "Do not make ground connections from one electrical device to another, and thence to the ground bus. This so-called “Daisy-Chain” grounding technique may nullify any attempt at effective radio frequency grounding. See the drawing below for examples of proper grounding techniques."
+    },
+    {
+      "type": "p",
+      "page": 9,
+      "text": "Inspect the ground system inside and outside of the station, on a regular basis to ensure maximum performance and safety."
+    },
+    {
+      "type": "p",
+      "page": 9,
+      "text": "Besides following the above guidelines carefully, note that household or industrial gas lines must never be used in an attempt to establish an electrical ground. Cold water pipes may, in some instances, help in the grounding effort, but gas lines represent a significant explosion hazard, and must never be used."
+    },
+    {
+      "type": "figure",
+      "page": 9,
+      "src": "figures/ground-proper.png",
+      "caption": "Proper Ground Connection",
+      "alt": "Transceiver, Linear Amplifier and TNC, each with its GND terminal wired separately to a single ground point."
+    },
+    {
+      "type": "figure",
+      "page": 9,
+      "src": "figures/ground-improper.png",
+      "caption": "Improper Ground Connection",
+      "alt": "Transceiver, Linear Amplifier and TNC with their GND terminals wired one to the next in a \"Daisy Chain\", and only the transceiver connected to ground."
+    }
+  ]
+}

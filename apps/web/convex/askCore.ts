@@ -14,6 +14,9 @@ export interface Passage {
   pages: number[];
   authorName: string;
   authority: "official" | "community";
+  /** The publication or other work the passage is from (cited with it), when the source names one. */
+  containerTitle: string | null;
+  containerUrl: string | null;
 }
 
 /** The request parameters for one question (passed to a ModelCall). */
@@ -22,10 +25,11 @@ export type AskRequest = Anthropic.Beta.MessageCreateParamsNonStreaming;
 export type ModelCall = (request: AskRequest) => Promise<Anthropic.Beta.BetaMessage>;
 
 export const SYSTEM_PROMPT = `You answer questions about the Yaesu FTDX5000 series HF transceiver (FTDX5000, FTDX5000D, FTDX5000MP).
-Answer only from the documents provided with the question; each is a passage from the operating manual or another cited source.
-Cite the passages you rely on. If the documents do not contain the answer, say that the manual passages found do not cover it, and do not answer from general knowledge.
+Answer only from the documents provided with the question; each is a passage from a Yaesu publication (the operating manual, the CAT operation reference) or another cited source, named in the document's context.
+Cite the passages you rely on. If the documents do not contain the answer, say that the passages found do not cover it, and do not answer from general knowledge.
 Keep answers short and practical: the steps, menu items or settings the operator needs, using the control names as the manual prints them (for example [MENU] or menu item “063 A1A BK-IN”).
-Where official manual text and community sources differ, prefer the manual and say so.`;
+For CAT (computer control) questions, give the command exactly as the reference prints it (for example FA14250000;).
+Where official Yaesu text and community sources differ, prefer Yaesu's text and say so.`;
 
 /** One document block per passage, with citations on, then the question. */
 export function buildRequest(question: string, passages: Passage[]): AskRequest {
@@ -33,7 +37,7 @@ export function buildRequest(question: string, passages: Passage[]): AskRequest 
     type: "document",
     source: { type: "text", media_type: "text/plain", data: p.text },
     title: [p.title, ...p.heading.slice(1)].join(" › "),
-    context: `${p.authority === "official" ? "Official manual" : "Community source"} — ${p.authorName}${p.pages.length ? `, printed page ${p.pages.join(", ")}` : ""}`,
+    context: `${p.authority === "official" ? "Official" : "Community source"}: ${p.containerTitle ?? p.title} — ${p.authorName}${p.pages.length ? `, printed page ${p.pages.join(", ")}` : ""}`,
     citations: { enabled: true },
   }));
   return {

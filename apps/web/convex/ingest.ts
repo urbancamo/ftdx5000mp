@@ -2,7 +2,7 @@ import { v } from "convex/values";
 import { internalAction, internalMutation, type MutationCtx } from "./_generated/server";
 import { internal } from "./_generated/api";
 import { chunkDocument } from "@ftdx5000/corpus";
-import { MANUAL } from "@ftdx5000/manual";
+import { LIBRARY } from "@ftdx5000/library";
 import { authority, sourceKind } from "./schema";
 import type { Id } from "./_generated/dataModel";
 
@@ -10,8 +10,11 @@ const docArg = v.object({
   docId: v.string(),
   source: sourceKind,
   authority,
+  collection: v.string(),
   title: v.string(),
   url: v.string(),
+  containerTitle: v.optional(v.string()),
+  containerUrl: v.optional(v.string()),
   authorName: v.string(),
   authorUrl: v.optional(v.string()),
   path: v.array(v.string()),
@@ -49,19 +52,20 @@ export const upsertDocument = internalMutation({
       documentId = await ctx.db.insert("documents", doc);
     }
     for (const [order, c] of chunks.entries()) {
-      await ctx.db.insert("chunks", { ...c, documentId, order, source: doc.source, authority: doc.authority });
+      await ctx.db.insert("chunks", { ...c, documentId, order, source: doc.source, authority: doc.authority, collection: doc.collection });
     }
     return existing ? "updated" : "inserted";
   },
 });
 
-/** Delete documents of a source that are no longer present (and their chunks). */
+/** Delete up to `max` documents of a source that are no longer present (and their chunks); returns how many it deleted. */
 export const removeMissing = internalMutation({
-  args: { source: sourceKind, keep: v.array(v.string()) },
-  handler: async (ctx, { source, keep }): Promise<number> => {
+  args: { source: sourceKind, keep: v.array(v.string()), max: v.number() },
+  handler: async (ctx, { source, keep, max }): Promise<number> => {
     const keepSet = new Set(keep);
     let removed = 0;
     for await (const d of ctx.db.query("documents")) {
+      if (removed >= max) break;
       if (d.source !== source || keepSet.has(d.docId)) continue;
       for await (const c of ctx.db.query("chunks").withIndex("by_documentId_and_order", (q) => q.eq("documentId", d._id))) {
         await deleteChunk(ctx, c._id);
@@ -85,26 +89,29 @@ export function contentHash(value: unknown): string {
 }
 
 /**
- * Load the bundled manual into the corpus tables, then embed new or changed chunks (in the background).
- * Run after deploying new content: `npx convex run ingest:syncManual`.
+ * Load the bundled library (every publication) into the corpus tables, remove sections that are gone, then embed new
+ * or changed chunks (in the background). Run after deploying new content: `npx convex run ingest:syncLibrary`.
  */
-export const syncManual = internalAction({
+export const syncLibrary = internalAction({
   args: {},
   handler: async (ctx): Promise<{ inserted: number; updated: number; unchanged: number; removed: number }> => {
     const counts = { inserted: 0, updated: 0, unchanged: 0, removed: 0 };
-    for (const section of MANUAL) {
+    for (const section of LIBRARY) {
+      const container = section.attribution.container;
       const result: "unchanged" | "inserted" | "updated" = await ctx.runMutation(internal.ingest.upsertDocument, {
         doc: {
           docId: section.id,
           source: section.source,
           authority: section.authority,
+          collection: section.collection,
           title: section.attribution.title,
           url: section.attribution.url,
+          ...(container ? { containerTitle: container.title, containerUrl: container.url } : {}),
           authorName: section.attribution.author.name,
           ...(section.attribution.author.url ? { authorUrl: section.attribution.author.url } : {}),
           path: section.path,
           pages: section.pages,
-          hash: contentHash(section.blocks),
+          hash: contentHash({ blocks: section.blocks, attribution: section.attribution, collection: section.collection }),
         },
         chunks: chunkDocument(section).map((c) => ({
           chunkId: c.id,
@@ -116,7 +123,13 @@ export const syncManual = internalAction({
       });
       counts[result]++;
     }
-    counts.removed = await ctx.runMutation(internal.ingest.removeMissing, { source: "manual", keep: MANUAL.map((s) => s.id) });
+    // A few documents per mutation: each takes its chunks and their vectors with it.
+    const keep = LIBRARY.map((s) => s.id);
+    for (;;) {
+      const n: number = await ctx.runMutation(internal.ingest.removeMissing, { source: "manual", keep, max: 5 });
+      counts.removed += n;
+      if (n < 5) break;
+    }
     await ctx.scheduler.runAfter(0, internal.embeddings.embedMissing, {});
     return counts;
   },

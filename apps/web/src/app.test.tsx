@@ -1,52 +1,86 @@
-import { render, screen, waitFor, within } from "@testing-library/react";
+import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { createMemoryRouter, RouterProvider } from "react-router";
-import { MANUAL, slugOf } from "@ftdx5000/manual";
-import { SectionPage } from "./pages/SectionPage";
+import { LIBRARY, PUBLICATIONS, citationTitle, publicationById, shortTitle } from "@ftdx5000/library";
+import { SectionPage, LegacyManualRedirect } from "./pages/SectionPage";
+import { PublicationPage } from "./pages/PublicationPage";
 import { TableOfContents } from "./Layout";
 import { SearchResults } from "./pages/SearchPage";
 import { AskAnswer } from "./pages/AskPage";
-import { BlockView } from "./manual/Blocks";
-import { pageRange } from "./manual/citation";
+import { BlockView } from "./library/Blocks";
+import { pageRange } from "./library/citation";
+import { excerpt } from "./library/excerpt";
+import { FrontPanel } from "./home/FrontPanel";
+import { FRONT_PANEL } from "./home/frontPanel";
 
-const at = (path: string, element: React.ReactNode, route = "manual/:slug") =>
+const SECTION_ROUTE = "library/:pub/:slug";
+const at = (path: string, element: React.ReactNode, route = SECTION_ROUTE) =>
   render(<RouterProvider router={createMemoryRouter([{ path: route, element }, { path: "*", element }], { initialEntries: [path] })} />);
 
 describe("section pages", () => {
-  it("renders every section without error, with its title, pages and attribution", async () => {
-    for (const s of MANUAL) {
-      const { unmount, container } = at(`/manual/${slugOf(s)}`, <SectionPage />);
-      await waitFor(() => expect(container.querySelector("[aria-busy]")).toBeNull());
+  it("renders every section of every publication, with its title, pages and attribution", async () => {
+    for (const s of LIBRARY) {
+      const pub = publicationById(s.collection)!;
+      const { unmount, container } = at(s.attribution.url, <SectionPage />);
+      await waitFor(() => expect(container.querySelector("[aria-busy]")).toBeNull(), { timeout: 5000 });
       expect(container.querySelectorAll(".prose > :not(nav, h1, .meta, footer)").length).toBeGreaterThan(0);
-      expect(container.querySelector("h1")?.textContent).toBe(s.attribution.title.replace(/^FTDX5000 Operating Manual — /, ""));
-      expect(container.querySelector(".attribution")?.textContent).toContain("Yaesu Musen Co., Ltd.");
+      expect(container.querySelector("h1")?.textContent).toBe(shortTitle(s));
+      expect(container.querySelector(".attribution")?.textContent).toContain(`Yaesu Musen Co., Ltd., ${citationTitle(pub)}`);
       expect(container.querySelector(".meta")?.textContent).toContain(pageRange(s.pages));
       unmount();
     }
-  }, 30_000); // 58 sections, each loaded on demand
+  }, 60_000); // every section, each loaded on demand
 
   it("renders the menu table with all its rows", async () => {
-    const { container } = at("/manual/menu-items-052-177", <SectionPage />);
-    await waitFor(() => expect(container.querySelector("tbody")).not.toBeNull());
+    const { container } = at("/library/operating-manual/menu-items-052-177", <SectionPage />);
+    await waitFor(() => expect(container.querySelector("tbody")).not.toBeNull(), { timeout: 5000 });
     expect(container.querySelectorAll("tbody tr")).toHaveLength(126);
   });
 
-  it("shows not found for an unknown section", () => {
-    at("/manual/no-such-section", <SectionPage />);
+  it("serves figures from the publication's folder", async () => {
+    const { container } = at("/library/cat-reference/overview", <SectionPage />);
+    await waitFor(() => expect(container.querySelector("img")).not.toBeNull(), { timeout: 5000 });
+    expect(container.querySelector("img")?.getAttribute("src")).toMatch(/^\/library\/cat-reference\/figures\//);
+  });
+
+  it("shows not found for an unknown section or publication", () => {
+    at("/library/operating-manual/no-such-section", <SectionPage />);
     expect(screen.getByRole("heading", { name: "Page not found" })).toBeInTheDocument();
+  });
+
+  it("redirects old manual links into the library", async () => {
+    const router = createMemoryRouter([
+      { path: "manual/:slug", element: <LegacyManualRedirect /> },
+      { path: SECTION_ROUTE, element: <SectionPage /> },
+    ], { initialEntries: ["/manual/split-operation"] });
+    render(<RouterProvider router={router} />);
+    await waitFor(() => expect(router.state.location.pathname).toBe("/library/operating-manual/split-operation"), { timeout: 5000 });
+  });
+});
+
+describe("publication pages", () => {
+  it("list every section of the publication", () => {
+    for (const p of PUBLICATIONS) {
+      const { container, unmount } = at(`/library/${p.id}`, <PublicationPage />, "library/:pub");
+      const hrefs = [...container.querySelectorAll(".contents a")].map((a) => a.getAttribute("href"));
+      expect(hrefs).toEqual(LIBRARY.filter((s) => s.collection === p.id).map((s) => s.attribution.url));
+      unmount();
+    }
   });
 });
 
 describe("table of contents", () => {
-  it("links every section exactly once", () => {
-    const { container } = at("/", <TableOfContents />, "/");
-    const hrefs = [...container.querySelectorAll("a")].map((a) => a.getAttribute("href"));
-    expect(hrefs).toEqual(MANUAL.map((s) => `/manual/${slugOf(s)}`));
+  it("lists every publication and expands the one being read", () => {
+    const { container } = at("/library/cat-reference/overview", <TableOfContents />);
+    const pubs = [...container.querySelectorAll(".toc-pub-link")].map((a) => a.getAttribute("href"));
+    expect(pubs).toEqual(PUBLICATIONS.map((p) => `/library/${p.id}`));
+    const sections = [...container.querySelectorAll(".toc-pub-contents a")].map((a) => a.getAttribute("href"));
+    expect(sections).toEqual(LIBRARY.filter((s) => s.collection === "cat-reference").map((s) => s.attribution.url));
   });
 });
 
 describe("blocks", () => {
   it("renders inline markup as elements, never as HTML", () => {
-    const { container } = render(<BlockView block={{ type: "p", text: "Press **[MENU]**, see `MONI` <script>x</script>" }} />);
+    const { container } = render(<BlockView base="/library/operating-manual/" block={{ type: "p", text: "Press **[MENU]**, see `MONI` <script>x</script>" }} />);
     expect(container.querySelector("strong")?.textContent).toBe("[MENU]");
     expect(container.querySelector("kbd")?.textContent).toBe("MONI");
     expect(container.querySelector("script")).toBeNull();
@@ -54,36 +88,71 @@ describe("blocks", () => {
   });
 
   it("continues numbered lists from their start", () => {
-    const { container } = render(<BlockView block={{ type: "list", ordered: true, start: 4, items: ["a"] }} />);
+    const { container } = render(<BlockView base="/" block={{ type: "list", ordered: true, start: 4, items: ["a"] }} />);
     expect(container.querySelector("ol")?.getAttribute("start")).toBe("4");
+  });
+
+  it("excerpts the blocks under a heading", () => {
+    const blocks = [
+      { type: "heading", level: 2, id: "a", text: "A" }, { type: "p", text: "a1" },
+      { type: "heading", level: 3, id: "a-sub", text: "A sub" }, { type: "p", text: "a2" },
+      { type: "heading", level: 2, id: "b", text: "B" }, { type: "p", text: "b1" },
+    ] as const;
+    expect(excerpt([...blocks], "a").map((b) => ("text" in b ? b.text : ""))).toEqual(["a1", "A sub", "a2"]);
+    expect(excerpt([...blocks], "missing")).toEqual([]);
+  });
+});
+
+describe("front panel", () => {
+  it("points every hotspot at a heading that exists in the library", () => {
+    for (const h of FRONT_PANEL) {
+      const s = LIBRARY.find((x) => x.id === h.section);
+      expect(s, h.id).toBeDefined();
+      if (h.anchor) expect(s!.blocks.some((b) => b.type === "heading" && b.id === h.anchor), `${h.id} → ${h.anchor}`).toBe(true);
+      const [x, y, w, hh] = h.box;
+      expect(x >= 0 && y >= 0 && x + w <= 100 && y + hh <= 100, h.id).toBe(true);
+    }
+  });
+
+  it("opens the manual's description of a control, cited and linked", async () => {
+    const { container } = at("/", <FrontPanel />, "/");
+    fireEvent.click(screen.getByRole("button", { name: "SPLIT switch" }));
+    await waitFor(() => expect(container.querySelector(".feature [aria-busy]")).toBeNull(), { timeout: 5000 });
+    const feature = container.querySelector(".feature")!;
+    expect(feature.querySelectorAll(".feature-excerpt > *").length).toBeGreaterThan(0);
+    expect(within(feature as HTMLElement).getByRole("link", { name: /Read it in the manual/ }))
+      .toHaveAttribute("href", "/library/operating-manual/front-panel-controls-4#split-switch");
+    expect(feature.querySelector(".feature-cite")?.textContent).toContain("Yaesu Musen Co., Ltd., FTDX5000 Series Operating Manual (EH036H207), p.");
   });
 });
 
 describe("search results", () => {
-  it("cite the source and link to the anchor", () => {
+  it("cite the publication and link to the anchor", () => {
     at("/", <SearchResults q="roofing" hits={[{
-      chunkId: "manual/vrf-roofing-filters#5", docId: "manual/vrf-roofing-filters", title: "FTDX5000 Operating Manual — VRF and Roofing Filters",
-      url: "/manual/vrf-roofing-filters", anchor: "r-flt-roofing-filters", heading: ["FTDX5000 Operating Manual — VRF and Roofing Filters", "R.FLT (Roofing Filters)"],
+      chunkId: "operating-manual/vrf-roofing-filters#5", docId: "operating-manual/vrf-roofing-filters", title: "FTDX5000 Operating Manual — VRF and Roofing Filters",
+      url: "/library/operating-manual/vrf-roofing-filters", anchor: "r-flt-roofing-filters", heading: ["FTDX5000 Operating Manual — VRF and Roofing Filters", "R.FLT (Roofing Filters)"],
       pages: [56], snippet: "Narrow-band Roofing Filters…", authorName: "Yaesu Musen Co., Ltd.", authority: "official", source: "manual",
+      collection: "operating-manual", containerTitle: "FTDX5000 Series Operating Manual (EH036H207)", containerUrl: "/library/operating-manual",
     }]} />, "/");
     const item = screen.getByRole("listitem");
-    expect(within(item).getByRole("link")).toHaveAttribute("href", "/manual/vrf-roofing-filters#r-flt-roofing-filters");
+    expect(within(item).getByRole("link")).toHaveAttribute("href", "/library/operating-manual/vrf-roofing-filters#r-flt-roofing-filters");
+    expect(item.querySelector(".result-section")?.textContent).toBe("VRF and Roofing Filters");
     expect(item.querySelector("cite")?.textContent).toBe("Yaesu Musen Co., Ltd., FTDX5000 Series Operating Manual (EH036H207), p. 56");
   });
 });
 
 describe("ask answers", () => {
-  const source = { title: "FTDX5000 Operating Manual — Grounding", heading: ["FTDX5000 Operating Manual — Grounding", "Grounding"], url: "/manual/grounding",
-    anchor: "grounding", pages: [9], authorName: "Yaesu Musen Co., Ltd.", authority: "official" as const };
-  it("number each citation and link it to its source, naming the author", () => {
+  const source = { title: "FTDX5000 CAT Reference — Control Command", heading: ["FTDX5000 CAT Reference — Control Command", "Terminator"],
+    url: "/library/cat-reference/control-command", anchor: "terminator", pages: [2], authorName: "Yaesu Musen Co., Ltd.", authority: "official" as const,
+    containerTitle: "FTDX5000 Series CAT Operation Reference Book (1907-D)", containerUrl: "/library/cat-reference" };
+  it("number each citation and link it to its source, naming the author and publication", () => {
     const { container } = at("/ask", <AskAnswer question="q" result={{ kind: "answer", status: "answered",
-      segments: [{ text: "Use braid.", cites: [0] }, { text: " Keep it short.", cites: [] }], sources: [source] }} />, "/ask");
-    expect(container.querySelector(".answer-text")?.textContent).toBe("Use braid.[1] Keep it short.");
+      segments: [{ text: "End with a semicolon.", cites: [0] }, { text: " That is all.", cites: [] }], sources: [source] }} />, "/ask");
+    expect(container.querySelector(".answer-text")?.textContent).toBe("End with a semicolon.[1] That is all.");
     expect(container.querySelector("a.cite")?.getAttribute("href")).toBe("#source-1");
     const li = container.querySelector("#source-1")!;
-    expect(li.querySelector("a")?.getAttribute("href")).toBe("/manual/grounding#grounding");
-    expect(li.textContent).toContain("Yaesu Musen Co., Ltd.");
-    expect(li.textContent).toContain("p. 9");
+    expect(li.querySelector("a")?.getAttribute("href")).toBe("/library/cat-reference/control-command#terminator");
+    expect(li.textContent).toContain("Yaesu Musen Co., Ltd., FTDX5000 Series CAT Operation Reference Book (1907-D), p. 2");
   });
   it("say so when nothing relevant was found", () => {
     at("/ask", <AskAnswer question="zz" result={{ kind: "no_passages" }} />, "/ask");

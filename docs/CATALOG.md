@@ -21,14 +21,17 @@ All PDFs and images in `docs/assets/` are stored with Git LFS.
 
 ### Per-source notes
 
-**`om` — Operating Manual.** *Status: in use: fully converted (58 sections, `packages/manual/content`), awaiting human review.* The primary source: the basis of the site.
+**`om` — Operating Manual.** *Status: in use: fully converted (58 sections, `packages/library/content/operating-manual`), awaiting human review.* The primary source: the basis of the site.
 Text layer is clean; PDF page = printed page + 2. Back cover: “Copyright 2013 YAESU MUSEN CO., LTD. All rights reserved.
 No portion of this manual may be reproduced without the permission of YAESU MUSEN CO., LTD.”
 Attribution: *Yaesu Musen Co., Ltd., FTDX5000 Series Operating Manual (EH036H207), p. N.*
 
-**`cat` — CAT Operation Reference Book.** *Status: planned.* The computer-control command set (CAT commands, parameters,
-answers). Text layer present (~11,000 words); its command tables are the main content and get the same cell-by-cell
-check as the menu table. Back cover carries the same Yaesu copyright notice (2019).
+**`cat` — CAT Operation Reference Book.** *Status: in use: fully converted (8 sections,
+`packages/library/content/cat-reference`), awaiting human review.* The computer-control command set (CAT commands,
+parameters, answers). Text layer present (~11,000 words); PDF page = printed page + 1. The command grids are read from
+word positions (`packages/manual-convert/src/cat-tables.ts`); a few parameter notes laid out side by side are read by
+eye (`HAND_NOTES`) and still word-checked. Some characters are set in a symbol font (`}`, `_`, `↔`), mapped back in
+`publications.ts`. Yaesu's spellings (“ENCORDER”, “POWER SWITH”, “Managemnt”) are kept. Back cover carries the same Yaesu copyright notice (2019).
 Attribution: *Yaesu Musen Co., Ltd., FTDX5000 Series CAT Operation Reference Book (1907-D), p. N.*
 
 **`sm5000` — SM-5000 Station Monitor manual.** *Status: planned.* The optional station monitor (spectrum display,
@@ -46,10 +49,11 @@ artwork), so anything used must be transcribed and marked `transcribed`. Specifi
 operating manual; the manual wins on any conflict.
 Attribution: *Vertex Standard Co., Ltd. / Yaesu, FTDX5000 Series brochure (2010).*
 
-**`photo-front` — Front-panel photograph.** *Status: candidate.* 4256 × 2107 photo of the FTDX5000 with the SM-5000
-on top. EXIF: Nikon D3, 2009-12-03, edited in Photoshop 7.0; no artist or copyright field. **Provenance to confirm
-before publishing** (likely a Yaesu press image).
-Attribution: *to be confirmed.*
+**`photo-front` — Front-panel photograph.** *Status: in use (owner's request, 2026-12-06): the home page's
+front-panel explorer (`apps/web/public/images/ftdx5000-front-*.jpg`, cropped and resized).* 4256 × 2107 photo of the
+FTDX5000 with the SM-5000 on top. EXIF: Nikon D3, 2009-12-03, edited in Photoshop 7.0; no artist or copyright field.
+**Provenance still to confirm** (likely a Yaesu press image); the caption says so.
+Attribution: *believed to be a Yaesu product photograph (unconfirmed).*
 
 ## Online sources
 

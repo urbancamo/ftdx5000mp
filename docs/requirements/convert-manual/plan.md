@@ -1,5 +1,8 @@
 # FTDX5000 Definitive Manual — Plan
 
+> Since 2026-12-06 the manual is one publication in a library (`packages/library`, `/library/<publication>/…`); see
+> [`../library/plan.md`](../library/plan.md). Paths below that say `packages/manual` now read `packages/library/content/operating-manual`.
+
 Status: draft for review · 2026-12-06 · stack decided: same framework as `~/code/sorcerers-cave`
 
 ## 1. Decisions so far
@@ -91,7 +94,7 @@ stored without `url` + `author` (manual chunks are attributed to Yaesu Musen Co.
 
 *Built (`apps/web/convex/embeddings.ts`, `voyage.ts`):* Voyage `voyage-4`, 1,024 dimensions, one vector per chunk
 in an `embeddings` table (kept apart from `chunks`, with `source`/`authority` filter fields), cosine similarity.
-`ingest:syncManual` schedules `embeddings:embedMissing`, which embeds every chunk that has no vector (input type
+`ingest:syncLibrary` schedules `embeddings:embedMissing`, which embeds every chunk that has no vector (input type
 `document`, 64 per request). A changed document's chunks are replaced and lose their vectors, so only new text is
 embedded. Each run's tokens and list-price cost go to `usageLog`. Ask embeds the question (input type `query`) and
 fuses the top 16 vector hits (cosine ≥ `MIN_VECTOR_SCORE`) with the top 16 keyword hits by reciprocal rank fusion
@@ -140,7 +143,7 @@ scored 0.34–0.71, for off-topic questions 0.15–0.30. The gap is narrow, so i
 - Client-side keyword search over the manual (no LLM cost) for simple lookups.
 
 *Built:* a React SPA rendering the `Block`s (no generated HTML). The page loads only the outline
-(`@ftdx5000/manual/outline`: each section's metadata, ~24 KB); a section's content is its own chunk, loaded when
+(`@ftdx5000/library/outline`: each section's metadata, ~24 KB); a section's content is its own chunk, loaded when
 the section is opened. Search is Convex full-text search (`search:search`), free of LLM cost. `build-index`
 generates both `manual.generated.ts` (all sections, for Convex ingest and tests) and `outline.generated.ts`.
 

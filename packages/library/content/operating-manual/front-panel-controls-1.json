@@ -1,0 +1,311 @@
+{
+  "id": "operating-manual/front-panel-controls-1",
+  "source": "manual",
+  "authority": "official",
+  "collection": "operating-manual",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/operating-manual/front-panel-controls-1",
+    "title": "FTDX5000 Operating Manual — Front Panel Controls & Switches (1–13)",
+    "container": {
+      "title": "FTDX5000 Series Operating Manual (EH036H207)",
+      "url": "/library/operating-manual"
+    }
+  },
+  "path": [
+    "Front Panel Controls & Switches"
+  ],
+  "pages": [
+    16,
+    17
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/front-panel-callouts-1-13.png": {
+      "page": 16,
+      "box": [
+        42,
+        58,
+        524,
+        374
+      ]
+    },
+    "figures/antenna-switching-block-diagram.png": {
+      "page": 17,
+      "box": [
+        336,
+        636,
+        554,
+        773
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "figure",
+      "page": 16,
+      "src": "figures/front-panel-callouts-1-13.png",
+      "alt": "The left part of the FTDX5000 front panel with numbered callouts: ① power switch, ② CAT indicator, ③ PHONES jack, ④ KEY jack, ⑤ MIC connector, ⑥ DIM, ⑦ MOX, ⑧ VOX, ⑨ TUNE, ⑩ MONI and ⑪ PROC buttons, ⑫ RX ANT button and ⑬ ANT 1-4 switch."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "power-switch",
+      "text": "① **[POWER]** Switch",
+      "page": 16
+    },
+    {
+      "type": "p",
+      "text": "Press this switch in for two seconds to turn the transceiver on. Alternately, press this switch for two seconds to turn the transceiver off. If the rear panel **[MAIN POWER]** switch is set to the “*O*” (OFF) position, the front panel **[POWER]** switch will not function.",
+      "page": 16
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "page": 16,
+      "items": [
+        "If you press this switch briefly while the transceiver is turned on, the transceiver audio will be muted for three seconds.",
+        "This is the actual power On/Off switch for turning the transceiver on. In the MP version, when the rear panel **[MAIN POWER]** switch is set to the “*I*” (ON) position, power is supplied to the OCXO to stabilize the reference oscillator. The remainder of the transceiver is set in a “stand-by” mode. For further information on the rear panel **[MAIN POWER]** switch, please see the discussion on page 35."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cat-indicator",
+      "text": "② CAT Indicator",
+      "page": 16
+    },
+    {
+      "type": "p",
+      "text": "This LED indicator will flash red when serial CAT command signals are being exchanged.",
+      "page": 16
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "page": 16,
+      "text": "You may disable the LED CAT command signal flashing function, via Menu item “**035 GENE CAT IND**.” See page 124 for details."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "phones-jack",
+      "text": "③ PHONES Jack",
+      "page": 16
+    },
+    {
+      "type": "p",
+      "text": "A 1/4-inch, 3-contact jack accepts either monaural or stereo headphones with 2- or 3-contact plugs. When a plug is inserted, the loudspeaker is disabled. With stereo headphones such as the optional **YH-77STA**, you can monitor both VFO-A and VFO-B receiver channels at the same time during Dual Receive operation.",
+      "page": 16
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "page": 16,
+      "text": "When wearing headphones, we recommend that you turn the AF Gain levels down to their lowest settings before turning power on, to minimize the impact of any audio “pops” on your hearing during switch-on."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "key-jack",
+      "text": "④ KEY Jack",
+      "page": 16
+    },
+    {
+      "type": "p",
+      "text": "This 1/4-inch, 3-contact jack accepts a CW key or keyer paddles (for the built-in electronic keyer), or output from an external electronic keyer. Pinout is shown on page 15. Key up voltage is 5 V, and key down current is 1 mA. This jack may be configured for keyer, “Bug,” “straight key,” or computer interface keying operation via Menu item “**057 A1A F-TYPE**” (see page 126). There is another KEY jack on the rear panel, and it may be configured independently for Internal Keyer or pseudo-straight-key operation.",
+      "page": 16
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "Note",
+      "page": 16,
+      "text": "**You cannot use a 2-contact plug in this jack (to do so produces a constant “key down” condition).**"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "microphone-connector",
+      "text": "⑤ Microphone Connector",
+      "page": 16
+    },
+    {
+      "type": "p",
+      "text": "This 8-pin jack accepts input from a microphone utilizing a traditional YAESU HF-transceiver pinout.",
+      "page": 16
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dim-switch",
+      "text": "⑥ **[DIM]** Switch",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "Press this button to lower the illumination intensity of the analog meter and the frequency display. Press it once more to restore full brightness.",
+      "page": 17
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "page": 17,
+      "text": "The following Menu items allow you to configure the dimming levels of each display independently to customize the brightness levels.",
+      "items": [
+        "**008 DISP DIM MTR**: for analog meter",
+        "**009 DISP DIM VFD**: for frequency display",
+        "**010 DISP DIM OEL**: **SUB DISPLAY** windows",
+        "**011 DISP DIM ELCD**: for Spectrum Scope display of the optional **SM-5000** Station Monitor"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "mox-switch",
+      "text": "⑦ **[MOX]** Switch",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "Pressing this button engages the PTT (Push to Talk) circuit, to activate the transmitter. The LED inside the button will glow red during transmit. It must be turned off (the red LED will be off) for reception. This button replicates the action of the Push to Talk (PTT) switch on the microphone. When engaging the **[MOX]** button or otherwise starting a transmission, be certain you have either an antenna or 50-Ohm dummy load connected to the selected Antenna jack.",
+      "page": 17
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vox-switch",
+      "text": "⑧ **[VOX]** Switch",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "This button enables automatic voice-actuated transmitter switching in the SSB, AM, and FM modes. While activated, the LED inside the button glows red. Proper adjustment of the front panel **[VOX]** and **[DELAY]** knobs will make hands-free voice-actuated operation possible.",
+      "page": 17
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "tune-switch",
+      "text": "⑨ **[TUNE]** Switch",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "This is the on/off switch for the FTDX5000’s Automatic Antenna Tuner.",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "Pressing this button briefly, places the antenna tuner in line between the transmitter final amplifier and the antenna jack (The “`TUNER`” icon will appear in the display). Reception is not affected.",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "Pressing this button for 1/2 second, while receiving in an amateur band, activates the transmitter for a few seconds while the automatic antenna tuner rematches the antenna system impedance for minimum SWR. The resulting setting is automatically stored in one of the antenna tuner’s 100 memories, for instant automatic recall later when the receiver is tuned near the same frequency.",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "Pressing this button briefly, while the Tuner is engaged, will take the Automatic Antenna tuner out of the transmit line.",
+      "page": 17
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "Note",
+      "page": 17,
+      "text": "A signal is being transmitted while the tuner is matching the antenna impedance. Therefore, be certain there is a dummy load or antenna connected to the selected antenna jack before initiating the tuning sequence."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "moni-switch",
+      "text": "⑩ **[MONI]** (Monitor) Switch",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "This button enables the transmit monitor in all modes. While activated, the “`MONI`” icon appears in the display. Use the **[MONI]** knob to adjust the Monitor level.",
+      "page": 17
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "page": 17,
+      "text": "The Monitor is highly useful for making adjustments to the Parametric Equalizer, or other voice characteristic adjustments, while listening with headphones. The voice quality heard in the headphones is a “natural” reproduction of the transmitted audio."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "proc-switch",
+      "text": "⑪ **[PROC]** (Processor) Switch",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "This button enables the Speech Processor for SSB transmission. While activated, the “`PROC`” icon appears in the display. Adjustment of the Processor level is accomplished using the **[PROC]** knob.",
+      "page": 17
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "page": 17,
+      "items": [
+        "The Speech Processor uses a compression technique to increase the average power output. However, if the **[PROC]** knob is advanced too far, the increase in compression becomes counter-productive, and intelligibility will suffer. We recommend that you monitor the sound of your signal using the Monitor (with headphones).",
+        "When the optional **DMU-2000** Data Management Unit is connected, you may use the Audio Scope/Oscilloscope function to help you adjust the setting of the Speech Processor compression level for optimum performance with your voice and microphone."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "rx-ant-switch",
+      "text": "⑫ **[RX ANT]** Switch",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "Press this button to use an antenna connected to the RX ANT jack on the rear panel for receive.",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "The “**RX**” icon appears in the display when the RX ANT is used.",
+      "page": 17
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ant-1-4-switch",
+      "text": "⑬ **[ANT 1-4]** Switch",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "Move this knob up or down to conveniently select one of the four antenna jacks on the rear panel. The selected antenna jack is indicated in the ANT column of the Block Diagram Display.",
+      "page": 17
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "page": 17,
+      "text": "Press this knob in briefly to quickly select the ANT 1 jack."
+    },
+    {
+      "type": "figure",
+      "page": 17,
+      "src": "figures/antenna-switching-block-diagram.png",
+      "alt": "Block diagram of the antenna switching. ANT “1”, ANT “2”, ANT “3” and ANT “4” feed the ANTENNA SWITCH (VFO-A), which connects through the TX/RX RELAY to the Transmitter Section and, via the RX ANTENNA SWITCH (VFO-A), a Divider and a SEPARATE switch, to the VFO-A Receiver. The RX ANT and RX OUT jacks (with a BPF) join the receive path. A second ANTENNA SWITCH (VFO-B) and RX ANTENNA SWITCH (VFO-B) feed the VFO-B Receiver through its own SEPARATE switch."
+    }
+  ]
+}

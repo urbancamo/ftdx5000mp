@@ -1,0 +1,153 @@
+{
+  "id": "cat-reference/overview",
+  "source": "manual",
+  "authority": "official",
+  "collection": "cat-reference",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/cat-reference/overview",
+    "title": "FTDX5000 CAT Reference — Overview and CAT Jack",
+    "container": {
+      "title": "FTDX5000 Series CAT Operation Reference Book (1907-D)",
+      "url": "/library/cat-reference"
+    }
+  },
+  "path": [],
+  "pages": [
+    1
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/cat-connection.png": {
+      "page": 1,
+      "box": [
+        40,
+        510,
+        527,
+        712
+      ]
+    },
+    "figures/cat-jack.png": {
+      "page": 1,
+      "box": [
+        375,
+        80,
+        451,
+        156
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "overview",
+      "text": "Overview",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "The CAT (Computer Aided Transceiver) System in the **FTDX5000** series provides control of frequency, VFO, memory, and other settings such as dual-channel memories and diversity reception using an external personal computer. This allows multiple control operations to be fully automated as single mouse clicks or keystroke operations on the computer keyboard.",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "The **FTDX5000** series has a built-in level converter, allowing direct connection from the rear-panel **CAT** jack to the serial port of your computer without the need of any external boxes. You will need a serial cable for connection to the RS-232C (serial or COM port) connector on your computer. Purchase a ***standard serial cable*** (not the so-called “null modem” type), ensuring it has the correct gender and number of pins (some serial COM port connectors use a 9-pin rather than 25-pin configuration). If your computer uses a custom connector, you may have to construct the cable. In this case, refer to the technical documentation supplied with your computer for correct data connection.",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "Vertex Standard does not produce CAT System operating software due to the wide variety of personal computers and operating systems in use today. However, the information provided in this chapter explains the serial data structure and opcodes used by the CAT system. This information, along with the short programming examples, is intended to help you start writing programs on your own. As you become more familiar with CAT operation, you can customize programs later on for your operating needs and discover the true operating potential of this system.",
+      "page": 1
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cat-jack",
+      "text": "CAT Jack",
+      "page": 1
+    },
+    {
+      "type": "figure",
+      "src": "figures/cat-jack.png",
+      "alt": "The CAT jack as seen on the rear panel: a 9-pin D-sub connector, pins ① to ⑤ along the bottom row (numbered right to left) and pins ⑥ to ⑨ along the top row (numbered right to left).",
+      "page": 1,
+      "transcribed": true
+    },
+    {
+      "type": "table",
+      "header": [
+        "Pin No.",
+        "Pin Name",
+        "I/O",
+        "Function"
+      ],
+      "rows": [
+        [
+          "①",
+          "N/A",
+          "---",
+          "---"
+        ],
+        [
+          "②",
+          "SERIAL OUT",
+          "Output",
+          "Outputs the Serial Data from the transceiver to the computer."
+        ],
+        [
+          "③",
+          "SERIAL IN",
+          "Input",
+          "Inputs the Serial Data from the computer to the transceiver."
+        ],
+        [
+          "④",
+          "N/A",
+          "---",
+          "---"
+        ],
+        [
+          "⑤",
+          "GND",
+          "---",
+          "Signal Ground"
+        ],
+        [
+          "⑥",
+          "N/A",
+          "---",
+          "---"
+        ],
+        [
+          "⑦",
+          "RTS",
+          "Input",
+          "When the computer is not ready to receive data, this port goes to “L” for inhibit the transmit data from the transceiver."
+        ],
+        [
+          "⑧",
+          "CTS",
+          "Output",
+          "When the transceiver is not ready to receive data, this port goes to “L” for inhibit the transmit data from the computer."
+        ],
+        [
+          "⑨",
+          "N/A",
+          "---",
+          "---"
+        ]
+      ],
+      "page": 1
+    },
+    {
+      "type": "figure",
+      "src": "figures/cat-connection.png",
+      "alt": "Connection diagram: an RS-232C \"Straght\" cable runs from the CAT jack on the transceiver's rear panel to the COM (serial) port of a desktop computer. Labels: CAT, COM, RS-232C \"Straght\" Cable.",
+      "page": 1
+    }
+  ]
+}

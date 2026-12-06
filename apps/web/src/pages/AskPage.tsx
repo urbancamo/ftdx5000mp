@@ -1,9 +1,9 @@
 import { useAction } from "convex/react";
 import { useState } from "react";
-import { Link } from "react-router";
+import { Link, useSearchParams } from "react-router";
 import { api } from "../../convex/_generated/api";
 import type { AskResult, AskSource } from "../../convex/ask";
-import { MANUAL_SOURCE, pageRange } from "../manual/citation";
+import { pageRange, workTitle } from "../library/citation";
 
 const MAX_CHARS = 500;
 
@@ -20,7 +20,9 @@ function sessionId(): string {
 
 export function AskPage() {
   const ask = useAction(api.ask.ask);
-  const [question, setQuestion] = useState("");
+  const [params] = useSearchParams();
+  // A question passed in a link (e.g. from the front-panel explorer) is filled in, not sent: asking costs money.
+  const [question, setQuestion] = useState(() => (params.get("q") ?? "").slice(0, MAX_CHARS));
   const [asked, setAsked] = useState("");
   const [busy, setBusy] = useState(false);
   const [result, setResult] = useState<AskResult | null>(null);
@@ -46,7 +48,7 @@ export function AskPage() {
       <h1>Ask</h1>
       <p className="muted">
         Questions are answered by Claude, an AI model, using only passages found in the sources on this site. Every
-        statement links to the passage it came from: check the manual before relying on it.
+        statement links to the passage it came from: check the source before relying on it.
       </p>
       <form onSubmit={submit} className="ask-form">
         <textarea value={question} onChange={(e) => setQuestion(e.target.value)} maxLength={MAX_CHARS} rows={3}
@@ -56,7 +58,7 @@ export function AskPage() {
           <button type="submit" disabled={busy || question.trim().length < 3}>{busy ? "Answering…" : "Ask"}</button>
         </div>
       </form>
-      {busy && <p className="muted">Searching the manual and writing an answer…</p>}
+      {busy && <p className="muted">Searching the library and writing an answer…</p>}
       {result && <AskAnswer question={asked} result={result} />}
     </article>
   );
@@ -94,7 +96,7 @@ export function AskAnswer({ question, result }: { question: string; result: AskR
 function SourceLink({ source: s }: { source: AskSource }) {
   const label = s.heading.slice(1).join(" › ") || s.title;
   const href = `${s.url}${s.anchor ? `#${s.anchor}` : ""}`;
-  const where = s.authority === "official" ? MANUAL_SOURCE : s.title;
+  const where = workTitle(s);
   return (
     <>
       {s.url.startsWith("/") ? <Link to={href}>{label}</Link> : <a href={href} rel="noopener nofollow">{label}</a>}
