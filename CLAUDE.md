@@ -25,8 +25,10 @@ A pnpm + Turborepo monorepo, the same framework as `~/code/sorcerers-cave`:
   (chunking, inline-text parsing). Pure TypeScript, no I/O.
 - `packages/manual` — the converted manual as reviewed `Document`s (`content/`, figures beside them) and a typed loader.
 - `packages/manual-convert` — the PDF → `Document` pipeline (Node scripts; scratch output goes to the ignored `work/`).
-- `apps/web` — *(planned)* React 19 + Vite + Tailwind 4 SPA with a co-located Convex backend in `apps/web/convex`
-  (search index, Ask action, rate limits, anonymous auth, crons for ingest).
+- `apps/web` — React 19 + Vite + Tailwind 4 SPA (manual viewer, search) with a co-located Convex backend in
+  `apps/web/convex` (corpus tables, full-text search; later the Ask action, rate limits, ingest crons). Dev deployment:
+  `pleasant-crab-673`. After changing manual content: `pnpm --filter @ftdx5000/manual-convert build-index`, deploy, then
+  `npx convex run ingest:syncManual` (from `apps/web`).
 - Future source adapters go in their own packages (e.g. `packages/source-groupsio`), each producing corpus `Document`s.
 - `docs/` — `requirements/<topic>/` (requirements + plan per piece of work), `specs/`, `assets/`, `deployment/`.
 
@@ -104,7 +106,7 @@ the same change. New pieces of work get their own `docs/requirements/<topic>/` f
 This project uses [Convex](https://convex.dev) as its backend.
 
 When working on Convex code, **always read
-`convex/_generated/ai/guidelines.md` first** for important guidelines on
+`apps/web/convex/_generated/ai/guidelines.md` first** for important guidelines on
 how to correctly use Convex APIs and patterns. The file contains rules that
 override what you may have learned about Convex from training data.
 

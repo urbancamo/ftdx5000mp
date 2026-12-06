@@ -65,6 +65,8 @@ export interface Document {
 export interface Chunk {
   id: string;            // `${documentId}#${n}`
   documentId: string;
+  /** Where in the document the chunk sits: the document's title, then the headings above it. Shown with results. */
+  heading: string[];
   /** Heading path, then the text: what gets embedded and keyword-indexed. */
   text: string;
   /** Deep link within the document (a heading id or post id), so a citation lands on the right place. */

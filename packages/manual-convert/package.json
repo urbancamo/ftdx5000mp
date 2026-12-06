@@ -9,7 +9,8 @@
     "extract": "node src/extract.ts",
     "crop": "node src/crop.ts",
     "verify": "node src/verify.ts",
-    "menu-table": "node src/menu-table.ts"
+    "menu-table": "node src/menu-table.ts",
+    "build-index": "node src/build-index.ts"
   },
   "dependencies": {
     "@ftdx5000/corpus": "workspace:*",

@@ -1,0 +1,113 @@
+import { v } from "convex/values";
+import { internalAction, internalMutation } from "./_generated/server";
+import { internal } from "./_generated/api";
+import { chunkDocument } from "@ftdx5000/corpus";
+import { MANUAL } from "@ftdx5000/manual";
+import { authority, sourceKind } from "./schema";
+import type { Id } from "./_generated/dataModel";
+
+const docArg = v.object({
+  docId: v.string(),
+  source: sourceKind,
+  authority,
+  title: v.string(),
+  url: v.string(),
+  authorName: v.string(),
+  authorUrl: v.optional(v.string()),
+  path: v.array(v.string()),
+  pages: v.array(v.number()),
+  hash: v.string(),
+});
+const chunkArg = v.object({
+  chunkId: v.string(),
+  heading: v.array(v.string()),
+  text: v.string(),
+  anchor: v.optional(v.string()),
+  pages: v.array(v.number()),
+});
+
+/** Insert or replace one document and its chunks. A document whose hash is unchanged is left alone. */
+export const upsertDocument = internalMutation({
+  args: { doc: docArg, chunks: v.array(chunkArg) },
+  handler: async (ctx, { doc, chunks }): Promise<"unchanged" | "inserted" | "updated"> => {
+    const existing = await ctx.db.query("documents").withIndex("by_docId", (q) => q.eq("docId", doc.docId)).unique();
+    if (existing?.hash === doc.hash) return "unchanged";
+    let documentId: Id<"documents">;
+    if (existing) {
+      documentId = existing._id;
+      await ctx.db.replace("documents", documentId, doc);
+      for await (const c of ctx.db.query("chunks").withIndex("by_documentId_and_order", (q) => q.eq("documentId", existing._id))) {
+        await ctx.db.delete(c._id);
+      }
+    } else {
+      documentId = await ctx.db.insert("documents", doc);
+    }
+    for (const [order, c] of chunks.entries()) {
+      await ctx.db.insert("chunks", { ...c, documentId, order, source: doc.source, authority: doc.authority });
+    }
+    return existing ? "updated" : "inserted";
+  },
+});
+
+/** Delete documents of a source that are no longer present (and their chunks). */
+export const removeMissing = internalMutation({
+  args: { source: sourceKind, keep: v.array(v.string()) },
+  handler: async (ctx, { source, keep }): Promise<number> => {
+    const keepSet = new Set(keep);
+    let removed = 0;
+    for await (const d of ctx.db.query("documents")) {
+      if (d.source !== source || keepSet.has(d.docId)) continue;
+      for await (const c of ctx.db.query("chunks").withIndex("by_documentId_and_order", (q) => q.eq("documentId", d._id))) {
+        await ctx.db.delete(c._id);
+      }
+      await ctx.db.delete(d._id);
+      removed++;
+    }
+    return removed;
+  },
+});
+
+/** FNV-1a over the JSON of a document: enough to detect a changed section. */
+export function contentHash(value: unknown): string {
+  const s = JSON.stringify(value);
+  let h = 0x811c9dc5;
+  for (let i = 0; i < s.length; i++) {
+    h ^= s.charCodeAt(i);
+    h = Math.imul(h, 0x01000193);
+  }
+  return (h >>> 0).toString(16).padStart(8, "0");
+}
+
+/** Load the bundled manual into the corpus tables. Run after deploying new content: `npx convex run ingest:syncManual`. */
+export const syncManual = internalAction({
+  args: {},
+  handler: async (ctx): Promise<{ inserted: number; updated: number; unchanged: number; removed: number }> => {
+    const counts = { inserted: 0, updated: 0, unchanged: 0, removed: 0 };
+    for (const section of MANUAL) {
+      const result: "unchanged" | "inserted" | "updated" = await ctx.runMutation(internal.ingest.upsertDocument, {
+        doc: {
+          docId: section.id,
+          source: section.source,
+          authority: section.authority,
+          title: section.attribution.title,
+          url: section.attribution.url,
+          authorName: section.attribution.author.name,
+          ...(section.attribution.author.url ? { authorUrl: section.attribution.author.url } : {}),
+          path: section.path,
+          pages: section.pages,
+          hash: contentHash(section.blocks),
+        },
+        chunks: chunkDocument(section).map((c) => ({
+          chunkId: c.id,
+          heading: c.heading,
+          text: c.text,
+          ...(c.anchor ? { anchor: c.anchor } : {}),
+          pages: c.pages ?? [],
+        })),
+      });
+      counts[result]++;
+    }
+    counts.removed = await ctx.runMutation(internal.ingest.removeMissing, { source: "manual", keep: MANUAL.map((s) => s.id) });
+    return counts;
+  },
+});
