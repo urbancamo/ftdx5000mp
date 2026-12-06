@@ -21,7 +21,7 @@ All PDFs and images in `docs/assets/` are stored with Git LFS.
 
 ### Per-source notes
 
-**`om` — Operating Manual.** *Status: in use (conversion trial).* The primary source: the basis of the site.
+**`om` — Operating Manual.** *Status: in use: fully converted (58 sections, `packages/manual/content`), awaiting human review.* The primary source: the basis of the site.
 Text layer is clean; PDF page = printed page + 2. Back cover: “Copyright 2013 YAESU MUSEN CO., LTD. All rights reserved.
 No portion of this manual may be reproduced without the permission of YAESU MUSEN CO., LTD.”
 Attribution: *Yaesu Musen Co., Ltd., FTDX5000 Series Operating Manual (EH036H207), p. N.*

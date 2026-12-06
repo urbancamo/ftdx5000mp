@@ -28,7 +28,7 @@ function block(b: Block): string {
       return `<${tag}${b.start ? ` start="${b.start}"` : ''}>${b.items.map((i) => `<li>${inline(i)}</li>`).join('')}</${tag}>`;
     }
     case 'note': return `<aside class="note ${b.tone}">${b.label ? `<b>${esc(b.label)}:</b> ` : ''}${b.text ? inline(b.text) : ''}${flag(b)}${b.items ? `<ul>${b.items.map((i) => `<li>${inline(i)}</li>`).join('')}</ul>` : ''}</aside>`;
-    case 'table': return `<table>${b.caption ? `<caption>${inline(b.caption)}${flag(b)}</caption>` : ''}<thead><tr>${b.header.map((h) => `<th>${inline(h)}</th>`).join('')}</tr></thead><tbody>${b.rows.map((r) => `<tr>${r.map((c) => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>${b.footnotes ? `<div class="fn">${b.footnotes.map(inline).join('<br>')}</div>` : ''}`;
+    case 'table': return `<table>${b.caption ? `<caption>${inline(b.caption)}${flag(b)}</caption>` : ''}${b.header.length ? `<thead><tr>${b.header.map((h) => `<th>${inline(h)}</th>`).join('')}</tr></thead>` : ''}<tbody>${b.rows.map((r) => `<tr>${r.map((c) => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>${b.footnotes ? `<div class="fn">${b.footnotes.map(inline).join('<br>')}</div>` : ''}`;
     case 'figure': return `<figure><img src="${esc(img(b.src))}" alt="${esc(b.alt)}">${b.caption ? `<figcaption>${inline(b.caption)}</figcaption>` : ''}<details><summary>alt text</summary>${esc(b.alt)}</details></figure>`;
     case 'quote': return `<blockquote>${inline(b.text)}</blockquote>`;
   }

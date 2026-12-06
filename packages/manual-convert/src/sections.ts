@@ -68,7 +68,7 @@ export const SECTIONS: SectionSpec[] = [
   { slug: 'menu-groups-5', title: 'Menu Group Descriptions: SCOPE, TUNING and TX AUDIO (137–169)', path: ['Menu Mode'], printed: [133, 135] },
   { slug: 'menu-groups-6', title: 'Menu Group Descriptions: TX GNRL (170–177)', path: ['Menu Mode'], printed: [136, 136] },
   { slug: 'specifications', title: 'Specifications', path: [], printed: [138, 139] },
-  { slug: 'roofing-filter-installation', title: 'Installation of the Optional Roofing Filter', path: [], printed: [140, 141] },
+  { slug: 'roofing-filter-installation', title: 'Installation of the Optional Roofing Filter', path: [], printed: [140, 140] },
   { slug: 'fcc-notice', title: 'FCC Notice', path: [], printed: [144, 144] },
   { slug: 'declaration-of-conformity', title: 'Declaration of Conformity', path: [], printed: [145, 145] },
 ];

@@ -1,0 +1,192 @@
+{
+  "id": "manual/specifications",
+  "source": "manual",
+  "authority": "official",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/manual/specifications",
+    "title": "FTDX5000 Operating Manual — Specifications"
+  },
+  "path": [],
+  "pages": [
+    138,
+    139
+  ],
+  "reviewed": false,
+  "figures": {},
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "specifications-general",
+      "text": "General",
+      "page": 138
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "**Rx Frequency Range**",
+          "30 kHz - 60 MHz (operating)※\n1.8 - 29.7 MHz, 50 - 54 MHz (specified performance, Amateur bands only)※"
+        ],
+        [
+          "**Tx Frequency Ranges**",
+          "1.8 - 29.7 MHz, 50 - 54 MHz (Amateur bands only)\n5.16750MHz, 5.33200MHz, 5.34800MHz, 5.36800MHz, 5.37300MHz, 5.40500MHz (USA version only)\n135.7 - 137.8kHz, 5.26000MHz, 5.28000MHz, 5.29000 MHz, 5.36800MHz, 5.37300MHz, 5.40000MHz, 5.40500MHz (UK version only)"
+        ],
+        [
+          "**Frequency Stability**",
+          "±0.05 ppm (MP version, after 1 minute @+14 °F ~ +140 °F [–10 °C ~ +60 °C])\n±0.5 ppm (after 1 minute @+14 °F ~ +140 °F [–10 °C ~ +60 °C])"
+        ],
+        [
+          "**Operating Temperature Range**",
+          "+14 °F ~ +140 °F (–10 °C ~ +60 °C)"
+        ],
+        [
+          "**Emission Modes**",
+          "A1A (CW), A3E (AM), J3E (LSB, USB), F3E (FM), F1B (RTTY), F1D (PACKET), F2D (PACKET)"
+        ],
+        [
+          "**Frequency Steps**",
+          "1/5/10 Hz (SSB,CW, & AM), 100 Hz (FM)"
+        ],
+        [
+          "**Antenna Impedance**",
+          "50 Ohms, unbalanced\n16.7 - 150 Ohms, unbalanced (Tuner ON, 1.8 - 29.7 MHz Amateur bands)\n25 - 100 Ohms, unbalanced (Tuner ON, 50 MHz Amateur band)"
+        ],
+        [
+          "**Power Consumption** (@117 VAC)",
+          "Rx (no signal) 70 VA\nRx (signal present) 80 VA\nTx (200 W) 720 VA"
+        ],
+        [
+          "**Supply Voltage**",
+          "AC 100 - 240 V (±10 %)"
+        ],
+        [
+          "**Dimensions** (WxHxD)",
+          "18.2” x 5.3” x 15.3” (462 x 135 x 389 mm) w/o knob and connector"
+        ],
+        [
+          "**Weight** (approx.)",
+          "46.3 lbs (21 kg)"
+        ]
+      ],
+      "page": 138
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "specifications-transmitter",
+      "text": "Transmitter",
+      "page": 138
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "**Power Output**",
+          "10 - 200 watts (CW, LSB, USB, FM, RTTY, PKT)\n5 - 50 watts (AM carrier)\n10 - 75 watts (Class A: LSB, USB)\n+10 dBm (135.7 - 137.8kHz: TRV Jack, CW, UK version only)"
+        ],
+        [
+          "**Modulation Types**",
+          "J3E (SSB): Balanced,\nA3E (AM): Low-Level (Early Stage)\nF3E (FM): Variable Reactance"
+        ],
+        [
+          "**Maximum FM Deviation**",
+          "±5.0 kHz/±2.5 kHz"
+        ],
+        [
+          "**Harmonic Radiation**",
+          "Better than –60 dB (1.8 - 50 MHz Amateur bands)"
+        ],
+        [
+          "**SSB Carrier Suppression**",
+          "At least 60 dB below peak output"
+        ],
+        [
+          "**Undesired Sideband Suppression**",
+          "At least 60 dB below peak output"
+        ],
+        [
+          "**Audio Response** (SSB)",
+          "Not more than –6 dB from 300 to 2700 Hz"
+        ],
+        [
+          "**3rd-order IMD**",
+          "–31 dB @14 MHz, 200 watts PEP\n–40 dB @14 MHz, Class A: 75 watts PEP"
+        ],
+        [
+          "**Bandwidth**",
+          "500 Hz (CW)\n3.0 kHz (LSB, USB)\n6.0 kHz (AM)\n16 kHz (FM)"
+        ],
+        [
+          "**Microphone Impedance**",
+          "600 Ohms (200 to 10 k Ohms)"
+        ]
+      ],
+      "page": 138
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "specifications-receiver",
+      "text": "Receiver",
+      "page": 139
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "**Circuit Type**",
+          "VFO-A; Double-conversion superheterodyne\nVFO-B; Triple-conversion superheterodyne"
+        ],
+        [
+          "**Intermediate Frequencies**",
+          "VFO-A; 9 MHz /30 kHz (24 kHz for AM/FM)\nVFO-B; 40.455 MHz/455 kHz /30 kHz (24 kHz for AM/FM)"
+        ],
+        [
+          "**Sensitivity**",
+          "SSB (2.4 kHz, 10 dB S+N/N)\n2 μV (0.5 - 1.8 MHz, IPO1)\n0.2 μV (1.8 - 30 MHz, AMP2)※\n0.125 μV (50 - 54 MHz, AMP2)\nAM (6 kHz, 10 dB S+N/N, 30 % modulation @400 Hz)\n6 μV (0.5 - 1.8 MHz, IPO1)\n2 μV (1.8 - 30 MHz, AMP2)※\n1 μV (50 - 54 MHz, AMP2)\nFM (BW: 15 kHz, 12 dB SINAD)\n0.5 μV (28 - 30 MHz, AMP2)\n0.35 μV (50 - 54 MHz, AMP2)\nThere is no specification in frequency ranges not listed."
+        ],
+        [
+          "**Squelch Sensitivity** (AMP2)",
+          "SSB/CW/AM\n2 μV (0.1 - 30 MHz)\n2 μV (50 - 54 MHz)\nFM\n1 μV (28 - 30 MHz)\n1 μV (50 - 54 MHz)\nThere is no specification in frequency ranges not listed."
+        ],
+        [
+          "**Selectivity** (–6/–60 dB)",
+          "Mode: –6 dB / –60 dB\nCW: 0.5 kHz or better / 750 Hz or less\nLSB, USB: 2.4 kHz or better / 3.6 kHz or less\nAM: 6 kHz or better / 15 kHz or less\nFM: 12 kHz or better / 30 kHz or less"
+        ],
+        [
+          "**Image Rejection**",
+          "70 dB or better (1.8 - 29.7 MHz Amateur bands, VRF: ON)\n60 dB or better (50 MHz Amateur band)"
+        ],
+        [
+          "**Maximum Audio Output**",
+          "2.5 W into 4 Ohms with 10% THD"
+        ],
+        [
+          "**Audio Output Impedance**",
+          "4 to 8 Ohms (4 Ohms: nominal)"
+        ],
+        [
+          "**Conducted Radiation**",
+          "Less than 4000 μμW (–47 dBm ≤ 1000 MHz, –57 dBm > 1000 MHz)"
+        ]
+      ],
+      "footnotes": [
+        "※: Except the 9 MHz."
+      ],
+      "page": 139
+    },
+    {
+      "type": "p",
+      "text": "***Specifications are subject to change, in the interest of technical improvement, without notice or obligation, and are guaranteed only within the amateur bands.***",
+      "page": 139
+    }
+  ]
+}
