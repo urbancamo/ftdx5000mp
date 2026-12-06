@@ -1,0 +1,327 @@
+{
+  "id": "manual/packet-rtty",
+  "source": "manual",
+  "authority": "official",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/manual/packet-rtty",
+    "title": "FTDX5000 Operating Manual — Packet and RTTY Operation"
+  },
+  "path": [],
+  "pages": [
+    110,
+    111
+  ],
+  "reviewed": false,
+  "accepted": [
+    "invented:engage",
+    "invented:to",
+    "missing:available",
+    "missing:ento",
+    "missing:gage",
+    "missing:item",
+    "missing:machine",
+    "missing:menu",
+    "missing:tnc",
+    "missing:values",
+    "…to illuminate the [and icons to engage] the pktfm mode…"
+  ],
+  "figures": {
+    "figures/packet-connections.png": {
+      "page": 110,
+      "box": [
+        43,
+        91,
+        527,
+        304
+      ]
+    },
+    "figures/rtty-connections.png": {
+      "page": 111,
+      "box": [
+        73,
+        114,
+        556,
+        329
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "packet-operation",
+      "text": "Packet Operation",
+      "page": 110,
+      "transcribed": true
+    },
+    {
+      "type": "p",
+      "text": "Packet operation is easily accomplished on the FTDX5000 by connecting your TNC (Terminal Node Controller) to the transceiver, as in the illustration. “Packet” operation also applies to SSB-based AFSK data modes, such as PSK31, etc.",
+      "page": 110
+    },
+    {
+      "type": "figure",
+      "src": "figures/packet-connections.png",
+      "alt": "The transceiver’s rear-panel PACKET jack wired to a TNC’s PTT, DATA OUT and DATA IN. PACKET JACK pins ① to ⑤ (Pin 1 (DATA IN), Pin 2 (GND), Pin 3 (PACKET PTT), Pin 4 (DATA OUT), Pin 5 (BUSY)) connect to the TNC’s DATA OUT, GND, PTT and DATA IN (SQL Control).",
+      "page": 110
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "packet-setup",
+      "text": "Packet Setup (Including Subcarrier Frequency)",
+      "page": 110
+    },
+    {
+      "type": "p",
+      "text": "Before operation can commence, some basic setup procedures must be performed, using the Menu, to configure your radio for the desired data mode.",
+      "page": 110
+    },
+    {
+      "type": "table",
+      "header": [
+        "Menu Item",
+        "Available Values"
+      ],
+      "rows": [
+        [
+          "069 DATA DATA IN",
+          "DATA or PC"
+        ],
+        [
+          "070 DATA DT GAIN",
+          "0 ~ 100"
+        ],
+        [
+          "071 DATA DT OUT",
+          "VFO-A or VFO-B"
+        ],
+        [
+          "072 DATA OUT LVL",
+          "0 ~ 100"
+        ],
+        [
+          "073 DATA VOX DLY",
+          "30 ~ 3000 ms"
+        ],
+        [
+          "074 DATA VOX GAIN",
+          "0 ~ 100"
+        ],
+        [
+          "083 PKT LCUT FRQ",
+          "OFF/100 ~ 1000 Hz"
+        ],
+        [
+          "084 PKT LCUT SLP",
+          "18dB/oct or 6dB/oct"
+        ],
+        [
+          "085 PKT HCUT FRQ",
+          "OFF/700 ~ 4000 Hz"
+        ],
+        [
+          "086 PKT HCUT SLP",
+          "18dB/oct or 6dB/oct"
+        ],
+        [
+          "087 PKT PKT DISP",
+          "–3000 ~ +3000 Hz"
+        ],
+        [
+          "088 PKT PKT SFT",
+          "–3000 ~ +3000 Hz"
+        ]
+      ],
+      "page": 110
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "packet-basic-setup",
+      "text": "Basic Setup",
+      "page": 110
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[PKT]** button."
+      ],
+      "page": 110
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "For HF operation, SSB-based data operation is generally used. One brief press of the **[PKT]** button will engage packet operation in the “LSB” mode (by default). Both the “`PKT`” and “`LSB`” icons will appear in the display.",
+        "To operate FM-based 1200-baud packet on the 29/50 MHz bands, press the **[PKT]** button repeatedly to illuminate the “`PKT`” and “`FM`” icons, to engage the “PKT-FM” mode.",
+        "To engaged Packet operation in the “USB” mode, repeat pressing the **[PKT]** button until both the “`PKT`” and “`USB`” icons are appear."
+      ],
+      "page": 110
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "When the “transmit” command is received from the TNC, the FTDX5000 transmitter will automatically be engaged. Likewise, the command to return to receive will cause the radio to revert to the receive mode."
+      ],
+      "start": 2,
+      "page": 110
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "If you need to adjust the output level from the “DATA OUT” pin of the **PACKET** jack (pin 4) on the radio, use Menu item “**072 DATA OUT LVL**”. For the input level from the TNC, as applied to the DATA IN pin of the **PACKET** jack (pin 1), use Menu item “**070 DATA DT GAIN**”.",
+        "During Packet operation via the rear panel **PACKET** jack, the front panel **MIC** jack is cut off, so you won’t have a “live microphone” problem during data operation."
+      ],
+      "page": 110
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "If you anticipate making data transmissions of longer than a few minutes, we recommend that you use the **[RF PWR]** knob to reduce the transmitter power to 1/3 ~ 1/2 of its normal maximum.",
+      "page": 110
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Quick Point",
+      "text": "**PACKET Jack Specifications**",
+      "items": [
+        "DATA IN (Pin 1)\nInput Level: 50 mVp-p\nInput Impedance: 10 k-Ohms",
+        "DATA OUT (Pin 4)\nOutput Level: 100 mVp-p max.\nOutput Impedance: 10 k-Ohms"
+      ],
+      "page": 110
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "rtty-operation",
+      "text": "RTTY (Radio Teletype) Operation",
+      "page": 111,
+      "transcribed": true
+    },
+    {
+      "type": "p",
+      "text": "Most RTTY operation today is accomplished using a TNC or other computer-based system that utilizes AFSK tones. As such, the previous discussion on LSB-mode “Packet” operation will also apply for Baudot operation. RTTY operation using a Terminal Unit (TU), or the “FSK” output from a TNC is discussed below. Also, see the illustration for details regarding connection to your TU.",
+      "page": 111
+    },
+    {
+      "type": "figure",
+      "src": "figures/rtty-connections.png",
+      "alt": "The transceiver’s rear-panel RTTY jack wired to an RTTY machine’s PTT, FSK OUT and FSK IN. RTTY JACK pins ① to ④ (Pin 1 (SHIFT), Pin 2 (RX OUT), Pin 3 (PTT), Pin 4 (GND)) connect to the RTTY Machine’s FSK OUT, AF IN, PTT and GND.",
+      "page": 111
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "setting-up-for-rtty",
+      "text": "Setting Up for RTTY Operation",
+      "page": 111
+    },
+    {
+      "type": "p",
+      "text": "Before commencing RTTY operation, please direct your attention to the setup steps shown in the chart to the right.",
+      "page": 111
+    },
+    {
+      "type": "table",
+      "header": [
+        "Menu Item",
+        "Available Values"
+      ],
+      "rows": [
+        [
+          "089 RTTY LCUT FRQ",
+          "OFF/100 ~ 1000 Hz"
+        ],
+        [
+          "090 RTTY LCUT SLP",
+          "18dB/oct or 6dB/oct"
+        ],
+        [
+          "091 RTTY HCUT FRQ",
+          "OFF/700 ~ 4000 Hz"
+        ],
+        [
+          "092 RTTY HCUT SLP",
+          "18dB/oct or 6dB/oct"
+        ],
+        [
+          "093 RTTY R PLRTY",
+          "NOR or REV"
+        ],
+        [
+          "094 RTTY T PLRTY",
+          "NOR or REV"
+        ],
+        [
+          "095 RTTY RTTY OUT",
+          "VFO-A or VFO-B"
+        ],
+        [
+          "096 RTTY OUT LEVEL",
+          "0 ~ 100"
+        ],
+        [
+          "097 RTTY SHIFT",
+          "170/200/425/850 Hz"
+        ],
+        [
+          "098 RTTY TONE",
+          "1275/2125 Hz"
+        ]
+      ],
+      "page": 111
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "rtty-basic-setup",
+      "text": "Basic Setup",
+      "page": 111
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[RTTY]** button briefly, to enter the RTTY mode.\nOne press of the **[RTTY]** button will engage RTTY operation using “LSB” injection, which is generally used in the Amateur service. In this mode, both the “`RTTY`” and “`LSB`” icons will appear in the display.\nTo switch to USB-side injection in RTTY, press the **[RTTY]** button once more. Both the “`RTTY`” and “`USB`” icons appear. Repeatedly pressing the **[RTTY]** button will toggle between LSB and USB injection on RTTY.",
+        "When you begin typing on your TU or computer keyboard, the command to transmit should automatically be sent to the transceiver, causing it to enter the transmit mode."
+      ],
+      "page": 111
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "The Mark/Space Shift utilized in most Amateur RTTY operation is 170 Hz. Other shifts may be configured using Menu item “**097 RTTY SHIFT**”.\nThe FTDX5000 is set up for “high tone” operation (centered on 2125 Hz) by default, but you may configure it for low tone (1275 Hz) operation using Menu item “**098 RTTY TONE**”.",
+        "You may find that you are unable to decode some RTTY stations, even if they are of sufficient signal strength. If this is observed, there may be a Mark/Space polarity problem between your station and the other station. If so, try setting Menu item “**093 RTTY R PLRTY**” to “**REV**” (“Reverse”) to see if that permits copy. A separate Menu item permits reversal of your transmitter Mark/Space polarity: “**094 RTTY T PLRTY**”."
+      ],
+      "page": 111
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "If you anticipate making data transmissions of longer than a few minutes, we recommend that you use the **[RF PWR]** knob to reduce the transmitter power to 1/2 ~ 1/3 of its normal maximum.",
+      "page": 111
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Quick Point",
+      "text": "In the FTDX5000, “RTTY” is defined as an “FSK” mode, whereby the closing and opening of a keying line (to ground) causes the Mark/Space tones to alternate. The RTTY mode is not an AFSK based mode in this transceiver and the AFSK output tones from a TNC will not cause Mark/Space shifting to occur. Use the “Packet” mode for AFSK-based Baudot and other data modes.",
+      "page": 111
+    }
+  ]
+}

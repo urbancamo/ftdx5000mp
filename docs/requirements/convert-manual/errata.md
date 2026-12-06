@@ -22,3 +22,4 @@ publishing a note.
 | 82 | Split Operation Using the TX Clarifier, step 1 | “…the programmed offset will be applied to the receive frequency.” | transmit frequency |
 | 93 | CW Pitch Adjustment, Advice | “…whenever the outer [PROC] knob is turned.” | outer [PITCH] knob |
 | 91, 92, 93 | Figure labels | “[PICTH] Knob” | [PITCH] Knob |
+| 107 | VFO Scanning figures | The squelch knob is labelled “(VFO-B)[PICTH] Knob” in both drawings. | (VFO-A)[SQL] / (VFO-B)[SQL] knob |
