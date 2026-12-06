@@ -28,7 +28,7 @@ verifier with the typecheck and tests (content tests cover all 58 sections).
    (words split around icons, letter-spaced text, repeated diagram labels, step numbers printed without a full stop).
    They are listed per section in its `accepted` field.
 4. **Display icons** (`code` spans) are not in the PDF text layer; check them by eye.
-5. **Suspected errata**: 27 items in [`errata.md`](errata.md). The text is reproduced as printed; each can become an
+5. **Suspected errata**: 20 items in [`errata.md`](errata.md). The text is reproduced as printed; each can become an
    attributed note once confirmed on a radio.
 
 ## Conventions settled during conversion
