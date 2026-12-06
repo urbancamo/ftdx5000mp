@@ -52,8 +52,7 @@ const needsCite = (s: string) => {
   return rest.length >= 25; // short connecting text ("He also said", "- Blaine VE7CQX:") is not a claim
 };
 
-export async function summarise(call: ModelCall, t: Thread, library: LibraryPassage[]): Promise<{ summary: Summary; usage: Usage }> {
-  const msg = await call(summaryRequest(t, library));
+export function parseSummary(msg: Anthropic.Message, t: Thread, library: LibraryPassage[]): Summary {
   if (msg.stop_reason === 'refusal') throw new Error(`summary of ${t.topicId}: refusal`);
   const segments: SummarySegment[] = [];
   let uncited = 0, total = 0;
@@ -70,5 +69,30 @@ export async function summarise(call: ModelCall, t: Thread, library: LibraryPass
     if (!cites.length && needsCite(b.text)) uncited += b.text.replace(/\*\*[^*]+:\*\*/g, '').replace(STOCK, '').trim().length;
     segments.push({ text: b.text, cites });
   }
-  return { summary: { segments, uncitedChars: uncited, totalChars: total }, usage: usageOf(msg, 'summary') };
+  return { segments, uncitedChars: uncited, totalChars: total };
+}
+
+export async function summarise(call: ModelCall, t: Thread, library: LibraryPassage[]): Promise<{ summary: Summary; usage: Usage }> {
+  const msg = await call(summaryRequest(t, library));
+  return { summary: parseSummary(msg, t, library), usage: usageOf(msg, 'summary') };
+}
+
+/**
+ * The library passages most relevant to a thread: the chunks of its related sections that share the most words with
+ * the thread (the subject counts double), at most `perSection` from each. Sending these instead of whole sections
+ * keeps summaries cheap.
+ */
+export function relevantPassages(t: Thread, sections: { id: string; title: string; url: string; chunks: { text: string; anchor?: string }[] }[], perSection = 2): LibraryPassage[] {
+  const words = (s: string) => new Set(s.toLowerCase().match(/[a-z0-9][a-z0-9.-]{2,}/g) ?? []);
+  const subject = words(t.subject);
+  const body = words(t.posts.map((p) => p.text).join(' ').slice(0, 6000));
+  return sections.flatMap((s) => s.chunks
+    .map((c) => {
+      let score = 0;
+      for (const w of words(c.text)) score += (subject.has(w) ? 2 : 0) + (body.has(w) ? 1 : 0);
+      return { c, score };
+    })
+    .sort((a, b) => b.score - a.score)
+    .slice(0, perSection)
+    .map(({ c }) => ({ id: s.id, title: s.title, url: `${s.url}${c.anchor ? `#${c.anchor}` : ''}`, text: c.text })));
 }

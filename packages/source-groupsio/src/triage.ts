@@ -64,9 +64,13 @@ export function triageRequest(t: Thread, sections: SectionRef[]): Anthropic.Mess
   };
 }
 
+export function parseTriage(msg: Anthropic.Message, topicId: number): Triage {
+  const text = msg.content.flatMap((b) => (b.type === 'text' ? [b.text] : [])).join('');
+  if (msg.stop_reason === 'refusal' || !text) throw new Error(`triage of ${topicId}: ${msg.stop_reason}`);
+  return JSON.parse(text) as Triage;
+}
+
 export async function triage(call: ModelCall, t: Thread, sections: SectionRef[]): Promise<{ triage: Triage; usage: Usage }> {
   const msg = await call(triageRequest(t, sections));
-  const text = msg.content.flatMap((b) => (b.type === 'text' ? [b.text] : [])).join('');
-  if (msg.stop_reason === 'refusal' || !text) throw new Error(`triage of ${t.topicId}: ${msg.stop_reason}`);
-  return { triage: JSON.parse(text) as Triage, usage: usageOf(msg, 'triage') };
+  return { triage: parseTriage(msg, t.topicId), usage: usageOf(msg, 'triage') };
 }

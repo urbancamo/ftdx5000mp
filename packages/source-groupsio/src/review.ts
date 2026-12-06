@@ -30,7 +30,10 @@ function threadHtml(r: PilotResult, n: number): string {
 </section>`;
 }
 
-const results = Object.values(JSON.parse(readFileSync(`${WORK}pilot.json`, 'utf8')) as Record<string, PilotResult>)
+// node src/review.ts [results file, default work/pilot.json] [output, default work/review.html]
+const input = process.argv[2] ?? `${WORK}pilot.json`;
+const output = process.argv[3] ?? `${WORK}review.html`;
+const results = Object.values(JSON.parse(readFileSync(input, 'utf8')) as Record<string, PilotResult>)
   .sort((a, b) => a.thread.created.localeCompare(b.thread.created));
 const kept = results.filter((r) => r.triage?.relevant).length;
 const html = `<!doctype html><html lang="en"><meta charset="utf-8"><title>groups.io pilot review</title>
@@ -62,5 +65,5 @@ document.getElementById('show').onchange=e=>{for(const s of document.querySelect
 document.getElementById('export').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(labels,null,1)],{type:'application/json'}));a.download='groupsio-labels.json';a.click();};
 load();
 </script></html>`;
-writeFileSync(`${WORK}review.html`, html);
-console.log(`wrote ${WORK}review.html (${results.length} threads, ${kept} kept)`);
+writeFileSync(output, html);
+console.log(`wrote ${output} (${results.length} threads, ${kept} kept)`);
