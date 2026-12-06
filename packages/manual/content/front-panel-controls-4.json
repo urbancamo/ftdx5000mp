@@ -1,0 +1,379 @@
+{
+  "id": "manual/front-panel-controls-4",
+  "source": "manual",
+  "authority": "official",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/manual/front-panel-controls-4",
+    "title": "FTDX5000 Operating Manual — Front Panel Controls & Switches (27–40)"
+  },
+  "path": [
+    "Front Panel Controls & Switches"
+  ],
+  "pages": [
+    22,
+    23
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/front-panel-callouts-27-40.png": {
+      "page": 22,
+      "box": [
+        79,
+        71,
+        526,
+        376
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "figure",
+      "src": "figures/front-panel-callouts-27-40.png",
+      "alt": "The centre of the front panel with numbered callouts: ㉗ A/B switches, ㉘ QMB STO/RCL buttons, ㉙ NAR, ㉚ SPLIT, ㉛ TXW, ㉜ CLASS-A, ㉝ C.S, ㉞ VFO-A RX and ㉟ VFO-A TX indicator/switches, ㊱ Main Tuning Dial, ㊲ FAST, ㊳ LOCK, ㊴ BAND keys and ㊵ MODE switches.",
+      "page": 22
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "a-b-switches",
+      "text": "㉗ **[A]**, **[B]** Switches",
+      "page": 22
+    },
+    {
+      "type": "p",
+      "text": "Pressing the **[A]** or **[B]** button will illuminate the respective switch, and allow adjustment of the major functions (such as mode and band selection etc) on the VFO-A or VFO-B receiver. Usually, the **[A]** button will glow red, and the VFO-A functions may be adjusted. Similarly, pressing the **[B]** button will cause its indicator glow orange, signifying the VFO-B functions may be adjusted.",
+      "page": 22
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "The **[A]**/**[B]** switches affect the following functions:",
+      "items": [
+        "**[RX ANT]** switch",
+        "**[ANT 1-4]** switch",
+        "**[ATT]** switch",
+        "**[IPO]** switch",
+        "**[R.FLT]** switch",
+        "**[AGC]** switch",
+        "**[NAR]** switch",
+        "**[BAND]** switches",
+        "**[MODE]** switches",
+        "**[NB]** switch",
+        "**[RX ANT]** switch"
+      ],
+      "page": 22
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "qmb-switches",
+      "text": "㉘ QMB (Quick Memory Bank) Switches",
+      "page": 22
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "sto-button",
+      "text": "**[STO]** (Store) Button",
+      "page": 22
+    },
+    {
+      "type": "p",
+      "text": "Pressing this button, copies the operating information for frequency, mode, and bandwidth, into consecutive QMB Memories. Repeater shift/direction, frequency and CTCSS functions, are also copied in the FM mode.",
+      "page": 22
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "rcl-button",
+      "text": "**[RCL]** (Recall) Button",
+      "page": 22
+    },
+    {
+      "type": "p",
+      "text": "Pressing this button recalls one of the five Quick Memory Bank memories for operation.",
+      "page": 22
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "nar-switch",
+      "text": "㉙ **[NAR]** (Narrow) Switch",
+      "page": 22
+    },
+    {
+      "type": "p",
+      "text": "This button is used to set the DSP (digital) filters to narrow bandwidths. The default values are as follows:",
+      "page": 22
+    },
+    {
+      "type": "table",
+      "header": [
+        "MODE",
+        "OFF",
+        "ON"
+      ],
+      "rows": [
+        [
+          "LSB/USB",
+          "2.4 kHz※ (1.8 kHz - 4.0 kHz / 16 steps)",
+          "1.8 kHz※ (200 Hz - 1.8 kHz / 9 steps)"
+        ],
+        [
+          "CW",
+          "2.4 kHz※ (500 Hz - 2.4 kHz / 7 steps)",
+          "500 Hz※ (50 Hz - 500 Hz / 10 steps)"
+        ],
+        [
+          "RTTY (LSB)",
+          "500 Hz※ (500 Hz - 2.4 kHz / 7 steps)",
+          "300 Hz※ (50 Hz - 500 Hz / 10 steps)"
+        ],
+        [
+          "PKT (LSB/USB)",
+          "500 Hz※ (500 Hz - 2.4 kHz / 7 steps)",
+          "300 Hz※ (50 Hz - 500 Hz / 10 steps)"
+        ],
+        [
+          "PKT (FM)",
+          "25 kHz (±5.0 kHz Deviation)",
+          "12.5 kHz (±2.5 kHz Deviation)"
+        ],
+        [
+          "AM",
+          "9 kHz",
+          "6 kHz"
+        ],
+        [
+          "FM",
+          "25 kHz (±5.0 kHz Deviation)",
+          "12.5 kHz (±2.5 kHz Deviation)"
+        ]
+      ],
+      "caption": "NAR Switch",
+      "footnotes": [
+        "※: You may enable the **[WIDTH]** knob to adjust the bandwidth."
+      ],
+      "page": 22
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "split-switch",
+      "text": "㉚ **[SPLIT]** Switch",
+      "page": 23
+    },
+    {
+      "type": "p",
+      "text": "Press this button briefly to activate split frequency operation between the VFO-A receiver and the VFO-B, transmit. Press and hold in this button for two seconds to engage the “Quick Split” feature, whereby VFO-B will automatically be set to a frequency 5 kHz higher than the VFO-A frequency with the same operating mode, and the transceiver will be placed in the Split mode.",
+      "page": 23
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "txw-switch",
+      "text": "㉛ **[TXW]** (TX Watch) Switch",
+      "page": 23
+    },
+    {
+      "type": "p",
+      "text": "Press and hold this button to monitor the transmit frequency when split frequency operation is engaged. Release the button to return to normal operation.",
+      "page": 23
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "class-a-switch",
+      "text": "㉜ **[CLASS-A]** Switch",
+      "page": 23
+    },
+    {
+      "type": "p",
+      "text": "Press this button to engage the Class-A transmit capability. The power output will be reduced to a maximum of 75 Watts. However, Class-A operation provides an ultra-clean SSB waveform. When Class-A operation is engaged, the “CLASS-A” icon appears in the display. Press this button once more to return to Class-AB operation at a maximum power output of 200 Watts; the “CLASS-A” icon disappears to confirm Class-AB operation.",
+      "page": 23
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "You may adjust the bias level between “Class-AB” and “Class-A” via Menu item “**170 TGEN BAIS**”. See page 136 for details.",
+      "page": 23
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "c-s-switch",
+      "text": "㉝ **[C.S]** Switch",
+      "page": 23
+    },
+    {
+      "type": "p",
+      "text": "Press this button briefly to recall a favorite Menu Selection directly.\nTo assign a Menu selection as the short-cut, press the **[MENU]** button to enter the Menu, then select the Menu item. Now press and hold in the **[C.S]** button for two seconds to lock the selected Menu item as the short-cut.",
+      "page": 23
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-a-rx-indicator-switch",
+      "text": "㉞ **(VFO-A)[RX]** Indicator/Switch",
+      "page": 23
+    },
+    {
+      "type": "p",
+      "text": "Press this button to engage the VFO-A receiver; the button will glow green when the VFO-A receiver is active.\nWhen the VFO-A receiver is active, pressing this button briefly will mute the receiver, and the indicator will blink. Pressing the button once more will restore receiver operation, and the indicator will glow green steadily.",
+      "page": 23
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-a-tx-indicator-switch",
+      "text": "㉟ **(VFO-A)[TX]** Indicator/Switch",
+      "page": 23
+    },
+    {
+      "type": "p",
+      "text": "When this button is pressed, the button indicator will glow red and the transmitter frequency and mode will be controlled by VFO-A (subject to any Clarifier offset, of course).",
+      "page": 23
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "If this indicator is not illuminated, it means that VFO-B TX has been selected (In this case, The VFO-B TX indicator will glow red and the transmitter frequency and mode will be controlled by VFO-B).",
+      "page": 23
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "main-tuning-dial-knob",
+      "text": "㊱ Main Tuning Dial Knob",
+      "page": 23
+    },
+    {
+      "type": "p",
+      "text": "This large knob adjusts the operating frequency of VFO-A or a recalled memory. Clockwise rotation of the knob increases the frequency. Default tuning increments are 10 Hz (100 Hz in FM mode); when the **[FAST]** button is pressed, the tuning steps increase. The available steps are:",
+      "page": 23
+    },
+    {
+      "type": "table",
+      "header": [
+        "Operating Mode",
+        "1 Step",
+        "1 Dial Rotation"
+      ],
+      "rows": [
+        [
+          "LSB/USB/CW/RTTY/PKT(SSB)/AM",
+          "10 Hz (100 Hz)",
+          "10 kHz (100 kHz)"
+        ],
+        [
+          "FM/PKT(FM)",
+          "100 Hz (1 kHz)",
+          "100 kHz (1 MHz)"
+        ]
+      ],
+      "footnotes": [
+        "Numbers in parentheses indicate steps when the **[FAST]** button is On."
+      ],
+      "page": 23
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "The tuning steps for the Main Tuning Dial knob are set, at the factory, to 10 Hz per step. Via Menu item “**143 TUN DIAL STEP**”, however, you may change this setting from 10 Hz to 5 Hz or 1 Hz instead. When the **[FAST]** button is pressed, the tuning step change to 100 Hz.",
+        "You may lock the Main Tuning Dial knob in the AM and FM mode via Menu items “**148 TUN AM D.LCK**” and “**149 TUN FM D.LCK**”."
+      ],
+      "page": 23
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "fast-switch",
+      "text": "㊲ **[FAST]** Switch",
+      "page": 23
+    },
+    {
+      "type": "p",
+      "text": "Pressing this button will change the VFO-A tuning step to 100 Hz.\nWhen this function is activated, the “`FAST`” icon appears in the display.",
+      "page": 23
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "lock-switch",
+      "text": "㊳ **[LOCK]** Switch",
+      "page": 23
+    },
+    {
+      "type": "p",
+      "text": "This button toggles locking of the Main Tuning Dial knob, to prevent accidental frequency changes. When the button is active, the Main Tuning Dial knob can still be turned, but the VFO-A frequency will not change, and the “`LOCK`” icon appears in the display.",
+      "page": 23
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "band-keys",
+      "text": "㊴ **[BAND]** Keys",
+      "page": 23
+    },
+    {
+      "type": "p",
+      "text": "These buttons allow one-touch selection of the desired amateur band (1.8 ~ 50 MHz).\nWhat’s more, these buttons may be used for direct entry of a desired operating frequency during VFO operation.",
+      "page": 23
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "mode-switches",
+      "text": "㊵ **[MODE]** Switches",
+      "page": 23
+    },
+    {
+      "type": "p",
+      "text": "Pressing one of these buttons, selects the operating mode. Repeated presses of a particular switch will toggle to the alternate mode, or step through the available selections, as shown in the chart below.",
+      "page": 23
+    },
+    {
+      "type": "table",
+      "header": [
+        "Switch",
+        "Variable Mode Selection"
+      ],
+      "rows": [
+        [
+          "LSB",
+          "LSB"
+        ],
+        [
+          "USB",
+          "USB"
+        ],
+        [
+          "CW",
+          "CW (LSB) ↔ CW (USB)"
+        ],
+        [
+          "AM/FM",
+          "AM ↔ FM"
+        ],
+        [
+          "RTTY",
+          "RTTY (LSB) ↔ RTTY (USB)"
+        ],
+        [
+          "PKT",
+          "PKT (LSB) → PKT (USB) → PKT (FM) ·····"
+        ]
+      ],
+      "page": 23
+    }
+  ]
+}

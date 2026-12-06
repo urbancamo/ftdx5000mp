@@ -36,6 +36,7 @@ A pnpm + Turborepo monorepo, the same framework as `~/code/sorcerers-cave`:
 pnpm install
 pnpm test          # all packages via turbo
 pnpm typecheck
+pnpm check         # typecheck + tests + verify every converted section; run before committing
 # manual conversion (packages/manual-convert; see docs/requirements/convert-manual/trial-report.md):
 pnpm --filter @ftdx5000/manual-convert extract [slug…]   # page text + renders into work/
 pnpm --filter @ftdx5000/manual-convert crop [slug…]      # cut figures from the PDF

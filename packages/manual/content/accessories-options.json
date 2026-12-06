@@ -1,0 +1,153 @@
+{
+  "id": "manual/accessories-options",
+  "source": "manual",
+  "authority": "official",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/manual/accessories-options",
+    "title": "FTDX5000 Operating Manual — Accessories & Options"
+  },
+  "path": [],
+  "pages": [
+    4
+  ],
+  "reviewed": false,
+  "figures": {},
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "supplied-accessories",
+      "text": "Supplied Accessories",
+      "page": 4
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Hand Microphone (**MH-31B8**)",
+          "1 pc",
+          "A07890001"
+        ],
+        [
+          "Remote Control Keypad (**FH-2**)",
+          "1 pc",
+          "AAF22X001"
+        ],
+        [
+          "AC Power Cord",
+          "1 pc",
+          "T9017882: USA\nT9013285: Europe\nT9013283A: Australia"
+        ],
+        [
+          "4-pin DIN Plug",
+          "1 pc",
+          "P0091004"
+        ],
+        [
+          "5-pin DIN Plug",
+          "1 pc",
+          "P0091006"
+        ],
+        [
+          "1/4-inch 3-contact Plug",
+          "1 pcs",
+          "P0091513"
+        ],
+        [
+          "3.5 mm 3-contact Plug",
+          "1 pcs",
+          "P0091046"
+        ],
+        [
+          "3.5 mm 2-contact Plug",
+          "1 pcs",
+          "P0090034"
+        ],
+        [
+          "RCA Plug",
+          "2 pcs",
+          "P0091365"
+        ],
+        [
+          "Operating Manual",
+          "1 pc",
+          ""
+        ],
+        [
+          "Warranty Card",
+          "1 pc",
+          ""
+        ],
+        [
+          "**SM-5000** Station Monitor",
+          "1 pc",
+          "(**FTDX5000MP** and **FTDX5000D** version only)"
+        ]
+      ],
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "available-options",
+      "text": "Available Options",
+      "page": 4
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "**MD-200A8X**",
+          "Ultra-High-Fidelity Desk-Top Microphone"
+        ],
+        [
+          "**YH-77STA**",
+          "Lightweight Stereo Headphone"
+        ],
+        [
+          "**SM-5000**",
+          "Station Monitor (It is attached with **FTDX5000MP** and **FTDX5000D**)"
+        ],
+        [
+          "**SP-2000**",
+          "External Speaker with Audio Filter"
+        ],
+        [
+          "**VL-1000/VP-1000**",
+          "Linear Amplifier/AC Power Supply"
+        ],
+        [
+          "**DMU-2000**",
+          "Data Management Unit"
+        ],
+        [
+          "**RF μTuning Kit A**",
+          "For 160 m Band"
+        ],
+        [
+          "**RF μTuning Kit B**",
+          "For 80/40 m Bands"
+        ],
+        [
+          "**RF μTuning Kit C**",
+          "For 30/20 m Bands"
+        ],
+        [
+          "**XF-126CN**",
+          "CW Narrow Filter (C/F: 9 MHz, B/W: 300 Hz) (It is installed with **FTDX5000MP**)"
+        ],
+        [
+          "**T9101556**",
+          "Antenna Rotator Connection Cable"
+        ]
+      ],
+      "page": 4
+    }
+  ]
+}

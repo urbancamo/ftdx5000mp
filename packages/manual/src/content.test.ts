@@ -22,6 +22,14 @@ describe.each(sections)('%s', (file, s) => {
     for (const b of s.blocks) expect(s.pages).toContain(b.page);
   });
 
+  it('has headings of level 2, 3 or 4 with kebab-case ids', () => {
+    for (const b of s.blocks) {
+      if (b.type !== 'heading') continue;
+      expect([2, 3, 4], b.id).toContain(b.level);
+      expect(b.id).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/);
+    }
+  });
+
   it('has unique heading ids', () => {
     const ids = s.blocks.flatMap((b) => (b.type === 'heading' ? [b.id] : []));
     expect(new Set(ids).size).toBe(ids.length);

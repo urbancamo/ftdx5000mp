@@ -1,0 +1,236 @@
+{
+  "id": "manual/installation-connections",
+  "source": "manual",
+  "authority": "official",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/manual/installation-connections",
+    "title": "FTDX5000 Operating Manual — Connections: Antenna, Power, Microphone, Key and Linear Amplifiers"
+  },
+  "path": [
+    "Installation and Interconnections"
+  ],
+  "pages": [
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "reviewed": false,
+  "accepted": [
+    "missing:1hf"
+  ],
+  "figures": {
+    "figures/antenna-power-connections.png": {
+      "page": 10,
+      "box": [
+        76,
+        109,
+        484,
+        580
+      ]
+    },
+    "figures/microphone-headphone-connections.png": {
+      "page": 11,
+      "box": [
+        69,
+        92,
+        554,
+        498
+      ]
+    },
+    "figures/key-connections-front.png": {
+      "page": 12,
+      "box": [
+        42,
+        243,
+        526,
+        502
+      ]
+    },
+    "figures/key-connections-rear.png": {
+      "page": 12,
+      "box": [
+        42,
+        530,
+        526,
+        786
+      ]
+    },
+    "figures/vl-1000-connections.png": {
+      "page": 13,
+      "box": [
+        69,
+        315,
+        554,
+        566
+      ]
+    },
+    "figures/other-linear-connections.png": {
+      "page": 14,
+      "box": [
+        27,
+        95,
+        527,
+        322
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "connection-of-antenna-and-power-cables",
+      "text": "Connection of Antenna and Power Cables",
+      "page": 10
+    },
+    {
+      "type": "p",
+      "text": "Follow the below illustration and advice regarding the proper connection of antenna coaxial cables, ground cable, and the AC power cable.",
+      "page": 10
+    },
+    {
+      "type": "figure",
+      "src": "figures/antenna-power-connections.png",
+      "alt": "Rear panel of the transceiver with ANTENNA “1” (a wire antenna) and ANTENNA “2” (a beam) connected by coaxial cable to the antenna jacks, the AC power cord plugged into the AC input, and the GND terminal wired to a buried ground rod.",
+      "page": 10
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "text": "Use a short, thick, braided cable to connect your station equipment to the buried ground rod (or alternative earth ground system).",
+      "page": 10
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "Do not place the transceiver in a location with direct exposure to sunshine.",
+        "Do not place the transceiver in a location exposed to dust and/or high humidity.",
+        "Ensure adequate ventilation around the transceiver, to prevent heat build-up and possible reduction of performance due to high heat.",
+        "Do not install the transceiver in a mechanically-unstable location, or where objects may fall onto this product from above.",
+        "To minimize the possibility of interference to home entertainment devices, take all precautionary steps including separation of TV/FM antennas from Amateur transmitting antennas to the greatest extent possible. Keep transmitting coaxial cables separated from cables connected to home entertainment devices.",
+        "Ensure that the AC power cord is not subject to undue stress or bending, which could damage the cable or cause it to be accidentally unplugged from the rear panel AC input jack.",
+        "Be absolutely certain to install your transmitting antenna(s) such that they cannot possibly come in contact with TV/FM radio or other antennas, nor with outside power or telephone lines."
+      ],
+      "page": 10
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "connection-of-microphone-and-headphone",
+      "text": "Connection of Microphone and Headphone",
+      "page": 11
+    },
+    {
+      "type": "figure",
+      "src": "figures/microphone-headphone-connections.png",
+      "alt": "Stereo headphones plugged into the front-panel PHONES jack, and the hand microphone plugged into the front-panel MIC connector.",
+      "page": 11
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "key-keyer-and-computer-driven-keying-interconnections",
+      "text": "Key, Keyer, and Computer-Driven Keying Interconnections",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "The FTDX5000 includes a host of features for the CW operator. These functions will be detailed in the “Operation” section later. An Electronic Keyer is built-in, and two key jacks are provided, one on the front and one on the rear panel, for convenient connection to keying devices.",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "The Menu system allows you to configure the front and rear panel **KEY** jacks according to the device you wish to connect. For example, you may connect your keyer paddle to the front panel **KEY** jack, and use Menu item “**057 A1A F-TYPE**” for paddle input, while connecting the rear panel **KEY** jack to the keying line from your personal computer (which emulates a “straight key” for connection purposes), and configure the rear panel jack using Menu item “**059 A1A R-TYPE**”.",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "Both **KEY** jacks on the FTDX5000 utilize “Positive” keying voltage. Key-up voltage is approximately +5V DC, and key-down current is approximately 1 mA. When connecting a key or other device to the KEY jacks, ***use only a 3-pin (“stereo”) 1/4” phone plug; a 2-pin plug will place a short between the ring and (grounded) shaft of the plug, resulting in a constant “key-down” condition in some circumstances.***",
+      "page": 12
+    },
+    {
+      "type": "figure",
+      "src": "figures/key-connections-front.png",
+      "alt": "A straight key wired to a 3-contact plug (tip KEY, ring NC, sleeve GND) and a keyer paddle wired to a 3-contact plug (tip DOT, ring DASH, sleeve COMMON), each shown going to the front-panel KEY jack.",
+      "page": 12
+    },
+    {
+      "type": "figure",
+      "src": "figures/key-connections-rear.png",
+      "alt": "The same straight key (KEY, NC, GND) and paddle (DOT, DASH, COMMON) connections shown going to the rear-panel KEY jack, beside the μ-TUNE, DMU, CAT and REMOTE jacks.",
+      "page": 12
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vl-1000-linear-amplifier-interconnections",
+      "text": "VL-1000 Linear Amplifier Interconnections",
+      "page": 13
+    },
+    {
+      "type": "p",
+      "text": "Be sure both the FTDX5000 and **VL-1000** are turned off, then follow the installation recommendations contained in the illustration.",
+      "page": 13
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "items": [
+        "Refer to the **VL-1000** Operating Manual for details regarding amplifier operation.",
+        "Do not attempt to connect or disconnect coaxial cables when your hands are wet."
+      ],
+      "page": 13
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "About the CONTROL Cable",
+      "text": "**The VL-1000 may be operated with the FTDX5000 whether or not the CONTROL Cable is connected; however, the CONTROL Cable allows you to tune up the amplifier automatically by just pressing the [F SET] or [TUNE] key on the VL-1000, to transmit a carrier for tuning purposes.**",
+      "page": 13
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "text": "**To link the FT DX 5000 and VL-1000 Power switches, set the VL-1000 REMOTE switch to the “ON” position.**",
+      "page": 13
+    },
+    {
+      "type": "figure",
+      "src": "figures/vl-1000-connections.png",
+      "alt": "Wiring between the FTDX5000 (left) and the VL-1000 linear amplifier (right). The transceiver’s ANT jack connects by ANTENNA Cable to the amplifier’s INPUT; the amplifier’s ANT 1, ANT 2 and ANT 3 go To ANTENNA; each unit has its own ~AC IN or power connection. Cables: BAND DATA Cable (Supplied with VL-1000) from the transceiver’s BAND DATA jack to BAND-DATA 1; CONTROL Cable (Supplied with VL-1000) from TX REQ and BAND-DATA 2; ALC Cable (Supplied with VL-1000) from EXT ALC to ALC 1. The amplifier’s GND, DC 48V IN and CONTROL connect to the VP-1000 power supply (two leads, each marked VP-1000). VL-1000 rear-panel labels: REMOTE (ON/OFF), PTT 1, PTT 2, INPUT 1, INPUT 2, ALC 1, ALC 2, ANT 1, ANT 2, ANT 3, ANT 4, BAND DATA 1, BAND DATA 2, CONTROL, DC48V IN, GND.",
+      "page": 13
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "interfacing-to-other-linear-amplifiers",
+      "text": "Interfacing to Other Linear Amplifiers",
+      "page": 14
+    },
+    {
+      "type": "figure",
+      "src": "figures/other-linear-connections.png",
+      "alt": "Wiring to another linear amplifier. The transceiver’s ANT 1 connects by ANTENNA Cable to the amplifier’s INPUT 1 (RF IN); ANT 2 goes to a 50 MHz Antenna; the amplifier’s RF OUT feeds the HF Antenna on ANT 1. The transceiver’s TX GND and EXT ALC connect to the amplifier’s RELAY and ALC terminals; both units have GND connections, and the amplifier panel has a further GND beside RELAY; the amplifier also shows FUSE and AC; the transceiver’s ~AC IN is its power input.",
+      "page": 14
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "items": [
+        "The TX/RX switching in the linear amplifier is controlled by switching components in the transceiver. The relay circuit of the FTDX5000 used for this switching is capable of switching AC voltage of 100 Volts at up to 300 mA, or DC voltages of 60 V at 200 mA or 30 V at up to 1 Amp. To activate the amplifier switching relay, set Menu item “**173 TGEN ETX-GND**” to “**ENABLE**”.",
+        "The specified range for ALC voltage to be used with the FTDX5000 is 0 to –4 Volts DC.",
+        "Amplifier systems utilizing different ALC voltages will not work correctly with the FTDX5000, and their ALC lines must not be connected if this is the case."
+      ],
+      "page": 14
+    }
+  ]
+}

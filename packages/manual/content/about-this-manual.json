@@ -1,0 +1,38 @@
+{
+  "id": "manual/about-this-manual",
+  "source": "manual",
+  "authority": "official",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/manual/about-this-manual",
+    "title": "FTDX5000 Operating Manual — About This Manual"
+  },
+  "path": [],
+  "pages": [
+    0
+  ],
+  "reviewed": false,
+  "figures": {},
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "about-this-manual",
+      "text": "About This Manual",
+      "page": 0
+    },
+    {
+      "type": "p",
+      "text": "The FTDX5000 is a leading-edge transceiver with a number of new and exciting features, some of which may be unfamiliar to you. In order to gain the most enjoyment and operating efficiency from your FTDX5000, we recommend that you read this manual in its entirety, and keep it handy for reference as you explore the many capabilities of your new transceiver.",
+      "page": 0
+    },
+    {
+      "type": "p",
+      "text": "This operating manual is the common manual to the FTDX5000, FTDX5000D, and FTDX5000MP. Before using your FTDX5000, be sure to read and follow the instructions in the “Before You Begin” section of this manual.",
+      "page": 0
+    }
+  ]
+}

@@ -10,7 +10,8 @@
     "dev": "turbo dev",
     "lint": "turbo lint",
     "typecheck": "turbo typecheck",
-    "test": "turbo test"
+    "test": "turbo test",
+    "check": "turbo typecheck test && pnpm --filter @ftdx5000/manual-convert verify > /dev/null"
   },
   "devDependencies": {
     "turbo": "^2.9.18",

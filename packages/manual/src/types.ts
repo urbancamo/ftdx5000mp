@@ -5,7 +5,7 @@ export interface FigureSource { page: number; box: [x0: number, y0: number, x1: 
 
 /**
  * One section of the operating manual as stored in `content/<slug>.json`: a corpus Document plus its provenance.
- * Inline conventions: front-panel controls as printed, in bold brackets (`**[MENU]**`); display icons and indications as
+ * Inline conventions: callout numbers as printed (①…㊿; above 50, which Unicode lacks, as 〔51〕); front-panel controls as printed, in bold brackets (`**[MENU]**`); display icons and indications as
  * `code`; menu items in bold as printed (`**063 A1A BK-IN**`).
  */
 export interface ManualSection extends Document {
@@ -15,6 +15,11 @@ export interface ManualSection extends Document {
   pages: number[];
   /** Set once a person has checked the section against the PDF. The pipeline never overwrites a reviewed section. */
   reviewed: boolean;
+  /**
+   * Verifier findings checked by a person and accepted as text-layer artefacts, not content errors: an out-of-sequence
+   * run exactly as `verify` prints it, or `missing:<word>` / `invented:<word>`. Each is suppressed in later runs.
+   */
+  accepted?: string[];
   /** Crop boxes for the figures, keyed by the figure block's `src`. */
   figures: Record<string, FigureSource>;
 }

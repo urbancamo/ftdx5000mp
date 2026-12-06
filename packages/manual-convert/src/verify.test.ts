@@ -53,6 +53,6 @@ describe('keyedRowCheck', () => {
   it('names the row with a wrong value', () => {
     const bad = rows.map((r) => [...r]);
     bad[2]![4] = '50';
-    expect(keyedRowCheck(bad, LAYOUT)).toEqual(['row 031: ours has [50], PDF has [40]']);
+    expect(keyedRowCheck(bad, LAYOUT)).toEqual(['row “031”: ours has [50], PDF has [40]']);
   });
 });

@@ -6,14 +6,15 @@
 //  - "missing": PDF words found nowhere in the section, not even in figure alt text. Usually labels inside drawings;
 //    anything else is dropped content.
 // Usage: node src/verify.ts [slug…]   Exit code 1 if any section has invented words.
-import { blockText } from '@ftdx5000/corpus';
+import { blockText, plainInline } from '@ftdx5000/corpus';
 import { loadSection, sectionSlugs } from './content.ts';
 import { pageLayoutText, pageText, pdfPage } from './pdf.ts';
 
 /** Lower-case word tokens; hyphens and soft line-break hyphenation are dropped so "PL-259" and "PL259" agree. */
 export function words(text: string): string[] {
   return text
-    .replace(/[\u2460-\u2473]/g, ' ') // circled callout numbers: drawn as graphics, not in the text layer
+    .replace(/[\u2460-\u2473\u3251-\u325f\u32b1-\u32bf]|〔\d+〕/g, ' ') // callout numbers (①…㊿, then 〔51〕…): drawn as graphics, not in the text layer
+    .replace(/[►▶◄◀▲▼\uf074\uf075]/g, '') // arrow glyphs in button names ([A►M]; U+F075 in the text layer)
     .replace(/[¹²³]/g, ' $&') // footnote marks: the PDF sets them apart (※1), so "COLOR¹" is "color 1"
     .normalize('NFKC')
     .toLowerCase()
@@ -28,7 +29,7 @@ export function words(text: string): string[] {
 export function bodyText(raw: string, repeated: string[] = []): string {
   const lines = raw.split('\n');
   const first = lines.findIndex((l) => l.trim());
-  if (first >= 0 && /^[A-Z0-9 &/().,-]+$/.test(lines[first]!.trim())) lines.splice(first, 1);
+  if (first >= 0 && /^[A-Z0-9 &/().,:-]+$/.test(lines[first]!.trim())) lines.splice(first, 1);
   // A subsection heading from an earlier page, repeated at the top of this one as a running header.
   const next = lines.findIndex((l) => l.trim());
   if (next >= 0 && repeated.some((h) => h.toUpperCase() === lines[next]!.trim().toUpperCase())) lines.splice(next, 1);
@@ -84,26 +85,34 @@ export function unaligned(ours: string[], pdf: string[]): string[] {
 }
 
 /**
- * Row-by-row check for a table keyed by its first column (unique values, such as menu numbers): each row's words must
- * equal the words on its printed lines, from the line starting with its key up to the next row's key. Robust to cells
- * that wrap onto several lines, and catches any wrong value in a row. Returns the rows that differ.
+ * Row-by-row check for a table whose first column starts each printed row (menu numbers, item names): each row's words
+ * must equal the words on its printed lines, from the line that begins with its first cell up to the line that begins
+ * the next row. Rows are found in order. Robust to cells that wrap onto several lines; catches any wrong value in a row.
+ * Returns the rows that differ, or undefined when the rows cannot be located (the caller falls back to a sequence check).
  */
 export function keyedRowCheck(rows: string[][], layout: string): string[] | undefined {
-  const keys = rows.map((r) => r[0]?.trim() ?? '');
-  if (keys.some((k) => !k) || new Set(keys).size !== keys.length) return undefined;
-  const lines = bodyText(layout).split('\n');
-  const first = (l: string) => l.trim().split(/\s+/)[0] ?? '';
-  const keySet = new Set(keys);
+  const keys = rows.map((r) => words(plainInline(r[0] ?? '')));
+  if (keys.some((k) => k.length === 0)) return undefined;
+  const lines = bodyText(layout).split('\n').map((l) => words(l.replace(/\uf0f8/g, ' ')));
+  const startsWith = (line: string[], key: string[]) => key.every((w, i) => line[i] === w);
+  const starts: number[] = [];
+  let from = 0;
+  for (const key of keys) {
+    const at = lines.findIndex((l, i) => i >= from && startsWith(l, key));
+    if (at < 0) return undefined;
+    starts.push(at);
+    from = at + 1;
+  }
+  const isFootnote = (l: string[]) => l.length > 1 && /^\d$/.test(l[0]!) && l[1] === 'requires';
   const problems: string[] = [];
   rows.forEach((row, i) => {
-    const start = lines.findIndex((l) => first(l) === keys[i]);
-    if (start < 0) { problems.push(`row ${keys[i]}: not found in the PDF`); return; }
-    let end = start + 1;
-    while (end < lines.length && lines[end]!.trim() && !keySet.has(first(lines[end]!)) && !/^\s*※?\d:\s/.test(lines[end]!.replace(/\uf0f8/g, ''))) end++;
-    const theirs = bag(words(lines.slice(start, end).join(' ')));
-    const ours = bag(words(row.join(' ')));
+    let end = starts[i]! + 1;
+    const stop = starts[i + 1] ?? lines.length;
+    while (end < stop && lines[end]!.length && !isFootnote(lines[end]!)) end++;
+    const theirs = bag(lines.slice(starts[i]!, end).flat());
+    const ours = bag(words(row.map((c) => plainInline(c)).join(' ')));
     const extra = minus(ours, theirs), lost = minus(theirs, ours);
-    if (extra.length || lost.length) problems.push(`row ${keys[i]}: ours has [${extra.join(' ')}], PDF has [${lost.join(' ')}]`);
+    if (extra.length || lost.length) problems.push(`row “${plainInline(row[0] ?? '')}”: ours has [${extra.join(' ')}], PDF has [${lost.join(' ')}]`);
   });
   return problems;
 }
@@ -143,20 +152,33 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     const oursWords = words(checked.map((b) => blockText(b, { dropCode: true })).join('\n'));
     const ours = bag(oursWords);
     // Word order is checked within each block, against its own page: the text layer's column order need not match ours.
-    const order = checked.flatMap((b) => {
+    const orderAll = checked.flatMap((b) => {
       if (b.type === 'table' && b.page) {
         const rowCheck = keyedRowCheck(b.rows, pageLayoutText(pdfPage(b.page)));
         if (rowCheck) return rowCheck;
+        // Rows not locatable (cells printed over two lines, interleaved in the text): check each cell's own word order
+        // against either text stream, so a number swapped inside a cell is still caught.
+        const raw = pageWords.get(b.page) ?? pdfWords, lay = layoutWords.get(b.page) ?? pdfWords;
+        return [b.header, ...b.rows, b.footnotes ?? []].flat().flatMap((cell) => {
+          const w = words(plainInline(cell));
+          const a = unaligned(w, raw);
+          return a.length && unaligned(w, lay).length ? a.map((r) => `cell “${plainInline(cell)}”: ${r}`) : [];
+        });
       }
       const stream = b.page ? (b.type === 'table' ? layoutWords : pageWords).get(b.page) : undefined;
       return unaligned(words(blockText(b, { dropCode: true })), stream ?? pdfWords);
     });
     const withAlt = bag(words(s.blocks.map((b) => blockText(b, { includeAlt: true })).join('\n')));
-    const { invented, missing } = rejoin(minus(ours, pdf), minus(pdf, withAlt));
+    const accepted = new Set(s.accepted ?? []);
+    const rejoined = rejoin(minus(ours, pdf), minus(pdf, withAlt));
+    const invented = rejoined.invented.filter((w) => !accepted.has(`invented:${w}`));
+    const missing = rejoined.missing.filter((w) => !accepted.has(`missing:${w}`));
+    const order = orderAll.filter((r) => !accepted.has(r));
+    const suppressed = rejoined.invented.length + rejoined.missing.length + orderAll.length - invented.length - missing.length - order.length;
     const total = [...pdf.values()].reduce((a, b) => a + b, 0);
     const pct = (((total - missing.length) / total) * 100).toFixed(1);
     if (invented.length || order.length) failed = true;
-    console.log(`\n${slug} (pp. ${s.pages.join(', ')}): ${pct}% of ${total} PDF words covered`);
+    console.log(`\n${slug} (pp. ${s.pages.join(', ')}): ${pct}% of ${total} PDF words covered${suppressed ? ` (${suppressed} accepted finding(s) suppressed)` : ''}`);
     console.log(`  invented (${invented.length}): ${invented.join(' ') || '—'}`);
     console.log(`  out of sequence (${order.length})${order.map((r) => `\n    ${r}`).join('') || ': —'}`);
     console.log(`  missing  (${missing.length}): ${missing.join(' ') || '—'}`);
