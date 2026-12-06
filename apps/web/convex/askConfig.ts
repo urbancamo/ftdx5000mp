@@ -30,6 +30,11 @@ export const EMBED_DIMENSIONS = 1024;
 export const EMBED_PRICE_PER_MTOK = 0.06;
 /** Chunks per embedding request (Voyage allows 1,000 inputs and 320K tokens for voyage-4). */
 export const EMBED_BATCH = 64;
+/** And at most this much text per request: ~8K tokens, under the 10K tokens/minute an account without billing gets. */
+export const EMBED_BATCH_CHARS = 24_000;
+/** When Voyage rate-limits indexing, carry on after this long (ms), at most this many times in a row. */
+export const EMBED_RETRY_MS = 65_000;
+export const EMBED_MAX_RETRIES = 30;
 /** Candidates taken from each retriever before fusing them into RETRIEVE_CHUNKS passages. */
 export const VECTOR_CANDIDATES = 16;
 export const KEYWORD_CANDIDATES = 16;

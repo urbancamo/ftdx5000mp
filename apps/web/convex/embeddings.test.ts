@@ -63,6 +63,29 @@ describe("embedMissing", () => {
     expect(await t.run((ctx) => ctx.db.query("embeddings").collect())).toHaveLength(1);
   });
 
+  it("keeps what it embedded when rate-limited, and schedules itself to carry on", async () => {
+    vi.useFakeTimers();
+    const t = setup();
+    let allow = 1;
+    const calls: string[][] = [];
+    vi.stubGlobal("fetch", async (_url: string, init: RequestInit) => {
+      if (allow-- <= 0) return new Response('{"detail":"slow down"}', { status: 429 });
+      const { input } = JSON.parse(String(init.body)) as { input: string[] };
+      calls.push(input);
+      return new Response(JSON.stringify({ model: "voyage-4", usage: { total_tokens: 5 * input.length },
+        data: input.map((t, index) => ({ index, embedding: fakeVector(t) })) }), { status: 200 });
+    });
+    const big = "x".repeat(15_000); // two of these exceed one request's text budget
+    await t.mutation(internal.ingest.upsertDocument, doc("a", [`ground ${big}`, `keyer ${big}`]));
+    const run = await t.action(internal.embeddings.embedMissing, {});
+    expect(run).toMatchObject({ embedded: 1, continuesAt: expect.any(String) });
+    allow = 10;
+    await t.finishAllScheduledFunctions(vi.runAllTimers);
+    expect(calls).toHaveLength(2);
+    expect(await t.run((ctx) => ctx.db.query("embeddings").collect())).toHaveLength(2);
+    vi.useRealTimers();
+  });
+
   it("does nothing without an API key", async () => {
     const t = setup();
     const calls = fakeVoyage();

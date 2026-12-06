@@ -1,6 +1,9 @@
 // The embedding call: Voyage AI's REST API, with the key from the Convex environment (never the client).
 import { EMBED_DIMENSIONS, EMBED_MODEL, EMBED_PRICE_PER_MTOK } from "./askConfig";
 
+/** Voyage said to slow down (HTTP 429). */
+export class RateLimitedError extends Error {}
+
 export interface Embedded { vectors: number[][]; tokens: number; model: string }
 /** Embed texts as documents (for the index) or as a query; injected so the logic can be tested without the API. */
 export type EmbedCall = (texts: string[], inputType: "query" | "document") => Promise<Embedded>;
@@ -13,6 +16,7 @@ export const voyageEmbed: EmbedCall = async (texts, inputType) => {
     headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json" },
     body: JSON.stringify({ input: texts, model: EMBED_MODEL, input_type: inputType, output_dimension: EMBED_DIMENSIONS }),
   });
+  if (res.status === 429) throw new RateLimitedError(`Voyage rate limit: ${(await res.text()).slice(0, 200)}`);
   if (!res.ok) throw new Error(`Voyage embeddings failed: HTTP ${res.status} ${(await res.text()).slice(0, 200)}`);
   const body = (await res.json()) as { data: { embedding: number[]; index: number }[]; model: string; usage: { total_tokens: number } };
   const vectors: number[][] = new Array(texts.length);

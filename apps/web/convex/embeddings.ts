@@ -4,9 +4,9 @@ import { paginationOptsValidator } from "convex/server";
 import { v } from "convex/values";
 import { internalAction, internalMutation, internalQuery, type ActionCtx } from "./_generated/server";
 import { internal } from "./_generated/api";
-import { EMBED_BATCH } from "./askConfig";
+import { EMBED_BATCH, EMBED_BATCH_CHARS, EMBED_MAX_RETRIES, EMBED_RETRY_MS } from "./askConfig";
 import { authority, sourceKind } from "./schema";
-import { embedCostUsd, voyageEmbed, type EmbedCall } from "./voyage";
+import { embedCostUsd, RateLimitedError, voyageEmbed, type EmbedCall } from "./voyage";
 
 const missingChunk = v.object({ chunk: v.id("chunks"), text: v.string(), source: sourceKind, authority });
 
@@ -47,26 +47,43 @@ export const logUsage = internalMutation({
   },
 });
 
-export interface EmbedRun { embedded: number; tokens: number; costUsd: number; skipped?: string }
+export interface EmbedRun { embedded: number; tokens: number; costUsd: number; skipped?: string; continuesAt?: string }
 
-/** Embed every chunk that has no vector: `npx convex run embeddings:embedMissing`. */
+/**
+ * Embed every chunk that has no vector: `npx convex run embeddings:embedMissing`. If Voyage rate-limits the run, what
+ * is done is kept and the job schedules itself to carry on (up to EMBED_MAX_RETRIES times in a row).
+ */
 export const embedMissing = internalAction({
-  args: {},
-  handler: async (ctx): Promise<EmbedRun> => {
+  args: { retry: v.optional(v.number()) },
+  handler: async (ctx, { retry = 0 }): Promise<EmbedRun> => {
     if (!process.env.VOYAGE_API_KEY) {
       console.warn("embedMissing: VOYAGE_API_KEY is not set; the vector index was not updated");
       return { embedded: 0, tokens: 0, costUsd: 0, skipped: "VOYAGE_API_KEY is not set" };
     }
-    return await indexEmbeddings(ctx, voyageEmbed);
+    const run = await indexEmbeddings(ctx, voyageEmbed);
+    if (run.continuesAt === undefined) return run;
+    if (retry >= EMBED_MAX_RETRIES) {
+      console.error(`embedMissing: still rate-limited after ${retry} retries; giving up (run it again later)`);
+      return { ...run, continuesAt: undefined, skipped: "rate-limited" };
+    }
+    await ctx.scheduler.runAfter(EMBED_RETRY_MS, internal.embeddings.embedMissing, { retry: run.embedded > 0 ? 0 : retry + 1 });
+    console.log(`embedMissing: ${run.embedded} embedded, rate-limited; continuing at ${run.continuesAt}`);
+    return run;
   },
 });
 
-/** The indexing loop with the embedding call passed in (tests pass a fake). */
+/**
+ * The indexing loop with the embedding call passed in (tests pass a fake). Stops at a rate limit and reports when to
+ * continue (`continuesAt`); everything embedded so far is stored.
+ */
 export async function indexEmbeddings(ctx: ActionCtx, embed: EmbedCall): Promise<EmbedRun> {
   let embedded = 0, tokens = 0, model = "";
+  let limited = false;
   let pending: { chunk: typeof missingChunk.type }[] = [];
+  let pendingChars = 0;
   const flush = async () => {
     if (pending.length === 0) return;
+    pendingChars = 0;
     const batch = pending.map((p) => p.chunk);
     pending = [];
     const result = await embed(batch.map((c) => c.text), "document");
@@ -81,15 +98,22 @@ export async function indexEmbeddings(ctx: ActionCtx, embed: EmbedCall): Promise
   for (;;) {
     const page: { missing: (typeof missingChunk.type)[]; continueCursor: string; isDone: boolean } =
       await ctx.runQuery(internal.embeddings.missingPage, { paginationOpts: { cursor, numItems: 100 } });
-    for (const chunk of page.missing) {
-      pending.push({ chunk });
-      if (pending.length >= EMBED_BATCH) await flush();
+    try {
+      for (const chunk of page.missing) {
+        if (pending.length && pendingChars + chunk.text.length > EMBED_BATCH_CHARS) await flush();
+        pending.push({ chunk });
+        pendingChars += chunk.text.length;
+        if (pending.length >= EMBED_BATCH) await flush();
+      }
+      if (page.isDone) await flush();
+    } catch (e) {
+      if (!(e instanceof RateLimitedError)) throw e;
+      limited = true;
     }
-    if (page.isDone) break;
+    if (limited || page.isDone) break;
     cursor = page.continueCursor;
   }
-  await flush();
   const costUsd = embedCostUsd(tokens);
   if (tokens > 0) await ctx.runMutation(internal.embeddings.logUsage, { model, items: embedded, tokens, costUsd });
-  return { embedded, tokens, costUsd };
+  return { embedded, tokens, costUsd, ...(limited ? { continuesAt: new Date(Date.now() + EMBED_RETRY_MS).toISOString() } : {}) };
 }
