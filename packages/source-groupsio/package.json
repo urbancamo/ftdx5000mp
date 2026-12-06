@@ -1,0 +1,24 @@
+{
+  "name": "@ftdx5000/source-groupsio",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run --passWithNoTests",
+    "typecheck": "tsc --noEmit",
+    "fetch": "node src/fetch.ts",
+    "pilot": "node src/pilot.ts",
+    "review": "node src/review.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "@ftdx5000/corpus": "workspace:*",
+    "@ftdx5000/library": "workspace:*",
+    "node-html-parser": "^7.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "typescript": "^6.0.3",
+    "vitest": "5.0.0-rc.2"
+  }
+}

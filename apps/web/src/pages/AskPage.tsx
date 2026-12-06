@@ -4,6 +4,7 @@ import { Link, useSearchParams } from "react-router";
 import { api } from "../../convex/_generated/api";
 import type { AskResult, AskSource } from "../../convex/ask";
 import { pageRange, workTitle } from "../library/citation";
+import { AnswerText } from "./AnswerText";
 
 const MAX_CHARS = 500;
 
@@ -72,14 +73,7 @@ export function AskAnswer({ question, result }: { question: string; result: AskR
   if (result.status === "refused") return <p className="note note-caution">This question could not be answered. Please try rephrasing it.</p>;
   return (
     <section className="answer" aria-label="Answer">
-      <div className="answer-text">
-        {result.segments.map((s, i) => (
-          <span key={i}>
-            {s.text}
-            {s.cites.map((n) => <sup key={n}><a href={`#source-${n + 1}`} className="cite">[{n + 1}]</a></sup>)}
-          </span>
-        ))}
-      </div>
+      <AnswerText segments={result.segments} />
       {result.status === "truncated" && <p className="muted">(The answer was cut short.)</p>}
       {result.sources.length > 0 && (
         <>

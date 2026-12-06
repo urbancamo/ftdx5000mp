@@ -159,7 +159,8 @@ figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 0.3rem; }
 .ask-actions button { padding: 0.4rem 1.1rem; border-radius: 0.5rem; background: var(--accent); color: var(--surface); font-weight: 650; }
 .ask-actions button:disabled { opacity: 0.5; }
 .answer { margin-top: 1.5rem; }
-.answer-text { white-space: pre-line; }
+.answer-text code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9em; padding: 0 0.25rem; border-radius: 0.2rem; background: var(--surface-2); }
+.answer-text h3 { font-size: 1.05rem; margin: 1rem 0 0.3rem; }
 .cite { text-decoration: none; font-size: 0.75rem; margin-left: 0.1rem; }
 .sources { font-size: 0.9rem; }
 .sources cite { font-style: normal; color: var(--muted); }

@@ -173,6 +173,7 @@ vite.config.ts.timestamp-*
 
 # conversion pipeline scratch output (page renders, raw extractions); reviewed content lives in packages/library/content
 /packages/manual-convert/work/
+/packages/source-groupsio/work/
 
 # vercel
 .vercel

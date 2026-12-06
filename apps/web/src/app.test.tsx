@@ -154,6 +154,21 @@ describe("ask answers", () => {
     expect(li.querySelector("a")?.getAttribute("href")).toBe("/library/cat-reference/control-command#terminator");
     expect(li.textContent).toContain("Yaesu Musen Co., Ltd., FTDX5000 Series CAT Operation Reference Book (1907-D), p. 2");
   });
+  it("render the answer's Markdown as elements, keeping citations in place", () => {
+    const { container } = at("/ask", <AskAnswer question="q" result={{ kind: "answer", status: "answered", sources: [source],
+      segments: [
+        { text: "Use the **SM** command.\n\n- Main: send `SM0;`", cites: [0] },
+        { text: "\n- Sub: send `SM1;`\n\n| P1 | Meter |\n|---|---|\n| 0 | Main |\n\nDone <b>x</b>.", cites: [] },
+      ] }} />, "/ask");
+    const text = container.querySelector(".answer-text")!;
+    expect(text.querySelector("p strong")?.textContent).toBe("SM");
+    expect([...text.querySelectorAll("ul li")].map((li) => li.textContent)).toEqual(["Main: send SM0;[1]", "Sub: send SM1;"]);
+    expect(text.querySelector("li code")?.textContent).toBe("SM0;");
+    expect(text.querySelector("th")?.textContent).toBe("P1");
+    expect(text.querySelector("td")?.textContent).toBe("0");
+    expect(text.querySelector("b")).toBeNull();
+    expect(text.textContent).not.toContain("**");
+  });
   it("say so when nothing relevant was found", () => {
     at("/ask", <AskAnswer question="zz" result={{ kind: "no_passages" }} />, "/ask");
     expect(screen.getByText(/Nothing in the sources/)).toBeInTheDocument();
