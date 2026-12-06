@@ -17,3 +17,5 @@ publishing a note.
 | 64 | VFO-B DNR Operation | “…will appear in the SUB DISPLAY-II window.” | SUB DISPLAY-III (VFO-B uses SUB DISPLAY-III elsewhere) |
 | 64 | DNF Operation, second heading | “VFO-A DNF Operation” (printed twice) | VFO-B DNF Operation. The anchor id is `vfo-b-dnf-operation`. |
 | 65 vs 22, 61 | NAR bandwidth tables | p. 65: LSB/USB OFF 1.5–4.0 kHz / 17 steps; ON 1.5 kHz (200 Hz – 1.5 kHz / 8 steps). pp. 22 and 61: OFF 1.8–4.0 kHz / 16 steps; ON 1.8 kHz (200 Hz – 1.8 kHz / 9 steps). | Unclear which is current; check on the radio (possibly a firmware change). |
+| 67 | VFO-B AGC Selection | “…recovery time constant of the VFO-A receiver.” | VFO-B receiver |
+| 67 | VFO-A and VFO-B AGC Selection | “…moving the [AGC] knob to set the ATT display to the “AUTO” position.” | AGC display |

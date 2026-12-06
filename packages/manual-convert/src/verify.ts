@@ -113,8 +113,10 @@ export function keyedRowCheck(rows: string[][], layout: string): string[] | unde
     while (end < stop && lines[end]!.length && !isFootnote(end)) end++;
     const theirs = bag(lines.slice(starts[i]!, end).flat());
     const ours = bag(words(row.map((c) => plainInline(c)).join(' ')));
+    // Only our surplus words are reported: printed lines can also carry text from a neighbouring column, so PDF surplus
+    // is not an error here (a value dropped from our row still shows up in the section's "missing" check).
     const extra = minus(ours, theirs), lost = minus(theirs, ours);
-    if (extra.length || lost.length) problems.push(`row “${plainInline(row[0] ?? '')}”: ours has [${extra.join(' ')}], PDF has [${lost.join(' ')}]`);
+    if (extra.length) problems.push(`row “${plainInline(row[0] ?? '')}”: ours has [${extra.join(' ')}], PDF has [${lost.join(' ')}]`);
   });
   return problems;
 }

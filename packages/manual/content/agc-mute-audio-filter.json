@@ -1,0 +1,426 @@
+{
+  "id": "manual/agc-mute-audio-filter",
+  "source": "manual",
+  "authority": "official",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/manual/agc-mute-audio-filter",
+    "title": "FTDX5000 Operating Manual — AGC, Mute and Receiver Audio Filter"
+  },
+  "path": [
+    "Tools for Comfortable and Effective Reception"
+  ],
+  "pages": [
+    67,
+    68,
+    69
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/agc-a-controls.png": {
+      "page": 67,
+      "box": [
+        69,
+        308,
+        300,
+        410
+      ]
+    },
+    "figures/agc-b-controls.png": {
+      "page": 67,
+      "box": [
+        325,
+        308,
+        556,
+        410
+      ]
+    },
+    "figures/sloped-agc-graph.png": {
+      "page": 68,
+      "box": [
+        357,
+        114,
+        515,
+        203
+      ]
+    },
+    "figures/sloped-agc-controls.png": {
+      "page": 68,
+      "box": [
+        294,
+        217,
+        515,
+        329
+      ]
+    },
+    "figures/mute-controls.png": {
+      "page": 69,
+      "box": [
+        305,
+        81,
+        556,
+        180
+      ]
+    },
+    "figures/audio-filter-controls.png": {
+      "page": 69,
+      "box": [
+        323,
+        386,
+        556,
+        502
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "agc",
+      "text": "AGC (Automatic Gain Control)",
+      "page": 67
+    },
+    {
+      "type": "p",
+      "text": "The AGC system is designed to help compensate for fading and other propagation effects, with characteristics that can be of particular value on each operating mode. The basic objective of AGC is to maintain a constant audio output level once a certain minimum threshold of signal strength is achieved.",
+      "page": 67
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "vfo-a-agc-selection",
+      "text": "VFO-A AGC Selection",
+      "page": 67
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press the **[A]** button briefly to enable VFO-A (the LED in the **[A]** button will glow red).",
+        "Move the **[AGC]** knob up or down to set the desired receiver recovery time constant of the VFO-A receiver. The selected recovery time will be indicated in the AGC column of the Block Diagram Display.",
+        "Hold the **[AGC]** knob up or down for two seconds to disable the AGC (for testing or weak-signal reception).",
+        "For most operations, we recommend using the “AUTO” mode by pressing the **[AGC]** knob in briefly, or moving the **[AGC]** knob to set the ATT display to the “AUTO” position."
+      ],
+      "page": 67
+    },
+    {
+      "type": "figure",
+      "src": "figures/agc-a-controls.png",
+      "alt": "Front panel outline showing the [AGC] Knob and [A] Button.",
+      "page": 67
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "vfo-b-agc-selection",
+      "text": "VFO-B AGC Selection",
+      "page": 67
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press the **[B]** button (the **[B]** button glows orange).",
+        "Move the **[AGC]** knob up and down to set the desired receiver recovery time constant of the VFO-A receiver. The selected recovery time will be indicated in the AGC column of the Block Diagram Display.",
+        "Hold the **[AGC]** knob up or down for two seconds to disable the AGC (for testing or weak-signal reception).",
+        "For most operations, we recommend using the “AUTO” mode by pressing the **[AGC]** knob in briefly, or moving the **[AGC]** knob to set the ATT display to the “AUTO” position."
+      ],
+      "page": 67
+    },
+    {
+      "type": "figure",
+      "src": "figures/agc-b-controls.png",
+      "alt": "Front panel outline showing the [AGC] Knob and [B] Button.",
+      "page": 67
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "items": [
+        "When the AGC receiver recovery time is set to “OFF”, the S-meter will no longer deflect. Additionally, you will likely encounter distortion on stronger signals, as the IF amplifiers and the following stages are probably being overloaded.",
+        "Normally, the AGC “AUTO” selection is satisfactory for most situations, but in the event of operation on a crowded band where you wish to receive a weak signal, you may change the setting (to “FAST”, for example). The AGC “AUTO” mode selections are:"
+      ],
+      "page": 67
+    },
+    {
+      "type": "table",
+      "header": [
+        "Operating Mode",
+        "AUTO AGC Selection"
+      ],
+      "rows": [
+        [
+          "LSB",
+          "SLOW"
+        ],
+        [
+          "USB",
+          "SLOW"
+        ],
+        [
+          "CW",
+          "FAST"
+        ],
+        [
+          "AM",
+          "FAST"
+        ],
+        [
+          "FM",
+          "FAST"
+        ],
+        [
+          "RTTY",
+          "SLOW"
+        ],
+        [
+          "PKT (FM)",
+          "FAST"
+        ],
+        [
+          "PKT (LSB)",
+          "SLOW"
+        ]
+      ],
+      "page": 67
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "When a received signal becomes degraded due to pulse type noise, you may improve signal readability by setting Menu items “**002 AGC FST HLD**”, “**004 AGC MID HLD**”, and “**006 AGC SLW HLD**” to “0 msec”.",
+      "page": 67
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Quick Point",
+      "text": "Several aspects of AGC performance may be configured via the Menu. However, because AGC can have such a profound impact on overall receiver performance, we generally do not recommend any changes to the AGC Menu selections until you are thoroughly familiar with the performance of the FTDX5000.",
+      "page": 67
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Terminology",
+      "text": "Automatic Gain Control, or AGC, is a circuit that senses the incoming signal strength, and then limits the gains of the RF and IF stages, to maintain the output audio volume at a more-or-less constant level. AGC also protects the RF, IF, Audio, and DSP stages from overload, by limiting the signal strength applied to circuits, regardless of the input signal level.",
+      "page": 67
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "sloped-agc-operation",
+      "text": "SLOPED AGC Operation",
+      "page": 68
+    },
+    {
+      "type": "p",
+      "text": "In traditional AGC systems, the audio output from the transceiver becomes essentially constant, once the threshold for AGC action is reached (usually several dozen dB above the no-signal noise floor). The FTDX5000, however, includes an innovative Sloped AGC system on the VFO-A receiver that allows the audio volume to rise and fall slightly according to signal strength. Although the rise/fall slope is not dramatic, it is sufficient to allow you to use your ear to discern and separate signals according to signal strength, not just audio frequency.",
+      "page": 68
+    },
+    {
+      "type": "figure",
+      "src": "figures/sloped-agc-graph.png",
+      "alt": "Graph of Audio Output against Input Signal: above the AGC threshold the NORMAL curve is flat, while the SLOPED curve continues to rise gently.",
+      "page": 68
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "using-sloped-agc",
+      "text": "Using Sloped AGC",
+      "page": 68
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[MENU]** button briefly to enter the Menu mode.",
+        "Use the **(VFO-A)[SELECT]** knob to select Menu item “**107 ROUT AGC SLP**”.",
+        "Rotate the **(VFO-B)[SELECT]** knob to change the setting to “**SLOPE**”.",
+        "Press and hold in the **[MENU]** button for two seconds to save the new setting and exit to normal operation. You will now be using the Sloped AGC system."
+      ],
+      "page": 68
+    },
+    {
+      "type": "figure",
+      "src": "figures/sloped-agc-controls.png",
+      "alt": "Front panel outline showing the (VFO-A)[SELECT] Knob, [MENU] Button and (VFO-B)[SELECT] Knob.",
+      "page": 68
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "mute-feature",
+      "text": "Mute Feature (VFO-A Band)",
+      "page": 69
+    },
+    {
+      "type": "p",
+      "text": "There may be occasions during Dual Receive operation when you want to silence the VFO-A receiver temporarily, to concentrate on the signal being received on the VFO-B receiver. The Mute feature makes this simple to accomplish.",
+      "page": 69
+    },
+    {
+      "type": "p",
+      "text": "Press the **(VFO-A)[RX]** button briefly, located to the upper left of the Main Tuning Dial knob. The VFO-A receiver will be silenced, and the green LED in the **(VFO-A)[RX]** button will blink.",
+      "page": 69
+    },
+    {
+      "type": "p",
+      "text": "To restore reception on the VFO-A receiver, just press the blinking **(VFO-A)[RX]** button once more.",
+      "page": 69
+    },
+    {
+      "type": "figure",
+      "src": "figures/mute-controls.png",
+      "alt": "Front panel outline showing the [POWER] Switch and the [A] Button.",
+      "page": 69
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "If you press the **[POWER]** switch briefly while the transceiver is turned on, the transceiver audio will be muted for three seconds.",
+      "page": 69
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "adjustable-receiver-audio-filter",
+      "text": "Adjustable Receiver Audio Filter",
+      "page": 69
+    },
+    {
+      "type": "p",
+      "text": "The FTDX5000 includes a adjustable receiver audio filter, that provides precise, independent control of the low- and upper-ranges.",
+      "page": 69
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[MENU]** button briefly, to enter the Menu mode.",
+        "Rotate the **(VFO-A)[SELECT]** knob to find Menu items “**047**” through “**050**”; these parameters apply to the adjustment of the receiver audio filter in the AM mode, Menu items “**053**” through “**056**” apply to the adjustment of the RX audio filter in the CW mode, Menu items “**075**” through “**078**” apply to the adjustment of the RX audio filter in the FM mode, Menu items “**089**” through “**092**” apply to the adjustment of the RX audio filter in the RTTY mode, and Menu items “**099**” through “**102**” apply to the adjustment of the RX audio filter in the SSB mode.",
+        "Rotate the **(VFO-B)[SELECT]** knob to perform adjustments to a particular Menu item.\nYou may confirm the change of the sound quality from the speaker or headphones.",
+        "When you have completed all adjustments, press and hold in the **[MENU]** button for two seconds to save the new settings and exit to normal operation. If you only press the **[MENU]** button momentarily to exit, any changes you performed will not be stored."
+      ],
+      "page": 69
+    },
+    {
+      "type": "figure",
+      "src": "figures/audio-filter-controls.png",
+      "alt": "Front panel outline showing the (VFO-A)[SELECT] Knob, [MENU] Button and (VFO-B)[SELECT] Knob.",
+      "page": 69
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "AM",
+          "047 A3E LCUT FRQ",
+          "OFF / 100 (Hz) ~ 1000 (Hz)"
+        ],
+        [
+          "",
+          "048 A3E LCUT SLP",
+          "6dB/oct or 18dB/oct"
+        ],
+        [
+          "",
+          "049 A3E HCUT FRQ",
+          "700 (Hz) ~ 4000 (Hz) / OFF"
+        ],
+        [
+          "",
+          "050 A3E HCUT SLP",
+          "6dB/oct or 18dB/oct"
+        ],
+        [
+          "CW",
+          "053 A1A LCUT FRQ",
+          "OFF / 100 (Hz) ~ 1000 (Hz)"
+        ],
+        [
+          "",
+          "054 A1A LCUT SLP",
+          "6dB/oct or 18dB/oct"
+        ],
+        [
+          "",
+          "055 A1A HCUT FRQ",
+          "700 (Hz) ~ 4000 (Hz) / OFF"
+        ],
+        [
+          "",
+          "056 A1A HCUT SLP",
+          "6dB/oct or 18dB/oct"
+        ],
+        [
+          "FM",
+          "075 F3E LCUT FRQ",
+          "OFF / 100 (Hz) ~ 1000 (Hz)"
+        ],
+        [
+          "",
+          "076 F3E LCUT SLP",
+          "6dB/oct or 18dB/oct"
+        ],
+        [
+          "",
+          "077 F3E HCUT FRQ",
+          "700 (Hz) ~ 4000 (Hz) / OFF"
+        ],
+        [
+          "",
+          "078 F3E HCUT SLP",
+          "6dB/oct or 18dB/oct"
+        ],
+        [
+          "RTTY",
+          "089 RTTY LCUT FRQ",
+          "OFF / 100 (Hz) ~ 1000 (Hz)"
+        ],
+        [
+          "",
+          "090 RTTY LCUT SLP",
+          "6dB/oct or 18dB/oct"
+        ],
+        [
+          "",
+          "091 RTTY HCUT FRQ",
+          "700 (Hz) ~ 4000 (Hz) / OFF"
+        ],
+        [
+          "",
+          "092 RTTY HCUT SLP",
+          "6dB/oct or 18dB/oct"
+        ],
+        [
+          "SSB",
+          "099 A3J LCUT FRQ",
+          "OFF / 100 (Hz) ~ 1000 (Hz)"
+        ],
+        [
+          "",
+          "100 A3J LCUT SLP",
+          "6dB/oct or 18dB/oct"
+        ],
+        [
+          "",
+          "101 A3J HCUT FRQ",
+          "700 (Hz) ~ 4000 (Hz) / OFF"
+        ],
+        [
+          "",
+          "102 A3J HCUT SLP",
+          "6dB/oct or 18dB/oct"
+        ]
+      ],
+      "page": 69
+    }
+  ]
+}
