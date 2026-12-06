@@ -20,3 +20,5 @@ publishing a note.
 | 67 | VFO-B AGC Selection | “…recovery time constant of the VFO-A receiver.” | VFO-B receiver |
 | 67 | VFO-A and VFO-B AGC Selection | “…moving the [AGC] knob to set the ATT display to the “AUTO” position.” | AGC display |
 | 82 | Split Operation Using the TX Clarifier, step 1 | “…the programmed offset will be applied to the receive frequency.” | transmit frequency |
+| 93 | CW Pitch Adjustment, Advice | “…whenever the outer [PROC] knob is turned.” | outer [PITCH] knob |
+| 91, 92, 93 | Figure labels | “[PICTH] Knob” | [PITCH] Knob |
