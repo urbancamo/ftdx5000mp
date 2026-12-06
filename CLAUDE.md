@@ -30,7 +30,8 @@ A pnpm + Turborepo monorepo, the same framework as `~/code/sorcerers-cave`:
   `pleasant-crab-673`. After changing manual content: `pnpm --filter @ftdx5000/manual-convert build-index`, deploy, then
   `npx convex run ingest:syncManual` (from `apps/web`).
 - Future source adapters go in their own packages (e.g. `packages/source-groupsio`), each producing corpus `Document`s.
-- `docs/` — `requirements/<topic>/` (requirements + plan per piece of work), `specs/`, `assets/`, `deployment/`.
+- `docs/` — `requirements/<topic>/` (requirements + plan per piece of work), `specs/`, `assets/`, `deployment/`
+  (Vercel + Convex, `pnpm release`; see `docs/deployment/README.md`).
 
 ## Commands
 

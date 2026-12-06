@@ -1,8 +1,8 @@
 import { useEffect, useState, type FormEvent } from "react";
 import { Link, NavLink, Outlet, useLocation, useNavigate, useSearchParams } from "react-router";
-import { chapters, slugOf } from "@ftdx5000/manual";
+import { chapters, OUTLINE, shortTitle, slugOf } from "@ftdx5000/manual/outline";
 
-const CHAPTERS = chapters();
+const CHAPTERS = chapters(OUTLINE);
 
 export function Layout() {
   const [navOpen, setNavOpen] = useState(false);
@@ -17,7 +17,7 @@ export function Layout() {
         </button>
         <Link to="/" className="brand">FTDX5000 <span>Manual</span></Link>
         <SearchBox />
-        <nav className="toplinks"><NavLink to="/about">About &amp; sources</NavLink></nav>
+        <nav className="toplinks"><NavLink to="/ask">Ask</NavLink> <NavLink to="/about">About &amp; sources</NavLink></nav>
       </header>
       <div className="body">
         <aside id="toc" className={`toc ${navOpen ? "open" : ""}`} aria-label="Manual contents">
@@ -59,7 +59,7 @@ export function TableOfContents() {
               <ol>
                 {ch.sections.map((s) => (
                   <li key={s.id}>
-                    <NavLink to={`/manual/${slugOf(s)}`}>{s.attribution.title.replace(/^FTDX5000 Operating Manual — /, "")}</NavLink>
+                    <NavLink to={`/manual/${slugOf(s)}`}>{shortTitle(s)}</NavLink>
                   </li>
                 ))}
               </ol>

@@ -1,5 +1,5 @@
 import { v } from "convex/values";
-import { query } from "./_generated/server";
+import { query, type QueryCtx } from "./_generated/server";
 import type { Doc, Id } from "./_generated/dataModel";
 
 export interface SearchHit {
@@ -18,6 +18,19 @@ export interface SearchHit {
 
 const MAX_RESULTS = 20;
 
+/** Full-text search over chunk text, each chunk paired with its document (hits without a document are dropped). */
+export async function searchChunks(ctx: QueryCtx, q: string, n: number): Promise<{ chunk: Doc<"chunks">; doc: Doc<"documents"> }[]> {
+  const chunks = await ctx.db.query("chunks").withSearchIndex("search_text", (s) => s.search("text", q)).take(n);
+  const docs = new Map<Id<"documents">, Doc<"documents"> | null>();
+  const out: { chunk: Doc<"chunks">; doc: Doc<"documents"> }[] = [];
+  for (const chunk of chunks) {
+    if (!docs.has(chunk.documentId)) docs.set(chunk.documentId, await ctx.db.get("documents", chunk.documentId));
+    const doc = docs.get(chunk.documentId);
+    if (doc) out.push({ chunk, doc });
+  }
+  return out;
+}
+
 /** Keyword search over the corpus. Every hit carries its document's attribution, so results can always be cited. */
 export const search = query({
   args: { q: v.string(), limit: v.optional(v.number()) },
@@ -25,15 +38,9 @@ export const search = query({
     const text = q.trim().slice(0, 200);
     if (text.length < 2) return [];
     const n = Math.max(1, Math.min(limit ?? 10, MAX_RESULTS));
-    const chunks = await ctx.db.query("chunks").withSearchIndex("search_text", (s) => s.search("text", text)).take(n);
-    const docs = new Map<Id<"documents">, Doc<"documents"> | null>();
-    const hits: SearchHit[] = [];
-    for (const c of chunks) {
-      if (!docs.has(c.documentId)) docs.set(c.documentId, await ctx.db.get("documents", c.documentId));
-      const d = docs.get(c.documentId);
-      if (!d) continue;
+    return (await searchChunks(ctx, text, n)).map(({ chunk: c, doc: d }) => {
       const body = c.text.slice(c.text.indexOf("\n") + 1);
-      hits.push({
+      return {
         chunkId: c.chunkId,
         docId: d.docId,
         title: d.title,
@@ -45,8 +52,7 @@ export const search = query({
         authorName: d.authorName,
         authority: d.authority,
         source: d.source,
-      });
-    }
-    return hits;
+      };
+    });
   },
 });

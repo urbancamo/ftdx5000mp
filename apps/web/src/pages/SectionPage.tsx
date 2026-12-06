@@ -1,48 +1,60 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { Link, useLocation, useParams } from "react-router";
-import { MANUAL, sectionBySlug, slugOf } from "@ftdx5000/manual";
+import { infoBySlug, loadSection, OUTLINE, shortTitle, slugOf, type ManualSection } from "@ftdx5000/manual/outline";
 import { BlockView } from "../manual/Blocks";
 import { MANUAL_SOURCE, pageRange } from "../manual/citation";
 import { NotFoundPage } from "./NotFoundPage";
 
-const title = (t: string) => t.replace(/^FTDX5000 Operating Manual — /, "");
+/** The section's content, loaded on demand; undefined while loading. */
+function useSection(slug: string): ManualSection | undefined {
+  const [loaded, setLoaded] = useState<{ slug: string; section: ManualSection | undefined }>();
+  useEffect(() => {
+    let live = true;
+    void loadSection(slug).then((section) => { if (live) setLoaded({ slug, section }); });
+    return () => { live = false; };
+  }, [slug]);
+  return loaded?.slug === slug ? loaded.section : undefined;
+}
 
 export function SectionPage() {
   const { slug = "" } = useParams();
   const { hash } = useLocation();
-  const section = sectionBySlug(slug);
+  const info = infoBySlug(slug);
+  const section = useSection(slug);
 
   useEffect(() => {
+    if (info) document.title = `${shortTitle(info)} · FTDX5000 Manual`;
+  }, [info]);
+  useEffect(() => {
     if (!section) return;
-    document.title = `${title(section.attribution.title)} · FTDX5000 Manual`;
     if (hash) document.getElementById(decodeURIComponent(hash.slice(1)))?.scrollIntoView();
     else window.scrollTo(0, 0);
   }, [section, hash]);
 
-  if (!section) return <NotFoundPage />;
-  const i = MANUAL.indexOf(section);
-  const prev = MANUAL[i - 1], next = MANUAL[i + 1];
+  if (!info) return <NotFoundPage />;
+  const i = OUTLINE.indexOf(info);
+  const prev = OUTLINE[i - 1], next = OUTLINE[i + 1];
 
   return (
     <article className="prose section">
       <nav className="breadcrumb" aria-label="Breadcrumb">
         <Link to="/">Manual</Link>
-        {section.path.map((p) => <span key={p}> › {p}</span>)}
+        {info.path.map((p) => <span key={p}> › {p}</span>)}
       </nav>
-      <h1>{title(section.attribution.title)}</h1>
+      <h1>{shortTitle(info)}</h1>
       <p className="meta">
-        Printed {pageRange(section.pages)} of the operating manual
-        {!section.reviewed && <span className="badge" title="Converted automatically and checked against the PDF text; not yet reviewed by a person.">not yet reviewed</span>}
+        Printed {pageRange(info.pages)} of the operating manual
+        {!info.reviewed && <span className="badge" title="Converted automatically and checked against the PDF text; not yet reviewed by a person.">not yet reviewed</span>}
       </p>
-      {section.blocks.map((b, j) => <BlockView key={j} block={b} />)}
+      {section ? section.blocks.map((b, j) => <BlockView key={j} block={b} />) : <p className="muted" aria-busy="true">Loading…</p>}
       <footer className="attribution">
         <p>
-          Source: <a href={section.attribution.author.url} rel="noopener">{section.attribution.author.name}</a>, {MANUAL_SOURCE}, {pageRange(section.pages)}.
+          Source: <a href={info.attribution.author.url} rel="noopener">{info.attribution.author.name}</a>, {MANUAL_SOURCE}, {pageRange(info.pages)}.
         </p>
       </footer>
       <nav className="pager" aria-label="Previous and next sections">
-        {prev ? <Link to={`/manual/${slugOf(prev)}`} rel="prev">← {title(prev.attribution.title)}</Link> : <span />}
-        {next ? <Link to={`/manual/${slugOf(next)}`} rel="next">{title(next.attribution.title)} →</Link> : <span />}
+        {prev ? <Link to={`/manual/${slugOf(prev)}`} rel="prev">← {shortTitle(prev)}</Link> : <span />}
+        {next ? <Link to={`/manual/${slugOf(next)}`} rel="next">{shortTitle(next)} →</Link> : <span />}
       </nav>
     </article>
   );

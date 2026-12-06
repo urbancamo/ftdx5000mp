@@ -34,4 +34,17 @@ export default defineSchema({
   })
     .index("by_documentId_and_order", ["documentId", "order"])
     .searchIndex("search_text", { searchField: "text", filterFields: ["source", "authority"] }),
+
+  // One row per Ask question: what was asked, which passages were sent, and what it cost.
+  askLog: defineTable({
+    sessionId: v.string(),
+    question: v.string(),
+    chunkIds: v.array(v.string()),
+    status: v.union(v.literal("answered"), v.literal("refused"), v.literal("truncated"), v.literal("no_passages"), v.literal("error")),
+    model: v.optional(v.string()),
+    inputTokens: v.number(),
+    outputTokens: v.number(),
+    costUsd: v.number(),
+    error: v.optional(v.string()),
+  }),
 });

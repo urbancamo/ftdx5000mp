@@ -14,6 +14,8 @@
     "sync-figures": "node scripts/sync-figures.mjs"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "@convex-dev/rate-limiter": "^0.4.3",
     "@ftdx5000/corpus": "workspace:*",
     "@ftdx5000/manual": "workspace:*",
     "convex": "^1.51.1",

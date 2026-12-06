@@ -11,7 +11,8 @@
     "lint": "turbo lint",
     "typecheck": "turbo typecheck",
     "test": "turbo test",
-    "check": "turbo typecheck test && pnpm --filter @ftdx5000/manual-convert verify > /dev/null"
+    "check": "turbo typecheck test && pnpm --filter @ftdx5000/manual-convert verify > /dev/null",
+    "release": "node scripts/release.mjs"
   },
   "devDependencies": {
     "turbo": "^2.9.18",

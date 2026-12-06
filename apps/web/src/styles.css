@@ -151,3 +151,15 @@ figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 0.3rem; }
 .result-section { font-size: 0.8rem; color: var(--muted); }
 .snippet { white-space: pre-line; font-size: 0.9rem; margin: 0.3rem 0; }
 .results cite { font-style: normal; font-size: 0.8rem; color: var(--muted); }
+
+/* Ask */
+.ask-form textarea { width: 100%; padding: 0.6rem 0.75rem; border-radius: 0.5rem; border: 1px solid var(--border); background: var(--surface); color: var(--text); font: inherit; }
+.ask-form textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.ask-actions { display: flex; justify-content: space-between; align-items: center; margin-top: 0.4rem; font-size: 0.85rem; }
+.ask-actions button { padding: 0.4rem 1.1rem; border-radius: 0.5rem; background: var(--accent); color: var(--surface); font-weight: 650; }
+.ask-actions button:disabled { opacity: 0.5; }
+.answer { margin-top: 1.5rem; }
+.answer-text { white-space: pre-line; }
+.cite { text-decoration: none; font-size: 0.75rem; margin-left: 0.1rem; }
+.sources { font-size: 0.9rem; }
+.sources cite { font-style: normal; color: var(--muted); }

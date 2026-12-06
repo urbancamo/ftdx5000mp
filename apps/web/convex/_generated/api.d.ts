@@ -8,7 +8,12 @@
  * @module
  */
 
+import type * as anthropic from "../anthropic.js";
+import type * as ask from "../ask.js";
+import type * as askConfig from "../askConfig.js";
+import type * as askCore from "../askCore.js";
 import type * as ingest from "../ingest.js";
+import type * as rateLimits from "../rateLimits.js";
 import type * as search from "../search.js";
 
 import type {
@@ -18,7 +23,12 @@ import type {
 } from "convex/server";
 
 declare const fullApi: ApiFromModules<{
+  anthropic: typeof anthropic;
+  ask: typeof ask;
+  askConfig: typeof askConfig;
+  askCore: typeof askCore;
   ingest: typeof ingest;
+  rateLimits: typeof rateLimits;
   search: typeof search;
 }>;
 
@@ -48,4 +58,6 @@ export declare const internal: FilterApi<
   FunctionReference<any, "internal">
 >;
 
-export declare const components: {};
+export declare const components: {
+  rateLimiter: import("@convex-dev/rate-limiter/_generated/component.js").ComponentApi<"rateLimiter">;
+};

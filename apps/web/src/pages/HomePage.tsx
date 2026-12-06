@@ -1,10 +1,10 @@
 import { Link } from "react-router";
-import { MANUAL, slugOf } from "@ftdx5000/manual";
+import { OUTLINE, shortTitle, slugOf } from "@ftdx5000/manual/outline";
 
 const QUICK = ["front-panel-controls-1", "menu-mode-using", "menu-items-052-177", "connector-pinouts", "specifications", "split-operation"];
 
 export function HomePage() {
-  const quick = QUICK.flatMap((slug) => MANUAL.filter((s) => slugOf(s) === slug));
+  const quick = QUICK.flatMap((slug) => OUTLINE.filter((s) => slugOf(s) === slug));
   return (
     <article className="prose home">
       <h1>FTDX5000 Operating Manual</h1>
@@ -16,7 +16,7 @@ export function HomePage() {
       <ul className="cards">
         {quick.map((s) => (
           <li key={s.id}>
-            <Link to={`/manual/${slugOf(s)}`}>{s.attribution.title.replace(/^FTDX5000 Operating Manual — /, "")}</Link>
+            <Link to={`/manual/${slugOf(s)}`}>{shortTitle(s)}</Link>
           </li>
         ))}
       </ul>

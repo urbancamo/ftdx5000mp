@@ -23,3 +23,6 @@ export interface ManualSection extends Document {
   /** Crop boxes for the figures, keyed by the figure block's `src`. */
   figures: Record<string, FigureSource>;
 }
+
+/** What the contents, links and pager need to know about a section, without its blocks: loaded up front by the site. */
+export type SectionInfo = Pick<ManualSection, 'id' | 'attribution' | 'path' | 'pages' | 'reviewed'>;

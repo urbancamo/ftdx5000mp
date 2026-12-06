@@ -127,6 +127,11 @@ stored without `url` + `author` (manual chunks are attributed to Yaesu Musen Co.
   references, link to the original PDF page.
 - Client-side keyword search over the manual (no LLM cost) for simple lookups.
 
+*Built:* a React SPA rendering the `Block`s (no generated HTML). The page loads only the outline
+(`@ftdx5000/manual/outline`: each section's metadata, ~24 KB); a section's content is its own chunk, loaded when
+the section is opened. Search is Convex full-text search (`search:search`), free of LLM cost. `build-index`
+generates both `manual.generated.ts` (all sections, for Convex ingest and tests) and `outline.generated.ts`.
+
 ### 5.2 Ask (LLM) flow
 1. Rate-limit check (see 5.3).
 2. Optional query rewrite (expand abbreviations, "5000" → FTDX5000) — cheap model or skip.
@@ -139,6 +144,14 @@ stored without `url` + `author` (manual chunks are attributed to Yaesu Musen Co.
 6. If retrieval finds nothing relevant, say so rather than answering from general knowledge.
 7. Show a "manual vs community" badge per citation so users can weigh official vs anecdotal advice.
 
+*Built (first version, `apps/web/convex/ask.ts`, `askCore.ts`, `askConfig.ts`):* keyword retrieval only
+(Convex full-text, 8 chunks; vector search comes with embeddings), no query rewrite, a non-streamed answer at
+`effort: "low"` with server-side refusal fallbacks (`fallbacks: "default"`). Citations map to chunk → document
+→ URL, author and pages and render as numbered footnotes with a community badge where relevant. Every
+question is logged in `askLog` with its passages, tokens and cost. The model call is injected (`ModelCall`)
+so the flow is tested with a fake API. All settings (model, effort, `max_tokens`, limits, budget, prices)
+live in `askConfig.ts`.
+
 Model: default `claude-opus-5-5`; worth evaluating a cheaper model for this Q&A workload once there's
 a small eval set (§8) — your call on cost/quality.
 
@@ -150,6 +163,12 @@ a small eval set (§8) — your call on cost/quality.
 - Bot protection on the Ask endpoint (Cloudflare Turnstile or Vercel BotID).
 - Anthropic API key held only server-side (Convex env var); workspace spend limit set in the Console.
 - Optional later: sign-in (e.g. callsign + email) for higher limits.
+
+*Built:* `@convex-dev/rate-limiter` (`convex/rateLimits.ts`): 10 questions per visitor per hour, 200 per hour
+site-wide, and a daily spend budget (US$5) charged with each call's actual cost; questions are capped at 500
+characters and answers at 8,000 tokens. **Deviation:** there is no sign-in yet, so the per-visitor limit keys on
+a random id kept in the browser (`localStorage`). Anyone can mint new ids, so the site-wide cap and the
+budget are the real protection; anonymous Convex Auth, bot protection and answer caching are still to do.
 
 ## 6. Repository layout (proposed)
 
