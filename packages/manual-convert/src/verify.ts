@@ -17,6 +17,7 @@ export function words(text: string): string[] {
     .replace(/[►▶◄◀▲▼\uf074\uf075]/g, '') // arrow glyphs in button names ([A►M]; U+F075 in the text layer)
     .replace(/[¹²³]/g, ' $&') // footnote marks: the PDF sets them apart (※1), so "COLOR¹" is "color 1"
     .normalize('NFKC')
+    .replace(/[\u0300-\u036f]/g, '') // combining marks (overbars on prosigns such as S̅N̅)
     .toLowerCase()
     .replace(/[‐-―−-]/g, '')
     .replace(/[’‘]/g, "'")

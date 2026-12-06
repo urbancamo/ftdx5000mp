@@ -1,0 +1,740 @@
+{
+  "id": "manual/contest-memory-keyer",
+  "source": "manual",
+  "authority": "official",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/manual/contest-memory-keyer",
+    "title": "FTDX5000 Operating Manual — Contest Memory Keyer"
+  },
+  "path": [
+    "CW Convenience Features"
+  ],
+  "pages": [
+    94,
+    95,
+    96,
+    97
+  ],
+  "reviewed": false,
+  "accepted": [
+    "missing:code",
+    "missing:cw",
+    "missing:text"
+  ],
+  "figures": {
+    "figures/message-memory-example.png": {
+      "page": 94,
+      "box": [
+        40,
+        187,
+        527,
+        226
+      ]
+    },
+    "figures/message-memory-menu-controls.png": {
+      "page": 94,
+      "box": [
+        40,
+        475,
+        273,
+        590
+      ]
+    },
+    "figures/message-memory-fh2-mem.png": {
+      "page": 94,
+      "box": [
+        465,
+        315,
+        527,
+        402
+      ]
+    },
+    "figures/message-memory-fh2-select.png": {
+      "page": 94,
+      "box": [
+        465,
+        429,
+        527,
+        525
+      ]
+    },
+    "figures/message-memory-fh2-end.png": {
+      "page": 94,
+      "box": [
+        465,
+        544,
+        527,
+        647
+      ]
+    },
+    "figures/message-memory-fh2-check.png": {
+      "page": 95,
+      "box": [
+        237,
+        152,
+        300,
+        248
+      ]
+    },
+    "figures/message-memory-fh2-play.png": {
+      "page": 95,
+      "box": [
+        492,
+        138,
+        556,
+        246
+      ]
+    },
+    "figures/text-memory-menu-controls.png": {
+      "page": 96,
+      "box": [
+        40,
+        416,
+        273,
+        529
+      ]
+    },
+    "figures/text-memory-fh2-mem.png": {
+      "page": 96,
+      "box": [
+        465,
+        256,
+        527,
+        345
+      ]
+    },
+    "figures/text-memory-fh2-select.png": {
+      "page": 96,
+      "box": [
+        465,
+        372,
+        527,
+        462
+      ]
+    },
+    "figures/text-memory-fh2-arrows.png": {
+      "page": 96,
+      "box": [
+        465,
+        470,
+        527,
+        564
+      ]
+    },
+    "figures/text-memory-display.png": {
+      "page": 96,
+      "box": [
+        296,
+        619,
+        527,
+        788
+      ]
+    },
+    "figures/text-memory-fh2-exit.png": {
+      "page": 97,
+      "box": [
+        246,
+        105,
+        299,
+        190
+      ]
+    },
+    "figures/text-memory-fh2-check.png": {
+      "page": 97,
+      "box": [
+        494,
+        150,
+        556,
+        257
+      ]
+    },
+    "figures/text-memory-fh2-play.png": {
+      "page": 97,
+      "box": [
+        494,
+        362,
+        556,
+        469
+      ]
+    },
+    "figures/contest-number-fh2-dec.png": {
+      "page": 97,
+      "box": [
+        490,
+        657,
+        551,
+        750
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "contest-memory-keyer",
+      "text": "Contest Memory Keyer",
+      "page": 94
+    },
+    {
+      "type": "p",
+      "text": "The FTDX5000 in capable of the automatic sending of CW messages (as you might do in a contest) by plugging the supplied **FH-2** Remote Control Keypad into the rear panel **REMOTE** jack. Two techniques for message storage are available: you may either send the desired message contents using your keyer paddle (“***Message Memory***”), or you may input the text characters using the **(VFO-A)[SELECT]** knob and **(VFO-B)[SELECT]** knobs (“***Text Memory***”).",
+      "page": 94
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "message-memory",
+      "text": "MESSAGE Memory",
+      "page": 94
+    },
+    {
+      "type": "p",
+      "text": "Five memory channels capable of retaining 50 characters total are provided (using the PARIS standard for character and word length).",
+      "page": 94
+    },
+    {
+      "type": "p",
+      "text": "***Example***: CQ CQ CQ DE W6DXC K (19 characters)",
+      "page": 94
+    },
+    {
+      "type": "figure",
+      "src": "figures/message-memory-example.png",
+      "alt": "The example message in Morse code, character by character: (C) (Q) (C) (Q) (C) (Q) (D) (E) (W) (6) (D) (X) (C) (K).",
+      "page": 94
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "storing-a-message",
+      "text": "Storing a Message into Memory",
+      "page": 94
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[MENU]** button briefly, to enter the Menu mode.",
+        "Rotate the **(VFO-A)[SELECT]** knob to select the CW Memory Register you wish to store the message into. For now we are just selecting the message entry technique (Keyer entry).\n**025 KEY CW MEM1**\n**026 KEY CW MEM2**\n**027 KEY CW MEM3**\n**028 KEY CW MEM4**\n**029 KEY CW MEM5**",
+        "Rotate the **(VFO-B)[SELECT]** knob to set the selected Memory Register to “**MESSAGE**”. If you want to use your keyer paddle for message entry on all memories, set all five Menu items (#025 ~ 029) to “**MESSAGE**”.",
+        "Press and hold in the **[MENU]** button for two seconds to save the new settings and exit."
+      ],
+      "page": 94
+    },
+    {
+      "type": "figure",
+      "src": "figures/message-memory-menu-controls.png",
+      "alt": "Front panel outline showing the (VFO-A)[SELECT] Knob, [MENU] Button and (VFO-B)[SELECT] Knob.",
+      "page": 94
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Terminology",
+      "text": "**PARIS Word Length**: By convention in the Amateur industry (utilized by ARRL and others), the length of one “word” of CW is defined as the length of the Morse Code characters spelling the word “PARIS.” This character (dot/dash/space) length is used for the rigorous definition of code speed in “words per minute.”",
+      "page": 94
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "message-memory-programming",
+      "text": "Message Memory Programming (Using your Paddle)",
+      "page": 94
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Set the operating mode to CW.",
+        "Set the **[BK-IN]** button to Off.",
+        "Turn the internal Electronic Keyer “on” by pressing the **[KEYER]** button briefly, if necessary.",
+        "Press the **FH-2**’s **[MEM]** key."
+      ],
+      "page": 94
+    },
+    {
+      "type": "figure",
+      "src": "figures/message-memory-fh2-mem.png",
+      "alt": "The FH-2 keypad (LOCK switch ON/OFF) with the MEM key highlighted.",
+      "page": 94
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[1]** ~ **[5]** key on the **FH-2** to begin the memory storage process."
+      ],
+      "start": 5,
+      "page": 94
+    },
+    {
+      "type": "figure",
+      "src": "figures/message-memory-fh2-select.png",
+      "alt": "The FH-2 keypad (LOCK switch ON/OFF) with the keys 1 to 5 highlighted.",
+      "page": 94
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Send the desired message using your keyer paddle.",
+        "Press the **[MEM]** key on the **FH-2** once more at the end of your message. Up to 50 characters may be stored among the five memories."
+      ],
+      "start": 6,
+      "page": 94
+    },
+    {
+      "type": "figure",
+      "src": "figures/message-memory-fh2-end.png",
+      "alt": "The FH-2 keypad (LOCK switch ON/OFF) with the MEM key highlighted.",
+      "page": 94
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "items": [
+        "You must exercise care in sending to ensure that the spaces between letters and words are accurately done. If your timing is off, the spacing may not come out right in the stored message.",
+        "For ease in setting up the keyer memories, we recommend you set Menu item “**057 A1A F-TYPE**” and/or “**059 A1A R-TYPE**” to “**ACS**” (Automatic Character Spacing) while you are programming the keyer memories."
+      ],
+      "page": 94
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "checking-message-memory",
+      "text": "Checking the CW Memory Contents",
+      "page": 95
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Be sure that Break-in is still turned “off” by the **[BK-IN]** button.",
+        "Press the **[MONI]** button to enable the CW monitor.",
+        "Press the **FH-2**’s **[1]** ~ **[5]** key to check your work. You will hear the results in the sidetone, but no RF energy will be transmitted."
+      ],
+      "page": 95
+    },
+    {
+      "type": "figure",
+      "src": "figures/message-memory-fh2-check.png",
+      "alt": "The FH-2 keypad (LOCK switch ON/OFF) with the keys 1 to 5 highlighted.",
+      "page": 95
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "Adjust the monitor level using the **[MONI]** knob.",
+      "page": 95
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "message-memory-playback",
+      "text": "On-The-Air CW Message Playback",
+      "page": 95
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[BK-IN]** button to enable transmission. Either Full- or Semi-break-in will be engaged, depending on the setting of Menu item “**063 A1A BK-IN**”.",
+        "Press an **FH-2**’s **[1]** ~ **[5]** key to transmit the programmed message."
+      ],
+      "page": 95
+    },
+    {
+      "type": "figure",
+      "src": "figures/message-memory-fh2-play.png",
+      "alt": "The FH-2 keypad (LOCK switch ON/OFF) with the keys 1 to 5 highlighted.",
+      "page": 95
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "If you subsequently decide to use the “Text Memory” technique for message storage, on a particular memory register, the contents of a message stored using the keyer paddle input will not be transferred over when the Menu Mode Setting is changed to “**TEXT**”).",
+      "page": 95
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Transmitting in the Beacon Mode",
+      "text": "It is possible to automatically transmit a “Beacon” message repetitively. The message may be input either with the keyer paddle, or programmed using the MENU “TEXT” input method. The time delay between message repeats may be set anywhere between 1 ~ 690 seconds (1 ~ 240 seconds (1 sec/step) or 270 ~ 690 seconds (30 sec/step)) via Menu item “**022 KEY BEACON**”. If you do not wish the “Beacon” message to repeat, then, set this Menu item to “OFF”. Press a **[1]** ~ **[5]** key on the **FH-2** Remote Control Keypad, to select the register into which the Beacon message was stored. Repetitive transmissions of the Beacon message will begin. Press one of these keys once more to halt the Beacon transmissions.",
+      "page": 95
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "text-memory",
+      "text": "TEXT Memory",
+      "page": 96
+    },
+    {
+      "type": "p",
+      "text": "The four channels of CW message memory (up to 50 characters total) may also be programmed using the text-entry technique. This is somewhat slower than sending the message directly from your keyer paddle, but accuracy of character spacing is ensured. ***Example 1***: CQ CQ CQ DE W6DXC K} (20 characters)",
+      "page": 96
+    },
+    {
+      "type": "p",
+      "text": "You may also utilize another powerful feature of the CW Memory Keyer, the sequential Contest Number (“Countup”) feature. ***Example 2***: 599 10 200 **#** K} (15 characters)",
+      "page": 96
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "storing-text",
+      "text": "Storing Text into Memory",
+      "page": 96
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[MENU]** button briefly, to enter the Menu mode.",
+        "Rotate the **(VFO-A)[SELECT]** knob to select the CW Memory Register you wish to store the message in. For now, you are just selecting the message entry technique (Text entry).\n**025 KEY CW MEM1**\n**026 KEY CW MEM2**\n**027 KEY CW MEM3**\n**028 KEY CW MEM4**\n**029 KEY CW MEM5**",
+        "Rotate the **(VFO-B)[SELECT]** knob to set the selected Memory Register to “**TEXT**”. If you want to use the Text method for message entry on all memories, set all five Menu items (#025 ~ 029) to “**TEXT**”.",
+        "Press and hold in the **[MENU]** button for two seconds to save the new settings and exit."
+      ],
+      "page": 96
+    },
+    {
+      "type": "figure",
+      "src": "figures/text-memory-menu-controls.png",
+      "alt": "Front panel outline showing the (VFO-A)[SELECT] Knob, [MENU] Button and (VFO-B)[SELECT] Knob.",
+      "page": 96
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "text-message-programming",
+      "text": "Text Message Programming",
+      "page": 96
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Set the operating mode to CW.",
+        "Set the **[BK-IN]** button to “off”.",
+        "Turn the internal Electronic Keyer “on” by briefly pressing the **[KEYER]** button.",
+        "Press the **FH-2**’s **[MEM]** key."
+      ],
+      "page": 96
+    },
+    {
+      "type": "figure",
+      "src": "figures/text-memory-fh2-mem.png",
+      "alt": "The FH-2 keypad (LOCK switch ON/OFF) with the MEM key highlighted.",
+      "page": 96
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[1]** ~ **[5]** key on the **FH-2** to begin the memory storage process."
+      ],
+      "start": 5,
+      "page": 96
+    },
+    {
+      "type": "figure",
+      "src": "figures/text-memory-fh2-select.png",
+      "alt": "The FH-2 keypad (LOCK switch ON/OFF) with the keys 1 to 5 highlighted.",
+      "page": 96
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Use the **FH-2**’s **[◄]** and **[►]** keys to set the cursor position and use the **[▲]** and **[▼]** keys to choose the letter/number to be programmed in each slot of the memory. In the case of the second example above, the “**#**” character designates the slot where the Contest Number will appear."
+      ],
+      "start": 6,
+      "page": 96
+    },
+    {
+      "type": "figure",
+      "src": "figures/text-memory-fh2-arrows.png",
+      "alt": "The FH-2 keypad (LOCK switch ON/OFF) with the arrow keys highlighted.",
+      "page": 96
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "You may set the cursor position with the **(VFO-A)[SELECT]** knob, and then choose the letter/number with the **(VFO-B)[SELECT]** knob.",
+      "page": 96
+    },
+    {
+      "type": "figure",
+      "src": "figures/text-memory-display.png",
+      "alt": "The SUB DISPLAY windows during text entry: the left window shows CW-TEXT, the centre the CW Memory Register Number and Current Cursor Position (1-06), the right the Message with its Cursor (W6DXC_). Below, the (VFO-A)[SELECT] knob is used to Select the cursor position and the (VFO-B)[SELECT] knob to Choose the letter/number.",
+      "page": 96
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "When the message is complete, add the “**}**” character at the end to signify the termination of the message.",
+        "Press and hold in the **FH-2** **[MEM]** key for 2 seconds to exit, once all characters (including “**}**”) have been programmed."
+      ],
+      "start": 7,
+      "page": 97
+    },
+    {
+      "type": "figure",
+      "src": "figures/text-memory-fh2-exit.png",
+      "alt": "The FH-2 keypad (LOCK switch ON/OFF) with the MEM key highlighted.",
+      "page": 97
+    },
+    {
+      "type": "table",
+      "header": [
+        "Text",
+        "CW Code"
+      ],
+      "rows": [
+        [
+          "!",
+          "S̅N̅"
+        ],
+        [
+          "”",
+          "A̅F̅"
+        ],
+        [
+          "#",
+          "—"
+        ],
+        [
+          "$",
+          "S̅X̅"
+        ],
+        [
+          "%",
+          "K̅A̅"
+        ],
+        [
+          "&",
+          "A̅S̅"
+        ],
+        [
+          "’",
+          "W̅G̅"
+        ],
+        [
+          "(",
+          "K̅N̅"
+        ],
+        [
+          ")",
+          "K̅K̅"
+        ],
+        [
+          "*",
+          "—"
+        ],
+        [
+          "+",
+          "A̅R̅"
+        ],
+        [
+          ",",
+          "M̅I̅M̅"
+        ],
+        [
+          "–",
+          "D̅U̅"
+        ],
+        [
+          ".",
+          "A̅A̅A̅"
+        ],
+        [
+          "/",
+          "D̅N̅"
+        ],
+        [
+          ":",
+          "O̅S̅"
+        ],
+        [
+          ";",
+          "K̅R̅"
+        ],
+        [
+          "<",
+          "—"
+        ],
+        [
+          "=",
+          "B̅T̅"
+        ],
+        [
+          ">",
+          "—"
+        ],
+        [
+          "?",
+          "I̅M̅I̅"
+        ],
+        [
+          "@",
+          "@"
+        ],
+        [
+          "[",
+          "—"
+        ],
+        [
+          "\\",
+          "A̅L̅"
+        ],
+        [
+          "]",
+          "—"
+        ],
+        [
+          "^",
+          "—"
+        ],
+        [
+          "_",
+          "I̅Q̅"
+        ],
+        [
+          "}",
+          "—"
+        ]
+      ],
+      "page": 97,
+      "transcribed": true
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "checking-text-memory",
+      "text": "Checking the CW Memory Contents",
+      "page": 97
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Be sure that Break-in is still turned “off” by the **[BK-IN]** button.",
+        "Press the **[MONI]** button briefly, to enable the CW monitor.",
+        "Press an **FH-2** **[1]** ~ **[5]** key to check your work. You will hear the stored message with the CW monitor sidetone, but no RF energy will be transmitted."
+      ],
+      "page": 97
+    },
+    {
+      "type": "figure",
+      "src": "figures/text-memory-fh2-check.png",
+      "alt": "The FH-2 keypad (LOCK switch ON/OFF) with the keys 1 to 5 highlighted.",
+      "page": 97
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "Adjust the monitor level using the **[MONI]** knob.",
+      "page": 97
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "text-memory-playback",
+      "text": "On-The-Air CW Message Playback",
+      "page": 97
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[BK-IN]** button briefly to enable transmission. Either Full- or Semi-break-in will be engaged depending on the setting of Menu item “**063 A1A BK-IN**.”",
+        "Press the **FH-2**’s **[1]** ~ **[5]** key to transmit the programmed message."
+      ],
+      "page": 97
+    },
+    {
+      "type": "figure",
+      "src": "figures/text-memory-fh2-play.png",
+      "alt": "The FH-2 keypad (LOCK switch ON/OFF) with the keys 1 to 5 highlighted.",
+      "page": 97
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "If you subsequently decide to use the “Message Memory” technique for message storage, on a particular memory register, the contents of the message stored using text input will not be transferred over when you select the “Message Memory” technique (the Menu Mode Setting is set to “**MESSAGE**”).",
+      "page": 97
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "contest-number-programming",
+      "text": "Contest Number Programming",
+      "page": 97
+    },
+    {
+      "type": "p",
+      "text": "Use this process if you are starting a contest, or if you somehow get out of sync with the proper number in the middle of a contest.",
+      "page": 97
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[MENU]** button briefly, to enter the Menu mode.",
+        "Rotate the **(VFO-A)[SELECT]** knob to select Menu item “**024 KEY CONTEST**”.",
+        "Rotate the **(VFO-B)[SELECT]** knob to set the Contest Number to the desired value."
+      ],
+      "page": 97
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "Press the **[CLEAR]** button briefly (located above the **[CLAR(VFO-B)]** knob), to reset the Contest Number to “**1**”.",
+      "page": 97
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press and hold in the **[MENU]** button for two seconds to store the new number and exit to normal operation."
+      ],
+      "start": 4,
+      "page": 97
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "decrementing-the-contest-number",
+      "text": "Decrementing the Contest Number",
+      "page": 97
+    },
+    {
+      "type": "p",
+      "text": "Use this process if the current contest number gets ahead of the actual number you want to send (in case of a duplicate QSO, for example).",
+      "page": 97
+    },
+    {
+      "type": "p",
+      "text": "Press the **FH-2** control’s **[DEC]** key. The current Contest Number will be reduced by one. Press the **[DEC]** button briefly, as many times as necessary, to reach the desired number. If you go too far, use the “Contest Number Programming” technique desireded at the left.",
+      "page": 97
+    },
+    {
+      "type": "figure",
+      "src": "figures/contest-number-fh2-dec.png",
+      "alt": "The FH-2 keypad (LOCK switch ON/OFF) with the DEC key highlighted.",
+      "page": 97
+    }
+  ]
+}
