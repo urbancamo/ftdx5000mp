@@ -1,0 +1,2 @@
+docs/assets/*.pdf filter=lfs diff=lfs merge=lfs -text
+packages/manual/content/**/*.png filter=lfs diff=lfs merge=lfs -text

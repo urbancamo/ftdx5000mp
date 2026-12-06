@@ -1,0 +1,102 @@
+# CLAUDE.md
+
+Project guidance for AI agents working in this repository.
+
+## What this is
+
+The definitive online manual for the Yaesu **FTDX5000** series (FTDX5000, FTDX5000D, FTDX5000MP) HF transceiver:
+the official operating manual converted to a web site, plus a public "Ask" feature where Claude answers questions
+from a search index of that content, citing and hyperlinking every source.
+
+Requirements and plan: `docs/requirements/convert-manual/` (`requirements.md`, `plan.md`).
+Source PDF: `docs/assets/FTDX5000_OM_ENG_EH036H207.pdf` (Git LFS).
+
+**Current phase: the manual only.** External sources (groups.io first, then other web sources) come later through
+a scheduled ingest. Build everything so that adding a source is a new adapter, not a redesign — see
+"Source-agnostic core" below.
+
+## Layout
+
+A pnpm + Turborepo monorepo, the same framework as `~/code/sorcerers-cave`:
+
+- `packages/corpus` — the source-agnostic contract: `Document`, `Block`, `Chunk`, `Attribution`, plus pure helpers
+  (chunking, inline-text parsing). Pure TypeScript, no I/O.
+- `packages/manual` — the converted manual as reviewed `Document`s (`content/`, figures beside them) and a typed loader.
+- `packages/manual-convert` — the PDF → `Document` pipeline (Node scripts; scratch output goes to the ignored `work/`).
+- `apps/web` — *(planned)* React 19 + Vite + Tailwind 4 SPA with a co-located Convex backend in `apps/web/convex`
+  (search index, Ask action, rate limits, anonymous auth, crons for ingest).
+- Future source adapters go in their own packages (e.g. `packages/source-groupsio`), each producing corpus `Document`s.
+- `docs/` — `requirements/<topic>/` (requirements + plan per piece of work), `specs/`, `assets/`, `deployment/`.
+
+## Commands
+
+```bash
+pnpm install
+pnpm test          # all packages via turbo
+pnpm typecheck
+# once apps/web exists:
+pnpm --filter web convex   # Convex dev deployment, keeps functions in sync
+pnpm --filter web dev      # http://localhost:5173
+```
+
+## Rules
+
+### Attribution is structural, never optional
+
+Every piece of content carries its author, title and a link (`Attribution` in `packages/corpus`). Nothing is stored,
+indexed or shown without it. The manual is attributed to Yaesu Musen Co., Ltd. and links to its HTML section anchor and
+the PDF page. Every Ask answer cites the chunks it used, as numbered, hyperlinked footnotes naming the author. If a
+change would let content reach the index or the page without attribution, it is wrong.
+
+### Source-agnostic core
+
+`packages/corpus`, the Convex search/index tables and the Ask flow must not special-case the manual. They work on
+`Document`/`Chunk` and branch only on `source` and `authority` (`official` vs `community`). Source-specific code lives in
+that source's package (conversion, fetching, cleaning) and ends by emitting `Document`s. Community content never edits
+manual text: it is a separate `Document`, optionally linked to manual sections via `relatesTo`, and always shown with a
+"community" badge.
+
+### Manual fidelity
+
+`packages/manual/content` is the source of truth for the site. Its wording must match the PDF; every block keeps its
+`pdfPage`. Once a section has been reviewed by a human it is marked reviewed and the pipeline must not overwrite it —
+re-running conversion produces a diff to inspect, not a silent replacement. Corrections and errata are added as
+attributed notes, not by changing Yaesu's text. Tables (menu settings, CAT commands, specifications) are checked cell by cell.
+
+### Claude API
+
+- Calls run only inside Convex actions (or pipeline scripts); the key lives in the Convex environment / local env,
+  never in the client.
+- Use the official `@anthropic-ai/sdk`. Model IDs are set in one place; never hard-code them at call sites.
+- Pass the model call in as a function (as `ModelCall` in sorcerers-cave `storyWriter.ts`) so logic is testable without
+  the API, and record tokens and cost for every call.
+- Answers are grounded: retrieved chunks go in as documents with citations enabled; if retrieval finds nothing
+  relevant, say so rather than answering from general knowledge.
+
+### Public site: rate limits on everything that costs money
+
+Every endpoint that calls Claude or an embedding API goes through the rate limiter (modelled on sorcerers-cave
+`convex/rateLimits.ts`: fixed-window counters per user **and** a site-wide cap, since anonymous accounts are free),
+plus a daily spend cap. Cap question length and `max_tokens`.
+
+### Rendering third-party text
+
+Never `dangerouslySetInnerHTML`. Content is rendered from `Block`s with the restricted inline markup
+(`**bold**`, `*italic*`, `` `code` ``); links are rendered by the app, with `rel="noopener nofollow"` for community sources.
+
+### Keep the docs in step
+
+When a change alters behaviour described in `docs/requirements/<topic>/plan.md` or a spec in `docs/specs/`, update it in
+the same change. New pieces of work get their own `docs/requirements/<topic>/` folder with `requirements.md` and `plan.md`.
+
+## Convex
+
+This project uses [Convex](https://convex.dev) as its backend.
+
+When working on Convex code, **always read
+`convex/_generated/ai/guidelines.md` first** for important guidelines on
+how to correctly use Convex APIs and patterns. The file contains rules that
+override what you may have learned about Convex from training data.
+
+Convex agent skills for common tasks can be installed by running
+`npx convex ai-files install`.
