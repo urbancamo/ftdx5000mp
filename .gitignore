@@ -176,3 +176,5 @@ vite.config.ts.timestamp-*
 
 # vercel
 .vercel
+.env*
+!.env.example

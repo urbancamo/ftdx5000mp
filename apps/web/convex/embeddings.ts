@@ -117,3 +117,22 @@ export async function indexEmbeddings(ctx: ActionCtx, embed: EmbedCall): Promise
   if (tokens > 0) await ctx.runMutation(internal.embeddings.logUsage, { model, items: embedded, tokens, costUsd });
   return { embedded, tokens, costUsd, ...(limited ? { continuesAt: new Date(Date.now() + EMBED_RETRY_MS).toISOString() } : {}) };
 }
+
+/**
+ * Diagnostic for tuning MIN_VECTOR_SCORE: the top vector hits for each question, with scores. Embeds the questions
+ * (a few tokens each) but does not call Claude. `npx convex run embeddings:probe '{"questions":["…"]}'`
+ */
+export const probe = internalAction({
+  args: { questions: v.array(v.string()), limit: v.optional(v.number()) },
+  handler: async (ctx, { questions, limit = 5 }): Promise<{ question: string; hits: { score: number; heading: string }[] }[]> => {
+    const e = await voyageEmbed(questions.slice(0, 20), "query");
+    await ctx.runMutation(internal.embeddings.logUsage, { model: e.model, items: 0, tokens: e.tokens, costUsd: embedCostUsd(e.tokens) });
+    const out = [];
+    for (const [i, question] of questions.slice(0, 20).entries()) {
+      const hits = await ctx.vectorSearch("embeddings", "by_embedding", { vector: e.vectors[i]!, limit });
+      const passages = await ctx.runQuery(internal.ask.hydrate, { ids: hits.map((h) => h._id) });
+      out.push({ question, hits: hits.map((h, j) => ({ score: Math.round(h._score * 1000) / 1000, heading: passages[j]?.heading.join(" › ") ?? "?" })) });
+    }
+    return out;
+  },
+});
