@@ -1,0 +1,94 @@
+# groups.io: plan
+
+Requirements: [`requirements.md`](requirements.md). The API notes from the earlier survey are in
+[`../convert-manual/plan.md`](../convert-manual/plan.md) §4.3 (auth, `downloadarchives`, `getmessages`/`gettopics`
+paging, message fields, 429 back-off).
+
+## Phase 0: access and consent (owner)
+
+- Ask the FTdx-5000 owner/moderators for agreement; record it in `docs/CATALOG.md` (`groupsio` entry).
+- Create an API key on the member account; store it as `GROUPSIO_API_KEY` in the Convex environment and in the local
+  `.env` (never in the repo). Check the account's `archives_visible` and `download_archives` with a first API call.
+- Confirm the message permalink pattern against a real message (`https://groups.io/g/FTdx-5000/message/<msg_num>`
+  expected) and the topic pattern (`/topic/<topic_id>`).
+
+## Phase 1: pilot (offline, no site changes)
+
+1. Fetch about 200 recent topics with their messages through the API (`gettopics`, then `getmessages` per topic)
+   into `packages/source-groupsio/work/` (ignored).
+2. Clean (below), triage and summarise them with scripts in `packages/source-groupsio`.
+3. A local review page (like the manual's `preview.ts`): each thread with its triage labels, summary and cited posts.
+4. The owner labels about 100 threads (keep / drop, type, outcome); measure triage precision and recall against them
+   and tune the prompt until dropped threads are rarely useful ones.
+5. Measure tokens per thread and project the cost of the full backfill. Owner approves before Phase 2.
+
+## The adapter: `packages/source-groupsio`
+
+- **API client** (`fetch`, Bearer key, cursor paging, exponential back-off on 429) and an mbox reader for the backfill
+  archive from `downloadarchives`.
+- **Cleaning** (pure, tested): HTML to plain text; strip quoted replies (`>` lines, "On … wrote:" blocks, quoted
+  digests), signatures (`-- ` and common sign-off patterns, callsign/73 blocks), group footers and attachments
+  notices; collapse whitespace. Keep the message's own text only.
+- **Mapping** to corpus `Document`s, one per topic:
+  - `id` `groupsio/FTdx-5000/<topic_id>`, `source: 'groupsio'`, `authority: 'community'`, `collection:
+    'groupsio-ftdx-5000'`.
+  - `attribution`: the topic's subject as title, the topic URL, author = the opening post's author, `container`
+    `{ title: 'FTdx-5000 group (groups.io)', url: 'https://groups.io/g/FTdx-5000' }`, `publishedAt`/`updatedAt`.
+  - Blocks: the summary first (a `note` labelled "Summary (generated)"), then one block group per post: a heading
+    anchored `msg-<msg_num>` with author and date, and the cleaned text as `quote` blocks whose `cite` is the post's own
+    `Attribution` (author, message URL). Chunks are cut at post boundaries so each chunk's anchor and attribution is one
+    post.
+  - `relatesTo`: manual section ids from triage.
+- Content is not committed to the repo (unlike the manual): it is fetched and stored in Convex, which is the store for
+  this source.
+
+## Triage and summary (Claude)
+
+- **Triage** per thread, Haiku 5.5, structured output: `relevant` (bool), `kind` (answered-question, fault-fix,
+  modification, setup, cat-software, opinion, other), `outcome` (confirmed, suggested, unresolved), `agreeing` (count
+  of distinct members confirming), `firmware`/serial caveats, `relatesTo` (chosen from the library outline), `topics`
+  tags. Only relevant threads go further.
+- **Summary** per relevant thread, Sonnet 5.5, with the posts as documents and citations enabled: problem, what was
+  suggested, what worked and who confirmed it, caveats, and any statement that contradicts the library (the matching
+  manual passages are retrieved and passed in, so contradictions can be named). Each sentence must cite a post; a
+  summary with uncited sentences is rejected.
+- Model ids live in one config module beside `askConfig.ts`; calls are injected (`ModelCall`) so the logic is tested
+  without the API; every call's tokens and cost go to `usageLog` (new kinds `triage`, `summary`).
+- The backfill uses the Message Batches API (half price); daily updates use ordinary calls.
+
+## Backend (Convex)
+
+- Tables gain what the corpus already allows: community documents in `documents`/`chunks`/`embeddings` with
+  `collection: 'groupsio-ftdx-5000'`. New fields on `documents` (optional, source-agnostic): `kind`, `outcome`,
+  `agreeing`, `withdrawn`.
+- `sourceState` table: per source, the last `msg_num`/`updated` seen, so the cron fetches only new messages and
+  re-processes only topics that changed.
+- **Cron** (daily, `crons.ts`): `groupsio.sync` fetches new messages, re-cleans, re-triages and re-summarises changed
+  topics, upserts, then `embedMissing`. Under its own daily budget (`INGEST_BUDGET_CENTS`) in the rate limiter.
+- **Withdrawal**: `withdrawn` on a document or an author list in `withdrawnAuthors`; search, vector hydration and Ask
+  skip them; sync never re-adds them. An internal mutation to withdraw by topic or author.
+
+## Retrieval and Ask
+
+- Hybrid retrieval as now, with official chunks boosted in the fusion and community chunks weighted by `outcome` and
+  `agreeing`; unresolved and opinion threads only fill remaining slots.
+- Passages from community sources go to Claude labelled "Community post by <author>, FTdx-5000 group, <date>". The system
+  prompt already says to prefer Yaesu's text; it adds: report community experience as "members report…", name the
+  author, and say when it disagrees with the manual.
+- Answers cite posts (the quote blocks), so footnotes name the member and link to the message on groups.io
+  (`rel="noopener nofollow"`).
+
+## Web
+
+- `/community` lists threads by kind and outcome; `/community/<topic_id>` shows the summary (labelled), the reliability
+  labels and short excerpts linking to each post on groups.io.
+- Manual section pages show "Community notes (N)" for threads whose `relatesTo` includes them.
+- Search gets a "Community" chip (the collection filter already exists); results carry the community badge.
+- The About page names the group, credits its members and explains withdrawal.
+
+## Order of work
+
+0. Access and consent (owner). 1. Pilot and labelled evaluation, cost estimate (owner approves).
+2. Adapter, cleaning and mapping, with tests. 3. Triage/summary pipeline with batch backfill.
+4. Convex tables, sync cron, withdrawal. 5. Retrieval weighting and Ask prompt. 6. Web pages.
+7. Docs: catalogue entry to "in use", CLAUDE.md layout, deployment notes.
