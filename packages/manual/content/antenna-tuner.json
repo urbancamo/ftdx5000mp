@@ -1,0 +1,180 @@
+{
+  "id": "manual/antenna-tuner",
+  "source": "manual",
+  "authority": "official",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/manual/antenna-tuner",
+    "title": "FTDX5000 Operating Manual — Using the Automatic Antenna Tuner"
+  },
+  "path": [],
+  "pages": [
+    72,
+    73
+  ],
+  "reviewed": false,
+  "accepted": [
+    "…will occur yet [the] icon will appear…"
+  ],
+  "figures": {
+    "figures/atu-controls.png": {
+      "page": 72,
+      "box": [
+        296,
+        282,
+        527,
+        394
+      ]
+    },
+    "figures/atu-figure-1.png": {
+      "page": 73,
+      "box": [
+        130,
+        204,
+        490,
+        390
+      ]
+    },
+    "figures/atu-figure-2.png": {
+      "page": 73,
+      "box": [
+        130,
+        404,
+        490,
+        603
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "The Automatic Antenna Tuner (“ATU”) built into each FTDX5000 is crafted to ensure a 50-Ohm load for the final amplifier stage of the transmitter. We recommend the ATU be used whenever you operate the FTDX5000.",
+      "page": 72
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "The ATU of the FTDX5000, being located inside the station, only adjusts the impedance presented to the transmitter at the station end of your coaxial cable feedline. It does not “tune” the SWR at the antenna feedpoint itself. When designing and building your antenna system, we recommend that every effort be made to ensure a low SWR at the antenna feedpoint.",
+        "The ATU of the FTDX5000 includes 100 memories for tuning data. Eleven of these memories are allocated, one per Amateur band, so that each band has at least one setting preset for use on that band. The remaining 89 memories are reserved for the 89 most-recent tuning points, allowing quick frequency change without the need to retune the ATU.",
+        "The ATU in the FTDX5000 is designed to match impedances within the range of 16.5 Ohms to 150 Ohms, corresponding to an SWR of 3:1 or less on the HF amateur bands (6 meter amateur band: 25 Ohms to 100 Ohms, corresponding to an SWR of 2:1 or less). Accordingly, simple non-resonant whip antennas, along with random-length wires and the “G5RV” antenna (on most bands) may not be within the impedance matching range of the ATU."
+      ],
+      "page": 72
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "atu-operation",
+      "text": "ATU Operation",
+      "page": 72
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Rotate the **[RF PWR]** knob fully clockwise (to the right).",
+        "Use the Main Tuning Dial knob to set the radio to the desired operating frequency within the Amateur band.",
+        "Press the **[TUNE]** button briefly to place the ATU in the transmit line (no adjustment/tuning will occur yet). The “`TUNER`” icon will appear in the display."
+      ],
+      "page": 72
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Quick Point",
+      "text": "The brief press of the **[TUNE]** button will turn the tuner on, and the microprocessor will automatically select the tuning point closest to the current operating frequency.",
+      "page": 72
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press and hold in the **[TUNE]** button for two seconds to begin automatic tuning. The transmitter will be engaged, and the “`TUNER`” icon will blink while tuning is in progress. When the optimum tuning point has been reached, the radio will return to receive, and the “`TUNER`” icon will again glow steadily (instead of blinking).",
+        "To disconnect the ATU from the transmit line, press the **[TUNE]** button briefly. The “`TUNER`” icon will turn off, confirming that the ATU has been turned off. In the “Off” mode, the transceiver will be directly connected to the coaxial cable connected to your antenna, and it will operate based on whatever impedance is present at the station end of the coax."
+      ],
+      "start": 4,
+      "page": 72
+    },
+    {
+      "type": "figure",
+      "src": "figures/atu-controls.png",
+      "alt": "Front panel outline showing the [TUNE] Button and [RF PWR] Knob.",
+      "page": 72
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "The ATU circuit is located between the final amplifier and the rear-panel antenna jack; reception is not affected by the ATU.",
+      "page": 72
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Quick Point",
+      "text": "As shipped from the factory, only one ATU alignment point is saved on each Amateur band. This was memorized during the final alignment and performance verification stages on the production line.",
+      "page": 72
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "Please check the operating frequency before beginning the tuning process, to be sure you are not interfering with others who may already be using the frequency.",
+      "page": 72
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Terminology",
+      "text": "Antenna Tuner Memories: The microprocessor of the ATU makes a note of the positions of the tuning capacitors and the selected inductors, and stores the data for each 10 kHz window in which tuning has occurred. This eliminates the need to re-tune every time you return to a frequency on which you already have completed the tuning process.",
+      "page": 72
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "about-atu-operation",
+      "text": "About ATU Operation",
+      "page": 73
+    },
+    {
+      "type": "p",
+      "text": "Figure 1 depicts a situation where normal tuning of the ATU has been successfully completed, and the tuning data has been stored in the ATU memory. The antenna system as seen by the transmitter is shown.",
+      "page": 73
+    },
+    {
+      "type": "p",
+      "text": "In Figure 2, the operator has changed frequency, and the “`HI-SWR`” icon is shown. The operator presses and holds in the **[TUNE]** button for two seconds to begin impedance matching using the ATU.",
+      "page": 73
+    },
+    {
+      "type": "p",
+      "text": "If a high SWR condition exists (above 3:1), corrective action must be taken in the antenna system to bring the impedance closer to 50 Ohms. The ATU will refuse to memorize settings on frequencies where the SWR exceeds 3:1. The high SWR may indicate a mechanical failure in the antenna or feed system, and such failures can lead to the generation of spurious signals causing TVI, etc.",
+      "page": 73
+    },
+    {
+      "type": "figure",
+      "src": "figures/atu-figure-1.png",
+      "alt": "Graph of SWR (SWR: 1.0, SWR: 1.5, SWR: 2.0) against Frequency. The Feed Point SWR curve dips between 2.0 at the band edges; the SWR after ATU Tuning stays close to 1.0 across the band, made up of overlapping memorized tuning windows.",
+      "caption": "Figure 1",
+      "page": 73
+    },
+    {
+      "type": "figure",
+      "src": "figures/atu-figure-2.png",
+      "alt": "Graph of SWR (SWR: 1.0, SWR: 2.0, SWR: 3.0) against Frequency. The Memorized ATU Tuning curve reaches SWR: 3.0 at the new frequency, where “The “HI-SWR” icon appears on the display when you transmit on this frequency”; the Retuned Setting curve brings the SWR there back to 1.0.",
+      "caption": "Figure 2",
+      "page": 73
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "About ATU Memories",
+      "text": "**SWR (Post-tuning) Less than 1.5:1**\nThe tuning settings are committed to the ATU memory.\n**SWR (Post-tuning) Greater than 1.5:1**\nTuning data will not be retained in memory. If you return to the same frequency, the tuning process must be repeated.\n**SWR (Post-tuning) Greater than 3:1**\nThe “`HI-SWR`” icon will light up, and tuning settings, if achieved, will not be memorized. Please investigate and resolve the high SWR condition before attempting further operation using this antenna.",
+      "page": 73
+    }
+  ]
+}

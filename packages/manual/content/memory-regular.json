@@ -1,0 +1,309 @@
+{
+  "id": "manual/memory-regular",
+  "source": "manual",
+  "authority": "official",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/manual/memory-regular",
+    "title": "FTDX5000 Operating Manual — Regular Memory Operation"
+  },
+  "path": [
+    "Memory Operation"
+  ],
+  "pages": [
+    102,
+    103,
+    104
+  ],
+  "reviewed": false,
+  "accepted": [
+    "missing:a",
+    "missing:m"
+  ],
+  "figures": {
+    "figures/memory-storage-controls.png": {
+      "page": 102,
+      "box": [
+        294,
+        152,
+        527,
+        262
+      ]
+    },
+    "figures/memory-recall-controls.png": {
+      "page": 102,
+      "box": [
+        294,
+        390,
+        527,
+        520
+      ]
+    },
+    "figures/memory-check-controls.png": {
+      "page": 103,
+      "box": [
+        323,
+        132,
+        556,
+        244
+      ]
+    },
+    "figures/memory-erase-controls.png": {
+      "page": 103,
+      "box": [
+        323,
+        449,
+        556,
+        570
+      ]
+    },
+    "figures/memory-to-vfo-controls.png": {
+      "page": 104,
+      "box": [
+        294,
+        122,
+        527,
+        250
+      ]
+    },
+    "figures/memory-tune-controls.png": {
+      "page": 104,
+      "box": [
+        294,
+        465,
+        527,
+        570
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "regular-memory-operation",
+      "text": "Regular Memory Operation",
+      "page": 102
+    },
+    {
+      "type": "p",
+      "text": "The Regular Memory of the FTDX5000 allows storage and recall of up to 99 memories, each storing frequency, mode, and a wide variety of status information detailed previously. Memories may be grouped into as many as six Memory Groups. Additionally, you get nine pairs of band-limit (PMS) memories, and five QMB (Quick Memory Bank) memories.",
+      "page": 102
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "memory-storage",
+      "text": "Memory Storage",
+      "page": 102
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Set VFO-A up with frequency, mode, and status information, the way you want to have it stored.",
+        "Press the **[A►M]** button briefly (the current channel number will start blinking in the small window at the lower right corner of the display), and the contents of the current memory channel will be shown on the **SUB DISPLAY-I**.",
+        "Rotate the **[CLAR(VFO-B)]** knob to select the memory channel onto which you wish to store the data. If you have selected a channel in which data is already stored, that frequency will appear on the **SUB DISPLAY-I** window.",
+        "Press and hold in the **[A►M]** button for two seconds to store the frequency and other data into the selected memory channel. A double beep will confirm that you have held the **[A►M]** button in long enough."
+      ],
+      "page": 102
+    },
+    {
+      "type": "figure",
+      "src": "figures/memory-storage-controls.png",
+      "alt": "Front panel outline showing the [A►M] Button and [CLAR(VFO-B)] Knob.",
+      "page": 102
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "memory-channel-recall",
+      "text": "Memory Channel Recall",
+      "page": 102
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[V/M]** button briefly, if necessary, to enter the Memory mode. The memory channel data will be shown on the VFO-A frequency display field, and the “`M R`” icon and memory channel number will appear in the small window at the lower right corner of the display.",
+        "Press and hold the **[BAND/MCH]** button for two seconds. The **[BAND/MCH]** button glows yellow, indicating that you are ready to select a memory channel using the **[CLAR(VFO-B)]** knob.",
+        "After pressing the **[BAND/MCH]** button, you may rotate the **[CLAR(VFO-B)]** knob to select the desired memory channel."
+      ],
+      "page": 102
+    },
+    {
+      "type": "figure",
+      "src": "figures/memory-recall-controls.png",
+      "alt": "Front panel outline showing the [CLAR/GRP] Button, [BAND/MCH] Button, [V/M] Button and [CLAR(VFO-B)] Knob.",
+      "page": 102
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "To work within a particular Memory Group (described on page 105), press and hold the **[CLAR/GRP]** button for two seconds (the button will glow yellow), then rotate the **[CLAR(VFO-B)]** knob to select the desired Memory Group. Now press and hold the **[BAND/MCH]** button for two seconds (the **[BAND/MCH]** button will glow yellow). You may now choose the memory channel within the selected Memory Group.",
+      "page": 102
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "checking-a-memory-channel",
+      "text": "Checking a Memory Channel’s Status",
+      "page": 103
+    },
+    {
+      "type": "p",
+      "text": "Before programming a channel into memory, you can check the current contents of that channel without the danger of overwriting the channel accidentally.",
+      "page": 103
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[A►M]** button briefly.\nThe data stored in the currently-selected memory channel will be displayed in the **SUB DISPLAY-I** window. However, since you are only checking the contents of the memory channel, your radio will not have moved to the memory channel’s frequency.",
+        "Rotate the **[CLAR(VFO-B)]** knob to select a different memory channel. To exit from the Memory Check mode, press the **[A►M]** button briefly, once more."
+      ],
+      "page": 103
+    },
+    {
+      "type": "figure",
+      "src": "figures/memory-check-controls.png",
+      "alt": "Front panel outline showing the [A►M] Button and [CLAR(VFO-B)] Knob.",
+      "page": 103
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "While the Memory Check function is engaged, the memory channel number will blink in the multi-panel window.",
+        "While operating in the VFO mode, using Memory Check, you may store the current contents of the VFO-A register into the selected memory by pressing and holding in the **[A►M]** button for two seconds (listen for the double beep). Conversely, if you wish to write the contents of the current memory into the VFO-A register, press and hold in the **[M►A]** button for two seconds."
+      ],
+      "page": 103
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "erasing-memory-channel-data",
+      "text": "Erasing Memory Channel Data",
+      "page": 103
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[A►M]** button briefly.\nThe data stored in the currently-selected memory channel will be displayed in the **SUB DISPLAY-I** window.",
+        "Rotate the **[CLAR(VFO-B)]** knob to select the memory channel that you would like to erase.",
+        "Press the **[LOCK]** button briefly, to erase the contents of the selected memory channel."
+      ],
+      "page": 103
+    },
+    {
+      "type": "figure",
+      "src": "figures/memory-erase-controls.png",
+      "alt": "Front panel outline showing the [LOCK] Button, [A►M] Button and [CLAR(VFO-B)] Knob.",
+      "page": 103
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "After erasure, only the memory channel number will remain. The frequency data will disappear from the display.",
+        "If you make a mistake and wish to restore the memory contents, just repeat steps (1) through (3) above."
+      ],
+      "page": 103
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "moving-memory-data-to-vfo-a",
+      "text": "Moving Memory Data to the VFO-A",
+      "page": 104
+    },
+    {
+      "type": "p",
+      "text": "You may transfer the contents of the currently selected memory channel into the Main band (VFO-A) register, if you like.",
+      "page": 104
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[V/M]** button briefly, as necessary, to enter the Memory mode. The memory channel number will appear in the small window at the lower right corner of the display.",
+        "Press and hold the **[BAND/MCH]** button for two second. The **[BAND/MCH]** button will glow yellow, indicating that you are ready to select a memory channel using the **[CLAR(VFO-B)]** knob.",
+        "Rotate the **[CLAR(VFO-B)]** knob to select the memory channel you wish to transfer to VFO-A.",
+        "Press and hold in the **[M►A]** button for two seconds, until you hear the double beep. The data in the selected memory channel will now be transferred to the VFO-A."
+      ],
+      "page": 104
+    },
+    {
+      "type": "figure",
+      "src": "figures/memory-to-vfo-controls.png",
+      "alt": "Front panel outline showing the [V/M] Button, [BAND/MCH] Button, [M►A] Button and [CLAR(VFO-B)] Knob.",
+      "page": 104
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "The transfer of data to the VFO-A does not affect the original contents of the memory channel. This is a “copy” function that leaves the memory contents unchanged.",
+      "page": 104
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "memory-tune-operation",
+      "text": "Memory Tune Operation",
+      "page": 104
+    },
+    {
+      "type": "p",
+      "text": "You may freely tune the frequency off of any memory channel in a “Memory Tune” mode. This is similar to VFO operation. So long as you do not over-write the contents of the current memory, Memory Tune operation will not alter the contents of the memory channel.",
+      "page": 104
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[V/M]** button briefly, to recall any memory channel.",
+        "Rotate the Main Tuning Dial knob and you will see that the memory channel frequency is changing."
+      ],
+      "page": 104
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "The “`M T`” icon will replace the “`M R`” icon in the small window at the lower right corner of the display, indicating you are in the “Memory Tune” mode.",
+        "During Memory Tune operation, you may change operating modes, and engage the Clarifier, if desired."
+      ],
+      "page": 104
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[V/M]** button briefly to return to the originally-memorized frequency of the current memory channel. One more brief press of the **[V/M]** button will return you to VFO operation."
+      ],
+      "start": 3,
+      "page": 104
+    },
+    {
+      "type": "figure",
+      "src": "figures/memory-tune-controls.png",
+      "alt": "Front panel outline showing the [V/M] Button and Main Tuning Dial Knob.",
+      "page": 104
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "Computer software programs utilizing the CAT system interface port may presume that the transceiver is operating in the VFO mode for certain features like “band mapping” and/or frequency logging. Because the “Memory Tune” mode so closely resembles the VFO mode, be sure that you have the FTDX5000 operating in a control mode compatible with your software requirements. Use the VFO mode if you’re not sure.",
+      "page": 104
+    }
+  ]
+}

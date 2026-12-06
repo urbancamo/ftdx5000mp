@@ -1,0 +1,55 @@
+import { chunkDocument } from './chunk.ts';
+import { parseInline } from './inline.ts';
+import type { Document } from './types.ts';
+
+describe('parseInline', () => {
+  it('parses bold, italic, bold-italic, code and line breaks', () => {
+    expect(parseInline('Press **[MENU]** then *wait*.\n`MONI` ***now***')).toEqual([
+      { kind: 'text', text: 'Press ' },
+      { kind: 'strong', children: [{ kind: 'text', text: '[MENU]' }] },
+      { kind: 'text', text: ' then ' },
+      { kind: 'em', children: [{ kind: 'text', text: 'wait' }] },
+      { kind: 'text', text: '.' },
+      { kind: 'br' },
+      { kind: 'code', text: 'MONI' },
+      { kind: 'text', text: ' ' },
+      { kind: 'strong', children: [{ kind: 'em', children: [{ kind: 'text', text: 'now' }] }] },
+    ]);
+  });
+  it('keeps unmatched markers as text, and never emits HTML', () => {
+    expect(parseInline('5 * 3 <b>')).toEqual([{ kind: 'text', text: '5 * 3 <b>' }]);
+  });
+  it('allows code inside bold', () => {
+    expect(parseInline('**a `B` c**')).toEqual([{ kind: 'strong', children: [{ kind: 'text', text: 'a ' }, { kind: 'code', text: 'B' }, { kind: 'text', text: ' c' }] }]);
+  });
+});
+
+const doc: Document = {
+  id: 'manual/x', source: 'manual', authority: 'official', path: ['Chapter'],
+  attribution: { author: { name: 'Yaesu' }, url: '/manual/x', title: 'Manual — X' },
+  blocks: [
+    { type: 'p', text: 'Intro.', page: 1 },
+    { type: 'heading', level: 2, id: 'a', text: 'A **one**', page: 1 },
+    { type: 'p', text: 'x'.repeat(30), page: 1 },
+    { type: 'p', text: 'y'.repeat(30), page: 2 },
+    { type: 'figure', src: 'f.png', alt: 'secret alt', page: 2 },
+    { type: 'heading', level: 3, id: 'b', text: 'B', page: 2 },
+    { type: 'p', text: 'z', page: 3 },
+    { type: 'heading', level: 2, id: 'c', text: 'C', page: 3 },
+    { type: 'p', text: 'w', page: 3 },
+  ],
+};
+
+describe('chunkDocument', () => {
+  const chunks = chunkDocument(doc, { maxChars: 40 });
+  it('splits at headings and at the size limit, never inside a block', () => {
+    expect(chunks.map((c) => c.heading)).toEqual([['Manual — X'], ['Manual — X', 'A one'], ['Manual — X', 'A one'], ['Manual — X', 'A one', 'B'], ['Manual — X', 'C']]);
+  });
+  it('records anchors and printed pages', () => {
+    expect(chunks.map((c) => [c.anchor, c.pages])).toEqual([[undefined, [1]], ['a', [1]], ['a', [2]], ['b', [3]], ['c', [3]]]);
+  });
+  it('prefixes the heading path and leaves alt text out', () => {
+    expect(chunks[3]!.text).toBe('Manual — X › A one › B\nz');
+    expect(chunks.map((c) => c.text).join()).not.toContain('secret alt');
+  });
+});

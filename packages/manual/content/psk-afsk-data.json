@@ -1,0 +1,211 @@
+{
+  "id": "manual/psk-afsk-data",
+  "source": "manual",
+  "authority": "official",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/manual/psk-afsk-data",
+    "title": "FTDX5000 Operating Manual — PSK and Other AFSK-Based Data Modes"
+  },
+  "path": [],
+  "pages": [
+    112,
+    113
+  ],
+  "reviewed": false,
+  "accepted": [
+    "missing:available",
+    "missing:interface",
+    "missing:item",
+    "missing:menu",
+    "missing:tnc",
+    "missing:values"
+  ],
+  "figures": {
+    "figures/psk-connections.png": {
+      "page": 112,
+      "box": [
+        43,
+        91,
+        527,
+        304
+      ]
+    },
+    "figures/afsk-interface-connections.png": {
+      "page": 113,
+      "box": [
+        74,
+        97,
+        556,
+        295
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "psk-operation",
+      "text": "PSK Operation",
+      "page": 112,
+      "transcribed": true
+    },
+    {
+      "type": "p",
+      "text": "PSK operation is easily accomplished on the FTDX5000 by connecting your TNC (Terminal Node Controller) to the transceiver, as in the illustration.",
+      "page": 112
+    },
+    {
+      "type": "figure",
+      "src": "figures/psk-connections.png",
+      "alt": "The transceiver’s rear-panel PACKET jack wired to a TNC’s PTT, DATA OUT and DATA IN. PACKET JACK pins ① to ⑤ (Pin 1 (DATA IN), Pin 2 (GND), Pin 3 (PACKET PTT), Pin 4 (DATA OUT), Pin 5 (BUSY)) connect to the TNC’s DATA OUT, GND, PTT and DATA IN (SQL Control).",
+      "page": 112
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "psk-setup",
+      "text": "PSK Setup (Including Subcarrier Frequency)",
+      "page": 112
+    },
+    {
+      "type": "p",
+      "text": "Before operation can commence, some basic setup procedures must be performed, using the Menu, to configure your radio for the desired data mode.",
+      "page": 112
+    },
+    {
+      "type": "table",
+      "header": [
+        "Menu Item",
+        "Available Values"
+      ],
+      "rows": [
+        [
+          "069 DATA DATA IN",
+          "DATA or PC"
+        ],
+        [
+          "070 DATA DT GAIN",
+          "0 ~ 100"
+        ],
+        [
+          "071 DATA DT OUT",
+          "VFO-A or VFO-B"
+        ],
+        [
+          "072 DATA OUT LVL",
+          "0 ~ 100"
+        ],
+        [
+          "073 DATA VOX DLY",
+          "30 ~ 3000 ms"
+        ],
+        [
+          "074 DATA VOX GAIN",
+          "0 ~ 100"
+        ],
+        [
+          "083 PKT LCUT FRQ",
+          "OFF/100 ~ 1000 Hz"
+        ],
+        [
+          "084 PKT LCUT SLP",
+          "18dB/oct or 6dB/oct"
+        ],
+        [
+          "085 PKT HCUT FRQ",
+          "OFF/700 ~ 4000 Hz"
+        ],
+        [
+          "086 PKT HCUT SLP",
+          "18dB/oct or 6dB/oct"
+        ],
+        [
+          "087 PKT PKT DISP",
+          "–3000 ~ +3000 Hz"
+        ],
+        [
+          "088 PKT PKT SFT",
+          "–3000 ~ +3000 Hz"
+        ]
+      ],
+      "page": 112
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "psk-basic-setup",
+      "text": "Basic Setup",
+      "page": 112
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[V/M]** button once, if necessary, to enter the “Memory” mode (the “`M R`” icon will appear on the display.",
+        "Press and hold in the **[BAND/MCH]** button for two seconds. The button will glow yellow to signify that rotation of the **[CLAR(VFO-B)]** knob will allow selection of the memory channel.",
+        "Memory channels “**US-1**” through “**US-5**” are pre-programmed at the factory. The permitted frequencies in the 5 MHz band, and the USB mode, are automatically selected on these channels.",
+        "When the “transmit” command is received from the TNC, the FTDX5000 transmitter will be engaged. The microphone input is disabled automatically when transmitting the PSK signal.\nLikewise, the TNC “receive” command will cause the radio to revert to the receive mode."
+      ],
+      "page": 112
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "If you need to adjust the output level from the “DATA OUT” pin of the **PACKET** jack (pin 4) on the radio, use Menu item “**072 DATA OUT LVL**”. To adjust the level of the signal from the TNC applied to the DATA IN (pin 1) of the **PACKET** jack, use Menu item “**070 DATA DT GAIN**”.",
+        "During PSK operation via the rear panel **PACKET** jack, the front panel **MIC** jack is cut off, so you won’t have a “live microphone” problem during data operation.",
+        "Set the PSK sub carrier frequency of the TNC to 1.5 kHz."
+      ],
+      "page": 112
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "If you anticipate making data transmissions of longer than a few minutes, we recommend that you use the **[RF PWR]** knob to reduce the transmitter power to 1/3 ~ 1/2 of its normal maximum.",
+      "page": 112
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Quick Point",
+      "text": "**PACKET Jack Specifications**",
+      "items": [
+        "DATA IN (Pin 1)\nInput Level: 50 mVp-p\nInput Impedance: 10 k-Ohms",
+        "DATA OUT (Pin 4)\nOutput Level: 100 mVp-p max.\nOutput Impedance: 10 k-Ohms"
+      ],
+      "page": 112
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "misc-afsk-data-modes",
+      "text": "Miscellaneous AFSK-Based Data Modes",
+      "page": 113,
+      "transcribed": true
+    },
+    {
+      "type": "p",
+      "text": "The FTDX5000 may also be used for a host of other SSB-based Data modes. Please set up your system using the illustration as a guideline.",
+      "page": 113
+    },
+    {
+      "type": "figure",
+      "src": "figures/afsk-interface-connections.png",
+      "alt": "The transceiver’s rear-panel PACKET jack wired through an Interface to a laptop computer’s LINE IN or MIC IN, LINE OUT or MIC OUT, and COM PORT. PACKET JACK pins ① to ⑤ (Pin 1 (DATA IN), Pin 2 (GND), Pin 3 (PACKET PTT), Pin 4 (DATA OUT), Pin 5 (BUSY)) connect to the Interface’s DATA OUT, GND, PACKET PTT and DATA IN.",
+      "page": 113
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Quick Point",
+      "text": "When you have configured Menu item “**175 TGEN VOX SEL**” to “**DATA**”, the transceiver will operate in a “VOX” mode, and it is not necessary to connect a **PTT** line. This makes very convenient to interface your transceiver to computer Sound Cards, etc.",
+      "page": 113
+    }
+  ]
+}

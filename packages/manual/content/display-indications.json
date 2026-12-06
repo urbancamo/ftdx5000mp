@@ -1,0 +1,458 @@
+{
+  "id": "manual/display-indications",
+  "source": "manual",
+  "authority": "official",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/manual/display-indications",
+    "title": "FTDX5000 Operating Manual — Display Indications"
+  },
+  "path": [],
+  "pages": [
+    30,
+    31,
+    32
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/display-left-a.png": {
+      "page": 30,
+      "box": [
+        162,
+        67,
+        405,
+        180
+      ]
+    },
+    "figures/display-left-b.png": {
+      "page": 31,
+      "box": [
+        148,
+        67,
+        475,
+        203
+      ]
+    },
+    "figures/display-right.png": {
+      "page": 32,
+      "box": [
+        135,
+        67,
+        444,
+        207
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "figure",
+      "src": "figures/display-left-a.png",
+      "alt": "The left-hand display windows, with callouts ① VFO-A Block Diagram Display (ANT, ATT, FLT, IPO, R.FLT and AGC columns), ② VFO-A status indicators (T X, BUSY, FAST, LOCK), ③ mode indicators, ④ NAR and ⑤ NB/W.",
+      "page": 30
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-a-block-diagram-display",
+      "text": "① **(VFO-A)** Block Diagram Display",
+      "page": 30
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**ANT (1, 2, 3, 4, RX)**:\nIndicates the antenna selected for operation by the front panel **[ANT 1-4]** and **[RX ANT]** switches.",
+        "**ATT (OFF, –6 dB, –12 dB, –18 dB)**:\nIndicates the attenuation level selected for operation by the front panel **[ATT]** button.",
+        "**FLT (VRF, μ-TUNE, THRU)**:\nIndicates the RF filter selected for operation by the front panel **(VFO-A)[VRF/μ-T]** button."
+      ],
+      "page": 30
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "The μ-TUNE filter is an option. The “`μ-T`” icon will not appear when the optional μ-TUNE unit is not connected.",
+      "page": 30
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**IPO (AMP1, AMP2, IPO1, IPO2)**:\nIndicates the front end RF amplifier selected for operation by the front panel **[IPO]** button.",
+        "**R.FLT (300, 600, 3k, 6k, 15k)**:\nIndicates the 1st IF Roofing Filter selected for operation with the front panel **[R.FLT]** button."
+      ],
+      "page": 30
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "The 300 Hz Roofing Filter is an option except the MP version. The “300” icon will not appear when the optional 300 Hz Roofing Filter is not installed.",
+      "page": 30
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**AGC (AUTO, FAST, MID, SLOW)**:\nIndicates the AGC decay time selected for operation by the front panel **[AGC]** switch."
+      ],
+      "page": 30
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "Important Note",
+      "text": "The FTDX5000 uses a Vacuum Fluorescent Display (VFD).\nWith long-term use, it is normal for the indication color to change and the brightness level to decrease.\nThe 50 % brightness level is rated more than 30 thousand hours.",
+      "page": 30
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-a-status-indicator",
+      "text": "② **(VFO-A)** Status Indicator",
+      "page": 30
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "`T X`: This indicator appears during transmission on the VFO-A frequency.",
+        "`BUSY`: This indicator appears whenever the VFO-A receiver squelch is open. If this indicator is not showing, and reception seems to have been lost on the VFO-A receiver for no apparent reason, check the position of the **(VFO-A)[SQL]** knob, and rotate it fully counter-clockwise to restore reception.",
+        "`FAST`: This indicator appears when the Main Tuning Dial tuning rate is selected to fast.",
+        "`LOCK`: This indicator appears when the Main Tuning Dial knob is locked."
+      ],
+      "page": 30
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-a-mode-indicators",
+      "text": "③ `LSB`, `USB`, `CW`, `AM`, `FM`, `RTTY`, `PKT`",
+      "page": 30
+    },
+    {
+      "type": "p",
+      "text": "Displays the currently-selected operating mode for VFO-A.",
+      "page": 30
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-a-nar",
+      "text": "④ `NAR`",
+      "page": 30
+    },
+    {
+      "type": "p",
+      "text": "This indicator appears whenever the VFO-A receiver’s narrow IF DSP filter is engaged.",
+      "page": 30
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-a-nb-w",
+      "text": "⑤ `NB` `W`",
+      "page": 30
+    },
+    {
+      "type": "p",
+      "text": "The “`NB`” icon appears when the VFO-A receiver’s (short duration) Noise Blanker is activated.\nThe “`NB` `W`” icon appears when the VFO-A receiver’s (longer-pulse) Noise Blanker is activated.",
+      "page": 30
+    },
+    {
+      "type": "figure",
+      "src": "figures/display-left-b.png",
+      "alt": "The same display windows with callouts ⑥ VFO-B Receiver S-Meter, ⑦ VFO-B Block Diagram Display, ⑧ VFO-B status indicators, ⑨ mode indicators, ⑩ NAR and ⑪ NB/W.",
+      "page": 31
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-b-receiver-s-meter",
+      "text": "⑥ **(VFO-B)** Receiver S-Meter",
+      "page": 31
+    },
+    {
+      "type": "p",
+      "text": "Displays the strength of signals received on VFO-B.",
+      "page": 31
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-b-block-diagram-display",
+      "text": "⑦ **(VFO-B)** Block Diagram Display",
+      "page": 31
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**ANT (1, 2, 3, 4, RX)**:\nIndicates the antenna selected for operation by the front panel **[ANT 1-4]** and **[RX ANT]** switches.",
+        "**ATT (OFF, –6 dB, –12 dB, –18 dB)**:\nIndicates the attenuation level selected for operation by the front panel **[ATT]** button.",
+        "**FLT (VRF, THRU)**:\nIndicates the RF filter selected for operation by the front panel **(VFO-B)[VRF]** button.",
+        "**IPO (AMP1, AMP2, IPO1)**:\nIndicates the front end RF amplifier selected for operation by the front panel **[IPO]** button.",
+        "**R.FLT (3k, 6k, 15k)**:\nIndicates the 1st IF Roofing Filter selected for operation by the front panel **[R.FLT]** button.",
+        "**AGC (AUTO, FAST, MID, SLOW)**:\nIndicates the AGC decay time selected for operation by the front panel **[AGC]** switch.\nThis indicator appears whenever the Digital Noise Reduction feature is activated."
+      ],
+      "page": 31
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-b-status-indicator",
+      "text": "⑧ **(VFO-B)** Status Indicator",
+      "page": 31
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "`T X`: This indicator appears during transmission on the VFO-B frequency.",
+        "`BUSY`: This indicator appears whenever the VFO-B receiver squelch is open. If this indicator is not showing, and reception seems to have been lost on the VFO-B receiver for no apparent reason, check the position of the **(VFO-B)[SQL]** knob and rotate it fully counter-clockwise to restore reception.",
+        "`FAST`: This indicator appears when the **[CLAR(VFO-B)]** knob’s tuning rate is selected to fast.",
+        "`LOCK`: This indicator appears when the **[CLAR(VFO-B)]** knob is locked."
+      ],
+      "page": 31
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-b-mode-indicators",
+      "text": "⑨ `LSB`, `USB`, `CW`, `AM`, `FM`, `RTTY`, `PKT`",
+      "page": 31
+    },
+    {
+      "type": "p",
+      "text": "Displays the currently-selected operating mode for VFO-B.",
+      "page": 31
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-b-nar",
+      "text": "⑩ `NAR`",
+      "page": 31
+    },
+    {
+      "type": "p",
+      "text": "This indicator appears whenever the VFO-B receiver’s narrow IF DSP filter is engaged.",
+      "page": 31
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-b-nb-w",
+      "text": "⑪ `NB` `W`",
+      "page": 31
+    },
+    {
+      "type": "p",
+      "text": "The “`NB`” icon appears when the VFO-B receiver’s (short duration) Noise Blanker is activated.\nThe “`NB` `W`” icon appears when the VFO-B receiver’s (longer-pulse) Noise Blanker is activated.",
+      "page": 31
+    },
+    {
+      "type": "figure",
+      "src": "figures/display-right.png",
+      "alt": "The right-hand display with callouts ⑫ MONI, ⑬ KEYER, ⑭ BK-IN, ⑮ PROC, ⑯ TUNER, ⑰ HI-SWR, ⑱ VFO-A frequency, ⑲ PLAY, ⑳ REC, ㉑ MIC EQ, ㉒ CLASS-A, ㉓ tuning offset indicator, ㉔ CLAR, ㉕ M R and ㉖ M T.",
+      "page": 32
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "moni-indicator",
+      "text": "⑫ `MONI`",
+      "page": 32
+    },
+    {
+      "type": "p",
+      "text": "This indicator appears when the transmit monitor circuit is activated.",
+      "page": 32
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "keyer-indicator",
+      "text": "⑬ `KEYER`",
+      "page": 32
+    },
+    {
+      "type": "p",
+      "text": "This indicator appears when the internal CW keyer is activated.",
+      "page": 32
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "bk-in-indicator",
+      "text": "⑭ `BK-IN`",
+      "page": 32
+    },
+    {
+      "type": "p",
+      "text": "This indicator appears when CW break-in operation is activated.",
+      "page": 32
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "proc-indicator",
+      "text": "⑮ `PROC`",
+      "page": 32
+    },
+    {
+      "type": "p",
+      "text": "This indicator appears when the DSP Speech Processor is activated.",
+      "page": 32
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "tuner-indicator",
+      "text": "⑯ `TUNER`",
+      "page": 32
+    },
+    {
+      "type": "p",
+      "text": "This indicator appears when the internal Automatic Antenna Tuner is activated.",
+      "page": 32
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "hi-swr-indicator",
+      "text": "⑰ `HI-SWR`",
+      "page": 32
+    },
+    {
+      "type": "p",
+      "text": "This indicator appears if the directional coupler and microprocessor detect an abnormally high SWR condition (over 3.0:1) that cannot be resolved by the Automatic Antenna Tuner.",
+      "page": 32
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "If this indicator appears, check to be sure that you have the correct antenna selected on the current operating band. If so, you will need to check the condition of the antenna, its coaxial cable, and/or the connectors on the cable, to locate and correct the fault.",
+      "page": 32
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-a-frequency-display",
+      "text": "⑱ VFO-A Frequency Display",
+      "page": 32
+    },
+    {
+      "type": "p",
+      "text": "This is the VFO-A frequency display.",
+      "page": 32
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "play-indicator",
+      "text": "⑲ `PLAY`",
+      "page": 32
+    },
+    {
+      "type": "p",
+      "text": "This indicator appears while the voice recorder is playing back the recorded audio, and/or the memory is playing back the recorded CW or voice message.",
+      "page": 32
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "rec-indicator",
+      "text": "⑳ `REC`",
+      "page": 32
+    },
+    {
+      "type": "p",
+      "text": "This indicator appears while the voice recorder is recording the receiver audio, and/or the memory is recording your CW or voice message.",
+      "page": 32
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "mic-eq-indicator",
+      "text": "㉑ `MIC EQ`",
+      "page": 32
+    },
+    {
+      "type": "p",
+      "text": "This indicator appears when the Three-Band Parametric Microphone Equalizer is activated via the Menu.",
+      "page": 32
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "class-a-indicator",
+      "text": "㉒ `CLASS-A`",
+      "page": 32
+    },
+    {
+      "type": "p",
+      "text": "This indicator appears when Class-A operation is engaged.",
+      "page": 32
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "tuning-offset-indicator",
+      "text": "㉓ Tuning Offset Indicator",
+      "page": 32
+    },
+    {
+      "type": "p",
+      "text": "This is a tuning scale that, as configured from the factory, provides a visual CW tuning indication of the incoming signal’s offset from your transceiver’s CW carrier frequency, as programmed by the relative clarifier offset, or the peak position of the VRF/μ-TUNE filter.",
+      "page": 32
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "clar-indicator",
+      "text": "㉔ CLAR",
+      "page": 32
+    },
+    {
+      "type": "p",
+      "text": "This indicator appears when the Clarifier function is activated.",
+      "page": 32
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advide",
+      "text": "When adjusting some knobs, the current value will appear in this area.",
+      "page": 32
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "mr-indicator",
+      "text": "㉕ `M R`",
+      "page": 32
+    },
+    {
+      "type": "p",
+      "text": "This indicator appears when the transceiver is in the Memory Recall mode.",
+      "page": 32
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "mt-indicator",
+      "text": "㉖ `M T`",
+      "page": 32
+    },
+    {
+      "type": "p",
+      "text": "This indicator appears when the transceiver is in the Memory Tune mode to indicate that the memory contents have been temporarily changed.",
+      "page": 32
+    }
+  ]
+}

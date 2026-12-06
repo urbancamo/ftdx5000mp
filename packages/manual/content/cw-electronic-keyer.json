@@ -1,0 +1,168 @@
+{
+  "id": "manual/cw-electronic-keyer",
+  "source": "manual",
+  "authority": "official",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/manual/cw-electronic-keyer",
+    "title": "FTDX5000 Operating Manual — Using the Built-in Electronic Keyer"
+  },
+  "path": [
+    "CW Mode Operation"
+  ],
+  "pages": [
+    88,
+    89
+  ],
+  "reviewed": false,
+  "accepted": [
+    "…cw operation the [and] icons will appear…"
+  ],
+  "figures": {
+    "figures/keyer-controls.png": {
+      "page": 88,
+      "box": [
+        42,
+        96,
+        524,
+        319
+      ]
+    },
+    "figures/keyer-paddle-plug.png": {
+      "page": 89,
+      "box": [
+        122,
+        276,
+        245,
+        379
+      ]
+    },
+    "figures/menu-select-knobs.png": {
+      "page": 89,
+      "box": [
+        324,
+        286,
+        554,
+        396
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "using-the-built-in-electronic-keyer",
+      "text": "Using the Built-in Electronic Keyer",
+      "page": 88
+    },
+    {
+      "type": "p",
+      "text": "Connect the cable from your keyer paddle to the front or rear panel **KEY** jack.",
+      "page": 88
+    },
+    {
+      "type": "figure",
+      "page": 88,
+      "src": "figures/keyer-controls.png",
+      "alt": "The front panel with the controls used for keyer operation labelled: [MONI] Button, [A] Button, [B] Button, [MODE] Buttons, [KEYER] Button, [BK-IN] Button, [RF PWR] Knob, [SPEED] Knob, [MONI] Knob and the Main Tuning Dial knob."
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "page": 88,
+      "items": [
+        "Press the **[CW]** mode button to engage CW operation. The “`CW`” and “`USB`” icons will appear in the display, and the CW monitor will be activated."
+      ]
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "page": 88,
+      "items": [
+        "The operating mode is selected using the **[MODE]** button. The (A or B) VFO to which the selection is applied, is selected by the **[A]** or **[B]** button, located to the upper left of the Main Tuning Dial knob. Usually, the **[A]** button glows red, signifying VFO-A is being adjusted. Alternately, pressing the **[B]** button will cause its indicator to glow orange, signifying VFO-B adjustment. Therefore, press the **[A]** or **[B]** button to select the desired VFO, then press the **[CW]** button to select the CW mode.",
+        "After initially selecting CW, If you press the **[CW]** button once more you will engage the “CW Reverse” mode (see page 92), whereby the “opposite” sideband injection is used. Normally, the upper sideband (USB) is used in conjunction with CW. In reverse CW the lower sideband (LSB) is used. The “`CW`” and “`LSB`” icons will appear if you select CW Reverse."
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 2,
+      "page": 88,
+      "items": [
+        "Rotate the Main Tuning Dial knob to select the desired operating frequency.",
+        "Press the **[KEYER]** button. The “`KEYER`” icon will appear in the display, confirming that the built-in Electronic Keyer is now active.",
+        "Rotate the **[SPEED]** knob to set the desired sending speed (4 ~ 60 wpm). Clockwise rotation of the **[SPEED]** knob will increase the keying speed."
+      ]
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "page": 88,
+      "items": [
+        "The keying speed will show for 3 seconds in the lower right corner of the Main Display whenever the outer **[SPEED]** knob is turned. Alternately, the 3-second display feature may be changed to show in the **SUB DISPLAY-III** window via Menu item “**018 DISP INDI**”. Additionally, you may disable the 3-second display feature via Menu item “**017 DISP LVL IND**” See page 122 for details.",
+        "When you press either the “Dot” or “Dash” side of your paddle, the transmitter will automatically be activated."
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 5,
+      "page": 88,
+      "items": [
+        "If you press the **[BK-IN]** button briefly, “semi-break-in” operation (discussed previously) will be engaged.",
+        "CW operation utilizing your paddle may now commence.\nA CW sidetone sounds from a speaker in accordance with your keying. Adjust the **[MONI]** knob for a comfortable listening level of the CW sidetone."
+      ]
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "page": 89,
+      "items": [
+        "You may disable the CW sidetone by pressing the **[MONI]** button. The “`MONI`” icon will turn off, confirming that the Monitor is now disengaged.",
+        "When you utilize your keyer paddle, the transmitter will automatically be activated, and the CW characters (or a string of dots and dashes) will be transmitted. When you release the keyer paddle contacts, transmission will cease after a brief delay. The delay time is user-programmable, per the discussion on page 93.",
+        "If you reduce power using the **[RF PWR]** knob, the ALC meter reading will increase. This is normal and does not indicate any problem whatsoever (because increased ALC voltage is being used to lower the power)."
+      ]
+    },
+    {
+      "type": "figure",
+      "page": 89,
+      "src": "figures/keyer-paddle-plug.png",
+      "alt": "A keyer paddle wired to a 3-contact plug: tip DOT, ring DASH, sleeve COMMON, with the same DOT, DASH, COMMON connections marked at the paddle."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "full-break-in-qsk-operation",
+      "text": "Full Break-in (QSK) Operation",
+      "page": 89
+    },
+    {
+      "type": "p",
+      "text": "As shipped from the factory, the FTDX5000 TX/RX system for CW is configured for “Semi-break-in” operation. However, using Menu item “**063 A1A BK-IN**”, you may change this setup for full break-in (QSK) operation, whereby the switching is quick enough to hear incoming signals in the spaces between the dots and dashes of your transmission.",
+      "page": 89
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "page": 89,
+      "items": [
+        "Press the **[MENU]** button to enter the Menu mode.",
+        "Rotate the **(VFO-A)[SELECT]** knob to select Menu item “**063 A1A BK-IN**”.",
+        "Rotate the **(VFO-B)[SELECT]** knob to set this Menu item to “**FULL**”.",
+        "Press and hold in the **[MENU]** button for two seconds to save the new setting and exit."
+      ]
+    },
+    {
+      "type": "figure",
+      "page": 89,
+      "src": "figures/menu-select-knobs.png",
+      "alt": "Outline of the front panel showing the (VFO-A)[SELECT] Knob, the [MENU] Button and the (VFO-B)[SELECT] Knob."
+    }
+  ]
+}

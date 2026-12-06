@@ -1,0 +1,606 @@
+{
+  "id": "manual/basic-operation",
+  "source": "manual",
+  "authority": "official",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/manual/basic-operation",
+    "title": "FTDX5000 Operating Manual — Basic Operation: Receiving on Amateur Bands"
+  },
+  "path": [],
+  "pages": [
+    37,
+    38,
+    39,
+    40,
+    41
+  ],
+  "reviewed": false,
+  "accepted": [
+    "missing:5",
+    "missing:frechannel",
+    "missing:quencies",
+    "missing:autous1",
+    "missing:matically",
+    "missing:usus2",
+    "invented:frequencies",
+    "invented:automatically",
+    "invented:channel",
+    "invented:us1",
+    "invented:us5",
+    "invented:us2",
+    "…us9 u s [version] or us1 through…",
+    "…with the permitted [frequencies] in the 5…",
+    "…usb mode is [automatically] selected for channels…",
+    "…channels us1 through [us5] u s version…"
+  ],
+  "figures": {
+    "figures/basic-operation-controls.png": {
+      "page": 38,
+      "box": [
+        40,
+        89,
+        527,
+        323
+      ]
+    },
+    "figures/antenna-circuit-diagram.png": {
+      "page": 39,
+      "box": [
+        323,
+        607,
+        554,
+        783
+      ]
+    },
+    "figures/clarifier-controls.png": {
+      "page": 40,
+      "box": [
+        297,
+        175,
+        526,
+        304
+      ]
+    },
+    "figures/tuning-offset-examples.png": {
+      "page": 40,
+      "box": [
+        167,
+        683,
+        271,
+        790
+      ]
+    },
+    "figures/menu-controls-clar.png": {
+      "page": 40,
+      "box": [
+        297,
+        632,
+        526,
+        742
+      ]
+    },
+    "figures/lock-button.png": {
+      "page": 41,
+      "box": [
+        323,
+        103,
+        554,
+        192
+      ]
+    },
+    "figures/dim-button.png": {
+      "page": 41,
+      "box": [
+        323,
+        274,
+        554,
+        361
+      ]
+    },
+    "figures/60m-controls.png": {
+      "page": 41,
+      "box": [
+        323,
+        524,
+        554,
+        646
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Before turning on main power, please verify the following precautions once more.",
+      "page": 37
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Verify all ground connections are secure. See page 9 for details.",
+        "Connect the antenna(s) to the rear-panel Antenna jack(s). See page 10 for details.",
+        "Connect the microphone (and/or key or paddle). See pages 11 and 12 for details.",
+        "If using a linear amplifier, verify the interconnections have been successfully completed? See pages 13 and 14 for details.",
+        "Rotate both **[AF GAIN]** controls to their fully counter-clockwise positions, to avoid a loud blast of audio when the transceiver turns on. See page 21 for details.",
+        "Rotate the **[RF PWR]** control fully counter-clockwise, to set minimum power to begin. See page 20 for details.",
+        "If your AC mains power should suffer a significant fluctuation or interruption, we recommend that you go through a complete power-up cycle, in order to ensure that all circuits are properly initialized. To do this, be sure the front panel **[POWER]** switch is turned off, then set the rear panel main power switch to the “*O*” position. Now unplug the AC cable from the rear panel, and wait ten seconds before continuing with the start-up procedure described on the next page."
+      ],
+      "page": 37
+    },
+    {
+      "type": "p",
+      "text": "Here is the typical start-up procedure for normal operation:",
+      "page": 38
+    },
+    {
+      "type": "figure",
+      "src": "figures/basic-operation-controls.png",
+      "alt": "The front panel with the controls used in this procedure labelled: [POWER] Switch, [ANTENNA] Buttons, (VFO-B)[SQL] Knob, (VFO-A)[SQL] Knob, (VFO-A)[RX] Button, [FAST] Button, [BAND] Buttons, [MODE] Buttons, [(▼)DOWN]/[(▲)UP] Buttons, (VFO-B)[AF GAIN] Knob, (VFO-A)[AF GAIN] Knob, Main Tuning Dial knob, (VFO-B)[RX] Button, [BAND/MHz] Button and [CLAR(VFO-B)] Knob.",
+      "page": 38
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Plug the AC cable back in, set the rear panel main power switch to the “*I*” position.",
+        "Press and hold in the front panel **[POWER]** switch for one second to turn the transceiver on.",
+        "The transceiver will start up on 7.000.00 MHz LSB, and normal operation may begin."
+      ],
+      "page": 38
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "To turn power off, press and hold in the front panel **[POWER]** switch for one second.",
+      "page": 38
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Rotate the **(VFO-A)[AF GAIN]** knob to set a comfortable audio level on incoming signals or noise. Clockwise rotation of the **(VFO-A)[AF GAIN]** knob increases the volume level."
+      ],
+      "start": 4,
+      "page": 38
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "When using headphones, start by rotating the **(VFO-A)[AF GAIN]** knob counter-clockwise, then bring the volume level up after you put the headphones on. This will minimize the chance of damage to your hearing caused by an unexpectedly-high audio level.",
+      "page": 38
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **(VFO-A)[RX]** button to engage the VFO-A receiver; the imbedded LED will glow green."
+      ],
+      "start": 5,
+      "page": 38
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "If you press the **(VFO-A)[RX]** button when the LED is already glowing green, the LED will begin blinking; this indicates that the VFO-A receiver is temporarily muted. Press the **(VFO-A) [RX]** button once more to restore VFO-A receiver operation.",
+        "Press the **(VFO-B)[RX]** button to engage Dual Reception (using the VFO-B receiver in addition to the VFO-A receiver). When you press the **(VFO-B)[RX]** button, it will glow green; pressing the button once more will turn the VFO-B receiver off, and the LED will go dark. Use the **(VFO-B)[AF GAIN]** knob to adjust the VFO-B receiver volume level."
+      ],
+      "page": 38
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[BAND]** button corresponding to the Amateur band you wish to operate on."
+      ],
+      "start": 6,
+      "page": 38
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "One-touch selection of each Amateur band between 1.8 and 50 MHz is provided.",
+        "The FTDX5000 utilizes a triple band-stack VFO selection technique. This permits you to store up to three favorite frequencies and modes for each band in the VFO registers. For example, you may store one frequency for 14 MHz CW, one for RTTY, and one for USB, then recall each VFO by successive, momentary presses of the **[14]** MHz band button. Each Amateur band button has three frequency/mode settings associated with it."
+      ],
+      "page": 38
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "items": [
+        "If you press the **[BAND/MCH]** button briefly, the button glows red, and the **[CLAR(VFO-B)]** knob may be used as the band selection knob."
+      ],
+      "page": 39
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[▼(DOWN)]**/**[▲(UP)]** buttons to tune the VFO-A frequency in 1 MHz steps."
+      ],
+      "start": 7,
+      "page": 39
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "You may change the tuning step to 100 kHz via Menu item “**145 TUN MHz SEL**”. See page 133.",
+      "page": 39
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Move the **[ANT 1-4]** button up or down to select the appropriate antenna for the band in use. Alternatively, you may also press the **[RX ANT]** button to select the receive antenna, if one is connected. Up to four TX/RX antennas and one RX-only antenna may be connected."
+      ],
+      "start": 8,
+      "page": 39
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "Your antenna selection is “remembered” (in conjunction with the frequency and mode) in the VFO register in use, when you choose that particular antenna.",
+        "When VFO-A and VFO-B are switched to the same antenna jack, VFO-B receiver will be automatically connected to the RX ANT jack.",
+        "When both VFO-A and VFO-B are switched to the RX ANT, the signal output from the RX OUT jack is connected to the VFO-A receiver."
+      ],
+      "page": 39
+    },
+    {
+      "type": "figure",
+      "src": "figures/antenna-circuit-diagram.png",
+      "alt": "Block diagram of the antenna switching. ANT “1”, ANT “2”, ANT “3” and ANT “4” feed the ANTENNA SWITCH (VFO-A), which connects through the TX/RX RELAY to the Transmitter Section and, via the RX ANTENNA SWITCH (VFO-A), a Divider and a SEPARATE switch, to the VFO-A Receiver. The RX ANT and RX OUT jacks (with a BPF) join the receive path. A second ANTENNA SWITCH (VFO-B) and RX ANTENNA SWITCH (VFO-B) feed the VFO-B Receiver through its own SEPARATE switch.",
+      "caption": "Antenna Circuit Diagram",
+      "page": 39
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the appropriate **[MODE]** button to select the desired operating mode."
+      ],
+      "start": 9,
+      "page": 39
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "By convention in the Amateur bands, LSB is used on the 7 MHz and lower bands (with the exception of 60 meters), while USB is utilized on the 14 MHz and higher bands.",
+        "When changing modes from SSB to CW, you will observe a frequency shift on the display. This shift represents the BFO offset between the “zero beat” frequency and the audible CW pitch (tone) you can hear (the pitch is programmed by the **[PITCH]** knob), even though the actual tone that you hear is not changing. If you do not want this frequency shift to appear when changing modes, you may change the BFO offset setting in Menu item “**066 A1A FRQ DISP**”, described on page 127.",
+        "When operating on the FM mode in the VFO-A, rotate the **(VFO-A)[SQL]** (Squelch) knob clockwise just to the point where the background noise is silenced. This is the point of maximum sensitivity to weak signals. Excessive advancement of the Squelch knob will degrade the ability of the receiver to detect weak signals. Adjustment of the VFO-B Squelch is accomplished using the **(VFO-B)[SQL]** knob."
+      ],
+      "page": 39
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Rotate the Main Tuning Dial knob to tune around the band, and begin normal operation."
+      ],
+      "start": 10,
+      "page": 39
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "Clockwise rotation of the Main Tuning Dial knob increases the operating frequency, one “step” of the synthesizer at a time; similarly, counter-clockwise rotation of the Main Tuning Dial knob will decrease the frequency.\nA “normal” and a “fast” step choice is available on each operating mode. Pressing the **[FAST]** button engages the “Fast” tuning selection."
+      ],
+      "page": 39
+    },
+    {
+      "type": "table",
+      "header": [
+        "Operating Mode",
+        "1 step",
+        "1 dial rotation"
+      ],
+      "rows": [
+        [
+          "LSB, USB, CW, RTTY, PKT(LSB)",
+          "10Hz [100Hz]",
+          "10kHz [100kHz]"
+        ],
+        [
+          "AM, FM, PKT(FM)",
+          "100Hz [1kHz]",
+          "100kHz [1MHz]"
+        ]
+      ],
+      "footnotes": [
+        "[ ] : **[FAST]** switch set to “ON”"
+      ],
+      "page": 39
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "items": [
+        "It is possible to set the frequency dial rotation steps separately, solely for CW mode operation, using Menu items “**143 TUN DIAL STP**”, and “**144 TUN CW FINE**”. See page 133.",
+        "If you want to navigate frequency change quickly, there are several techniques available:\n• Direct keyboard entry of the frequency (see page 49).\n• Use of the microphone **[UP]**/**[DWN]** scanning keys, if your microphone is so equipped (see page 49)."
+      ],
+      "page": 39
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "clar-operation",
+      "text": "CLAR (Clarifier) Operation on VFO-A",
+      "page": 40
+    },
+    {
+      "type": "p",
+      "text": "The **[RX CLAR/FAST]**, **[CLEAR]**, **[TX CLAR/LOCK]** buttons, and the **[CLAR(VFO-B)]** knob are used to offset the receive, the transmit, or both frequencies from their settings on VFO-A (the Clarifier does not affect VFO-B). The four small numbers on the LCD display show the current Clarifier offset. The Clarifier controls on the FTDX5000 are designed to allow you to preset an offset up to ±9.999 kHz without actually retuning, and then activate it usning the Clarifier **[RX CLAR/FAST]** and **[TX CLAR/LOCK]** buttons. This feature is ideal for following a drifting station, or for setting the small frequency offsets sometimes utilized in DX “Split” operation.",
+      "page": 40
+    },
+    {
+      "type": "p",
+      "text": "Here is the technique for utilizing the Clarifier:",
+      "page": 40
+    },
+    {
+      "type": "figure",
+      "src": "figures/clarifier-controls.png",
+      "alt": "Front panel outline showing the [CLEAR] Button, [A/B] Button, [CLAR(VFO-B)] Knob and [RX CLAR/FAST] Button.",
+      "page": 40
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[RX CLAR/FAST]** button. The “`CLAR`” and “`RX`” icons will appear in the display, and the programmed offset will be applied to the receive frequency."
+      ],
+      "page": 40
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "If the “`CLAR`” and “`RX`” icons do not appear, check to see if the **[A/B]** button glows orange. If so, press the **[A/B]** button to cause the LED in the **[A/B]** button to go out. Now, press the **[RX CLAR/FAST]** button to begin clarifier operation.",
+      "page": 40
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Rotation of the **[CLAR(VFO-B)]** knob will allow you to modify the initial offset on the fly. Offsets of up to ±9.999 kHz may be set using the Clarifier."
+      ],
+      "start": 2,
+      "page": 40
+    },
+    {
+      "type": "p",
+      "text": "To cancel Clarifier operation, press the **[RX CLAR/FAST]** button. The “`CLAR`” and “`RX`” icons will disappear from the display.",
+      "page": 40
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "Turning the clarifier “off” simply cancels the application of the programmed offset from the receive and/or transmit frequencies. To clear out the programmed clarifier offset altogether, and reset it to “zero,” press the **[CLEAR]** button.",
+      "page": 40
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "TX CLAR",
+      "text": "Without changing the receive frequency, you may alternatively apply the Clarifier offset to the transmit frequency (typically, for “split” DX pile-ups). See page 82 for details.",
+      "page": 40
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "tuning-offset-indicator-clarifier",
+      "text": "The Tuning Offset Indicator provides a graphical representation of the Clarifier offset.",
+      "page": 40
+    },
+    {
+      "type": "p",
+      "text": "In CW mode, the Tuning Offset Indicator is depicts the CW Center Tuning, instead of the Clarifier Offset, this is the factory default setting. If you wish to change this, so that the Clarifier Offset is also displayed on CW, use the following procedure:",
+      "page": 40
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[MENU]** button to enter the Menu mode.",
+        "Rotate the **(VFO-A)[SELECT]** knob to select Menu item “**012 DISP BAR SEL**”.",
+        "Rotate the **(VFO-B)[SELECT]** knob to select “**CLAR** (Clarifier)” (replacing the default “**CW TUNE** (CW TUNING)” selection).",
+        "Press and hold in the **[MENU]** button for two seconds to save the new setting and exit to normal operation."
+      ],
+      "page": 40
+    },
+    {
+      "type": "figure",
+      "src": "figures/tuning-offset-examples.png",
+      "alt": "Three examples of the Tuning Offset Indicator and clarifier display: [Plus (+) Offset] showing +1.234, [Zero Offset] showing 0.000, and (Minus (–) Offset) showing –1.234.",
+      "page": 40
+    },
+    {
+      "type": "figure",
+      "src": "figures/menu-controls-clar.png",
+      "alt": "Front panel outline showing the (VFO-A)[SELECT] Knob, [MENU] Button and (VFO-B)[SELECT] Knob.",
+      "page": 40
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "lock",
+      "text": "LOCK",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "You may lock the setting of the Main Tuning Dial knob, to prevent accidental frequency change.",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "To lock out the Main Tuning Dial knob, just press the **[LOCK]** button that is located to the right of the Main Tuning Dial knob. To unlock the Dial setting, and restore normal tuning, just press the **[LOCK]** button once more.",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "When the Main Tuning Dial knob is “locked”, the blue “`LOCK`” icon will appear on the display.",
+      "page": 41
+    },
+    {
+      "type": "figure",
+      "src": "figures/lock-button.png",
+      "alt": "Front panel outline showing the [LOCK] Button, to the right of the Main Tuning Dial.",
+      "page": 41
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dim",
+      "text": "DIM",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "The illumination level of the analog meter and frequency display may be reduced, if you are using the transceiver in a dark environment where high brightness is not desired.",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "To reduce the illumination level, press the **[DIM]** button, located to the left of the analog meter. To restore full brightness, press the **[DIM]** button once more.",
+      "page": 41
+    },
+    {
+      "type": "figure",
+      "src": "figures/dim-button.png",
+      "alt": "Front panel outline with a button marked; the drawing’s label reads “[LOCK] Button”.",
+      "page": 41
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "The amount of brightness may be customized for different front panel areas. The follwing menu settings are effective when the **[DIM]** button is depresses:",
+      "items": [
+        "**008 DISP DIM MTR**: for analog meter",
+        "**009 DISP DIM VFD**: for frequency dispaly",
+        "**010 DISP DIM OEL**: **SUB DISPLAY** windows",
+        "**011 DISP DIM ELCD**: for Spectrum Scope display of the optional **SM-5000** Station Monitor"
+      ],
+      "page": 41
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "60-meter-band",
+      "text": "Operation on 60-Meter (5 MHz) Band (U.S. and U.K. versions only)",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "The 60-meter frequencies have been incorporated into the FTDX5000 using fixed memory channels. These channels are set to USB or CW (U.S. version only), and they appear between the “last” PMS channel (“**P-9U**”) and the first “regular” memory channel (Channel 1).",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "To operate on the 60-meter (5 MHz) band:",
+      "page": 41
+    },
+    {
+      "type": "figure",
+      "src": "figures/60m-controls.png",
+      "alt": "Front panel outline showing the [BAND/MCH] Button, [CLAR(VFO-B)] Knob and [V/M] Button.",
+      "page": 41
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[V/M]** button once, if necessary, to enter the “Memory” mode (the “`M R`” icon will appear on the display.",
+        "Press and hold in the **[BAND/MCH]** button for two seconds. The button will glow yellow to signify that rotation of the **[CLAR(VFO-B)]** knob will allow selection of the memory channel.",
+        "Memory channels “**US-0**” through “**US-9**” (U.S. version), or “**US-1**” through “**US-7**” (U.K. version), are pre-programmed at the factory with the permitted frequencies in the 5 MHz band. The USB mode is automatically selected for channels “**US-1**” through “**US-5**” (U.S. version), or “**US-1**” through “**US-7**” (U.K. version). The CW mode is automatically selected on channels “**US-6**” through “**US-0**” (U.S. version).",
+        "To exit from 60-meter operation and return to the VFO mode, just press the **[V/M]** button."
+      ],
+      "page": 41
+    },
+    {
+      "type": "table",
+      "header": [
+        "Channel Number",
+        "Frequency/Mode: U.S. Version",
+        "U.K. Version"
+      ],
+      "rows": [
+        [
+          "US-1",
+          "5.332000 MHz (USB)",
+          "5.260000 MHz (USB)"
+        ],
+        [
+          "US-2",
+          "5.348000 MHz (USB)",
+          "5.280000 MHz (USB)"
+        ],
+        [
+          "US-3",
+          "5.358500 MHz (USB)",
+          "5.290000 MHz (USB)"
+        ],
+        [
+          "US-4",
+          "5.373000 MHz (USB)",
+          "5.368000 MHz (USB)"
+        ],
+        [
+          "US-5",
+          "5.405000 MHz (USB)",
+          "5.373000 MHz (USB)"
+        ],
+        [
+          "US-6",
+          "5.332000 MHz (CW)",
+          "5.400000 MHz (USB)"
+        ],
+        [
+          "US-7",
+          "5.348000 MHz (CW)",
+          "5.405000 MHz (USB)"
+        ],
+        [
+          "US-8",
+          "5.358500 MHz (CW)",
+          "—"
+        ],
+        [
+          "US-9",
+          "5.373000 MHz (CW)",
+          "—"
+        ],
+        [
+          "US-0",
+          "5.405000 MHz (CW)",
+          "—"
+        ]
+      ],
+      "page": 41
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "The operating frequencies and modes for 5 MHz band operation are both fixed, and may not be changed.",
+      "page": 41
+    }
+  ]
+}

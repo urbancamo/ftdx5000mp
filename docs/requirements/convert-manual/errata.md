@@ -1,0 +1,29 @@
+# Suspected errata in the operating manual
+
+Found during conversion. The converted text keeps Yaesu's wording exactly; each item here can later become an
+attributed note beside the affected block (never an edit to the manual's text). Confirm each against the radio before
+publishing a note.
+
+| Printed page | Section / block | As printed | Probably meant |
+|---|---|---|---|
+| 21 | ㉓ [PITCH] Knob, Advice | “…whenever the outer [SPEED] knob is turned.” | outer [PITCH] knob (and [SPEED] is the inner knob) |
+| 21 | ㉔ [DELAY] Knob, Advice | “…whenever the outer [SPEED] knob is turned.” | outer [DELAY] knob |
+| 88 | Electronic Keyer, step 4 Advice | “…whenever the outer [SPEED] knob is turned.” | inner [SPEED] knob (p. 21 says [SPEED] is the inner knob) |
+| 26 | 〔57〕 [BAND(MCH)] Switch | “The [CLAR/GRP)] button glows red.” / “…the [CLAR/GRP] button is glows yellow.” | the [BAND(MCH)] button glows red / yellow |
+| 27 | [CLAR(VFO-B)] Knob Functions, VFO-B Dial Lock | “Press the [RX CLAR/FAST] button once more to disable the lock feature.” | the [TX CLAR/LOCK] button |
+| 29 | 〔81〕 heading and text | “(VFO-A)[DNF] Switch … toggles the VFO-A Receiver Digital Notch Filter … the orange LED” | (VFO-B)[DNF], VFO-B receiver (orange LED and position mark it as VFO-B; 〔71〕 is VFO-A). The anchor id is `vfo-b-dnf-switch`. |
+| 41 | DIM, figure | The drawing beside the DIM text is labelled “[LOCK] Button”. | [DIM] Button |
+| 64 | DNR Operation (VFO-A and VFO-B) | “…will now function as the notch adjustment knob.” / “To switch the DNR system off, press the (VFO-A)[NOTCH] button…” | DNR adjustment knob / the [DNR] button |
+| 64 | VFO-B DNR Operation | “…will appear in the SUB DISPLAY-II window.” | SUB DISPLAY-III (VFO-B uses SUB DISPLAY-III elsewhere) |
+| 64 | DNF Operation, second heading | “VFO-A DNF Operation” (printed twice) | VFO-B DNF Operation. The anchor id is `vfo-b-dnf-operation`. |
+| 65 vs 22, 61 | NAR bandwidth tables | p. 65: LSB/USB OFF 1.5–4.0 kHz / 17 steps; ON 1.5 kHz (200 Hz – 1.5 kHz / 8 steps). pp. 22 and 61: OFF 1.8–4.0 kHz / 16 steps; ON 1.8 kHz (200 Hz – 1.8 kHz / 9 steps). | Unclear which is current; check on the radio (possibly a firmware change). |
+| 67 | VFO-B AGC Selection | “…recovery time constant of the VFO-A receiver.” | VFO-B receiver |
+| 67 | VFO-A and VFO-B AGC Selection | “…moving the [AGC] knob to set the ATT display to the “AUTO” position.” | AGC display |
+| 82 | Split Operation Using the TX Clarifier, step 1 | “…the programmed offset will be applied to the receive frequency.” | transmit frequency |
+| 93 | CW Pitch Adjustment, Advice | “…whenever the outer [PROC] knob is turned.” | outer [PITCH] knob |
+| 91, 92, 93 | Figure labels | “[PICTH] Knob” | [PITCH] Knob |
+| 107 | VFO Scanning figures | The squelch knob is labelled “(VFO-B)[PICTH] Knob” in both drawings. | (VFO-A)[SQL] / (VFO-B)[SQL] knob |
+| 112 | PSK Operation, Basic Setup steps 1–3 | Steps describe recalling the 5 MHz memory channels “US-1” through “US-5”. | Appear to be copied from the 60 m procedure (p. 41); PSK setup probably means selecting PKT mode as on p. 110. |
+| 114 | Transverter Setup, step 2 | “151 TUNE MY BAND” | “151 TUN MY BAND” (as on p. 46 and in the menu table) |
+| 133–135 | Menu items 144, 152, 155, 158, 161, 164, 167 | Cross-references are one item number too low: e.g. 144 cites “142 TUN DIAL STP”; 152 cites “152 TAUD EQ1 LVL” and “153 TAUD EQ1 BW”. | 143 TUN DIAL STP; 153 TAUD EQ1 LVL and 154 TAUD EQ1 BW (and likewise for the others) |
+| 136 vs 106 | 177 TGEN EMRGNCY | Channel found between “P-1” and “01 (or 1-01)”; cites §97.401(c). | p. 106 says between “P-9U” and “01” and cites §97.401(d). |

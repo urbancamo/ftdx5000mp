@@ -1,0 +1,258 @@
+{
+  "id": "manual/front-panel-controls-6",
+  "source": "manual",
+  "authority": "official",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/manual/front-panel-controls-6",
+    "title": "FTDX5000 Operating Manual — Front Panel Controls & Switches (56–65)"
+  },
+  "path": [
+    "Front Panel Controls & Switches"
+  ],
+  "pages": [
+    26,
+    27
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/front-panel-callouts-56-65.png": {
+      "page": 26,
+      "box": [
+        37,
+        71,
+        526,
+        376
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "figure",
+      "src": "figures/front-panel-callouts-56-65.png",
+      "alt": "The right side of the front panel with numbered callouts: 〔56〕 CLAR/GRP, 〔57〕 BAND(MCH), 〔58〕 A/B, 〔59〕 VFO-B RX and 〔60〕 VFO-B TX buttons above the 〔61〕 CLAR(VFO-B) knob; 〔62〕 SUB DISPLAY-II; 〔63〕 VFO-A VRF/μ-T, 〔64〕 VFO-A SHIFT and 〔65〕 VFO-A CONT/APF buttons.",
+      "page": 26
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "clar-grp-switch",
+      "text": "〔56〕 **[CLAR/GRP]** Switch",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "This button has two functions.\n***Press this button briefly***, the **[CLAR/VFO-B]** knob will be enabled as an “offset tuning” control to allow tuning away from the VFO-A frequency, and the **[CLAR/GRP]** button will glow red.\n***Pressing and holding this button for one second***, allows you to select the memory group using the **[CLAR(VFO-B)]** knob, and the **[CLAR/GRP]** button will glow yellow.",
+      "page": 26
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "band-mch-switch",
+      "text": "〔57〕 **[BAND(MCH)]** Switch",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "This button has two functions.\n***Pressing this button briefly***, enables the **[CLAR(VFO-B)]** knob to select the VFO-A operating Amateur Band. The **[CLAR/GRP)]** button glows red.\n***Pressing and holding this button for one second***, allows you to select the memory channel using the **[CLAR(VFO-B)]** knob, and the **[CLAR/GRP]** button is glows yellow.",
+      "page": 26
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "a-b-switch",
+      "text": "〔58〕 **[A/B]** Switch",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "This button switches the actions of the **[CLAR(VFO-B)]** knob between VFO-A and VFO-B.\nPressing this button once causes the button to glows yellow; in this case, rotation of the **[CLAR(VFO-B)]** knob affects operation on VFO-B (tuning, etc.). Pressing this button once more causes the button to turn off; in this instance, rotation of the **[CLAR(VFO-B)]** knob affects operations associated with the VFO-A (Clarifier function, etc.).",
+      "page": 26
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-b-rx-indicator-switch",
+      "text": "〔59〕 **(VFO-B)[RX]** Indicator/Switch",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "This is the button that turns the VFO-B receiver “On” and “Off”. When the VFO-B receiver is active, the button will glow green. Pressing this button again will disable VFO-B receiver, and the imbedded green LED will turn off. Press and hold in this button for two seconds to activate the VFO Traking feature.",
+      "page": 26
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-b-tx-indicator-switch",
+      "text": "〔60〕 **(VFO-B)[TX]** Indicator/Switch",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "This button turns the VFO-B transmitter “On” and “Off”. When this button is pressed, it will glow red and VFO-B will control the transmitter frequency and mode. Pressing this button once more will transfer frequency/mode control back to VFO-A, and the red LED in the button will turn off.",
+      "page": 26
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "clar-vfo-b-knob",
+      "text": "〔61〕 **[CLAR(VFO-B)]** Knob",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "The function of this knob differs according to the settings of the three switches located above the knob. See the next page for details.",
+      "page": 26
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "sub-display-ii",
+      "text": "〔62〕 **SUB DISPLAY-II**",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "This OLED (Organic Light Emitting Diode) display shows the characteristics of the VFO-A receiver DSP functions selected by five of the buttons located below of this display. The **(VFO-A)[SELECT]** knob located below this window is an adjustment knob for the function displayed in this window. Alternately, when the Menu Mode is activated, this OLED displays the selected Menu item.",
+      "page": 26
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-a-vrf-mu-t-switch",
+      "text": "〔63〕 **(VFO-A)[VRF/μ-T]** Switch",
+      "page": 27
+    },
+    {
+      "type": "p",
+      "text": "This button turns the VFO-A receiver VRF filter “on” and “off”, and allows you to adjust the center frequency of the VRF filter with the **(VFO-A)[SELECT]** knob. While activated, the red LED in this button will light up, and the “`VRF`” icon will appear in the FLT column of the Block Diagram Display.",
+      "page": 27
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "When an optional RF μTuning Kit is connected, pressing this button will engage the μ-Tuning filter. The μTuning Kit provides much better RF selectivity than any other RF filter in the Amateur industry, yielding outstanding protection from high RF levels not far removed from the current operating frequency.",
+      "page": 27
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-a-shift-switch",
+      "text": "〔64〕 **(VFO-A)[SHIFT]** Switch",
+      "page": 27
+    },
+    {
+      "type": "p",
+      "text": "Pressing this button allows you to move the IF DSP bandwidth of VFO-A “higher” or “lower” with the **(VFO-A)[SELECT]** knob. When the IF passband is shifted, the red LED imbedded in this button will light up. To the contrary, when the IF passband is just centered, the red LED in this button turns off.",
+      "page": 27
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vfo-a-cont-apf-switch",
+      "text": "〔65〕 **(VFO-A) [CONT/APF]** Switch",
+      "page": 27
+    },
+    {
+      "type": "p",
+      "text": "***In the SSB, AM, and FM modes***, this button turns the VFO-A receiver contour filter “on” and “off”, and allows you to adjust the center frequency of the contour filter with the **(VFO-A)[SELECT]** knob. When the contour filter is activated, the red LED in this button will light up.\n***In the CW mode***, this button turns the VFO-A receiver APF (Audio Peak Filter) “on” and “off”, and allows you to adjust the bandwidth of the APF filter with the **(VFO-A)[SELECT]** knob. When the APF filter is activated, the red LED in this button will light up.",
+      "page": 27
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "clar-vfo-b-knob-functions",
+      "text": "**[CLAR(VFO-B)]** Knob Functions",
+      "page": 27
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "a-b-led-off",
+      "text": "When the LED in the **[A/B]** button is turned “off”",
+      "page": 27
+    },
+    {
+      "type": "p",
+      "text": "In this case, the **[CLAR(VFO-B)]** knob is used for Clarifier tuning, as well as Up/Down selection of the Amateur band, Memory Channels, 1 MHz tuning steps, or Memory Groups.",
+      "page": 27
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "clarifier-operation",
+      "text": "Clarifier Operation",
+      "page": 27
+    },
+    {
+      "type": "p",
+      "text": "When the **[CLAR/GRP]** button is pressed briefly, the imbedded LED in the button will glow red, and the **[CLAR(VFO-B)]** knob may be used to program an offset of up to ± 9.999 kHz from the VFO-A frequency. However, this offset is only applied to the receive or transmit frequency if the **[RX CLAR/FAST]** button and/or **[TX CLAR/LOCK]** button, respectively, have been pushed.\nTo apply the programmed frequency offset to the Receive frequency, press the **[RX CLAR/FAST]** button briefly. To return to the VFO-A frequency, without the offset, press the **[RX CLAR/FAST]** button once more.\nTo apply the programmed frequency offset to the Transmit frequency, press the **[TX CLAR/LOCK]** button briefly. To return the transmitter to the VFO-A frequency, without the offset, press the **[TX CLAR/LOCK]** button once more.\nTo reset the Clarifier frequency offset to “0”, press the **[CLEAR]** button.",
+      "page": 27
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "band-up-down-control",
+      "text": "BAND Up / Down Control",
+      "page": 27
+    },
+    {
+      "type": "p",
+      "text": "When the **[BAND/MCH]** button is pressed briefly, the LED in the button will glow red, and enable the use of the **[CLAR(VFO-B)]** knob to select the desired amateur band. If you have engaged the “My Bands” feature via Menu #145, the **[CLAR(VFO-B)]** knob will select just from the amateur bands that you have included in the “My Bands” list.",
+      "page": 27
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "memory-channel-memory-group-control",
+      "text": "Memory Channel / Memory Group Control",
+      "page": 27
+    },
+    {
+      "type": "p",
+      "text": "Press and hold in the **[BAND/MCH]** button for two seconds, the LED in the button will glow yellow, and the **[CLAR(VFO-B)]** knob may be used to select the desired Memory Channel.\nPress and hold in the **[CLAR/GRP]** button for two seconds, the LED in the button will glow yellow, and you may use the **[CLAR(VFO-B)]** knob to select the desired Memory Group.",
+      "page": 27
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "a-b-led-orange",
+      "text": "When the LED in the **[A/B]** button glows orange",
+      "page": 27
+    },
+    {
+      "type": "p",
+      "text": "When the **[A/B]** button is pressed, the LED in the button will glow orange, and the **[CLAR(VFO-B)]** knob will control functions associated with the VFO-B frequency control register.",
+      "page": 27
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "vfo-b-fast-tuning",
+      "text": "VFO-B FAST Tuning",
+      "page": 27
+    },
+    {
+      "type": "p",
+      "text": "When the **[RX CLAR/FAST]** button is pressed, the “`FAST`” icon appears in the display, and the VFO-B tuning step changes to 100 Hz. Press the **[RX CLAR/FAST]** button once more to return to the normal tuning rate.",
+      "page": 27
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "vfo-b-dial-lock",
+      "text": "VFO-B Dial Lock",
+      "page": 27
+    },
+    {
+      "type": "p",
+      "text": "When the **[TX CLAR/LOCK]** button is pressed, the “`LOCK`” icon appears in the display, and the **[CLAR(VFO-B)]** knob is locked. Press the **[RX CLAR/FAST]** button once more to disable the lock feature.",
+      "page": 27
+    }
+  ]
+}

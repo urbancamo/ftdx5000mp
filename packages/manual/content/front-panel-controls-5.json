@@ -1,0 +1,261 @@
+{
+  "id": "manual/front-panel-controls-5",
+  "source": "manual",
+  "authority": "official",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/manual/front-panel-controls-5",
+    "title": "FTDX5000 Operating Manual — Front Panel Controls & Switches (41–55)"
+  },
+  "path": [
+    "Front Panel Controls & Switches"
+  ],
+  "pages": [
+    24,
+    25
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/front-panel-callouts-41-55.png": {
+      "page": 24,
+      "box": [
+        37,
+        71,
+        526,
+        376
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "figure",
+      "src": "figures/front-panel-callouts-41-55.png",
+      "alt": "The right-centre of the front panel with numbered callouts: ㊶ A►B, ㊷ A⇆B, ㊸ V/M, ㊹ M►A, ㊺ A►M and ㊻ MENU buttons beside the Main Tuning Dial; ㊼ NB, ㊽ KEYER, ㊾ SPOT, ㊿ BK-IN and 〔51〕 DOWN/UP switches at the upper right; 〔52〕 SUB DISPLAY-I; 〔53〕 RX CLAR(FAST), 〔54〕 CLEAR and 〔55〕 TX CLAR/LOCK buttons.",
+      "page": 24
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "a-to-b-switch",
+      "text": "㊶ **[A►B]** Switch",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "Press this button briefly to transfer data from the VFO-A frequency (or a recalled memory channel) to VFO-B, overwriting any previous contents in VFO-B. Use this button to set both VFO-A and VFO-B receivers to the same frequency and mode.",
+      "page": 24
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "a-b-swap-switch",
+      "text": "㊷ **[A⇆B]** Switch",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "Pressing this button briefly, exchanges the contents of the VFO-A (or a recalled memory channel) and the VFO-B.",
+      "page": 24
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "v-m-switch",
+      "text": "㊸ **[V/M]** Switch",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "This button toggles VFO-A receiver operation between the memory system and the VFO. Either “`MR`” or “`MT`” will be displayed under the main frequency display field to indicate the current selection. If you have tuned off of a Memory channel frequency (MT), pressing this button returns the display to the original memory contents (MR), and pressing it once more returns operation to VFO-A (no icon).",
+      "page": 24
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "m-to-a-switch",
+      "text": "㊹ **[M►A]** Switch",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "Press this button briefly, to display the contents of the currently-selected memory channel for three seconds. Holding this button in for 2 seconds copies the data from the currently-selected memory to VFO-A, as two beeps sound. Previous data in VFO-A will be overwritten.",
+      "page": 24
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "a-to-m-switch",
+      "text": "㊺ **[A►M]** Switch",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "Pressing and holding in this button for 1/2 second (until the double beep), copies the current operating data from VFO-A into the currently selected memory channel, overwriting any previous data stored there. See page 102 for details.\nAlso, pressing and holding in this button after recalling a memory, without first retuning, causes the memory channel to be “masked,” and repeating the process restores the masked memory.",
+      "page": 24
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "menu-switch",
+      "text": "㊻ **[MENU]** Switch",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "This button is used to access the Menu system, for configuring various transceiver characteristics. Menu operation is described in detail, in this manual, beginning on page 116.",
+      "page": 24
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "Important Note",
+      "text": "Pressing this button briefly activates the Menu, and the Menu items will appear on the **SUB DISPLAY** windows. Once you are finished, you must press and hold in the **[MENU]** button for two seconds to save any configuration changes (briefly press the **[MENU]** button to exit without saving the changes).",
+      "page": 24
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "nb-switch",
+      "text": "㊼ **[NB]** Switch",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "This button turns the IF Noise Blanker on and off.\nPress this button briefly to reduce a short-duration pulse noise; the “`NB`” icon will appear in the display.\nPress this button once more to reduce a longer-duration man-made pulse noise; the “`W`” icon will appear at the right of the “`NB`” icon.\nPress this button again to disable the noise blanker; the “`NB`” and “`W`” icon will disappear.",
+      "page": 25
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "keyer-switch",
+      "text": "㊽ **[KEYER]** Switch",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "This button toggles the internal CW keyer on and off. While activated, the “`KEYER`” icon appears in the display. The keyer sending speed is adjusted via the front panel **[SPEED]** knob, and the CW Hang Time is adjusted via the front panel **[DELAY]** knob.",
+      "page": 25
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "When this button is held for more than one second, the keying speed will be displayed in the lower right corner of the Main Display until the button is released.\nAlternately, the 3-second display feature may be changed to show in the **SUB DISPLAY-III** window via Menu item “**018 DISP INDI**”. See page 122 for details.",
+      "page": 25
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "spot-switch",
+      "text": "㊾ **[SPOT]** Switch",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "This button turns on the CW receiver spotting tone; by matching the SPOT tone to that of the incoming CW signal (precisely the same pitch), you will be “zero beating” your transmitted signal with the frequency of the other station.",
+      "page": 25
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "The offset tone frequency will be displayed in the lower right corner of the Main Display when this button is pressed.\nAlternately, the 3-second display feature may be changed to show in the **SUB DISPLAY-III** window via Menu item “**018 DISP INDI**”. See page 122 for details.",
+      "page": 25
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "bk-in-switch",
+      "text": "㊿ **[BK-IN]** Switch",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "This button turns the CW break-in capability on and off. While the CW break-in is activated, the “`BK-IN`” icon appears in the display.",
+      "page": 25
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "down-up-switches",
+      "text": "〔51〕 **[▼(DOWN)]**/**[▲(UP)]** Switches",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "These buttons adjust the operating frequency of the VFO or a recalled memory in 100 kHz steps.",
+      "page": 25
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "sub-display-i",
+      "text": "〔52〕 **SUB DISPLAY-I**",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "This OLED (Organic Light Emitting Diode) display shows the VFO-B frequency, and it indicates the Menu List while the Menu Mode is active.",
+      "page": 25
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "rx-clar-fast-switch",
+      "text": "〔53〕 **[RX CLAR(FAST)]** Switch",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "The function of this button differs with the setting of the **[A/B]** button (described later).",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "***When the LED in the [A/B] button is turned off***, pressing this button activates the RX Clarifier, to allow offsetting the VFO-A receiving frequency temporarily. Press this button once more to return the Main receiver to the frequency shown on the main frequency display field; the Clarifier offset will still be present, though, in case you want to use it again. To cancel the Clarifier offset, press the **[CLEAR]** button.",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "***When [A/B] button glows orange***, pressing this button will change the VFO-B tuning step to 100 Hz.\nWhen this function is activated, the “`FAST`” icon appears in the display.",
+      "page": 25
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "clear-switch",
+      "text": "〔54〕 **[CLEAR]** Switch",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "Pressing this button clears out any frequency offset you have programmed into the Clarifier register (thereby setting the offset to “Zero”).",
+      "page": 25
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "tx-clar-lock-switch",
+      "text": "〔55〕 **[TX CLAR/LOCK]** Switch",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "The function of this button is changed by the setting of the **[A/B]** button (described later).",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "***When the [A/B] button is turned off***, pressing the **[TX CLAR/LOCK]** button activates the TX Clarifier, to allow offsetting the VFO-A transmit frequency temporarily. Press the button once more to return the transmitter to the VFO-A frequency shown on the main frequency display field; the Clarifier offset will still be present, though, in case you want to use it again. To cancel the Clarifier offset, press the **[CLEAR]** button.",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "***When the [A/B] button glows orange***, the **[TX CLAR/LOCK]** button toggles locking of the **[CLAR(VFO-B)]** knob, to prevent accidental frequency changes. When the lock is active, the **[CLAR(VFO-B)]** knob can still be turned, but the VFO-B frequency will not change, and the “`LOCK`” icon appears in the display.",
+      "page": 25
+    }
+  ]
+}

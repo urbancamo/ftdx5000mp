@@ -1,0 +1,76 @@
+// The knowledge corpus as source-agnostic data. The official manual is the first source; groups.io and other
+// web sources arrive later as further `SourceKind`s with their own adapters. Nothing here may know about one
+// particular source beyond its kind: the search, the Ask flow and the UI treat every document the same way.
+//
+// Attribution is structural: a Document cannot be built without its source, author and link, and every Chunk
+// points back to its Document, so any answer can cite who said what, and where.
+
+/** Where content came from. Add a kind when a new adapter is written. */
+export type SourceKind = 'manual' | 'groupsio' | 'web';
+
+/** How much weight a reader should give it: the manufacturer's text, or the community's experience. */
+export type Authority = 'official' | 'community';
+
+export interface Author {
+  name: string;          // as the source credits it: "Yaesu Musen Co., Ltd.", a member's display name, a callsign
+  url?: string;          // profile or homepage, when the source has one
+}
+
+/** A citation target: always a link a reader can follow. */
+export interface Attribution {
+  author: Author;
+  url: string;           // the page, post or manual section (site-relative for our own pages: `/manual/<slug>`)
+  title: string;
+  publishedAt?: string;  // ISO 8601
+  updatedAt?: string;    // ISO 8601
+}
+
+/**
+ * Inline text supports only **bold**, *italic* and `code`, and `\n` for a paragraph break inside a list item or note;
+ * renderers turn it into elements, never raw HTML.
+ */
+export type Inline = string;
+
+/** One unit of content. Paged sources (the manual) record the printed page each block came from. */
+export type Block = (
+  | { type: 'heading'; level: 2 | 3 | 4; text: Inline; id: string }
+  | { type: 'p'; text: Inline }
+  /** `start` continues a numbered procedure after a block placed between its steps. */
+  | { type: 'list'; ordered: boolean; start?: number; items: Inline[] }
+  /** A boxed aside. `label` keeps the source's own word ("Advice", "Note", "Important Note"); text, items or both. */
+  | { type: 'note'; tone: 'note' | 'caution' | 'warning' | 'tip'; label?: string; text?: Inline; items?: Inline[] }
+  | { type: 'table'; caption?: Inline; header: Inline[]; rows: Inline[][]; footnotes?: Inline[] }
+  | { type: 'figure'; src: string; alt: string; caption?: Inline }
+  | { type: 'quote'; text: Inline; cite?: Attribution }
+) & {
+  page?: number;
+  /** Read from a drawing rather than the source's text layer (e.g. connector pin labels): needs a human check. */
+  transcribed?: true;
+};
+
+/** One citable thing: a manual section, a forum topic or post, a web page. */
+export interface Document {
+  id: string;            // stable: `manual/<section-slug>`, `groupsio/<group>/<topic-id>`, …
+  source: SourceKind;
+  authority: Authority;
+  attribution: Attribution;
+  /** Heading path for context in chunks and search results: ["Operation", "CW", "Keyer"]. */
+  path: string[];
+  blocks: Block[];
+  /** Manual sections a community document is about, so the viewer can link "community notes" to them. */
+  relatesTo?: string[];
+}
+
+/** What the index stores and the search returns: a slice of one document, small enough to quote. */
+export interface Chunk {
+  id: string;            // `${documentId}#${n}`
+  documentId: string;
+  /** Where in the document the chunk sits: the document's title, then the headings above it. Shown with results. */
+  heading: string[];
+  /** Heading path, then the text: what gets embedded and keyword-indexed. */
+  text: string;
+  /** Deep link within the document (a heading id or post id), so a citation lands on the right place. */
+  anchor?: string;
+  /** Printed pages the chunk spans, for paged sources. */
+  pages?: number[];
+}

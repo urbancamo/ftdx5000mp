@@ -1,0 +1,455 @@
+{
+  "id": "manual/contour-shift-width",
+  "source": "manual",
+  "authority": "official",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/manual/contour-shift-width",
+    "title": "FTDX5000 Operating Manual — CONTOUR, IF SHIFT and WIDTH"
+  },
+  "path": [
+    "Interference Rejection (Signals within 3 kHz)"
+  ],
+  "pages": [
+    58,
+    59,
+    60,
+    61,
+    62
+  ],
+  "reviewed": false,
+  "accepted": [
+    "missing:bandwidth",
+    "missing:desired",
+    "missing:if",
+    "missing:qrm",
+    "missing:signal"
+  ],
+  "figures": {
+    "figures/contour-a-controls.png": {
+      "page": 58,
+      "box": [
+        42,
+        294,
+        271,
+        413
+      ]
+    },
+    "figures/contour-b-controls.png": {
+      "page": 58,
+      "box": [
+        296,
+        294,
+        526,
+        413
+      ]
+    },
+    "figures/contour-figures.png": {
+      "page": 59,
+      "box": [
+        321,
+        92,
+        551,
+        289
+      ]
+    },
+    "figures/shift-a-controls.png": {
+      "page": 60,
+      "box": [
+        42,
+        364,
+        271,
+        482
+      ]
+    },
+    "figures/shift-b-controls.png": {
+      "page": 60,
+      "box": [
+        296,
+        364,
+        526,
+        482
+      ]
+    },
+    "figures/if-shift-figures.png": {
+      "page": 60,
+      "box": [
+        321,
+        506,
+        523,
+        675
+      ]
+    },
+    "figures/width-a-controls.png": {
+      "page": 61,
+      "box": [
+        69,
+        333,
+        300,
+        454
+      ]
+    },
+    "figures/width-b-controls.png": {
+      "page": 61,
+      "box": [
+        325,
+        333,
+        556,
+        454
+      ]
+    },
+    "figures/width-figures.png": {
+      "page": 61,
+      "box": [
+        326,
+        467,
+        529,
+        628
+      ]
+    },
+    "figures/shift-width-figures.png": {
+      "page": 62,
+      "box": [
+        321,
+        107,
+        554,
+        300
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "contour-control-operation",
+      "text": "CONTOUR Control Operation",
+      "page": 58
+    },
+    {
+      "type": "p",
+      "text": "The Contour Filter system produces a gentle perturbation of the IF filter passband. The different frequency components of the signal can be suppressed or enhanced, thus improving the sound and/or readability of the received signal.",
+      "page": 58
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "vfo-a-contour-operation",
+      "text": "VFO-A Contour Operation",
+      "page": 58
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press the **(VFO-A)[CONT/APF]** button. The button will glow red and the position of the “null” (or “Peak”) of the contour filter will be indicated in the **SUB DISPLAY-II** window. The **(VFO-A)[SELECT]** knob will now function as the contour knob.",
+        "Rotate the **(VFO-A)[SELECT]** knob to achieve the most pleasing audio reproduction of the incoming signal.",
+        "Press the **(VFO-A)[RESET]** button in briefly, to quickly move the “null” (or “Peak”) position to center.",
+        "To cancel Contour tuning, press the **(VFO-A)[CONT/APF]** button once more."
+      ],
+      "page": 58
+    },
+    {
+      "type": "figure",
+      "src": "figures/contour-a-controls.png",
+      "alt": "Front panel outline showing the (VFO-A)[CONT/APF] Button, [RESET] Button and (VFO-A)[SELECT] Knob.",
+      "page": 58
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "vfo-b-contour-operation",
+      "text": "VFO-B Contour Operation",
+      "page": 58
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press the **(VFO-B)[CONT/APF]** button. The button will glow red and the current “null” (or “Peak”) position of the contour filter will be indicated in the **SUB DISPLAY-III** window. The **(VFO-B)[SELECT]** knob will now function as the contour knob.",
+        "Rotate the **(VFO-B)[SELECT]** knob to achieve the most natural-sounding audio reproduction of the incoming signal.",
+        "Press the **(VFO-B)[RESET]** button in briefly, to quickly move the “null” (or “Peak”) position to center.",
+        "To cancel Contour tuning, press the **(VFO-B)[CONT/APF]** button once more."
+      ],
+      "page": 58
+    },
+    {
+      "type": "figure",
+      "src": "figures/contour-b-controls.png",
+      "alt": "Front panel outline showing the (VFO-B)[CONT/APF] Button, [RESET] Button and (VFO-B)[SELECT] Knob.",
+      "page": 58
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "The contour filter null or peaking level may be adjusted using Menu item “**113 RDSP CNTR LV**”. The factory default null setting is “**–15**” (dB).",
+        "The bandwidth over which the contour null or peaking affect is applied may be adjusted using Menu item “**114 RDSP CNTR WI**”. The factory default setting is “**10**”.",
+        "You may select the display pattern shown in the **SUB DISPLAY** window from three patterns via Menu item “**019 DISP SELECT**”. See page 122 for details.",
+        "When the optional **DMU-2000** Data Management Unit is connected, the Audio Scope (on the **DMU-2000** “Oscilloscope” page) is particularly useful when adjusting the Contour controls. You can see the affect of the Contour system on the signal levels, and the position of the null/peak with respect to frequency components of interest. On the Audio Scope, you may visually observe the affect of the Contour Controls while listening to the signal, this will help build your intuition on how best to use Contour tuning in the future."
+      ],
+      "page": 58
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "When receiving a single tone signal, such as CW, with the Contour gain set to a high level (adjusted by Menu item “**113 RDSP CNTR LV**”), the receive signal may occasionally be heard at a low volume, even if the **AF GAIN** knob is set to minimum.",
+      "page": 58
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Quick Point",
+      "text": "When adjusted aggressively, the steep slopes of the DSP filtering can impart an unnatural sound to an incoming signal. Often, a narrow bandwidth is not the key to improved copy. The incoming signal itself may have undesirable or excessive frequency components, especially in the low frequency range around 100-400 Hz. By judicious use of the Contour filter, the “shoulder” of the passband response may be altered, or components removed from within the passband, allowing the desired signal to rise above the background noise and interference in a manner not obtainable with other filtering systems.",
+      "page": 58
+    },
+    {
+      "type": "p",
+      "text": "Refer to Figure “**B**”, and notice the initial position of the contour when the **[CONT]** button is pushed. Observe the “indentation” in the receiver passband where the contour filter is placing a low-Q “notch” (according to the setting of Menu item “**113 RDSP CNTR LV**”, as described on the previous page). Counter-clockwise rotation of the **[SELECT]**(contour) knob causes the indentation to move toward a lower frequency (to the left) within the passband, while clockwise rotation causes the indentation to move toward a higher frequency (to the right) within the passband. By removing the interference or unwanted frequency components on the incoming signal, it is possible to make the desired signal rise out of the background noise/interference, and significantly enhance intelligibility.",
+      "page": 59
+    },
+    {
+      "type": "figure",
+      "src": "figures/contour-figures.png",
+      "alt": "Three passband diagrams, A, B and C, each across the IF BANDWIDTH, with the SELECT knob below: in B the contour indentation sits at its initial position in the passband; in A, with the knob turned counter-clockwise, it has moved to a lower frequency (left); in C, turned clockwise, to a higher frequency (right). Labels: IF BANDWIDTH (three times).",
+      "page": 59
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "if-shift-operation",
+      "text": "IF SHIFT Operation (SSB/CW/RTTY/PKT Modes)",
+      "page": 60
+    },
+    {
+      "type": "p",
+      "text": "The IF Shift allows you to vary the DSP filter passband higher or lower, (without changing the pitch of the incoming signal) to reduce or eliminate interference. Because the carrier tuning frequency is not varied, there is no need to re-tune the operating frequency when using the IF Shift to eliminating the interference. The total passband tuning range for the IF Shift system is ±1 kHz.",
+      "page": 60
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "vfo-a-if-shift-operation",
+      "text": "VFO-A IF SHIFT Operation",
+      "page": 60
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press the **(VFO-A)[SHIFT]** button. The **(VFO-A)[SHIFT]** button glows red, and the center position of the IF passband will be indicated in the **SUB DISPLAY-II** window. The **(VFO-A)[SELECT]** knob will now function as the IF SHIFT knob.",
+        "Rotate the **(VFO-A)[SELECT]** knob to the left or right to reduce the interference.",
+        "Press the **(VFO-A)[RESET]** button briefly to quickly move the filter passband to center.",
+        "To turn the IF SHIFT operation “off”, press the **(VFO-A)[SHIFT]** button again. The red LED of the **(VFO-A)[SHIFT]** button turns off, and the filter passband will move to the center. However, the last setting of the IF SHIFT control will be retained until you change it again."
+      ],
+      "page": 60
+    },
+    {
+      "type": "figure",
+      "src": "figures/shift-a-controls.png",
+      "alt": "Front panel outline showing the (VFO-A)[SHIFT] Button, [RESET] Button and (VFO-A)[SELECT] Knob.",
+      "page": 60
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "vfo-b-if-shift-operation",
+      "text": "VFO-B IF SHIFT Operation",
+      "page": 60
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press the **(VFO-B)[SHIFT]** button. The **(VFO-B)[SHIFT]** button glows red, and the center position of the IF passband will be indicated in the **SUB DISPLAY-III** window. The **(VFO-B)[SELECT]** knob will now function as the IF SHIFT knob.",
+        "Rotate the **(VFO-B)[SELECT]** knob to the left or right to reduce the interference.",
+        "Press the **(VFO-B)[RESET]** button briefly to quickly move the filter passband to center.",
+        "To turn the IF SHIFT operation “off”, press the **(VFO-B)[SHIFT]** button again. The red LED of the **(VFO-B)[SHIFT]** button turns off, and the filter passband will move to the center. However, the last setting of the IF SHIFT control will be retained until you change it again."
+      ],
+      "page": 60
+    },
+    {
+      "type": "figure",
+      "src": "figures/shift-b-controls.png",
+      "alt": "Front panel outline showing the (VFO-B)[SHIFT] Button, [RESET] Button and (VFO-B)[SELECT] Knob.",
+      "page": 60
+    },
+    {
+      "type": "p",
+      "text": "Refer to Figure “**A**” and notice the depiction of the IF DSP filter as a thick line in the center of the passband, no shift (the **[SHIFT]** button glows red). In Figure “**B**”, an interfering signal has appeared inside the original passband. In Figure “**C**”, you can see the effect of rotating the **[SELECT]**(shift) knob and moving the filter so that the interference is outside of the passband.",
+      "page": 60
+    },
+    {
+      "type": "figure",
+      "src": "figures/if-shift-figures.png",
+      "alt": "Three passband diagrams, A, B and C, each marking the Desired Signal and the IF BANDWIDTH: A shows the filter centered with no shift; in B an interfering signal (QRM) has appeared inside the passband; in C the SELECT knob has been turned and the filter moved so that the QRM falls outside the passband. Labels: Desired Signal (three times), QRM (twice), IF BANDWIDTH (three times).",
+      "page": 60
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "You may select the display pattern shown in the **SUB DISPLAY** window from three patterns via Menu item “**019 DISP SELECT**”. See page 122 for details.",
+      "page": 60
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "width-tuning",
+      "text": "WIDTH (IF DSP Bandwidth) Tuning (SSB/CW/RTTY/PKT Modes)",
+      "page": 61
+    },
+    {
+      "type": "p",
+      "text": "The IF Width tuning system allows you to vary the width of the DSP IF filter passband, to eliminate interference. Moreover, the bandwidth may actually be ***expanded*** from its default setting, should you wish to enhance incoming signal fidelity when interference on the band is low.",
+      "page": 61
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "vfo-a-width-operation",
+      "text": "VFO-A WIDTH Operation",
+      "page": 61
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press the **(VFO-A)[WIDTH]** button. The **(VFO-A)[WIDTH]** button glows red, and the center position of the IF passband will be indicated in the **SUB DISPLAY-II** window. The **(VFO-A)[SELECT]** knob will now function as the IF WIDTH knob.",
+        "Rotate the **(VFO-A)[SELECT]** knob to the left or right to reduce the interference.",
+        "Press the **(VFO-A)[RESET]** button briefly to set the bandwidth to default.",
+        "To turn the IF WIDTH operation “off”, press the **(VFO-A)[WIDTH]** button again. The red LED of the **(VFO-A)[WIDTH]** button turns off, and the bandwidth will be set to default. However, the last setting of the IF WIDTH control will be retained until you change it again."
+      ],
+      "page": 61
+    },
+    {
+      "type": "figure",
+      "src": "figures/width-a-controls.png",
+      "alt": "Front panel outline showing the (VFO-A)[WIDTH] Button, [RESET] Button and (VFO-A)[SELECT] Knob.",
+      "page": 61
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "vfo-b-width-operation",
+      "text": "VFO-B WIDTH Operation",
+      "page": 61
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press the **(VFO-B)[WIDTH]** button. The **(VFO-B)[WIDTH]** button glows red, and the center position of the IF passband will be indicated in the **SUB DISPLAY-III** window. The **(VFO-B)[SELECT]** knob will now function as the IF WIDTH knob.",
+        "Rotate the **(VFO-B)[SELECT]** knob to the left or right to reduce the interference.",
+        "Press the **(VFO-B)[RESET]** button briefly to set the bandwidth to default.",
+        "To turn the IF WIDTH operation “off”, press the **(VFO-B)[WIDTH]** button again. The red LED of the **(VFO-B)[WIDTH]** button turns off, and the bandwidth will be set to default. However, the last setting of the IF WIDTH control will be retained until you change it again."
+      ],
+      "page": 61
+    },
+    {
+      "type": "figure",
+      "src": "figures/width-b-controls.png",
+      "alt": "Front panel outline showing the (VFO-B)[WIDTH] Button, [RESET] Button and (VFO-B)[SELECT] Knob.",
+      "page": 61
+    },
+    {
+      "type": "p",
+      "text": "Referring to Figure “**B**”, you can see the default bandwidth (the **[WIDTH]** button glows red).",
+      "page": 61
+    },
+    {
+      "type": "p",
+      "text": "By rotating the **[SELECT]**(width) knob to the left, the bandwidth will narrow (see Figure “**A**”). Rotation of the **[SELECT]**(width) knob to the right, as depicted in Figure “**C**,” will widen the bandwidth.",
+      "page": 61
+    },
+    {
+      "type": "figure",
+      "src": "figures/width-figures.png",
+      "alt": "Three passband diagrams, A, B and C, across the IF BANDWIDTH, with the SELECT knob below: B shows the default bandwidth; in A the knob has been turned left and the passband narrowed; in C it has been turned right and the passband widened. Labels: IF BANDWIDTH (three times).",
+      "page": 61
+    },
+    {
+      "type": "p",
+      "text": "The default bandwidth, and total bandwidth adjustment range, will vary according to the operating mode and the **[NAR]** button setting:",
+      "page": 61
+    },
+    {
+      "type": "table",
+      "header": [
+        "MODE",
+        "OFF",
+        "ON"
+      ],
+      "rows": [
+        [
+          "LSB/USB",
+          "1.8 kHz - 4.0 kHz / 16 steps (2.4 kHz※)",
+          "200 Hz - 1.8 kHz / 9 steps (1.8 kHz※)"
+        ],
+        [
+          "CW",
+          "500 Hz - 2.4 kHz / 7 steps (2.4 kHz※)",
+          "50 Hz - 500 Hz / 10 steps (500 Hz※)"
+        ],
+        [
+          "RTTY(LSB) / PKT(LSB/USB)",
+          "500 Hz - 2.4 kHz / 7 steps (500 Hz※)",
+          "50 Hz - 500 Hz / 10 steps (300 Hz※)"
+        ]
+      ],
+      "caption": "NAR Switch",
+      "footnotes": [
+        "※: Default (the **[WIDTH]** button glows red)"
+      ],
+      "page": 61
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "You may select the display pattern shown in the **SUB DISPLAY** window from three patterns via Menu item “**019 DISP SELECT**”. See page 122 for details.",
+      "page": 61
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "When rotating the **[SELECT]**(**WIDTH**) knob counter-clockwise, the transition between 50 Hz and 25 Hz bandwidth may be accompanied by a “ping” sound, depending on the amount of noise present. This is a normal condition, and you should turn down the volume, when wearing headphones, to minimize the amplitude of this momentary sound.",
+      "page": 61
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "using-if-shift-and-width-together",
+      "text": "Using IF Shift and Width Together (SSB/CW/RTTY/PKT/AM Modes)",
+      "page": 62
+    },
+    {
+      "type": "p",
+      "text": "The IF Shift and Variable IF Width features, together, form a very effective interference-fighting filter system.",
+      "page": 62
+    },
+    {
+      "type": "p",
+      "text": "For example, in Figure “**A**” you can see how interference has appeared both on the high and low sides of the desired signal. By pressing the **[WIDTH]** button (the button will glow red) and then rotating the **[SELECT]**(width) knob, as shown in Figure “**B**”, the interference from one side can be eliminated, then press the **[SHIFT]** button to change the function of the **[SELECT]** knob to the SHIFT knob (the **[SHIFT]** button glows red. However, the IF Width adjustment is not changed). Now, by re-positioning the **[SELECT]**(shift) knob (Figure “**C**”), the interference on the opposite side can be removed, without re-introducing the interference previously eliminated in Figure “**B**”.",
+      "page": 62
+    },
+    {
+      "type": "figure",
+      "src": "figures/shift-width-figures.png",
+      "alt": "Three passband diagrams, A, B and C, marking the Desired Signal, QRM on both sides, and the IF BANDWIDTH: in A interference is present on both the high and low sides; in B the WIDTH control has narrowed the passband to remove the QRM on one side; in C the SHIFT control has moved the passband to remove the QRM on the other side. Labels: Desired Signal (three times), QRM (six times), IF BANDWIDTH (three times).",
+      "page": 62
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "The Width and Shift features are the primary tools you should use for best interference reduction. After narrowing the bandwidth (width) and/or adjusting the center of the passband (shift), the Contour control may also yield further signal-enhancement benefits on the net residual bandwidth. Additionally, the IF Notch Filter (see the next section) may be utilized, in conjunction with the three other filter systems, to significant advantage.",
+      "page": 62
+    }
+  ]
+}

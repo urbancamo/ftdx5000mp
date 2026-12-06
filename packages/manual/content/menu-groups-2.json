@@ -1,0 +1,606 @@
+{
+  "id": "manual/menu-groups-2",
+  "source": "manual",
+  "authority": "official",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/manual/menu-groups-2",
+    "title": "FTDX5000 Operating Manual — Menu Group Descriptions: General, MODE-AM and MODE-CW (030–062)"
+  },
+  "path": [
+    "Menu Mode"
+  ],
+  "pages": [
+    124,
+    125,
+    126
+  ],
+  "reviewed": false,
+  "figures": {},
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "general-group",
+      "text": "General Group",
+      "page": 124
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-030",
+      "text": "**030 GENE ANT SEL**",
+      "page": 124
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Sets the method of antenna selection.\n**Available Values**: BAND / STACK\n**Default Setting**: BAND",
+      "page": 124
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**BAND**: The antenna is selected in accordance with the operating band.",
+        "**STACK**: The antenna is selected in accordance with the band stack (different antennas may be utilized on the same band, if so selected in the band stack)."
+      ],
+      "page": 124
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-031",
+      "text": "**031 GENE BEEP LVL**",
+      "page": 124
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Sets the beep level.\n**Available Values**: 0 ~ 100\n**Default Setting**: 40",
+      "page": 124
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-032",
+      "text": "**032 GENE CAT BPS**",
+      "page": 124
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Sets the transceiver’s computer-interface circuitry for the CAT baud rate to be used.\n**Available Values**: 4800bps / 9600bps / 19200bps / 38400bps\n**Default Setting**: 4800bps",
+      "page": 124
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-033",
+      "text": "**033 GENE CAT TOT**",
+      "page": 124
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Sets the Time-Out Timer countdown time for a CAT command input.\n**Available Values**: 10ms / 100ms / 1000ms / 3000ms\n**Default Setting**: 10ms",
+      "page": 124
+    },
+    {
+      "type": "p",
+      "text": "The Time-Out Timer shuts off the CAT data input after the continuous transmission of the programmed time.",
+      "page": 124
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-034",
+      "text": "**034 GENE CAT RTS**",
+      "page": 124
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Enables/Disables the RTS port of the CAT jack.\n**Available Values**: DISABLE / ENABLE\n**Default Setting**: ENABEL",
+      "page": 124
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-035",
+      "text": "**035 GENE CAT IND**",
+      "page": 124
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Enables/Disables the flashing of the CAT LED in conjunction with the CAT commands.\n**Available Values**: DISABLE / ENABLE\n**Default Setting**: ENABEL",
+      "page": 124
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-036",
+      "text": "**036 GENE MEM GRP**",
+      "page": 124
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Enables/Disables Memory Group Operation.\n**Available Values**: DISABLE / ENABLE\n**Default Setting**: DISABEL",
+      "page": 124
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-037",
+      "text": "**037 GENE Q SPLIT**",
+      "page": 124
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the tuning offset for the Quick Split feature.\n**Available Values**: –20 kHz ~ 0 kHz ~ 20 kHz (1 kHz Step)\n**Default Setting**: 5 kHz",
+      "page": 124
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-038",
+      "text": "**038 GENE TRACK**",
+      "page": 124
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Sets the VFO Tracking feature.\n**Available Values**: OFF / BAND / FREQ\n**Default Setting**: OFF",
+      "page": 124
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**OFF**: Disables the VFO Tracking feature.",
+        "**BAND**: When you change bands on the VFO-A side, the VFO-B will automatically change to be the same as that of VFO-A.",
+        "**FREQ**: This function is the similar to “BAND”, additionally, the VFO-B frequency changes together with the VFO-A frequency when turning the Main Dial Tuning knob."
+      ],
+      "page": 124
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-039",
+      "text": "**039 GENE TX TOT**",
+      "page": 124
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Sets the Time-Out Timer countdown time.\n**Available Values**: OFF / 1min ~ 30min\n**Default Setting**: OFF",
+      "page": 124
+    },
+    {
+      "type": "p",
+      "text": "The Time-Out Timer shuts off the transmitter after continuous transmission of the programmed time.",
+      "page": 124
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-040",
+      "text": "**040 GENE TRV 14M**",
+      "page": 124
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Sets the 10’s and 1’s of the MHz digits display for operation with a transverter when the exciter band is 14 MHz.\n**Available Values**: 30 MHz ~ 46 MHz\n**Default Setting**: 44 MHz",
+      "page": 124
+    },
+    {
+      "type": "p",
+      "text": "The default setting would be used with a 144 MHz transverter. If you connect a 430 MHz transverter to the radio, set this menu to “30” (the “100 MHz” digits are hidden on this radio).",
+      "page": 124
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-041",
+      "text": "**041 GENE TRV 28M**",
+      "page": 124
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Sets the 10’s and 1’s of the MHz digits display for operation with a transverter when the exciter band is 28 MHz.\n**Available Values**: 30 MHz ~ 46 MHz\n**Default Setting**: 44 MHz",
+      "page": 124
+    },
+    {
+      "type": "p",
+      "text": "The default setting would be used with a 144 MHz transverter. If you connect a 430 MHz transverter to the radio, set this menu to “30” (the “100 MHz” digits are hidden on this radio).",
+      "page": 124
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-042",
+      "text": "**042 GENE TRV 50M**",
+      "page": 124
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Sets the 10’s and 1’s of the MHz digits display for operation with a transverter when the exciter band is 50 MHz.\n**Available Values**: 30 MHz ~ 46 MHz\n**Default Setting**: 44 MHz",
+      "page": 124
+    },
+    {
+      "type": "p",
+      "text": "The default setting would be used with a 144 MHz transverter. If you connect a 430 MHz transverter to the radio, set this menu to “30” (the “100 MHz” digits are hidden on this radio).",
+      "page": 124
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-043",
+      "text": "**043 GENE μT DIAL**",
+      "page": 125
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the μ-TUNE mode.\n**Available Values**: STEP-1 / STEP-2 / OFF\n**Default Setting**: STEP-1",
+      "page": 125
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**STEP-1**: Activates the μ-TUNE system using “COARSE” steps of the **[SELECT]** knob (2 steps/click) on the 7 MHz and lower amateur bands. On the 10/14 MHz bands, “FINE” steps of **[SELECT]** knob (1 step/click) will be used.",
+        "**STEP-2**: Activates the μ-TUNE system using “FINE” steps of the **[SELECT]** knob (1 step/click) on the 14 MHz and lower amateur bands on the Main band (VFO-A).",
+        "**OFF**: Disables the μ-TUNE system. Activates the VRF feature on the 14 MHz and lower amateur bands on the main band (VFO-A)."
+      ],
+      "page": 125
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "If the optional RF μTuning Kit is not connected, this adjustment has no effect.",
+      "page": 125
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-044",
+      "text": "**044 GENE MIC SCN**",
+      "page": 125
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Enables/disables scanning access via the microphone’s **[UP]**/**[DWN]** keys.\n**Available Values**: DISABLE / ENABLE\n**Default Setting**: ENABLE",
+      "page": 125
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-045",
+      "text": "**045 GENE SCN RSM**",
+      "page": 125
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the Scan Resume mode.\n**Available Values**: TIME / PAUSE\n**Default Setting**: TIME",
+      "page": 125
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**TIME**: The scanner will hold for five seconds, then resume whether or not the other station is still transmitting.",
+        "**PAUSE**: The scanner will hold until the signal disappears, then will resume after one second."
+      ],
+      "page": 125
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-046",
+      "text": "**046 GENE FRQ ADJ**",
+      "page": 125
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Adjusts the reference oscillator.\n**Available Values**: –25 ~ 0 ~ 25\n**Default Setting**: 0",
+      "page": 125
+    },
+    {
+      "type": "p",
+      "text": "Connect a 50-Ohm dummy load and frequency counter to the antenna jack; adjust the **(VFO-B)[SELECT]** knob so that the frequency counter reading is same as the VFO frequency while pressing the **PTT** switch.",
+      "page": 125
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "Do not perform this Menu item unless you have a high-performance frequency counter. Perform this Menu item after aging the transceiver and frequency counter sufficiently (at least 30 minutes).",
+      "page": 125
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "mode-am-group",
+      "text": "MODE-AM Group",
+      "page": 125
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-047",
+      "text": "**047 A3E LCUT FRQ**",
+      "page": 125
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the cutoff frequency of the lower side of the RX audio filter in the AM mode.\n**Available Values**: OFF / 100 Hz ~ 1000Hz (50 Hz/step)\n**Default Setting**: OFF",
+      "page": 125
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-048",
+      "text": "**048 A3E LCUT SLP**",
+      "page": 125
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the filter slope of the lower side of the RX audio filter in the AM mode.\n**Available Values**: 6dB/oct or 18dB/oct\n**Default Setting**: 6dB/oct",
+      "page": 125
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-049",
+      "text": "**049 A3E HCUT FRQ**",
+      "page": 125
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the cutoff frequency of the upper side of the RX audio filter in the AM mode.\n**Available Values**: OFF / 700Hz ~ 4000Hz (50 Hz/step)\n**Default Setting**: OFF",
+      "page": 125
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-050",
+      "text": "**050 A3E HCUT SLP**",
+      "page": 125
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the filter slope of the upper side of the RX audio filter in the AM mode.\n**Available Values**: 6dB/oct or 18dB/oct\n**Default Setting**: 6dB/oct",
+      "page": 125
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-051",
+      "text": "**051 A3E MIC GAIN**",
+      "page": 125
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Sets the microphone gain for the AM mode.\n**Available Values**: MCVR / 0 ~ 100\n**Default Setting**: 30",
+      "page": 125
+    },
+    {
+      "type": "p",
+      "text": "When this menu is set to “MCVR”, you may adjust the microphone gain using the front panel’s **[MIC]** knob.",
+      "page": 125
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-052",
+      "text": "**052 A3E MIC SEL**",
+      "page": 125
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the microphone to be used in the AM mode.\n**Available Values**: FRONT / DATA / PC\n**Default Setting**: FRONT",
+      "page": 125
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**FRONT**: Selects the microphone connected to the front panel’s MIC jack while using the AM mode.",
+        "**DATA**: Selects the microphone connected to pin 1 of the PACKET Jack while using the AM mode.",
+        "**PC**: This parameter is for future expansion of this transceiver’s capabilities, but at this time is not supported."
+      ],
+      "page": 125
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "mode-cw-group",
+      "text": "MODE-CW Group",
+      "page": 126
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-053",
+      "text": "**053 A1A LCUT FRQ**",
+      "page": 126
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the cutoff frequency of the lower side of the RX audio filter in the CW mode.\n**Available Values**: OFF / 100 Hz ~ 1000Hz (50 Hz/step)\n**Default Setting**: 300Hz",
+      "page": 126
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-054",
+      "text": "**054 A1A LCUT SLP**",
+      "page": 126
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the filter slope of the lower side of the RX audio filter in the CW mode.\n**Available Values**: 6dB/oct or 18dB/oct\n**Default Setting**: 18dB/oct",
+      "page": 126
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-055",
+      "text": "**055 A1A HCUT FRQ**",
+      "page": 126
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the cutoff frequency of the upper side of the RX audio filter in the CW mode.\n**Available Values**: OFF / 700Hz ~ 4000Hz (50 Hz/step)\n**Default Setting**: 1000Hz",
+      "page": 126
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-056",
+      "text": "**056 A1A HCUT SLP**",
+      "page": 126
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the filter slope of the upper side of the RX audio filter in the CW mode.\n**Available Values**: 6dB/oct or 18dB/oct\n**Default Setting**: 6dB/oct",
+      "page": 126
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-057",
+      "text": "**057 A1A F-TYPE**",
+      "page": 126
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the desired keyer operation mode for the device connected to the front panel **KEY** jack.\n**Available Values**: OFF / BUG / ELEKEY / ACS\n**Default Setting**: ELEKEY",
+      "page": 126
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**OFF**: Disables the front panel keyer (use this mode with a straight key, an external keyer, or a computer-driven keying interface).",
+        "**BUG**: Mechanical “bug” keyer emulation. One paddle produces “dits” automatically, while the other paddle manually produces “dahs.”",
+        "**ELEKEY**: Iambic keyer with ACS (Automatic Character Spacing) disabled.",
+        "**ACS**: Iambic keyer with ACS (Automatic Character Spacing) enabled."
+      ],
+      "page": 126
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-058",
+      "text": "**058 A1A F-REV**",
+      "page": 126
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the keyer paddle’s wiring configuration for the **KEY** jack on the front panel.\n**Available Values**: NOR / REV\n**Default Setting**: NOR",
+      "page": 126
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**NOR**: Tip = Dot, Ring = Dash, Shaft = Ground",
+        "**REV**: Tip = Dash, Ring = Dot, Shaft = Ground"
+      ],
+      "page": 126
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-059",
+      "text": "**059 A1A R-TYPE**",
+      "page": 126
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the desired keyer operation mode for the device connected to the rear panel **KEY** jack.\n**Available Values**: OFF / BUG / ELEKEY / ACS\n**Default Setting**: ELEKEY",
+      "page": 126
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**OFF**: Disables the rear panel keyer (use this mode with a straight key, an external keyer, or a computer-driven keying interface).",
+        "**BUG**: Mechanical “bug” keyer emulation. One paddle produces “dits” automatically, while the other paddle manually produces “dahs.”",
+        "**ELEKEY**: Iambic keyer with ACS (Automatic Character Spacing) disabled.",
+        "**ACS**: Iambic keyer with ACS (Automatic Character Spacing) enabled."
+      ],
+      "page": 126
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-060",
+      "text": "**060 A1A R-REV**",
+      "page": 126
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Selects the keyer paddle wiring configuration for the **KEY** jack on the rear panel.\n**Available Values**: NOR / REV\n**Default Setting**: NOR",
+      "page": 126
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**NOR**: Tip = Dot, Ring = Dash, Shaft = Ground",
+        "**REV**: Tip = Dash, Ring = Dot, Shaft = Ground"
+      ],
+      "page": 126
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-061",
+      "text": "**061 A1A CW AUTO**",
+      "page": 126
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Enables/disables CW keying while operating on SSB.\n**Available Values**: OFF / 50M / ON\n**Default Setting**: OFF",
+      "page": 126
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**OFF**: Disables CW keying while operating on SSB.",
+        "**50M**: Enables CW keying only while operating SSB on 50 MHz (but not HF).",
+        "**ON**: Enables CW keying while operating on SSB (all TX bands)."
+      ],
+      "page": 126
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "This feature allows you to move someone from SSB to CW without having to change modes on the front panel.",
+      "page": 126
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-062",
+      "text": "**062 A1A BFO**",
+      "page": 126
+    },
+    {
+      "type": "p",
+      "text": "**Function**: Sets the CW carrier oscillator injection side for the CW mode.\n**Available Values**: USB / LSB / AUTO\n**Default Setting**: USB",
+      "page": 126
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**USB**: Injects the CW carrier oscillator on the USB side.",
+        "**LSB**: Injects the CW carrier oscillator on the LSB side.",
+        "**AUTO**: Injects the CW carrier oscillator on the LSB side while operating on the 7 MHz band and below, and the USB side while operating on the 10 MHz band and up."
+      ],
+      "page": 126
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": "manual/fm-mode",
+  "source": "manual",
+  "authority": "official",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/manual/fm-mode",
+    "title": "FTDX5000 Operating Manual — FM Mode Operation"
+  },
+  "path": [],
+  "pages": [
+    98,
+    99
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/fm-controls.png": {
+      "page": 98,
+      "box": [
+        40,
+        84,
+        527,
+        310
+      ]
+    },
+    "figures/repeater-controls.png": {
+      "page": 99,
+      "box": [
+        323,
+        107,
+        556,
+        329
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "fm-basic-operation",
+      "text": "Basic Operation",
+      "page": 98
+    },
+    {
+      "type": "figure",
+      "src": "figures/fm-controls.png",
+      "alt": "The front panel with the controls used for FM labelled: [MOX] Button, [METER] Switch, [A] Button, [B] Button, [MODE] Buttons, [MIC] Knob, [RF PWR] Knob and the Main Tuning Dial knob.",
+      "page": 98
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "To select the FM operating mode, press the **[AM/FM]** button several times, until the “`FM`” icon appears in the display, ."
+      ],
+      "page": 98
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "The operating mode is selected using the **[MODE]** button, and then pressing the **[A]** or **[B]** button (located to the upper left of the Main Tuning Dial knob), to choose VFO-A or VFO-B, to which the selection is applied. Usually, the **[A]** button glows red, signifying VFO-A is being adjusted. Similarly, pressing the **[B]** button will cause its indicator to glow orange, signifying VFO-B adjustment. Therefore, press the **[A]** or **[B]** button to select the desired VFO, then press the **[AM/FM]** button to select the FM mode."
+      ],
+      "page": 98
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Rotate the Main Tuning Dial knob (in the case of VFO-A operation) to tune the desired operating frequency. Pressing the microphone **[UP]** or **[DWN]** button will cause the frequency to change in 5 kHz steps.",
+        "Press the microphone **PTT** switch (or press the front panel **[MOX]** button) to transmit. Speak into the microphone in a normal voice level. Release the **PTT** or **[MOX]** switch to return to receive.",
+        "There are two methods of adjusting the microphone gain for FM operation. At the factory, a default level has been programmed that should be satisfactory for most situations. However, using Menu item “**079 F3E MICGAIN**”, you may set a different fixed value, or you may choose the “**MCVR**” option which then lets you use the front panel **[MIC]** knob to set the microphone gain in the FM mode."
+      ],
+      "start": 2,
+      "page": 98
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "The Transmit Monitor is another helpful way of verifying proper adjustment of the FM MIC Gain. By pressing the **[MONI]** button, and then adjusting the **[MONI]** knob for a comfortable listening level while you are transmitting, you will be able to hear the difference in deviation as you make adjustments.",
+        "FM is only used in the 28 MHz and 50 MHz Amateur bands covered in the FTDX5000. Please do not use FM on any other bands."
+      ],
+      "page": 98
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "repeater-operation",
+      "text": "Repeater Operation",
+      "page": 99
+    },
+    {
+      "type": "p",
+      "text": "The FTDX5000 may be utilized on 29 MHz and 50 MHz repeaters.",
+      "page": 99
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Rotate the Main Tuning Dial knob to the output frequency (downlink) from the repeater.",
+        "If CTCSS Tone operation is desired/needed, press and hold in the **[AM/FM]** button for two seconds to engage the CTCSS mode.",
+        "Within 5 seconds of pressing of the **[AM/FM]** button:\n• Rotate the **(VFO-A)[SELECT]** knob to select the desired CTCSS mode. If you just need to send the uplink encoding tone, select “**T.ENC**”. For encode/decode operation, choose “**T.SQL**” instead. The available choices are “**OFF**” → “**T.ENC**” → “**T.SQL**” → “**OFF**”.\n• Rotate the **(VFO-B)[SELECT]** knob to select the desired CTCSS Tone to be used. A total of 50 standard CTCSS tones are provided (see the CTCSS Tone Chart).\n• Press the **[AM/FM]** button briefly, to select the desired repeater shift direction. The selections are “**RPT SIMP** (not used on a repeater)” → “**RPT +**” → “**RPT –**” → “**RPT SIMP** (not used on a repeater)”.",
+        "Press and hold in the **[AM/FM]** button for two seconds to exit from the repeater setup mode.",
+        "Close the microphone **PTT** switch (or press the **[MOX]** button) to begin transmission. You will observe that the frequency has shifted to correspond with the programming you set up in the previous steps. Speak into the microphone in a normal voice level, and then release the **PTT** switch or **[MOX]** button to return to the receive mode."
+      ],
+      "page": 99
+    },
+    {
+      "type": "figure",
+      "src": "figures/repeater-controls.png",
+      "alt": "The right side of the front panel during repeater setup, with the sub displays showing RPT–, T.ENC and 88.5. Labels: Repeater Shift Direction (the AM/FM button), Select the Repeater Shift Direction, CTCSS Mode, CTCSS Tone, Select the CTCSS Mode (VFO-A SELECT knob) and Select the CTCSS Tone (VFO-B SELECT knob).",
+      "page": 99
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "67.0",
+          "69.3",
+          "71.9",
+          "74.4",
+          "77.0",
+          "79.7",
+          "82.5",
+          "85.4"
+        ],
+        [
+          "88.5",
+          "91.5",
+          "94.8",
+          "97.4",
+          "100.0",
+          "103.5",
+          "107.2",
+          "110.9"
+        ],
+        [
+          "114.8",
+          "118.8",
+          "123.0",
+          "127.3",
+          "131.8",
+          "136.5",
+          "141.3",
+          "146.2"
+        ],
+        [
+          "151.4",
+          "156.7",
+          "159.8",
+          "162.2",
+          "165.5",
+          "167.9",
+          "171.3",
+          "173.8"
+        ],
+        [
+          "177.3",
+          "179.9",
+          "183.5",
+          "186.2",
+          "189.9",
+          "192.8",
+          "196.6",
+          "199.5"
+        ],
+        [
+          "203.5",
+          "206.5",
+          "210.7",
+          "218.1",
+          "225.7",
+          "229.1",
+          "233.6",
+          "241.8"
+        ],
+        [
+          "250.3",
+          "251.4",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–",
+          "–"
+        ]
+      ],
+      "caption": "CTCSS Tone Frequency (Hz)",
+      "page": 99
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "The conventional repeater shift used on 29 MHz is 100 kHz, while on the 50 MHz band the shift may vary between 500 kHz and 1.7 MHz (or more). To program the proper repeater shift, use Menu items “**081 F3E 28 RPT**” (28 MHz) and “**082 F3E 50 RPT**” (50 MHz), as appropriate.",
+      "page": 99
+    }
+  ]
+}

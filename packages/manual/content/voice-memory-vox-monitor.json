@@ -1,0 +1,315 @@
+{
+  "id": "manual/voice-memory-vox-monitor",
+  "source": "manual",
+  "authority": "official",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/manual/voice-memory-vox-monitor",
+    "title": "FTDX5000 Operating Manual — Voice Memory, VOX and Monitor"
+  },
+  "path": [
+    "Transmitter Convenience Features"
+  ],
+  "pages": [
+    80,
+    81
+  ],
+  "reviewed": false,
+  "accepted": [
+    "…once more the [icon will turn] off confirming that…"
+  ],
+  "figures": {
+    "figures/voice-memory-fh2-mem.png": {
+      "page": 80,
+      "box": [
+        128,
+        229,
+        196,
+        365
+      ]
+    },
+    "figures/voice-memory-fh2-select.png": {
+      "page": 80,
+      "box": [
+        128,
+        402,
+        196,
+        513
+      ]
+    },
+    "figures/voice-memory-fh2-check.png": {
+      "page": 80,
+      "box": [
+        384,
+        247,
+        451,
+        365
+      ]
+    },
+    "figures/voice-memory-fh2-transmit.png": {
+      "page": 80,
+      "box": [
+        384,
+        528,
+        451,
+        646
+      ]
+    },
+    "figures/vox-controls.png": {
+      "page": 81,
+      "box": [
+        323,
+        134,
+        554,
+        252
+      ]
+    },
+    "figures/monitor-controls.png": {
+      "page": 81,
+      "box": [
+        323,
+        575,
+        554,
+        685
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "voice-memory",
+      "text": "Voice Memory (SSB/AM/FM Modes)",
+      "page": 80
+    },
+    {
+      "type": "p",
+      "text": "You may utilize the Voice Memory capability of the FTDX5000 by plugging in the supplied **FH-2** Remote Control Keypad into the rear panel **REMOTE** jack.",
+      "page": 80
+    },
+    {
+      "type": "p",
+      "text": "The Voice Memory system includes five memories capable of storing up to 20 seconds of voice audio each. The maximum that any memory can hold is 20 seconds.",
+      "page": 80
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "recording-your-own-voice",
+      "text": "Recording Your Own Voice in Memory",
+      "page": 80
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Select the LSB, USB, AM, or FM mode using the front panel **[MODE]** buttons.",
+        "Press the **[MEM]** key on the **FH-2** briefly. A blinking “`REC`” icon will appear in the display"
+      ],
+      "page": 80
+    },
+    {
+      "type": "figure",
+      "src": "figures/voice-memory-fh2-mem.png",
+      "alt": "The FH-2 keypad (LOCK switch ON/OFF) with the MEM key highlighted.",
+      "page": 80
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press any of the **FH-2**’s keys numbered **[1]** through **[5]** to select that memory storage register. If you do not press the **PTT** key (see next step) within five seconds, the memory storage process will be cancelled."
+      ],
+      "start": 3,
+      "page": 80
+    },
+    {
+      "type": "figure",
+      "src": "figures/voice-memory-fh2-select.png",
+      "alt": "The FH-2 keypad (LOCK switch ON/OFF) with keys 1 to 5 highlighted.",
+      "page": 80
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the microphone’s **PTT** switch briefly, the “`REC`” icon will glow steadily, and recording will begin.",
+        "Speak into the microphone in a normal voice level to record the message (such as “CQ DX, CQ DX, this is W 6 Delta X-Ray Charlie, W 6 Delta X-Ray Charlie, Over”). Remember that the time limit for recording any message is 20 seconds.",
+        "Press the **FH-2**’s **[MEM]** key to terminate the message storage process."
+      ],
+      "start": 4,
+      "page": 80
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "checking-your-recording",
+      "text": "Checking Your Recording",
+      "page": 80
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Be sure that the front panel **[MOX]** and **[VOX]** buttons are both “Off” (the LED imbedded in the button must be off).",
+        "Press the **FH-2**’s **[1]** ~ **[5]** key (whichever one you just recorded in), and you will hear the contents of the voice memory you just recorded."
+      ],
+      "page": 80
+    },
+    {
+      "type": "figure",
+      "src": "figures/voice-memory-fh2-check.png",
+      "alt": "The FH-2 keypad (LOCK switch ON/OFF) with keys 1 to 5 highlighted.",
+      "page": 80
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "You may adjust the playback level of the recording via Menu item “**020 DVS RX LVL**”.",
+      "page": 80
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "transmitting-the-recorded-message",
+      "text": "Transmitting the Recorded Message",
+      "page": 80
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Select the LSB, USB, AM, or FM mode using the front panel **[MODE]** buttons.",
+        "Press the front panel **[BK-IN]** button briefly.",
+        "Press the **FH-2**’s **[1]** ~ **[5]** key, depending on which memory register message you wish to transmit. If you hit the key again during playback, the message will be terminated."
+      ],
+      "page": 80
+    },
+    {
+      "type": "figure",
+      "src": "figures/voice-memory-fh2-transmit.png",
+      "alt": "The FH-2 keypad (LOCK switch ON/OFF) with keys 1 to 5 highlighted.",
+      "page": 80
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "You may adjust the transmit (audio) level of the recording via Menu item “**021 DVS TX LVL**”.",
+      "page": 80
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vox",
+      "text": "VOX (Automatic TX/RX Switching using Voice Control: SSB/AM/FM Modes)",
+      "page": 81
+    },
+    {
+      "type": "p",
+      "text": "Instead of using the microphone’s **PTT** switch or the front panel **[MOX]** switch to activate the transmitter, the VOX (Voice Operated TX/RX Control) system provides hands-free, automatic activation of the transmitter, based on voice input into the microphone. Setup of the VOX system takes only a few seconds.",
+      "page": 81
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Adjust the **[MIC]** (gain) knob for SSB use, as described on page 70.",
+        "Set the **[VOX]** and **[DELAY]** knobs fully counter-clockwise (to the left).",
+        "Press the **[VOX]** button briefly, to engage VOX operation. The **[VOX]** button will glow red.",
+        "Speak into the microphone in a normal voice level, and rotate the **[VOX]** knob clockwise (to the right) until the point where your voice input activates the transmitter."
+      ],
+      "page": 81
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "Do not advance the setting of the **[VOX]** knob too far, as this will make the transmitter respond to minor background noises in your station.",
+      "page": 81
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Now stop speaking, and note the amount of time it takes for the receiver to recover. If the hang time is too long or too short; rotate the **[DELAY]** knob, while speaking briefly into the microphone, and then pausing, to set the desired hang time. Clockwise rotation of the **[DELAY]** knob will increase the hang time."
+      ],
+      "start": 5,
+      "page": 81
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "The hang time of the VOX circuit will show for 3 seconds in the lower right corner of the Main Display whenever the outer **[DELAY]** knob is turned.\nAlternately, the 3-second display feature may be changed to show in the **SUB DISPLAY-III** window via Menu item “**018 DISP INDI**”. Additionally, you may disable the 3-second display feature via Menu item “**017 DISP LVL IND**” See page 122 for details.",
+      "page": 81
+    },
+    {
+      "type": "figure",
+      "src": "figures/vox-controls.png",
+      "alt": "Front panel outline showing the [VOX] Button, [MIC] Knob, [VOX] Knob and [DELAY] Knob.",
+      "page": 81
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "To exit from VOX operation, press the **[VOX]** button once more. We recommend doing this if you are going to leave your station, to prevent inadvertent activation of the VOX system by a ringing nearby telephone, speaker audio from a TV, etc."
+      ],
+      "start": 6,
+      "page": 81
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "The Anti-Trip setting sets the negative feedback of receiver audio to the microphone, to prevent receiver audio from activating the transmitter (via the microphone) can be adjusts via Menu item “**176 TGEN ANTI VOX**”.",
+        "VOX operation may be engaged on voice modes (SSB/AM/FM) and on AFSK-based data modes. Use Menu item “**175 TGEN VOX SEL**” (the selections are “MIC” and “DATA”)."
+      ],
+      "page": 81
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "monitor",
+      "text": "MONITOR (SSB/AM/FM Modes)",
+      "page": 81
+    },
+    {
+      "type": "p",
+      "text": "You may listen to the quality of your transmitted signal using the Monitor feature.",
+      "page": 81
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[MONI]** button. The “`MONI`” icon will appear in the display, indicating that the Monitor is turned on.",
+        "During transmission, rotate the **[MONI]** knob to adjust the audio level from the Monitor. Clockwise rotation of this knob will increase the volume level.",
+        "To switch the Monitor off again, press the **[MONI]** button briefly once more. The “`MONI`” icon will turn off, confirming that the Monitor is now disengaged."
+      ],
+      "page": 81
+    },
+    {
+      "type": "figure",
+      "src": "figures/monitor-controls.png",
+      "alt": "Front panel outline showing the [MONI] Button and [MONI] Knob.",
+      "page": 81
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "If you are using the speaker for monitoring, instead of headphones, excessive advancement of the **[MONI]** knob can cause feedback to occur. Additionally, this feedback can cause the VOX system to hang up in a loop, making it impossible to return to receive. Therefore, we recommend the use of headphones, if at all possible, or the minimum usable setting of the **[MONI]** knob, if the speaker must be used.",
+        "Because the monitor feature utilizes a sampling of the transmitter’s IF signal, it can be very useful for checking the adjustment of the Speech Processor or Parametric Equalizer on SSB, and for checking the general signal quality on AM and FM."
+      ],
+      "page": 81
+    }
+  ]
+}
