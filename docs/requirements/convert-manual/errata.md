@@ -19,3 +19,4 @@ publishing a note.
 | 65 vs 22, 61 | NAR bandwidth tables | p. 65: LSB/USB OFF 1.5–4.0 kHz / 17 steps; ON 1.5 kHz (200 Hz – 1.5 kHz / 8 steps). pp. 22 and 61: OFF 1.8–4.0 kHz / 16 steps; ON 1.8 kHz (200 Hz – 1.8 kHz / 9 steps). | Unclear which is current; check on the radio (possibly a firmware change). |
 | 67 | VFO-B AGC Selection | “…recovery time constant of the VFO-A receiver.” | VFO-B receiver |
 | 67 | VFO-A and VFO-B AGC Selection | “…moving the [AGC] knob to set the ATT display to the “AUTO” position.” | AGC display |
+| 82 | Split Operation Using the TX Clarifier, step 1 | “…the programmed offset will be applied to the receive frequency.” | transmit frequency |
