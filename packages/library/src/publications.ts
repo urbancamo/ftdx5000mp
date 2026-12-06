@@ -43,6 +43,18 @@ export const PUBLICATIONS: Publication[] = [
     publisher: YAESU,
     description: 'Computer control (CAT): the serial connection, the command format, and every command with its parameters.',
   },
+  {
+    id: 'station-monitor',
+    catalogId: 'sm5000',
+    title: 'SM-5000 Station Monitor Operating Manual',
+    shortTitle: 'SM-5000 Station Monitor Manual',
+    edition: 'EAG02X104',
+    year: 2011,
+    // Its copyright line reads "Copyright 2011 VERTEX STANDARD CO., LTD." (Yaesu's trading company then); credited to
+    // Yaesu like the other manuals.
+    publisher: YAESU,
+    description: 'The optional SM-5000 Station Monitor: installation, front and rear panels, the spectrum scope display modes, audio and display settings, and specifications.',
+  },
 ];
 
 export const publicationById = (id: string): Publication | undefined => PUBLICATIONS.find((p) => p.id === id);

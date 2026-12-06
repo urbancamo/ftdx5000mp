@@ -25,6 +25,16 @@
 - Remaining `verify` findings are reading-order differences of the PDF text layer (side-by-side notes, heading order),
   each checked against the page and recorded as `accepted`.
 
+## Station monitor manual
+
+- The SM-5000 manual (8 printed pages, PDF page = printed page) is the third publication, `station-monitor`, authored by
+  hand from the text layer in five sections: installation (p. 1), front and rear panels (p. 2), spectrum scope
+  (pp. 3–5), audio and display settings (pp. 6–7), supplied option, reset and specifications (p. 8).
+- Its pages have no running header, so `verify` keeps their first line (`runningHeader: false` in
+  `manual-convert/src/publications.ts`).
+- Drawings are figures; their printed labels are listed in the alt text, and the numbered panel callouts are
+  `transcribed`. Printed step numbering is kept, including the LBWS procedure's missing step 3.
+
 ## Backend
 
 - `documents` gain `collection`, `containerTitle`, `containerUrl`; `chunks` and `embeddings` gain `collection`, added to

@@ -30,13 +30,14 @@ export function words(text: string): string[] {
 }
 
 /**
- * A page's text without the running header (first line, in capitals) and the publication's running footer lines
- * (`furniture`; by default the operating manual's "Page n" and "FTDX5000 OPERATING MANUAL").
+ * A page's text without the running header (first line, in capitals; unless the publication has none) and the
+ * publication's running footer lines (`furniture`; by default the operating manual's "Page n" and "FTDX5000 OPERATING
+ * MANUAL").
  */
-export function bodyText(raw: string, repeated: string[] = [], furniture: RegExp[] = OM_FURNITURE): string {
+export function bodyText(raw: string, repeated: string[] = [], furniture: RegExp[] = OM_FURNITURE, runningHeader = true): string {
   const lines = raw.split('\n');
   const first = lines.findIndex((l) => l.trim());
-  if (first >= 0 && /^[A-Z0-9 &/().,:-]+$/.test(lines[first]!.trim())) lines.splice(first, 1);
+  if (runningHeader && first >= 0 && /^[A-Z0-9 &/().,:-]+$/.test(lines[first]!.trim())) lines.splice(first, 1);
   // A subsection heading from an earlier page, repeated at the top of this one as a running header.
   const next = lines.findIndex((l) => l.trim());
   if (next >= 0 && repeated.some((h) => h.toUpperCase() === lines[next]!.trim().toUpperCase())) lines.splice(next, 1);
@@ -97,10 +98,10 @@ export function unaligned(ours: string[], pdf: string[]): string[] {
  * the next row. Rows are found in order. Robust to cells that wrap onto several lines; catches any wrong value in a row.
  * Returns the rows that differ, or undefined when the rows cannot be located (the caller falls back to a sequence check).
  */
-export function keyedRowCheck(rows: string[][], layout: string, opts: { furniture?: RegExp[]; after?: string } = {}): string[] | undefined {
+export function keyedRowCheck(rows: string[][], layout: string, opts: { furniture?: RegExp[]; runningHeader?: boolean; after?: string } = {}): string[] | undefined {
   const keys = rows.map((r) => words(plainInline(r[0] ?? '')));
   if (keys.some((k) => k.length === 0)) return undefined;
-  const rawLines = bodyText(layout, [], opts.furniture).split('\n');
+  const rawLines = bodyText(layout, [], opts.furniture, opts.runningHeader ?? true).split('\n');
   const lines = rawLines.map((l) => words(l.replace(/\uf0f8/g, ' ')));
   const startsWith = (line: string[], key: string[]) => key.every((w, i) => line[i] === w);
   const starts: number[] = [];
@@ -153,7 +154,7 @@ function rejoin(invented: string[], missing: string[]): { invented: string[]; mi
 if (import.meta.url === `file://${process.argv[1]}`) {
   let failed = false;
   for (const { pub, pdf, slugs } of select(process.argv.slice(2))) {
-    const body = (raw: string, repeated: string[] = []) => bodyText(raw, repeated, pub.furniture);
+    const body = (raw: string, repeated: string[] = []) => bodyText(raw, repeated, pub.furniture, pub.runningHeader ?? true);
     for (const slug of slugs.length ? slugs : sectionSlugs(pub.id)) {
       const s = loadSection(pub.id, slug);
       const earlier = (p: number) => s.blocks.filter((b) => b.type === 'heading' && (b.page ?? p) < p).map((b) => blockText(b));
@@ -170,8 +171,8 @@ if (import.meta.url === `file://${process.argv[1]}`) {
         if (b.type === 'table' && b.page) {
           const heading = s.blocks.slice(0, s.blocks.indexOf(b)).reverse().find((h) => h.type === 'heading' && h.page === b.page);
           const layout = pdf.pageLayoutText(b.page);
-          const rowCheck = (heading ? keyedRowCheck(b.rows, layout, { furniture: pub.furniture, after: blockText(heading) }) : undefined)
-            ?? keyedRowCheck(b.rows, layout, { furniture: pub.furniture });
+          const rowCheck = (heading ? keyedRowCheck(b.rows, layout, { furniture: pub.furniture, runningHeader: pub.runningHeader ?? true, after: blockText(heading) }) : undefined)
+            ?? keyedRowCheck(b.rows, layout, { furniture: pub.furniture, runningHeader: pub.runningHeader ?? true });
           if (rowCheck) return rowCheck;
           // Rows not locatable (cells printed over two lines, interleaved in the text): check each cell's own word order
           // against either text stream, so a number swapped inside a cell is still caught.

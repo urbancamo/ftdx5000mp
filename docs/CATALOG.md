@@ -14,7 +14,7 @@ All PDFs and images in `docs/assets/` are stored with Git LFS.
 |---|---|---|---|---|---|---|
 | `om` | FTDX5000 Series Operating Manual (HF/50 MHz Transceiver) | Yaesu Musen Co., Ltd. | EH036H207 | © 2013 | 148 | [`FTDX5000_OM_ENG_EH036H207.pdf`](assets/FTDX5000_OM_ENG_EH036H207.pdf) |
 | `cat` | FTDX5000 Series CAT Operation Reference Book | Yaesu Musen Co., Ltd. | 1907-D | © 2019 | 20 | [`FTDX5000_CAT_OM_ENG_1907-D.pdf`](assets/FTDX5000_CAT_OM_ENG_1907-D.pdf) |
-| `sm5000` | SM-5000 Station Monitor Operating Manual | Yaesu Musen Co., Ltd. | EAG02X104 (V2-1) | 2011 (file date) | 8 | [`SM-5000_OM_ENG_EAG02X104_V2-1.pdf`](assets/SM-5000_OM_ENG_EAG02X104_V2-1.pdf) |
+| `sm5000` | SM-5000 Station Monitor Operating Manual | Yaesu Musen Co., Ltd. | EAG02X104 (V2-1) | © 2011 | 8 | [`SM-5000_OM_ENG_EAG02X104_V2-1.pdf`](assets/SM-5000_OM_ENG_EAG02X104_V2-1.pdf) |
 | `scu17` | SCU-17 USB Interface Unit Instruction Manual | Yaesu Musen Co., Ltd. | EAK21X704, 1801R-ES | 2018 | 36 | [`SCU-17_EAK21X704_1801R-ES.pdf`](assets/SCU-17_EAK21X704_1801R-ES.pdf) |
 | `brochure` | FTDX5000 Series brochure (“The Answer …”) | Yaesu / Vertex Standard Co., Ltd. | — | 2010 (file date) | 16 | [`FTDX5000 Brochure.pdf`](assets/FTDX5000%20Brochure.pdf) |
 | `photo-front` | FTDX5000 with SM-5000, front view (photograph) | Unknown, probably a Yaesu press image | — | 2009-12-03 (EXIF) | — | [`FTDX5000Front_Detail2.JPG`](assets/FTDX5000Front_Detail2.JPG) |
@@ -34,8 +34,15 @@ eye (`HAND_NOTES`) and still word-checked. Some characters are set in a symbol f
 `publications.ts`. Yaesu's spellings (“ENCORDER”, “POWER SWITH”, “Managemnt”) are kept. Back cover carries the same Yaesu copyright notice (2019).
 Attribution: *Yaesu Musen Co., Ltd., FTDX5000 Series CAT Operation Reference Book (1907-D), p. N.*
 
-**`sm5000` — SM-5000 Station Monitor manual.** *Status: planned.* The optional station monitor (spectrum display,
-speakers), referenced by the operating manual (e.g. menu item 011 DISP DIM ELCD). Text layer present.
+**`sm5000` — SM-5000 Station Monitor manual.** *Status: in use: fully converted (5 sections,
+`packages/library/content/station-monitor`), awaiting human review.* The optional station monitor (spectrum display,
+speakers), referenced by the operating manual (e.g. menu item 011 DISP DIM ELCD). Text layer present (~3,000 words);
+PDF page = printed page (footer `-N-`, no running header, so `runningHeader: false`). Connection and panel drawings
+are figures with their labels in the alt text (panel callouts `transcribed`). Printed quirks kept: the LBWS procedure
+numbers its steps 1, 2, 4, 5, 6; “The Audio Mute feature be particularly useful”; “low base sound quality”. The
+letter-spaced “FTDX5000” in one note and the spaced edition code under the barcode (“E A G 0 2 X 1 0 4”) are accepted
+`verify` findings. The copyright line reads “Copyright 2011 VERTEX STANDARD CO., LTD.” (Yaesu's trading name then);
+like the other manuals it is credited to Yaesu Musen Co., Ltd.
 Attribution: *Yaesu Musen Co., Ltd., SM-5000 Station Monitor Operating Manual (EAG02X104), p. N.*
 
 **`scu17` — SCU-17 USB Interface Unit manual.** *Status: planned.* USB interface used for CAT control and

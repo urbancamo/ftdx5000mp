@@ -1,0 +1,222 @@
+{
+  "id": "station-monitor/front-and-rear-panels",
+  "source": "manual",
+  "authority": "official",
+  "collection": "station-monitor",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/station-monitor/front-and-rear-panels",
+    "title": "SM-5000 Station Monitor Manual — Front Panel Switches and Rear Panel Connections",
+    "container": {
+      "title": "SM-5000 Station Monitor Operating Manual (EAG02X104)",
+      "url": "/library/station-monitor"
+    }
+  },
+  "path": [],
+  "pages": [
+    2
+  ],
+  "reviewed": false,
+  "accepted": [
+    "invented:ftdx5000",
+    "missing:5000",
+    "missing:dx",
+    "missing:ft",
+    "…note 1 requires [ftdx5000] menu item 108…"
+  ],
+  "figures": {
+    "figures/front-panel.png": {
+      "page": 2,
+      "box": [
+        34,
+        60,
+        545,
+        161
+      ]
+    },
+    "figures/rear-panel.png": {
+      "page": 2,
+      "box": [
+        34,
+        526,
+        545,
+        605
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "front-panel-switches",
+      "text": "Front Panel Switches",
+      "page": 2
+    },
+    {
+      "type": "figure",
+      "src": "figures/front-panel.png",
+      "alt": "Front view of the SM-5000 with numbered callouts: ① the two speakers (left and right), ② the display, ③ the CONTRAST [–] and [+] switches, ④ the [A+B] switch, ⑤ the [MUTE-A] and [MUTE-B] switches (marked A-MUTE-B).",
+      "page": 2,
+      "transcribed": true
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "speaker",
+      "text": "① Speaker",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "Dual 2.6” x 1” (65 x 25 mm) oval speakers direct the sound toward the front. The audio response is specially tailored for shortwave reception.\nIndependent Left or Right mute capability is provided for VFO-A and VFO-B on the Station Monitor, without changing any settings on the transceiver.",
+      "page": 2
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "display",
+      "text": "② Display",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "This LCD Monitor displays the Spectrum Scope of VFO-A band activity.",
+      "page": 2
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "contrast-switch",
+      "text": "③ **[CONTRAST]**(**[+]** / **[–]**) Switch",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "These switches are used for adjustment of the LCD Contrast Setting and the Audio Setting.\nPress both switches simultaneously, to toggle the adjustment mode between “LCD Contrast Setting” and “Audio Setting”.\nRefer to page 6 for the details of the “Audio Setting”, and refer to page 7 for the details of the “LCD Contrast Setting”.",
+      "page": 2
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "a-b-switch",
+      "text": "④ **[A+B]** Switch",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "Selects the speaker output mode during Dual Receive operation.\nWhen this switch is un-pressed (█), the left speaker produces audio from the VFO-A receiver, while the right speaker produces audio from VFO-B receiver.\nWhen this switch is depressed (▄), mixed audio from the VFO-A and VFO-B receivers is produced by both speakers.",
+      "page": 2
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "items": [
+        "1) Requires **FTDX5000** Menu item “**108 ROUT HEADPHN**” be set to “**SEPARATE**”.",
+        "2) When receiving only VFO-A or VFO-B, the audio is routed to both speakers, regardless of the switch position."
+      ],
+      "page": 2
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "mute-a-mute-b-switches",
+      "text": "⑤ **[MUTE-A]** / **[MUTE-B]** Switches",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "The **[MUTE-A]** switch allows you to mute the audio from the VFO-A receiver. Similarly, the **[MUTE-B]** switch allows you to mute the audio from the VFO-B receiver.\nThis can be particularly useful during Dual Receive operation, when you want to concentrate on just one receiver for a moment.",
+      "page": 2
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "rear-panel-connections",
+      "text": "Rear Panel Connections",
+      "page": 2
+    },
+    {
+      "type": "figure",
+      "src": "figures/rear-panel.png",
+      "alt": "Rear view of the SM-5000 with numbered callouts: ① DC IN +13.8V jack, ② V-AF jack, ③ EXT SPKR A and B jacks, ④ PGM switch, ⑤ TO DMU jack, ⑥ FROM TRX jack.",
+      "page": 2,
+      "transcribed": true
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "dc-in-13-8v-jack",
+      "text": "① DC IN +13.8V Jack",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "Connect the supplied DC cable between this jack and **+13.8V** jack on the **FTDX5000** transceiver.",
+      "page": 2
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "v-af-jack",
+      "text": "② V-AF Jack",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "Connect the supplied connection cable between this jack and **V-AF** jack on the **FTDX5000** transceiver.",
+      "page": 2
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "ext-spkr-jacks",
+      "text": "③ EXT SPKR Jacks",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "Connect the external speakers to these jacks, if desired.\nInserting a plug into the **A** jack disables the left side speaker of the **SM-5000**. Similarly, inserting a plug into the **B** jack disables the right side speaker of the **SM-5000**.",
+      "page": 2
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "pgm-switch",
+      "text": "④ **[PGM]** Switch",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "This slide switch is used for updating the **SM-5000** firmware. The update software and instructions are available for download from the Vertex Standard website (http://www.yaesu.com/).",
+      "page": 2
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "to-dmu-jack",
+      "text": "⑤ TO DMU Jack",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "To use the optional **DMU-2000** Data Management Unit at the same time, connect the cable supplied with the **DMU-2000** between this jack and the **TRX** jack on the **DMU-2000**.",
+      "page": 2
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "from-trx-jack",
+      "text": "⑥ FROM TRX Jack",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "Connect the supplied control cable between this jack and the **DMU** jack on the **FTDX5000** transceiver.",
+      "page": 2
+    }
+  ]
+}

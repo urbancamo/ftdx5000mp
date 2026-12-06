@@ -1,0 +1,130 @@
+{
+  "id": "station-monitor/installation",
+  "source": "manual",
+  "authority": "official",
+  "collection": "station-monitor",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/station-monitor/installation",
+    "title": "SM-5000 Station Monitor Manual — Safety Information and Installation",
+    "container": {
+      "title": "SM-5000 Station Monitor Operating Manual (EAG02X104)",
+      "url": "/library/station-monitor"
+    }
+  },
+  "path": [],
+  "pages": [
+    1
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/connection-ftdx5000.png": {
+      "page": 1,
+      "box": [
+        48,
+        353,
+        360,
+        550
+      ]
+    },
+    "figures/side-plates.png": {
+      "page": 1,
+      "box": [
+        379,
+        403,
+        559,
+        576
+      ]
+    },
+    "figures/connection-ftdx5000-dmu-2000.png": {
+      "page": 1,
+      "box": [
+        48,
+        607,
+        480,
+        806
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "station-monitor-sm-5000-operating-manual",
+      "text": "Station Monitor SM-5000 Operating Manual",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "Thank you for your purchase. The **SM-5000** Station Monitor provides a visual display of the VFO-A band spectrum. Both strong and weak signals are clearly depicted. The integrated stereo speakers provide comfortable receiver audio.",
+      "page": 1
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "safety-information",
+      "text": "Safety Information",
+      "page": 1
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Do not modify this equipment.",
+        "Do not place this equipment in a location exposed to dust and/or high humidity.",
+        "Do not expose the **SM-5000** Station Monitor to direct sunlight or excessive temperatures."
+      ],
+      "page": 1
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "installation",
+      "text": "Installation",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "***Before installing the SM-5000, turn off the Main Power Switch on the rear panel of the FTDX5000.***",
+      "page": 1
+    },
+    {
+      "type": "figure",
+      "src": "figures/connection-ftdx5000.png",
+      "alt": "Connection diagram, SM-5000 and FTDX5000 rear panels: the V-AF Cable (supplied with SM-5000) joins the SM-5000 V-AF jack to the FTDX5000 V-AF jack; the DC POWER Cable (supplied with SM-5000) joins the SM-5000 +13.8V jack to the FTDX5000 +13.8V jack; the Mini-DIN Cable (supplied with SM-5000) joins the SM-5000 FROM TRX jack to the FTDX5000 DMU jack. The FTDX5000 power cord goes to ~AC IN. Labels in the drawing: SM-5000: +13.8V, V-AF, FROM TRX, ~AC IN; FTDX5000: V-AF, +13.8V, DMU.",
+      "page": 1
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "side-plate-installation",
+      "text": "Side Plate Installation",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "If the **SM-5000** will be placed on top of the **FTDX5000**, attach the supplied Side Plates on both sides of the **SM-5000** with the supplied screws.",
+      "page": 1
+    },
+    {
+      "type": "figure",
+      "src": "figures/side-plates.png",
+      "alt": "Drawing of the SM-5000 with a Side Plate fitted to each side by screws from below: the plate marked “L” mark (Bottom side) on the left, the plate marked “R” mark (Bottom side) on the right.",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "Note the left and right orientation of the Side Plates and install them correctly.",
+      "page": 1
+    },
+    {
+      "type": "figure",
+      "src": "figures/connection-ftdx5000-dmu-2000.png",
+      "alt": "Connection diagram with the optional DMU-2000: as above, the V-AF Cable (supplied with SM-5000) joins the V-AF jacks, the DC POWER Cable (supplied with SM-5000) joins the +13.8V jacks, and the Mini-DIN Cable (supplied with SM-5000) joins the SM-5000 FROM TRX jack to the FTDX5000 DMU jack; in addition the Mini-DIN Cable (supplied with DMU-2000) joins the SM-5000 TO DMU jack to the DMU-2000 TRX jack. The DMU-2000 also connects to a KEYBOARD and a MONITOR, and the FTDX5000 and DMU-2000 each have a power cord to ~AC IN. Labels in the drawing: SM-5000: +13.8V, V-AF, TO DMU, FROM TRX, ~AC IN; FTDX5000: V-AF, +13.8V, DMU; DMU-2000: ~AC IN, TRX.",
+      "page": 1
+    }
+  ]
+}
