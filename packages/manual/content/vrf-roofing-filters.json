@@ -1,0 +1,308 @@
+{
+  "id": "manual/vrf-roofing-filters",
+  "source": "manual",
+  "authority": "official",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/manual/vrf-roofing-filters",
+    "title": "FTDX5000 Operating Manual — VRF and Roofing Filters"
+  },
+  "path": [
+    "Advanced Interference-Suppression Features"
+  ],
+  "pages": [
+    54,
+    55,
+    56
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/vrf-a-controls.png": {
+      "page": 54,
+      "box": [
+        42,
+        540,
+        270,
+        657
+      ]
+    },
+    "figures/vrf-b-controls.png": {
+      "page": 54,
+      "box": [
+        296,
+        540,
+        526,
+        657
+      ]
+    },
+    "figures/roofing-a-controls.png": {
+      "page": 56,
+      "box": [
+        42,
+        457,
+        271,
+        541
+      ]
+    },
+    "figures/roofing-b-controls.png": {
+      "page": 56,
+      "box": [
+        296,
+        457,
+        526,
+        541
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "The FTDX5000 includes an unmatched array of RF selectivity-enhancing features. Please study the following material carefully, to understand the many interference tools and techniques completely.",
+      "page": 54
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "using-the-vrf",
+      "text": "Using the VRF (Variable RF Front-end Filter)",
+      "page": 54
+    },
+    {
+      "type": "p",
+      "text": "The VRF system is a high-performance RF front-end preselector that has a high Q factor and low insertion loss. VRF provides outstanding rejection of out-of-band signals, it can also significantly improve receiver performance when located near other transmitters, such as a contest or DX-pedition station. The FTDX5000 VRF system affects the 1.8 - 28 MHz amateur bands only.",
+      "page": 54
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "vfo-a-vrf-setup",
+      "text": "VFO-A VRF Setup",
+      "page": 54
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press the **(VFO-A)[VRF]** button. The button will glow red, and the “`VRF`” icon will appear at the FLT column of the Block Diagram Display. The VRF system will be engaged and centered on the currently operating amateur band. The **(VFO-A)[SELECT]** knob will now function as the VRF adjusting knob.",
+        "You may rotate the **(VFO-A)[SELECT]** knob to change the VRF system tuning, relative to your operating frequency."
+      ],
+      "page": 54
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "You may observe the relative skew of the VRF system in the **SUB DISPLAY-II**. window.",
+        "After moving the passband of the VRF system manually, you may re-center it on the current Amateur band by pressing the **(VFO-A)[RESET]** button."
+      ],
+      "page": 54
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "To switch VRF off, press the **(VFO-A)[VRF]** button until the “`VRF`” icon shows “`THRU`” in the FLT column of the Block Diagram Display; this confirms that the VRF circuit has been removed from the incoming received signal path."
+      ],
+      "page": 54
+    },
+    {
+      "type": "figure",
+      "src": "figures/vrf-a-controls.png",
+      "alt": "Front panel outline showing the (VFO-A)[VRF/μ-T] Button, [RESET] Button and (VFO-A)[SELECT] Knob.",
+      "page": 54
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "vfo-b-vrf-setup",
+      "text": "VFO-B VRF Setup",
+      "page": 54
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press the **(VFO-B)[RX]** button to engage Dual Receive operation. The button will glow green.",
+        "Press the **(VFO-B)[VRF]** button. The **(VFO-B)[VRF]** button will glows red, and the “`VRF`” icon will appear at the FLT column of the Block Diagram Display. The VRF system will be engaged and centered on the current operating amateur band. The **(VFO-B)[SELECT]** knob will now function as the VRF adjusting knob.",
+        "You may rotate the **(VFO-B)[SELECT]** knob to change the VRF system tuning, relative to your operating frequency."
+      ],
+      "page": 54
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "You may observe the relative skew of the VRF system in the **SUB DISPLAY-III** window.",
+        "After moving the passband of the VRF system manually, you may re-center it on the current Amateur band by pressing the **(VFO-B)[RESET]** button."
+      ],
+      "page": 54
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "To switch VRF off, press the **(VFO-B)[VRF]** button. The “`VRF`” icon shows “`THRU`” in the FLT column of the Block Diagram Display; this confirms that the VRF circuit has been removed from the incoming received signal path."
+      ],
+      "page": 54
+    },
+    {
+      "type": "figure",
+      "src": "figures/vrf-b-controls.png",
+      "alt": "Front panel outline showing the (VFO-B)[VRF] Button, [RESET] Button and (VFO-B)[SELECT] Knob.",
+      "page": 54
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "The VRF system tuning is relatively broad, although it is still much narrower than the fixed bandpass filter. You may not hear much difference in the background noise or signal quality when you make minor adjustments. However, if you have receiving problems associated with a very strong signal, rotation of the **[SELECT]** knob may help reduce the strength of the interfering station, allowing improved reception of the desired signal, if receiver overload was degrading reception.",
+        "The VRF Filter operational status will be memorized independently on each VFO in the VFO stack.",
+        "You may select the display pattern shown in the **SUB DISPLAY** window from three patterns via Menu item “**019 DISP SELECT**”. See page 122 for details."
+      ],
+      "page": 55
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Quick Point",
+      "text": "The VRF filter utilizes high-quality coils and capacitors that provide high Q, and yield a passband that is approximately 20% to 30% the width of a traditional, fixed bandpass filter. As a result, significantly more “unwanted” signal rejection is provided. Within each amateur band, the following adjustment steps are provided, if you wish to skew the response in a particular direction to enhance interference rejection even more. The actual “sound” of the signal you are listening to will remain unchanged, however.",
+      "page": 55
+    },
+    {
+      "type": "table",
+      "header": [
+        "Amateur Band",
+        "VRF Adjustment Steps"
+      ],
+      "rows": [
+        [
+          "1.8 MHz",
+          "62 steps"
+        ],
+        [
+          "3.5 MHz",
+          "62 steps"
+        ],
+        [
+          "5 MHz",
+          "62 steps"
+        ],
+        [
+          "7 MHz",
+          "62 steps"
+        ],
+        [
+          "10 MHz",
+          "30 steps"
+        ],
+        [
+          "14 MHz",
+          "30 steps"
+        ],
+        [
+          "18 MHz",
+          "20 steps"
+        ],
+        [
+          "21 MHz",
+          "20 steps"
+        ],
+        [
+          "24.5 MHz",
+          "20 steps"
+        ],
+        [
+          "28 MHz",
+          "20 steps"
+        ]
+      ],
+      "page": 55
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "r-flt-roofing-filters",
+      "text": "R.FLT (Roofing Filters)",
+      "page": 56
+    },
+    {
+      "type": "p",
+      "text": "Narrow-band Roofing Filters of 15 kHz, 6 kHz, 3 kHz, 600 Hz※, and 300 Hz※ bandwidths are provided in the first IF, right after the first mixer. These filters provide protection for the 2nd mixer, DSP, and other circuitry that follow. The roofing filter can dramatically improve reception on a very crowded band (during a contest, etc.). Typically, the AUTO selection mode is satisfactory for most operating situations, but in an extremely crowded phone or CW band you may wish to select a narrower filter. For example, the 3 kHz roofing filter for SSB operation, or the 600 Hz filter for CW.",
+      "page": 56
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "text": "※: The 600 Hz roofing filter is only available on VFO-A. The 300Hz filter for VFO-A on the FTDX5000, is optional on other versions.",
+      "page": 56
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "vfo-a-roofing-filter-setup",
+      "text": "VFO-A Roofing Filter Setup",
+      "page": 56
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press the **[A]** button (the button will glow red), to activate the VFO-A receiver.",
+        "Move the **[R.FLT]** knob up and down to set the desired bandwidth of the VFO-A Roofing Filter.\nThe selected bandwidth of the Roofing Filter will be indicated in the R.FLT column of the Block Diagram Display.",
+        "Press the **[R.FLT]** knob in briefly, to quickly set the Roofing Filter to the “AUTO” selection. The “AUTO” mode selects the optimum Roofing Filter, determined by a combination of the operating mode and the IF bandwidth. The indicated bandwidth will blink for three seconds in the Roofing Filter Display, and thereafter will appear continuously. Typically, the filter will be set to “AUTO”, but may be easily changed when needed."
+      ],
+      "page": 56
+    },
+    {
+      "type": "figure",
+      "src": "figures/roofing-a-controls.png",
+      "alt": "Front panel outline showing the [R.FLT] Knob and [A] Button.",
+      "page": 56
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "vfo-b-roofing-filter-setup",
+      "text": "VFO-B Roofing Filter Setup",
+      "page": 56
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press the **[B]** button (the button will glow orange), to activate the VFO-B receiver.",
+        "Move the **[R.FLT]** knob up and down to set the desired bandwidth of the VFO-B Roofing Filter.\nThe selected bandwidth of the Roofing Filter will be indicated in the R.FLT column of the Block Diagram Display.",
+        "Press the **[R.FLT]** knob in briefly, to quickly set the Roofing Filter to the “AUTO” selection. The “AUTO” mode selects the optimum Roofing Filter, determined by a combination of the operating mode and the IF bandwidth. The indicated bandwidth will blink for three seconds in the Roofing Filter Display, and thereafter will appear continuously. Typically, the filter will be set to “AUTO”, but may be easily changed when needed."
+      ],
+      "page": 56
+    },
+    {
+      "type": "figure",
+      "src": "figures/roofing-b-controls.png",
+      "alt": "Front panel outline showing the [R.FLT] Knob and [B] Button.",
+      "page": 56
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "The Roofing Filter selection will be memorized independently on each VFO memory in the VFO stack."
+      ],
+      "page": 56
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Terminology",
+      "text": "A “Roofing Filter,” as its name implies, places a “Roof” over the receiver’s IF system bandwidth. This “Roof” protects the circuitry downstream from strong signal overload interference, just as a roof on a house protects the contents from rain and snow.",
+      "page": 56
+    }
+  ]
+}

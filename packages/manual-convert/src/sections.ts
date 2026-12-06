@@ -35,7 +35,7 @@ export const SECTIONS: SectionSpec[] = [
   { slug: 'playback-my-bands-band-stack', title: 'P.BACK, “MY Bands”, Band Stack and C.S', path: ['Convenience Features'], printed: [45, 47] },
   { slug: 'rotator-frequency-navigation', title: 'Rotator Control and Frequency Navigation', path: ['Convenience Features'], printed: [48, 49] },
   { slug: 'receiver-front-end', title: 'Receiver Front End: IPO, ATT and RF Gain', path: ['Convenience Features'], printed: [50, 53] },
-  { slug: 'vrf-roofing-filters', title: 'VRF and Roofing Filters', path: ['Advanced Interference-Suppression Features'], printed: [54, 57] },
+  { slug: 'vrf-roofing-filters', title: 'VRF and Roofing Filters', path: ['Advanced Interference-Suppression Features'], printed: [54, 56] },
   { slug: 'contour-shift-width', title: 'CONTOUR, IF SHIFT and WIDTH', path: ['Advanced Interference-Suppression Features'], printed: [58, 62] },
   { slug: 'notch-dnr-dnf-nar-nb', title: 'IF Notch, DNR, DNF, NAR and Noise Blanker', path: ['Advanced Interference-Suppression Features'], printed: [63, 66] },
   { slug: 'agc-mute-audio-filter', title: 'AGC, Mute and Receiver Audio Filter', path: ['Tools for Comfortable and Effective Reception'], printed: [67, 69] },

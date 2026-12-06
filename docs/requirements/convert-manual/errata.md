@@ -13,3 +13,7 @@ publishing a note.
 | 27 | [CLAR(VFO-B)] Knob Functions, VFO-B Dial Lock | “Press the [RX CLAR/FAST] button once more to disable the lock feature.” | the [TX CLAR/LOCK] button |
 | 29 | 〔81〕 heading and text | “(VFO-A)[DNF] Switch … toggles the VFO-A Receiver Digital Notch Filter … the orange LED” | (VFO-B)[DNF], VFO-B receiver (orange LED and position mark it as VFO-B; 〔71〕 is VFO-A). The anchor id is `vfo-b-dnf-switch`. |
 | 41 | DIM, figure | The drawing beside the DIM text is labelled “[LOCK] Button”. | [DIM] Button |
+| 64 | DNR Operation (VFO-A and VFO-B) | “…will now function as the notch adjustment knob.” / “To switch the DNR system off, press the (VFO-A)[NOTCH] button…” | DNR adjustment knob / the [DNR] button |
+| 64 | VFO-B DNR Operation | “…will appear in the SUB DISPLAY-II window.” | SUB DISPLAY-III (VFO-B uses SUB DISPLAY-III elsewhere) |
+| 64 | DNF Operation, second heading | “VFO-A DNF Operation” (printed twice) | VFO-B DNF Operation. The anchor id is `vfo-b-dnf-operation`. |
+| 65 vs 22, 61 | NAR bandwidth tables | p. 65: LSB/USB OFF 1.5–4.0 kHz / 17 steps; ON 1.5 kHz (200 Hz – 1.5 kHz / 8 steps). pp. 22 and 61: OFF 1.8–4.0 kHz / 16 steps; ON 1.8 kHz (200 Hz – 1.8 kHz / 9 steps). | Unclear which is current; check on the radio (possibly a firmware change). |

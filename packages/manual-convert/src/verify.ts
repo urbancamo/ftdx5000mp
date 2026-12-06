@@ -93,7 +93,8 @@ export function unaligned(ours: string[], pdf: string[]): string[] {
 export function keyedRowCheck(rows: string[][], layout: string): string[] | undefined {
   const keys = rows.map((r) => words(plainInline(r[0] ?? '')));
   if (keys.some((k) => k.length === 0)) return undefined;
-  const lines = bodyText(layout).split('\n').map((l) => words(l.replace(/\uf0f8/g, ' ')));
+  const rawLines = bodyText(layout).split('\n');
+  const lines = rawLines.map((l) => words(l.replace(/\uf0f8/g, ' ')));
   const startsWith = (line: string[], key: string[]) => key.every((w, i) => line[i] === w);
   const starts: number[] = [];
   let from = 0;
@@ -103,12 +104,13 @@ export function keyedRowCheck(rows: string[][], layout: string): string[] | unde
     starts.push(at);
     from = at + 1;
   }
-  const isFootnote = (l: string[]) => l.length > 1 && /^\d$/.test(l[0]!) && l[1] === 'requires';
+  // Table footnotes: "※1: …", "※: …" (the ※ arrives as U+F0F8) or "1: …".
+  const isFootnote = (i: number) => /^\s*(?:[※\uf0f8]\d?|\d)\s*:/.test(rawLines[i] ?? '');
   const problems: string[] = [];
   rows.forEach((row, i) => {
     let end = starts[i]! + 1;
     const stop = starts[i + 1] ?? lines.length;
-    while (end < stop && lines[end]!.length && !isFootnote(lines[end]!)) end++;
+    while (end < stop && lines[end]!.length && !isFootnote(end)) end++;
     const theirs = bag(lines.slice(starts[i]!, end).flat());
     const ours = bag(words(row.map((c) => plainInline(c)).join(' ')));
     const extra = minus(ours, theirs), lost = minus(theirs, ours);
