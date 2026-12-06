@@ -1,5 +1,5 @@
 import { v } from "convex/values";
-import { internalAction, internalMutation } from "./_generated/server";
+import { internalAction, internalMutation, type MutationCtx } from "./_generated/server";
 import { internal } from "./_generated/api";
 import { chunkDocument } from "@ftdx5000/corpus";
 import { MANUAL } from "@ftdx5000/manual";
@@ -26,6 +26,12 @@ const chunkArg = v.object({
   pages: v.array(v.number()),
 });
 
+/** Delete a chunk and its vector. */
+async function deleteChunk(ctx: MutationCtx, id: Id<"chunks">): Promise<void> {
+  for await (const e of ctx.db.query("embeddings").withIndex("by_chunk", (q) => q.eq("chunk", id))) await ctx.db.delete(e._id);
+  await ctx.db.delete(id);
+}
+
 /** Insert or replace one document and its chunks. A document whose hash is unchanged is left alone. */
 export const upsertDocument = internalMutation({
   args: { doc: docArg, chunks: v.array(chunkArg) },
@@ -37,7 +43,7 @@ export const upsertDocument = internalMutation({
       documentId = existing._id;
       await ctx.db.replace("documents", documentId, doc);
       for await (const c of ctx.db.query("chunks").withIndex("by_documentId_and_order", (q) => q.eq("documentId", existing._id))) {
-        await ctx.db.delete(c._id);
+        await deleteChunk(ctx, c._id);
       }
     } else {
       documentId = await ctx.db.insert("documents", doc);
@@ -58,7 +64,7 @@ export const removeMissing = internalMutation({
     for await (const d of ctx.db.query("documents")) {
       if (d.source !== source || keepSet.has(d.docId)) continue;
       for await (const c of ctx.db.query("chunks").withIndex("by_documentId_and_order", (q) => q.eq("documentId", d._id))) {
-        await ctx.db.delete(c._id);
+        await deleteChunk(ctx, c._id);
       }
       await ctx.db.delete(d._id);
       removed++;
@@ -78,7 +84,10 @@ export function contentHash(value: unknown): string {
   return (h >>> 0).toString(16).padStart(8, "0");
 }
 
-/** Load the bundled manual into the corpus tables. Run after deploying new content: `npx convex run ingest:syncManual`. */
+/**
+ * Load the bundled manual into the corpus tables, then embed new or changed chunks (in the background).
+ * Run after deploying new content: `npx convex run ingest:syncManual`.
+ */
 export const syncManual = internalAction({
   args: {},
   handler: async (ctx): Promise<{ inserted: number; updated: number; unchanged: number; removed: number }> => {
@@ -108,6 +117,7 @@ export const syncManual = internalAction({
       counts[result]++;
     }
     counts.removed = await ctx.runMutation(internal.ingest.removeMissing, { source: "manual", keep: MANUAL.map((s) => s.id) });
+    await ctx.scheduler.runAfter(0, internal.embeddings.embedMissing, {});
     return counts;
   },
 });

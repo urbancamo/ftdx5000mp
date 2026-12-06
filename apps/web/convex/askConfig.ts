@@ -21,3 +21,17 @@ export const DAILY_BUDGET_CENTS = 500;
 /** Questions per visitor session per hour, and across the whole site per hour. */
 export const SESSION_QUESTIONS_PER_HOUR = 10;
 export const SITE_QUESTIONS_PER_HOUR = 200;
+
+// Embeddings (Voyage AI) for the vector index and for questions.
+/** Embedding model; changing it means re-embedding everything (delete the `embeddings` rows, run `embeddings:embedMissing`). */
+export const EMBED_MODEL = "voyage-4";
+/** Must match the vector index in schema.ts. */
+export const EMBED_DIMENSIONS = 1024;
+export const EMBED_PRICE_PER_MTOK = 0.06;
+/** Chunks per embedding request (Voyage allows 1,000 inputs and 320K tokens for voyage-4). */
+export const EMBED_BATCH = 64;
+/** Candidates taken from each retriever before fusing them into RETRIEVE_CHUNKS passages. */
+export const VECTOR_CANDIDATES = 16;
+export const KEYWORD_CANDIDATES = 16;
+/** Vector hits scoring below this (cosine similarity) are treated as unrelated. To calibrate against real questions. */
+export const MIN_VECTOR_SCORE = 0.3;

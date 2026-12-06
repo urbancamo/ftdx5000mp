@@ -3,7 +3,7 @@ import { convexTest } from "convex-test";
 import rateLimiter from "@convex-dev/rate-limiter/test";
 import schema from "./schema";
 import { api, internal } from "./_generated/api";
-import { SESSION_QUESTIONS_PER_HOUR } from "./askConfig";
+import { EMBED_DIMENSIONS, SESSION_QUESTIONS_PER_HOUR } from "./askConfig";
 
 const modules = import.meta.glob("./**/*.ts");
 const SESSION = "session-abc123";
@@ -22,10 +22,24 @@ async function seed(t: ReturnType<typeof setup>) {
   });
 }
 
-/** A fake Messages API: answers citing document 0, and records the requests it saw. */
+/** A fake embedding: grounding/earthing text points one way, everything else another (cosine 1 or 0). */
+function fakeVector(text: string): number[] {
+  const v = new Array(EMBED_DIMENSIONS).fill(0);
+  v[/ground|earth/i.test(text) ? 0 : 1] = 1;
+  return v;
+}
+
+function voyageResponse(init: RequestInit): Response {
+  const { input } = JSON.parse(String(init.body)) as { input: string[] };
+  return new Response(JSON.stringify({ object: "list", model: "voyage-4", usage: { total_tokens: 10 * input.length },
+    data: input.map((t, index) => ({ object: "embedding", index, embedding: fakeVector(t) })) }), { status: 200, headers: { "content-type": "application/json" } });
+}
+
+/** Fake Messages and embeddings APIs: the answer cites document 0; records the Messages requests it saw. */
 function fakeAnthropic() {
   const requests: any[] = [];
-  vi.stubGlobal("fetch", async (_url: string, init: RequestInit) => {
+  vi.stubGlobal("fetch", async (url: string, init: RequestInit) => {
+    if (String(url).includes("voyageai")) return voyageResponse(init);
     requests.push(JSON.parse(String(init.body)));
     return new Response(JSON.stringify({
       id: "msg_1", type: "message", role: "assistant", model: "claude-opus-5-5", stop_reason: "end_turn", stop_sequence: null,
@@ -36,7 +50,7 @@ function fakeAnthropic() {
   return requests;
 }
 
-beforeEach(() => vi.stubEnv("ANTHROPIC_API_KEY", "test-key"));
+beforeEach(() => { vi.stubEnv("ANTHROPIC_API_KEY", "test-key"); vi.stubEnv("VOYAGE_API_KEY", "test-key"); });
 afterEach(() => { vi.unstubAllGlobals(); vi.unstubAllEnvs(); });
 
 describe("ask", () => {
@@ -53,6 +67,27 @@ describe("ask", () => {
     expect(log).toHaveLength(1);
     expect(log[0]).toMatchObject({ status: "answered", inputTokens: 1500, outputTokens: 100, chunkIds: ["manual/x#0"] });
     expect(log[0]!.costUsd).toBeCloseTo(0.008);
+  });
+
+  it("finds passages by meaning once the vector index is built, and records the embedding cost", async () => {
+    const t = setup();
+    await seed(t);
+    const requests = fakeAnthropic();
+    const question = { question: "How do I earth my rig?", sessionId: SESSION }; // no word in common with the chunk
+    expect(await t.action(api.ask.ask, question)).toEqual({ kind: "no_passages" });
+    expect(await t.action(internal.embeddings.embedMissing, {})).toEqual({ embedded: 1, tokens: 10, costUsd: expect.any(Number) });
+    expect(await t.action(api.ask.ask, question)).toMatchObject({ kind: "answer", sources: [{ anchor: "grounding" }] });
+    expect(requests).toHaveLength(1);
+    const log = await t.run((ctx) => ctx.db.query("askLog").collect());
+    expect(log.at(-1)).toMatchObject({ status: "answered", embedTokens: 10, chunkIds: ["manual/x#0"] });
+  });
+
+  it("falls back to keyword search when embedding fails", async () => {
+    const t = setup();
+    await seed(t);
+    fakeAnthropic();
+    vi.stubEnv("VOYAGE_API_KEY", "");
+    expect(await t.action(api.ask.ask, { question: "What cable for the ground rod?", sessionId: SESSION })).toMatchObject({ kind: "answer" });
   });
 
   it("does not call Claude when nothing relevant is found", async () => {

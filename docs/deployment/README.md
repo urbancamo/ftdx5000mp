@@ -29,9 +29,9 @@ reproduced without the permission of YAESU MUSEN CO., LTD."; see [`../CATALOG.md
 1. `vercel link` from the repo root (new project, root directory = repo root).
 2. In the Convex dashboard, generate a **production** deploy key, then `vercel env add CONVEX_DEPLOY_KEY production`.
 3. Production settings: `cd apps/web && npx convex env set ANTHROPIC_API_KEY --prod -- '<key>'` (a key of its own, in a
-   workspace with a Console spend limit).
+   workspace with a Console spend limit), and `npx convex env set VOYAGE_API_KEY --prod -- '<key>'` for embeddings.
 4. `pnpm release 0.1.0` (see below), then load the corpus into the production index:
-   `cd apps/web && npx convex run ingest:syncManual --prod`.
+   `cd apps/web && npx convex run ingest:syncManual --prod` (this also builds the vector index).
 5. Check: a section page, search (`ground`), and one Ask question with its cited sources.
 
 ## Releasing

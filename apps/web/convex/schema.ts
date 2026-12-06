@@ -1,5 +1,6 @@
 import { defineSchema, defineTable } from "convex/server";
 import { v } from "convex/values";
+import { EMBED_DIMENSIONS } from "./askConfig";
 
 // The knowledge corpus, source-agnostic: the manual today, community sources later (see packages/corpus).
 // Attribution lives on the document; every chunk points to its document, so a search hit can always be cited.
@@ -35,6 +36,20 @@ export default defineSchema({
     .index("by_documentId_and_order", ["documentId", "order"])
     .searchIndex("search_text", { searchField: "text", filterFields: ["source", "authority"] }),
 
+  // One vector per chunk, kept apart from `chunks` so keyword search does not read them.
+  embeddings: defineTable({
+    chunk: v.id("chunks"),
+    source: sourceKind,
+    authority,
+    model: v.string(),
+    embedding: v.array(v.float64()),
+  })
+    .index("by_chunk", ["chunk"])
+    .vectorIndex("by_embedding", { vectorField: "embedding", dimensions: EMBED_DIMENSIONS, filterFields: ["source", "authority"] }),
+
+  // Spend outside Ask questions (indexing runs), so every paid call is recorded.
+  usageLog: defineTable({ kind: v.literal("index_embeddings"), model: v.string(), items: v.number(), tokens: v.number(), costUsd: v.number() }),
+
   // One row per Ask question: what was asked, which passages were sent, and what it cost.
   askLog: defineTable({
     sessionId: v.string(),
@@ -45,6 +60,8 @@ export default defineSchema({
     inputTokens: v.number(),
     outputTokens: v.number(),
     costUsd: v.number(),
+    /** Tokens embedding the question (its cost is included in costUsd). */
+    embedTokens: v.optional(v.number()),
     error: v.optional(v.string()),
   }),
 });

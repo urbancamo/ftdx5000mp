@@ -93,3 +93,19 @@ export function estimateCostUsd(model: string, inputTokens: number, outputTokens
   const price = PRICE_PER_MTOK[model] ?? PRICE_PER_MTOK[ASK_MODEL]!;
   return (inputTokens * price.input + outputTokens * price.output) / 1_000_000;
 }
+
+/**
+ * Reciprocal rank fusion: merge ranked lists (vector, keyword) into one, best first. A passage found by both ranks
+ * above one found by either alone; ties keep the earlier list's order.
+ */
+export function fuse(lists: Passage[][], n: number, k = 60): Passage[] {
+  const scores = new Map<string, { passage: Passage; score: number }>();
+  for (const list of lists) {
+    list.forEach((passage, rank) => {
+      const entry = scores.get(passage.chunkId) ?? { passage, score: 0 };
+      entry.score += 1 / (k + rank + 1);
+      scores.set(passage.chunkId, entry);
+    });
+  }
+  return [...scores.values()].sort((a, b) => b.score - a.score).slice(0, n).map((e) => e.passage);
+}

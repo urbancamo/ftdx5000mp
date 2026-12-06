@@ -12,9 +12,11 @@ import type * as anthropic from "../anthropic.js";
 import type * as ask from "../ask.js";
 import type * as askConfig from "../askConfig.js";
 import type * as askCore from "../askCore.js";
+import type * as embeddings from "../embeddings.js";
 import type * as ingest from "../ingest.js";
 import type * as rateLimits from "../rateLimits.js";
 import type * as search from "../search.js";
+import type * as voyage from "../voyage.js";
 
 import type {
   ApiFromModules,
@@ -27,9 +29,11 @@ declare const fullApi: ApiFromModules<{
   ask: typeof ask;
   askConfig: typeof askConfig;
   askCore: typeof askCore;
+  embeddings: typeof embeddings;
   ingest: typeof ingest;
   rateLimits: typeof rateLimits;
   search: typeof search;
+  voyage: typeof voyage;
 }>;
 
 /**

@@ -89,6 +89,17 @@ stored without `url` + `author` (manual chunks are attributed to Yaesu Musen Co.
   "Menu 045", "FSK", "DMU-2000", "AI command". Merge results with reciprocal rank fusion and boost the
   official manual slightly.
 
+*Built (`apps/web/convex/embeddings.ts`, `voyage.ts`):* Voyage `voyage-4`, 1,024 dimensions, one vector per chunk
+in an `embeddings` table (kept apart from `chunks`, with `source`/`authority` filter fields), cosine similarity.
+`ingest:syncManual` schedules `embeddings:embedMissing`, which embeds every chunk that has no vector (input type
+`document`, 64 per request). A changed document's chunks are replaced and lose their vectors, so only new text is
+embedded. Each run's tokens and list-price cost go to `usageLog`. Ask embeds the question (input type `query`) and
+fuses the top 16 vector hits (cosine ≥ `MIN_VECTOR_SCORE`) with the top 16 keyword hits by reciprocal rank fusion
+(k = 60), keeping 8. Its embedding tokens and cost are recorded in `askLog`. If embedding fails, it falls back to
+keyword search. The search page stays keyword-only, which is free. Not done yet: the official-manual boost (only one
+source so far), and calibrating `MIN_VECTOR_SCORE` against real questions. Changing the model means deleting the
+`embeddings` rows and running `embedMissing` again.
+
 ### 4.3 Scheduled ingest agent
 
 - Runs on a schedule (e.g. nightly). Per source: fetch new/changed items since last cursor → normalise

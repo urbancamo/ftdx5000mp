@@ -2,8 +2,10 @@ import { v } from "convex/values";
 import { action, internalMutation, internalQuery, type ActionCtx } from "./_generated/server";
 import { internal } from "./_generated/api";
 import { anthropicCall } from "./anthropic";
-import { buildRequest, parseAnswer, type AnswerSegment, type ModelCall, type Passage } from "./askCore";
-import { MAX_QUESTION_CHARS, RETRIEVE_CHUNKS } from "./askConfig";
+import type { Doc, Id } from "./_generated/dataModel";
+import { buildRequest, fuse, parseAnswer, type AnswerSegment, type ModelCall, type Passage } from "./askCore";
+import { KEYWORD_CANDIDATES, MAX_QUESTION_CHARS, MIN_VECTOR_SCORE, RETRIEVE_CHUNKS, VECTOR_CANDIDATES } from "./askConfig";
+import { embedCostUsd, voyageEmbed, type EmbedCall } from "./voyage";
 import { rateLimiter } from "./rateLimits";
 import { searchChunks } from "./search";
 
@@ -18,21 +20,40 @@ export type AskResult =
 
 const statusV = v.union(v.literal("answered"), v.literal("refused"), v.literal("truncated"), v.literal("no_passages"), v.literal("error"));
 
+function toPassage(chunk: Doc<"chunks">, doc: Doc<"documents">): Passage {
+  return {
+    chunkId: chunk.chunkId,
+    title: doc.title,
+    heading: chunk.heading,
+    text: chunk.text,
+    url: doc.url,
+    anchor: chunk.anchor ?? null,
+    pages: chunk.pages,
+    authorName: doc.authorName,
+    authority: doc.authority,
+  };
+}
+
 /** Passages for a question, from the keyword index. */
 export const retrieve = internalQuery({
   args: { question: v.string() },
   handler: async (ctx, { question }): Promise<Passage[]> =>
-    (await searchChunks(ctx, question, RETRIEVE_CHUNKS)).map(({ chunk, doc }) => ({
-      chunkId: chunk.chunkId,
-      title: doc.title,
-      heading: chunk.heading,
-      text: chunk.text,
-      url: doc.url,
-      anchor: chunk.anchor ?? null,
-      pages: chunk.pages,
-      authorName: doc.authorName,
-      authority: doc.authority,
-    })),
+    (await searchChunks(ctx, question, KEYWORD_CANDIDATES)).map(({ chunk, doc }) => toPassage(chunk, doc)),
+});
+
+/** Passages for vector hits, in the order given (hits whose chunk has gone are dropped). */
+export const hydrate = internalQuery({
+  args: { ids: v.array(v.id("embeddings")) },
+  handler: async (ctx, { ids }): Promise<Passage[]> => {
+    const out: Passage[] = [];
+    for (const id of ids) {
+      const e = await ctx.db.get("embeddings", id);
+      const chunk = e && (await ctx.db.get("chunks", e.chunk));
+      const doc = chunk && (await ctx.db.get("documents", chunk.documentId));
+      if (chunk && doc) out.push(toPassage(chunk, doc));
+    }
+    return out;
+  },
 });
 
 /** Count one question against the session and site limits, and refuse if today's budget is spent. */
@@ -53,7 +74,8 @@ export const admit = internalMutation({
 export const record = internalMutation({
   args: {
     sessionId: v.string(), question: v.string(), chunkIds: v.array(v.string()), status: statusV,
-    model: v.optional(v.string()), inputTokens: v.number(), outputTokens: v.number(), costUsd: v.number(), error: v.optional(v.string()),
+    model: v.optional(v.string()), inputTokens: v.number(), outputTokens: v.number(), costUsd: v.number(),
+    embedTokens: v.optional(v.number()), error: v.optional(v.string()),
   },
   handler: async (ctx, row): Promise<null> => {
     await ctx.db.insert("askLog", row);
@@ -66,11 +88,32 @@ export const record = internalMutation({
 /** Answer a question from the indexed sources, citing them. */
 export const ask = action({
   args: { question: v.string(), sessionId: v.string() },
-  handler: async (ctx, { question, sessionId }): Promise<AskResult> => answer(ctx, question, sessionId, anthropicCall),
+  handler: async (ctx, { question, sessionId }): Promise<AskResult> => answer(ctx, question, sessionId, { call: anthropicCall, embed: voyageEmbed }),
 });
 
-/** The Ask flow with the model call passed in (tests pass a fake). */
-export async function answer(ctx: ActionCtx, rawQuestion: string, sessionId: string, call: ModelCall): Promise<AskResult> {
+/**
+ * Hybrid retrieval: vector search on the question's embedding plus keyword search, fused. Keyword search catches exact
+ * tokens (menu numbers, control names); vectors catch questions worded differently from the manual. If embedding
+ * fails, keyword results alone are used.
+ */
+async function retrievePassages(ctx: ActionCtx, question: string, embed: EmbedCall): Promise<{ passages: Passage[]; embedTokens: number }> {
+  const keyword: Passage[] = await ctx.runQuery(internal.ask.retrieve, { question });
+  let semantic: Passage[] = [];
+  let embedTokens = 0;
+  try {
+    const e = await embed([question], "query");
+    embedTokens = e.tokens;
+    const hits = await ctx.vectorSearch("embeddings", "by_embedding", { vector: e.vectors[0]!, limit: VECTOR_CANDIDATES });
+    const ids: Id<"embeddings">[] = hits.filter((h) => h._score >= MIN_VECTOR_SCORE).map((h) => h._id);
+    semantic = await ctx.runQuery(internal.ask.hydrate, { ids });
+  } catch (err) {
+    console.warn(`ask: vector retrieval failed, using keyword search only: ${err instanceof Error ? err.message : String(err)}`);
+  }
+  return { passages: fuse([semantic, keyword], RETRIEVE_CHUNKS), embedTokens };
+}
+
+/** The Ask flow with the model and embedding calls passed in (tests pass fakes). */
+export async function answer(ctx: ActionCtx, rawQuestion: string, sessionId: string, deps: { call: ModelCall; embed: EmbedCall }): Promise<AskResult> {
   const question = rawQuestion.trim();
   if (question.length < 3) return { kind: "invalid", message: "Please type a question." };
   if (question.length > MAX_QUESTION_CHARS) return { kind: "invalid", message: `Please keep questions under ${MAX_QUESTION_CHARS} characters.` };
@@ -79,15 +122,16 @@ export async function answer(ctx: ActionCtx, rawQuestion: string, sessionId: str
   const admitted: { ok: true } | { ok: false; message: string } = await ctx.runMutation(internal.ask.admit, { sessionId });
   if (!admitted.ok) return { kind: "limited", message: admitted.message };
 
-  const passages: Passage[] = await ctx.runQuery(internal.ask.retrieve, { question });
-  const base = { sessionId, question, chunkIds: passages.map((p) => p.chunkId) };
+  const { passages, embedTokens } = await retrievePassages(ctx, question, deps.embed);
+  const embedCost = embedCostUsd(embedTokens);
+  const base = { sessionId, question, chunkIds: passages.map((p) => p.chunkId), embedTokens };
   if (passages.length === 0) {
-    await ctx.runMutation(internal.ask.record, { ...base, status: "no_passages", inputTokens: 0, outputTokens: 0, costUsd: 0 });
+    await ctx.runMutation(internal.ask.record, { ...base, status: "no_passages", inputTokens: 0, outputTokens: 0, costUsd: embedCost });
     return { kind: "no_passages" };
   }
   try {
-    const result = parseAnswer(await call(buildRequest(question, passages)), passages);
-    await ctx.runMutation(internal.ask.record, { ...base, status: result.status, ...result.usage });
+    const result = parseAnswer(await deps.call(buildRequest(question, passages)), passages);
+    await ctx.runMutation(internal.ask.record, { ...base, status: result.status, ...result.usage, costUsd: result.usage.costUsd + embedCost });
     return {
       kind: "answer",
       status: result.status,
@@ -96,7 +140,7 @@ export async function answer(ctx: ActionCtx, rawQuestion: string, sessionId: str
     };
   } catch (e) {
     const message = e instanceof Error ? e.message.slice(0, 300) : String(e);
-    await ctx.runMutation(internal.ask.record, { ...base, status: "error", inputTokens: 0, outputTokens: 0, costUsd: 0, error: message });
+    await ctx.runMutation(internal.ask.record, { ...base, status: "error", inputTokens: 0, outputTokens: 0, costUsd: embedCost, error: message });
     return { kind: "error", message: "Sorry, something went wrong answering that. Please try again." };
   }
 }

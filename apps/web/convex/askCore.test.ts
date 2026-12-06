@@ -1,5 +1,5 @@
 import type Anthropic from "@anthropic-ai/sdk";
-import { buildRequest, estimateCostUsd, parseAnswer, type Passage } from "./askCore";
+import { buildRequest, estimateCostUsd, fuse, parseAnswer, type Passage } from "./askCore";
 import { ASK_MODEL } from "./askConfig";
 
 const passage = (n: number): Passage => ({
@@ -43,5 +43,13 @@ describe("parseAnswer", () => {
   it("records tokens and cost at list price", () => {
     expect(parseAnswer(message([]), []).usage).toEqual({ model: ASK_MODEL, inputTokens: 1000, outputTokens: 200, costUsd: estimateCostUsd(ASK_MODEL, 1000, 200) });
     expect(estimateCostUsd(ASK_MODEL, 1_000_000, 1_000_000)).toBe(24);
+  });
+});
+
+describe("fuse", () => {
+  it("ranks passages found by both retrievers first, then interleaves", () => {
+    const [a, b, c, d] = [0, 1, 2, 3].map(passage);
+    expect(fuse([[a!, b!], [c!, b!, d!]], 3).map((p) => p.chunkId)).toEqual(["manual/x#1", "manual/x#0", "manual/x#2"]);
+    expect(fuse([[], []], 8)).toEqual([]);
   });
 });
