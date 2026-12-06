@@ -1,4 +1,4 @@
-import { cleanMessage, findCallsign } from './clean.ts';
+import { cleanMessage, displayName, findCallsign } from './clean.ts';
 
 describe('cleanMessage', () => {
   it('keeps the post and takes the call sign from the groups.io signature', () => {
@@ -24,5 +24,13 @@ describe('findCallsign', () => {
     expect(findCallsign('danzee-K2YWE')).toBe('K2YWE');
     expect(findCallsign('my FT5000 and SM5000 and IC7300')).toBeNull();
     expect(findCallsign('73 de 2E0ABC')).toBe('2E0ABC');
+  });
+});
+
+describe('displayName', () => {
+  it('drops email addresses', () => {
+    expect(displayName('Bob Gibson <w5rg@...>')).toBe('Bob Gibson');
+    expect(displayName('w5rg@example.com')).toBe('A member');
+    expect(displayName('Ken, WA2LBI')).toBe('Ken, WA2LBI');
   });
 });

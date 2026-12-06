@@ -70,3 +70,8 @@ export function decodeEntities(s: string): string {
     .replace(/&#x([0-9a-f]+);/gi, (_, n: string) => String.fromCodePoint(parseInt(n, 16)))
     .replace(/&nbsp;/g, ' ').replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 }
+
+/** A member's name as shown, without any (partial) email address groups.io includes: "Bob Gibson <w5rg@...>" → "Bob Gibson". */
+export function displayName(name: string): string {
+  return name.replace(/<[^>]*@[^>]*>/g, '').replace(/\S+@\S+/g, '').replace(/\s{2,}/g, ' ').trim() || 'A member';
+}

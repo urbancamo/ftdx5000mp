@@ -41,6 +41,22 @@ paging, message fields, 429 back-off).
    and tune the prompt until dropped threads are rarely useful ones.
 5. Measure tokens per thread and project the cost of the full backfill. Owner approves before Phase 2.
 
+### Pilot results (2026-12-06)
+
+200 threads sampled evenly over 2018–2026 (1,447 messages). Scripts: `fetch.ts`, `pilot.ts`, `review.ts` (local
+labelling page, `work/review.html`), `score.ts` (triage against the owner's labels).
+
+- Cleaning: 6 messages empty after cleaning; a call sign found for 86% of messages.
+- Triage kept 127 of 200 (dropped mainly for-sale 25, chatter 23, other 18). Kept: answered questions 58, fault/fix 51,
+  CAT/software 6, accessory 4, set-up 4, opinion 3, modification 1. Outcomes of kept threads: confirmed 42, suggested 56,
+  unresolved 27.
+- Summaries: 22% of summary text carries no citation; sampled, it is framing ("Ken WA2LBI posted…") and statements
+  that the manual does not cover a point, not unsupported claims.
+- Cost $4.24 (triage $0.15, summaries $4.09); summaries average about 10K input tokens, mostly the manual passages sent
+  for comparison. Projected for the whole archive (965 topics): about $20 at standard rates; with the Batch API (half
+  price) and manual passages cut to the relevant part, about $5–8. Daily updates afterwards: cents.
+- Awaiting: the owner's labels on about 100 threads, then `score.ts`.
+
 ## The adapter: `packages/source-groupsio`
 
 - **API client** (`fetch`, Bearer key, cursor paging, exponential back-off on 429) and an mbox reader for the backfill
