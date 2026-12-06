@@ -1,0 +1,397 @@
+{
+  "id": "manual/mic-equalizer-speech-processor",
+  "source": "manual",
+  "authority": "official",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/manual/mic-equalizer-speech-processor",
+    "title": "FTDX5000 Operating Manual — Parametric Microphone Equalizer and Speech Processor"
+  },
+  "path": [
+    "Enhancing Transmit Signal Quality"
+  ],
+  "pages": [
+    74,
+    75,
+    76
+  ],
+  "reviewed": false,
+  "accepted": [
+    "missing:q"
+  ],
+  "figures": {
+    "figures/equalizer-setup-controls.png": {
+      "page": 74,
+      "box": [
+        296,
+        146,
+        527,
+        266
+      ]
+    },
+    "figures/equalizer-activate-controls.png": {
+      "page": 75,
+      "box": [
+        323,
+        104,
+        554,
+        216
+      ]
+    },
+    "figures/parametric-eq-graph.png": {
+      "page": 75,
+      "box": [
+        159,
+        531,
+        461,
+        754
+      ]
+    },
+    "figures/speech-processor-controls.png": {
+      "page": 76,
+      "box": [
+        296,
+        121,
+        527,
+        250
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "parametric-microphone-equalizer",
+      "text": "Parametric Microphone Equalizer (SSB/AM/FM Modes)",
+      "page": 74
+    },
+    {
+      "type": "p",
+      "text": "The FTDX5000 includes a unique Three-Band Parametric Microphone Equalizer, that provides precise, independent control over the low-, mid-, and treble-ranges in your voice waveform. You may utilize one group of settings when the speech processor is off, and an another independent group of settings when the speech processor is on.",
+      "page": 74
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "setup-of-the-parametric-microphone-equalizer",
+      "text": "Setup of the Parametric Microphone Equalizer",
+      "page": 74
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Connect the microphone to the **MIC** jack.",
+        "Set the **[RF PWR]** knob to its minimum value, to reduce interference to other users during adjustment."
+      ],
+      "page": 74
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "We recommend you consider connecting a dummy load to one of the Antenna jacks, and monitor your signal on a separate receiver, to prevent interference to other users.",
+        "You will have the best chance of hearing the effects of adjustments if you wear headphones (connected to the monitor receiver) while monitoring your transmitted signal."
+      ],
+      "page": 74
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "To adjust the Parametric Microphone Equalizer while the speech processor is disabled, press the **[PROC]** button until the “`MIC EQ`” icon appears (or blinks) in the display. To adjust the Parametric Microphone Equalizer with the speech processor engaged, press the **[PROC]** button until the “`MIC EQ`” and “`PROC`” icon appears in the display."
+      ],
+      "start": 3,
+      "page": 74
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "A blinking “`MIC EQ`” icon indicates the Parametric Microphone Equalizer menu settings have all been set to “OFF”, as described later.",
+      "page": 74
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[MONI]** button, if you want to listen on the FTDX5000’s internal monitor. Adjust the monitor level using the **[MONI]** knob.",
+        "Press the **[MENU]** button briefly. The Menu list will appear in the display.",
+        "Rotate the **(VFO-A)[SELECT]** knob to find the “**TAUD**” Menu area, which contains Menu items “**152**” through “**160**”; these parameters apply to the adjustment of the Parametric Microphone Equalizer when the speech processor is disabled. Menu items “**161**” through “**169**” apply to the adjustment of the Parametric Microphone Equalizer when the speech processor is engaged.",
+        "Rotate the **(VFO-B)[SELECT]** knob to perform adjustments to a particular Menu item.",
+        "Press the **PTT** switch, and speak into the microphone while listening to the effects of the changes you are making (in step 6). Because the overall effect on the sound will change with each adjustment you make, you should make several passes through each adjustment area, to be sure that you are achieving the optimum setting.",
+        "When you have completed all adjustments, press and hold in the **[MENU]** button for two seconds to save the new settings and exit to normal operation. If you only press the **[MENU]** button momentarily to exit, any changes you performed will not be stored."
+      ],
+      "start": 4,
+      "page": 74
+    },
+    {
+      "type": "figure",
+      "src": "figures/equalizer-setup-controls.png",
+      "alt": "Front panel outline showing the [MONI] Button, [PROC] Button, [MONI] Knob, [MENU] Button, (VFO-A)[SELECT] Knob and (VFO-B)[SELECT] Knob.",
+      "page": 74
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "To roll off excessive bass response in a wide-range studio microphone, try putting a 10 dB null at 100 Hz with a bandwidth of “1” or “2,” do about a 3 dB null centered on 800 Hz with a bandwidth of “3,” and then put an 8 dB peak centered on 2100 Hz with a bandwidth of “1.” These are starting recommendations; each microphone and user’s voice will be different, often requiring different settings.",
+      "page": 74
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Quick Point",
+      "text": "The Parametric Equalizer is a unique system for adjusting the signal quality. Because the high, mid, and low audio ranges may be adjusted so precisely, it is possible to craft a response that provides a more natural and pleasant sound than you have ever experienced before. Or, the effective “talk power” can be significantly enhanced.\nThe aspects of configuration that you may adjust with the Parametric Equalizer are:",
+      "items": [
+        "**Center Frequency**: The center frequency of each of the three bands may be adjusted.",
+        "**Gain**: The amount of enhancement (or suppression) within each band may be adjusted.",
+        "**Q**: The bandwidth over which the equalization is applied may be adjusted."
+      ],
+      "page": 74
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "activating-the-parametric-microphone-equalizer",
+      "text": "Activating the Parametric Microphone Equalizer",
+      "page": 75
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Adjust the **[MIC]** (gain) knob for SSB use, as described on page 70.",
+        "Press the **[PROC]** button briefly. The “`MIC EQ`” icon will appear in the display, confirming that the Parametric Microphone Equalizer is engaged."
+      ],
+      "page": 75
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "A blinking “`MIC EQ`” icon indicates the Parametric Microphone Equalizer menu settings have all been set to “OFF” (“**152 TAUD EQ1 FRQ**”, “**155 TAUD EQ2 FRQ**”, and “**158 TAUD EQ3 FRQ**”).",
+      "page": 75
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **PTT** switch on the microphone, and speak into the microphone in a normal voice level.",
+        "To switch the Parametric Microphone Equalizer off, press the **[PROC]** button repeatedly until the “`MIC EQ`” icon disappears."
+      ],
+      "start": 3,
+      "page": 75
+    },
+    {
+      "type": "figure",
+      "src": "figures/equalizer-activate-controls.png",
+      "alt": "Front panel outline showing the [PROC] Button and [MIC] Knob.",
+      "page": 75
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Center Frequency",
+          "“152 TAUD EQ1 FRQ”",
+          "(Low) “100” (Hz) ~ “700” (Hz)"
+        ],
+        [
+          "",
+          "“155 TAUD EQ2 FRQ”",
+          "(Mid) “700” (Hz) ~ “1500” (Hz)"
+        ],
+        [
+          "",
+          "“158 TAUD EQ3 FRQ”",
+          "(High) “1500” (Hz) ~ “3200” (Hz)"
+        ],
+        [
+          "Parametric Gain",
+          "“153 TAUD EQ1 LVL”",
+          "(Low) “–20” (dB) ~ “+10” (dB)"
+        ],
+        [
+          "",
+          "“156 TAUD EQ2 LVL”",
+          "(Mid) “–20” (dB) ~ “+10” (dB)"
+        ],
+        [
+          "",
+          "“159 TAUD EQ3 LVL”",
+          "(High) “–20” (dB) ~ “+10” (dB)"
+        ],
+        [
+          "Q (Bandwidth)",
+          "“154 TAUD EQ1 BW”",
+          "(Low) “1” ~ “10”"
+        ],
+        [
+          "",
+          "“157 TAUD EQ2 BW”",
+          "(Mid) “1” ~ “10”"
+        ],
+        [
+          "",
+          "“160 TAUD EQ3 BW”",
+          "(High) “1” ~ “10”"
+        ]
+      ],
+      "caption": "3-Stage Parametric Equalizer Adjustments (Speech Processor: “OFF”)",
+      "page": 75
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Center Frequency",
+          "“161 TAUD PE1 FRQ”",
+          "(Low) “100” (Hz) ~ “700” (Hz)"
+        ],
+        [
+          "",
+          "“164 TAUD PE2 FRQ”",
+          "(Mid) “700” (Hz) ~ “1500” (Hz)"
+        ],
+        [
+          "",
+          "“167 TAUD PE3 FRQ”",
+          "(High) “1500” (Hz) ~ “3200” (Hz)"
+        ],
+        [
+          "Parametric Gain",
+          "“162 TAUD PE1 LVL”",
+          "(Low) “–20” (dB) ~ “+10” (dB)"
+        ],
+        [
+          "",
+          "“165 TAUD PE2 LVL”",
+          "(Mid) “–20” (dB) ~ “+10” (dB)"
+        ],
+        [
+          "",
+          "“168 TAUD PE3 LVL”",
+          "(High) “–20” (dB) ~ “+10” (dB)"
+        ],
+        [
+          "Q (Bandwidth)",
+          "“163 TAUD PE1 BW”",
+          "(Low) “1” ~ “10”"
+        ],
+        [
+          "",
+          "“166 TAUD PE2 BW”",
+          "(Mid) “1” ~ “10”"
+        ],
+        [
+          "",
+          "“169 TAUD PE3 BW”",
+          "(High) “1” ~ “10”"
+        ]
+      ],
+      "caption": "3-Stage Parametric Equalizer Adjustments (Speech Processor: “ON”)",
+      "page": 75
+    },
+    {
+      "type": "figure",
+      "src": "figures/parametric-eq-graph.png",
+      "alt": "Parametric Gain (from -20dB through -10dB and 0 dB to +10dB) against frequency for the three equalizer bands, centred on f1 (100～700Hz), f2 (700～1500Hz) and f3 (1500～3200Hz). Each band can be boosted or cut, and its width set by Q: the curves are marked Q six times, a wide and a narrow example above and below 0 dB for each band.",
+      "page": 75
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "using-the-speech-processor",
+      "text": "Using the Speech Processor (SSB Mode)",
+      "page": 76
+    },
+    {
+      "type": "p",
+      "text": "The Speech Processor is designed to increase “talk power” by increasing the average power output via a sophisticated compression technique. The result is improved intelligibility when conditions are difficult.",
+      "page": 76
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Adjust the **[MIC]** (gain) knob for SSB use, as described on page 70.",
+        "Press the **[PROC]** button repeatedly until the “`MIC EQ`” and “`PROC`” icons appear in the display, confirming that the Speech Processor is engaged."
+      ],
+      "page": 76
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "A blinking “`MIC EQ`” icon indicates the Parametric Microphone Equalizer menu settings have all been set to “OFF” (“**161 TAUD PE1 FRQ**”, “**164 TAUD PE2 FRQ**”, and “**167 TAUD PE3 FRQ**”).",
+      "page": 76
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Set the **[PROC]** knob between the 9:00 to 12:00 o’clock position."
+      ],
+      "start": 3,
+      "page": 76
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "The relative compression level of the Speech Processor will show for 3 seconds in the lower right corner of the Main Display whenever the outer **[PROC]** knob is turned.\nAlternately, the 3-second display feature may be changed to show in the **SUB DISPLAY-III** window via Menu item “**018 DISP INDI**”. Additionally, you may disable the 3-second display feature via Menu item “**017 DISP LVL IND**” See page 122 for details.",
+      "page": 76
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Rotate the **[METER]** switch fully to the left, to select “COMP” (Compression).",
+        "Press the **PTT** switch on the microphone, and speak into the microphone in a normal voice level. Confirm that the compression level is within the 5 dB to 10 dB range."
+      ],
+      "start": 4,
+      "page": 76
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "We recommend that you set the **[PROC]** knob between 9:00 to 12:00 o’clock position as described previously.",
+      "page": 76
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "To switch the Speech Processor off, press the **[PROC]** button repeatedly until the “`MIC EQ`” and “`PROC`” icons disappear."
+      ],
+      "start": 6,
+      "page": 76
+    },
+    {
+      "type": "figure",
+      "src": "figures/speech-processor-controls.png",
+      "alt": "Front panel outline showing the [MONI] Button, [PROC] Button, [METER] Switch, [MONI] Knob, [PROC] Knob and a button labelled [MIC] Button.",
+      "page": 76
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "Excessive advancement of the **[PROC]** knob will result in a degradation of the transmitted signal-to-noise ratio, thereby reducing intelligibility at the other end of the circuit.",
+        "The Transmit Monitor provides a helpful way of verifying proper adjustment of the compression level. Pressing the **[MONI]** button then adjusting the **[MONI]** knob for a comfortable listening level while you are transmitting, allows you to hear the difference in sound quality as you make adjustments.",
+        "The **[RF PWR]** knob still controls the RF power output, whether or not the Speech Processor is engaged.",
+        "When the optional **DMU-2000** Data Management Unit is connected, you may observe the effect of your compression level adjustments by viewing the wave-form on the “Oscilloscope” page."
+      ],
+      "page": 76
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "id": "manual/ssb-bandwidth-class-a",
+  "source": "manual",
+  "authority": "official",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/manual/ssb-bandwidth-class-a",
+    "title": "FTDX5000 Operating Manual — SSB Transmitted Bandwidth and Class-A Operation"
+  },
+  "path": [
+    "Enhancing Transmit Signal Quality"
+  ],
+  "pages": [
+    77,
+    78,
+    79
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/ssb-bandwidth-controls.png": {
+      "page": 77,
+      "box": [
+        323,
+        134,
+        556,
+        248
+      ]
+    },
+    "figures/class-a-controls.png": {
+      "page": 78,
+      "box": [
+        296,
+        121,
+        527,
+        233
+      ]
+    },
+    "figures/class-a-ab-curves.png": {
+      "page": 78,
+      "box": [
+        40,
+        490,
+        526,
+        737
+      ]
+    },
+    "figures/imd-class-a.png": {
+      "page": 79,
+      "box": [
+        91,
+        338,
+        311,
+        556
+      ]
+    },
+    "figures/imd-class-ab.png": {
+      "page": 79,
+      "box": [
+        330,
+        338,
+        552,
+        556
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ssb-transmitted-bandwidth",
+      "text": "Adjusting the SSB Transmitted Bandwidth (SSB Mode)",
+      "page": 77
+    },
+    {
+      "type": "p",
+      "text": "For SSB transmission, a default bandwidth of 2.4 kHz is provided. This bandwidth provides reasonable fidelity along with good talk power, and is typical of the bandwidth used for decades during SSB transmission. However, the bandwidth may be varied by the operator, when preferred, to provide different levels of fidelity or increased talk power.",
+      "page": 77
+    },
+    {
+      "type": "p",
+      "text": "Here’s how to adjust the transmitted bandwidth on SSB:",
+      "page": 77
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[MENU]** button briefly, to engage the Menu.",
+        "Rotate the **(VFO-A)[SELECT]** knob, and select Menu item “**104 A3J TX BPF**”.",
+        "Rotate the **(VFO-B)[SELECT]** knob to select the desired bandwidth. The available selections are 50-3000, 100-2900, 200-2800, 300-2700, 400-2600, and 3000WB. The default is 300-2700 Hz. A wider bandwidth will provide greater fidelity, while a narrow bandwidth will compress the available transmitter power into less spectrum, resulting in more “talk power” for DX pile-ups.",
+        "Press and hold in the **[MENU]** button for two seconds to save the new setting and exit to normal operation."
+      ],
+      "page": 77
+    },
+    {
+      "type": "figure",
+      "src": "figures/ssb-bandwidth-controls.png",
+      "alt": "Front panel outline showing the [MONI] Button, [MONI] Knob, [MENU] Button, (VFO-A)[SELECT] Knob and (VFO-B)[SELECT] Knob.",
+      "page": 77
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "The Transmit Monitor is very helpful way of verifying the effects on fidelity of changing the bandwidth. Pressing the **[MONI]** button then adjusting the **[MONI]** knob for a comfortable listening level while you are transmitting, you will be able to hear the difference in sound quality as you make changes.",
+        "When the optional **DMU-2000** Data Management Unit is connected, you may verify the effect of your adjustments of the transmitted bandwidth by observing the Audio Scope on the “Oscilloscope” page."
+      ],
+      "page": 77
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Quick Points",
+      "items": [
+        "The higher fidelity associated with wide bandwidth will be particularly enjoyable on the low bands, during local rag-chew QSOs.",
+        "The “3000WB” setting is a special hi-fidelity setting, whereby the transmitted bandwidth is in excess of 3 kHz. This selection, in conjunction with judicious adjustment of the Parametric Microphone Equalizer (see next chapter) can provide truly outstanding fidelity and very natural-sounding audio.",
+        "When using the wider bandwidth selections (especially “3000WB”), the apparent power output from the transmitter may seem lower. This is because the available power from the transmitter is being distributed over a wider bandwidth, and the power detection circuitry does not compensate for the effect of the bandwidth selection (it is calibrated in the default 2.4 kHz bandwidth)."
+      ],
+      "page": 77
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "class-a-operation",
+      "text": "Low- Distortion CLASS-A Operation (SSB Mode)",
+      "page": 78
+    },
+    {
+      "type": "p",
+      "text": "Class-A operation of the FTDX5000 transmitter is provided, yielding ultra-low distortion products during SSB operation. Power output during Class-A operation is 75 Watts.",
+      "page": 78
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "To engage Class-A operation, press the **[CLASS-A]** button. The “`CLASS-A`” icon will appear in the display, confirming that Class-A operation has been selected.",
+        "Engaging the “Class-A” mode actually places the transceiver in a condition whereby the Bias level may be adjusted, via the Menu mode.\n1) Press the **[MENU]** button briefly, to engage the Menu.\n2) Rotate the **(VFO-A)[SELECT]** knob, and select Menu item “**170 TGEN BIAS**”.\n3) Rotate the **(VFO-B)[SELECT]** knob to select the desired BIAS level “1 - 100” to set the transceiver for operation anywhere between Class-A and Class-AB (Class-AB has lower heat dissipation but higher distortion products).\nA menu setting of “100” will place the transmitter fully in Class-A operation. Counter-clockwise rotation of the **(VFO-B)[SELECT]** knob will move the transmitter toward Class-AB operation. The menu setting “1” will place the transmitter fully in Class-AB operation.\n4) Press and hold in the **[MENU]** button for two seconds to save the new setting and exit to normal operation.",
+        "To exit from the CLASS-A mode, press the **[CLASS-A]** switch once more. The “`CLASS-A`” icon disappears, confirming that the CLASS-A mode has been disengaged."
+      ],
+      "page": 78
+    },
+    {
+      "type": "figure",
+      "src": "figures/class-a-controls.png",
+      "alt": "Front panel outline showing the [CLASS-A] Button, [MENU] Button, (VFO-A)[SELECT] Knob and (VFO-B)[SELECT] Knob.",
+      "page": 78
+    },
+    {
+      "type": "figure",
+      "src": "figures/class-a-ab-curves.png",
+      "alt": "Two transfer characteristics of drain current (Id) against drain voltage (VDS), each with the input waveform below: CLASS-AB, where part of the output swing is cut off near zero current, and CLASS-A, where the whole waveform stays on the linear part of the curve. Legend: Id: Drain Current; VDS: Drain Voltage.",
+      "page": 78
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "During Class-A operation, 10-Amps of Bias current will be flowing, regardless of the modulation level that leads to actual power output. Therefore, if the ambient temperature in your operation location is high, the transceiver temperature may rise as well, due to the high bias level (which must be dissipated as heat). Depending on the temperature, you may wish to reduce the BIAS level using menu item “**170 TGEN BIAS**”, to reduce the amount of heat being generated.",
+        "When the optional **DMU-2000** Data Management Unit and a video monitor are connected, you can monitor the heat sink temperature on the video monitor; thus, you can always be aware of a rise in temperature during Class-A operation. Normally, the temperature is below 80 °C. If the temperature rises to near or above this value, however, we recommend you adjust the BIAS level toward Class-AB via menu item “**170 TGEN BIAS**” (decrease the numerical value to reduce the heat being dissipated).",
+        "An innovative aspect of the “Class-A” mode is that the actual power output is always limited to 75 Watts. So even though you might adjust the BIAS in the direction of Class-AB operation, the power output will not rise; this eliminates the need to re-tune your linear amplifier, if used."
+      ],
+      "page": 79
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Quick Point",
+      "items": [
+        "Class-A operation provides a significant improvement in transmitter distortion suppression. During Class-A operation, the 3rd-order IMD products are typically suppressed 45 dB. The 5th- and higher-order IMD products that can cause “splatter” and interfere with others, will typically be suppressed 70 dB or more.",
+        "If you are using a linear amplifier such as the **VL-1000**, the low distortion produced by the FTDX5000’s transmitter means these intermodulation distortion products will not exist to be amplified by your linear."
+      ],
+      "page": 79
+    },
+    {
+      "type": "figure",
+      "src": "figures/imd-class-a.png",
+      "alt": "Spectrum analyser plot of a two-tone SSB test in Class-A at 75 W PEP: the two tones with low-level intermodulation products either side (centre 14.20000 MHz, span 10.00 kHz, 10 dB per division).",
+      "caption": "Class-A 75W PEP IMD",
+      "page": 79
+    },
+    {
+      "type": "figure",
+      "src": "figures/imd-class-ab.png",
+      "alt": "Spectrum analyser plot of the same two-tone test in Class-AB at 200 W PEP: the two tones with noticeably stronger and more numerous intermodulation products either side (centre 14.20000 MHz, span 10.00 kHz, 10 dB per division).",
+      "caption": "Class-AB 200W PEP IMD",
+      "page": 79
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "items": [
+        "The High-Power 200-Watt Final Amplifier Stage of the FTDX5000 utilizes a pair of ST Micro Electronics Corp. SD2931 MOSFET devices operating at 50 Volts. The push-pull configuration provides low distortion along with high power output. The 92 mm thermostatically-controlled cooling fan directs forced air across the heat sink, when triggered by a rise in heat sink temperature."
+      ],
+      "page": 79
+    }
+  ]
+}
