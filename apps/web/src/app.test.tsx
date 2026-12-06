@@ -22,7 +22,7 @@ describe("section pages", () => {
       expect(container.querySelector(".meta")?.textContent).toContain(pageRange(s.pages));
       unmount();
     }
-  });
+  }, 30_000); // 58 sections, each loaded on demand
 
   it("renders the menu table with all its rows", async () => {
     const { container } = at("/manual/menu-items-052-177", <SectionPage />);
