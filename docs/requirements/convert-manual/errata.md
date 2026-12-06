@@ -23,3 +23,5 @@ publishing a note.
 | 93 | CW Pitch Adjustment, Advice | “…whenever the outer [PROC] knob is turned.” | outer [PITCH] knob |
 | 91, 92, 93 | Figure labels | “[PICTH] Knob” | [PITCH] Knob |
 | 107 | VFO Scanning figures | The squelch knob is labelled “(VFO-B)[PICTH] Knob” in both drawings. | (VFO-A)[SQL] / (VFO-B)[SQL] knob |
+| 112 | PSK Operation, Basic Setup steps 1–3 | Steps describe recalling the 5 MHz memory channels “US-1” through “US-5”. | Appear to be copied from the 60 m procedure (p. 41); PSK setup probably means selecting PKT mode as on p. 110. |
+| 114 | Transverter Setup, step 2 | “151 TUNE MY BAND” | “151 TUN MY BAND” (as on p. 46 and in the menu table) |

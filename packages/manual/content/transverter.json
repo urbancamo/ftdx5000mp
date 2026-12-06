@@ -1,0 +1,143 @@
+{
+  "id": "manual/transverter",
+  "source": "manual",
+  "authority": "official",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/manual/transverter",
+    "title": "FTDX5000 Operating Manual — About the Transverter Output Terminal"
+  },
+  "path": [],
+  "pages": [
+    114,
+    115
+  ],
+  "reviewed": false,
+  "accepted": [
+    "missing:t14m",
+    "…transverter in menu [item] t14m off t28m…"
+  ],
+  "figures": {
+    "figures/transverter-setup-controls.png": {
+      "page": 114,
+      "box": [
+        40,
+        344,
+        271,
+        466
+      ]
+    },
+    "figures/transverter-connections.png": {
+      "page": 115,
+      "box": [
+        69,
+        211,
+        556,
+        477
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "You may connect an after-market transverter to the rear panel **TRV** jack. The output frequency is selectable from 14, 28, and 50 MHz, and the output level is approximately –10 dBm (0.1 mW) at 50 Ohms.",
+      "page": 114
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "transverter-setup",
+      "text": "Setup",
+      "page": 114
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[MENU]** button briefly to enter the Menu mode.",
+        "Rotate the **(VFO-A)[SELECT]** knob to select Menu item “**151 TUNE MY BAND**”.",
+        "Rotate the **(VFO-B)[SELECT]** knob to select the desired input frequency band of the transverter in menu item (**T14M OFF**, **T28M OFF**, or **T50M OFF** ).",
+        "Press the **[ENT]** button (one of the **[BAND]** buttons) to change the parameter to “ON” (the “**OFF**” notation will change to “**ON**”).",
+        "Rotate the **(VFO-A)[SELECT]** knob to select Menu item “**173 TGEN ETX-GND**”.",
+        "Rotate the **(VFO-B)[SELECT]** knob to set this Menu item to “**ENABLE**” to enable the internal relay connected to the rear panel **TX GND** jack.",
+        "Press and hold the **[MENU]** button for at least two seconds to save the new setting, and exit to normal operation."
+      ],
+      "page": 114
+    },
+    {
+      "type": "figure",
+      "src": "figures/transverter-setup-controls.png",
+      "alt": "Front panel outline showing the (VFO-A)[SELECT] Knob, [ENT] Button, [MENU] Button and (VFO-B)[SELECT] Knob.",
+      "page": 114
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "transverter-frequency-offset",
+      "text": "Setting the Transverter Frequency Offset",
+      "page": 114
+    },
+    {
+      "type": "p",
+      "text": "You may set up the frequency display so that it shows the frequencies of the transverter operating band (instead of the 28 MHz band frequencies used as the “IF” on your FTDX5000).",
+      "page": 114
+    },
+    {
+      "type": "p",
+      "text": "***Example***: Setting up the FTDX5000 display for use with a 144 MHz Transverter",
+      "page": 114
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Connect the 144 MHz transverter to the FTDX5000.",
+        "Press the **[MENU]** button briefly, to enter the Menu mode.",
+        "Rotate the **(VFO-A)[SELECT]** knob to select the Menu item which designates the input frequency band from the transverter (**040 GENE TRV 14M**, **041 GENE TRV 28M**, or **042 GENE TRV 50M**).",
+        "Rotate the **(VFO-B)[SELECT]** knob to select “**44MHz**” on the display.",
+        "Press and hold the **[MENU]** button in for at least two seconds to save the new setting and exit.\nThe “100 MHz” digit of the frequency is not displayed, so when you are operating on 2 meters and see “45 MHz” on the frequency readout, this indicates “145 MHz” instead."
+      ],
+      "page": 114
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "With the setup described above, tuning the actual operating range of the FTDX5000 will correspond to transverter operating frequency of 144-145 MHz, with “44-45” being displayed on the front panel of the transceiver.",
+      "page": 114
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "transverter-operation",
+      "text": "Operation",
+      "page": 115
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Set up the FTDX5000 for transverter use, as described previously.",
+        "Choose the “Transverter” band with the “MY Bands” procedures as described on page 46. You may find the “Transverter” band between the “1.8 MHz” and “50 MHz” Bands.",
+        "Rotate the Main Tuning Dial knob to set the desired operating frequency. Operation is basically unchanged from normal transceiver operation."
+      ],
+      "page": 115
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "When the “Transverter” mode is turned on, TX power output will not be allowed to pass to the “ANT 1” through “ANT 4” main antenna jacks. So one of these may be connected to your transverters “RX” jack. Just be certain to disconnect the transverter when returning to HF operation, as the selected antenna jack will now be capable of passing RF power.",
+      "page": 115
+    },
+    {
+      "type": "figure",
+      "src": "figures/transverter-connections.png",
+      "alt": "The transceiver connected to a transverter: the transceiver’s TRV jack goes to the transverter’s RF IN and its TX GND jack to the transverter’s TX GND; one of the transceiver’s antenna jacks connects by coaxial cable (50 Ω) to the transverter’s Transceiver socket, and the transverter’s V/U ANT socket feeds the VHF/UHF Antenna.",
+      "page": 115
+    }
+  ]
+}
