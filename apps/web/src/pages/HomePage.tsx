@@ -11,6 +11,7 @@ const QUICK = [
   "operating-manual/specifications",
   "cat-reference/control-command",
   "cat-reference/control-command-list",
+  "station-monitor/spectrum-scope",
 ];
 
 export function HomePage() {

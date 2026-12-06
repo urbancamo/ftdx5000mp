@@ -1,0 +1,368 @@
+{
+  "id": "station-monitor/spectrum-scope",
+  "source": "manual",
+  "authority": "official",
+  "collection": "station-monitor",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/station-monitor/spectrum-scope",
+    "title": "SM-5000 Station Monitor Manual — Spectrum Scope",
+    "container": {
+      "title": "SM-5000 Station Monitor Operating Manual (EAG02X104)",
+      "url": "/library/station-monitor"
+    }
+  },
+  "path": [],
+  "pages": [
+    3,
+    4,
+    5
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/ctr-mode.png": {
+      "page": 3,
+      "box": [
+        319,
+        300,
+        562,
+        559
+      ]
+    },
+    "figures/trace-normal.png": {
+      "page": 3,
+      "box": [
+        373,
+        661,
+        547,
+        688
+      ]
+    },
+    "figures/trace-average.png": {
+      "page": 3,
+      "box": [
+        373,
+        716,
+        547,
+        743
+      ]
+    },
+    "figures/trace-peak-hold.png": {
+      "page": 3,
+      "box": [
+        373,
+        773,
+        547,
+        800
+      ]
+    },
+    "figures/lbws-mode.png": {
+      "page": 4,
+      "box": [
+        302,
+        144,
+        545,
+        372
+      ]
+    },
+    "figures/lbws-low.png": {
+      "page": 4,
+      "box": [
+        357,
+        626,
+        530,
+        653
+      ]
+    },
+    "figures/lbws-middle.png": {
+      "page": 4,
+      "box": [
+        357,
+        682,
+        530,
+        708
+      ]
+    },
+    "figures/lbws-high.png": {
+      "page": 4,
+      "box": [
+        357,
+        735,
+        530,
+        762
+      ]
+    },
+    "figures/fix-mode.png": {
+      "page": 5,
+      "box": [
+        321,
+        150,
+        562,
+        403
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "about-the-spectrum-scope",
+      "text": "About the Spectrum Scope",
+      "page": 3
+    },
+    {
+      "type": "p",
+      "text": "The **SM-5000** Spectrum Scope provides a visual display of an amateur band segment tuned by the VFO-A receiver. The default bandwidth allows you to see both strong and weak signals clearly depicted on the monitor screen. During transmission, the transmitter’s waveform will be displayed, except when the frequency span is set to 2500 kHz in the CTR (Center) display mode or set to 1000/2500 kHz in the FIX (Fixed) display mode.",
+      "page": 3
+    },
+    {
+      "type": "p",
+      "text": "The LBWS (Limited Band Width Sweep) function provides very high-speed signal detection over a limited segment of the currently displayed spectrum. The CTR (Center) display mode will let you monitor signals close to your current frequency (your frequency is located at the center of the screen). When the FIX (fixed) mode is engaged, the left band edge frequency is fixed, and your operating frequency may be indicated within the displayed bandwidth. These features have been carefully considered for their utility in actual Amateur Radio operation.",
+      "page": 3
+    },
+    {
+      "type": "p",
+      "text": "***Note:*** The vertical axis of the Spectrum Scope display is approximately 10 dB per division.",
+      "page": 3
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "using-the-ctr-center-display-mode",
+      "text": "Using the CTR (Center) Display Mode",
+      "page": 3
+    },
+    {
+      "type": "p",
+      "text": "In the CTR mode, the operating frequency is shown at the center of the monitor screen. The selected Spectrum Scope frequency bandwidth is displayed across the monitor screen. Signals received on the VFO-A band are shown. (To show signals more clearly and easily, the LBWS (Limited Band Width Sweep) function lets you perform a high-speed, high-resolution sweep of a limited band segment (See page 4 for details).",
+      "page": 3
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press and hold the **FTDX5000** **[C.S]** key for 2 seconds to to engage the Scope Menu mode.\nThe **SUB DISPLAY-I** window will show the Group name (SCOPE), while the **SUB DISPLAY-II** window will show the Menu item. The **SUB DISPLAY-III** window shows the setting of the currently-selected Menu item.",
+        "Rotate the **(VFO-A)[SELECT]** knob to select the Menu item “MODE”.",
+        "Rotate the **(VFO-B)[SELECT]** knob to select “CENTER”.\nThe current VFO-A frequency is displayed at the center of the screen.",
+        "Rotate the **(VFO-A)[SELECT]** knob to select the Menu item “SPAN”, then rotate the **(VFO-B)[SELECT]** knob to select the desired frequency span to monitor.\nAvailable selections are: 25 kHz, 50 kHz, 100 kHz, 250 kHz, 500 kHz, 1000 kHz, and 2500 kHz.",
+        "Rotate the **(VFO-A)[SELECT]** knob to select the Menu item “ATT”, then rotate the **(VFO-B)[SELECT]** knob to select the display attenuation value according to current propagation conditions, your operating frequency, and antenna, etc.\nAvailable selections are: 0 dB, 10 dB, and 20 dB.",
+        "Press the **[C.S]** key briefly to save the new setting and exit to normal operation."
+      ],
+      "page": 3
+    },
+    {
+      "type": "figure",
+      "src": "figures/ctr-mode.png",
+      "alt": "Outline of the FTDX5000 with the SM-5000 on top, showing the [C.S] switch and the two [SELECT] knobs, and below it the Spectrum Scope screen in CTR mode with the current VFO-A frequency at the center. Labels in the drawing: [C.S] Switch, (VFO-A)[SELECT] Knob, (VFO-B)[SELECT] Knob; Current VFO-A Frequency; OPERATING Mode CTR; TRACE Mode NOR: Normal, AVG: Average, PEAK: Peak Hold.",
+      "page": 3
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "changing-the-trace-mode",
+      "text": "Changing the Trace Mode",
+      "page": 3
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press and hold the **FTDX5000** **[C.S]** key for 2 seconds to engage the Scope Menu mode.\nThe **SUB DISPLAY-I** window will show the Group name (SCOPE), while the **SUB DISPLAY-II** window will show the Menu item. The **SUB DISPLAY-III** window shows the setting of the currently-selected Menu item.",
+        "Rotate the **(VFO-A)[SELECT]** knob to select the Menu item “TRACE”, then rotate the **(VFO-B)[SELECT]** knob to select the desired trace mode.\nAvailable selections are shown at the right.",
+        "Press the **[C.S]** key briefly to save the new setting and exit to normal operation."
+      ],
+      "page": 3
+    },
+    {
+      "type": "p",
+      "text": "NORMAL: The real-time signal strength will be displayed. Normally, you will want to use this mode.",
+      "page": 3
+    },
+    {
+      "type": "figure",
+      "src": "figures/trace-normal.png",
+      "alt": "Spectrum Scope screen in CTR mode with the NOR (Normal) trace.",
+      "page": 3
+    },
+    {
+      "type": "p",
+      "text": "AVERAGE: The averaged signal strength will be displayed.",
+      "page": 3
+    },
+    {
+      "type": "figure",
+      "src": "figures/trace-average.png",
+      "alt": "Spectrum Scope screen in CTR mode with the AVG (Average) trace.",
+      "page": 3
+    },
+    {
+      "type": "p",
+      "text": "PEAKHOLD: The Peak signal level will be displayed and held until the frequency is changed.",
+      "page": 3
+    },
+    {
+      "type": "figure",
+      "src": "figures/trace-peak-hold.png",
+      "alt": "Spectrum Scope screen in CTR mode with the PEAK (Peak Hold) trace.",
+      "page": 3
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "using-the-lbws-limited-band-width-sweep-function",
+      "text": "Using the LBWS (Limited Band Width Sweep) Function",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "LBWS (Limited Band Width Sweep) is a function that sweeps a limited *segment* of the Spectrum Scope span without *changing* the span (bandwidth). As the sweep segment becomes narrower, the speed becomes faster, and the accuracy and resolution are enhanced.",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "The bandwidth can be set to 50 %, 30 %, or 10 % of the full span. The sweep speed will increase as follows: 50 %: about 2 times faster, 30 %: about 3 times faster, 10 %: about 10 times faster.",
+      "page": 4
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press and hold the **FTDX5000** **[C.S]** key for 2 seconds to engage the Scope Menu mode.\nThe **SUB DISPLAY-I** window will show the Group name (SCOPE), while the **SUB DISPLAY-II** window will show the Menu item. The **SUB DISPLAY-III** window shows the setting of the currently-selected Menu item.",
+        "Rotate the **(VFO-A)[SELECT]** knob to select the Menu item “MODE”, then rotate the **(VFO-B)[SELECT]** knob to select the desired sweep bandwidth.\nLBWS-1: The sweep speed becomes about 2 times faster (The bandwidth decreases to 50 %).\nLBWS-2: The sweep speed becomes about 3 times faster (The bandwidth decreases to 30 %).\nLBWS-3: The sweep speed becomes about 10 times faster (The bandwidth decreases to 10 %).\n***Note:*** The “CENTER” and “FIX” selections are not select items of the LBWS function. Do not select these selections."
+      ],
+      "page": 4
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Rotate the **(VFO-A)[SELECT]** knob to select the Menu item “SPAN”, then rotate the **(VFO-B)[SELECT]** knob to select the desired frequency span to monitor.\nAvailable selections are: 25 kHz, 50 kHz, 100 kHz, 250 kHz, 500 kHz, 1000 kHz, and 2500 kHz.",
+        "Rotate the **(VFO-A)[SELECT]** knob to select the Menu item “ATT”, then rotate the **(VFO-B)[SELECT]** knob to select the display attenuation value according to current propagation conditions, your operating frequency, and antenna, etc.\nAvailable selections are: 0 dB, 10 dB, and 20 dB.",
+        "Press the **[C.S]** key briefly to save the new setting and exit to normal operation."
+      ],
+      "start": 4,
+      "page": 4
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "The Trace Mode cannot be selected with the LBWS function.",
+      "page": 4
+    },
+    {
+      "type": "figure",
+      "src": "figures/lbws-mode.png",
+      "alt": "Outline of the FTDX5000 with the SM-5000 on top, showing the [C.S] switch and the two [SELECT] knobs, and below it the Spectrum Scope screen in LBWS mode, with the swept segment marked. Labels in the drawing: [C.S] Switch, (VFO-A)[SELECT] Knob, (VFO-B)[SELECT] Knob; Current VFO-A Frequency; OPERATING Mode LBWS; Current Sweep Bandwidth.",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "selecting-the-sweep-area",
+      "text": "Selecting the Sweep Area",
+      "page": 4
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press and hold the **FTDX5000** **[C.S]** key for 2 seconds to to engage the Scope Menu mode.\nThe **SUB DISPLAY-I** window will show the Group name (SCOPE), while the **SUB DISPLAY-II** window will show the Menu item. The **SUB DISPLAY-III** window shows the setting of the currently-selected Menu item.",
+        "Rotate the **(VFO-A)[SELECT]** knob to select the Menu item “LBWS”, then rotate the **(VFO-B)[SELECT]** knob to select the desired sweep area.\nAvailable selections are shown at the right.",
+        "Press the **[C.S]** key briefly to save the new setting and exit to normal operation."
+      ],
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "LBWSx L: The Spectrum scan sweeps the band segment on the lower side of the operating frequency.",
+      "page": 4
+    },
+    {
+      "type": "figure",
+      "src": "figures/lbws-low.png",
+      "alt": "Spectrum Scope screen in LBWS mode, sweeping the segment below the operating frequency.",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "LBWSx M: The Spectrum scan sweeps the band segment centered on the operating frequency.",
+      "page": 4
+    },
+    {
+      "type": "figure",
+      "src": "figures/lbws-middle.png",
+      "alt": "Spectrum Scope screen in LBWS mode, sweeping the segment centered on the operating frequency.",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "LBWSx H: The Spectrum scan sweeps the band segment on the upper side of the operating frequency.",
+      "page": 4
+    },
+    {
+      "type": "figure",
+      "src": "figures/lbws-high.png",
+      "alt": "Spectrum Scope screen in LBWS mode, sweeping the segment above the operating frequency.",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "x: 1, 2, or 3; indicates the sweep segment that is designated in the Menu item “MODE”, described previously. The above examples are “2” (LBWS-2).",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "using-the-fix-fixed-mode",
+      "text": "Using the FIX (Fixed) Mode",
+      "page": 5
+    },
+    {
+      "type": "p",
+      "text": "The FIX mode is convenient when you want to monitor an entire amateur band.",
+      "page": 5
+    },
+    {
+      "type": "p",
+      "text": "The starting point, located at the left edge of the screen, can be set for each amateur band via **FTDX5000** Menu items (“131 SCP 1.8 FIX” ~ 141 SCP 50.0 FIX”). Even if the screen span (bandwidth) is changed, the start frequency will *not* be changed. By watching the screen, you can move your operation to a clear channel or find frequencies where interesting activity appears on the display.",
+      "page": 5
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press and hold the **FTDX5000** **[C.S]** key for 2 seconds to engage the Scope Menu mode.\nThe **SUB DISPLAY-I** window will show the Group name (SCOPE), while the **SUB DISPLAY-II** window will show the Menu item. The **SUB DISPLAY-III** window shows the setting of the currently-selected Menu item.",
+        "Rotate the **(VFO-A)[SELECT]** knob to select the Menu item “MODE”.",
+        "Rotate the **(VFO-B)[SELECT]** knob to select “FIX”.\nThe current VFO-A frequency is indicated on the screen by a bold vertical line, for ease of status recognition.",
+        "Rotate the **(VFO-A)[SELECT]** knob to select the Menu item “SPAN”, then rotate the **(VFO-B)[SELECT]** knob to select the desired frequency span to monitor.\nAvailable selections are: 25 kHz, 50 kHz, 100 kHz, 250 kHz, 500 kHz, 1000 kHz, and 2500 kHz.",
+        "Rotate the **(VFO-A)[SELECT]** knob to select the Menu item “ATT”, then rotate the **(VFO-B)[SELECT]** knob to select the display attenuation value according to current propagation conditions, your operating frequency, and antenna, etc.\nAvailable selections are: 0 dB, 10 dB, and 20 dB.",
+        "Press the **[C.S]** key briefly to save the new setting and exit to normal operation."
+      ],
+      "page": 5
+    },
+    {
+      "type": "figure",
+      "src": "figures/fix-mode.png",
+      "alt": "Outline of the FTDX5000 with the SM-5000 on top, showing the [C.S] switch and the two [SELECT] knobs, and below it the Spectrum Scope screen in FIX mode, the current VFO-A frequency marked by a bold vertical line. Labels in the drawing: [C.S] Switch, (VFO-A)[SELECT] Knob, (VFO-B)[SELECT] Knob; Current VFO-A Frequency; OPERATING Mode FIX; TRACE Mode NOR: Normal, AVG: Average, PEAK: Peak Hold.",
+      "page": 5
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "ADVICE",
+      "text": "If the VFO-A frequency is outside of the spectrum shown on the screen, the operating frequency will be \"shown\" in the lower area of the display as “<<<” or “>>>”.",
+      "page": 5
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "When using the FIX (Fixed) Mode, the PEAK (Peak Hold) Display does not refresh when changing the frequency. Return to CTR (Center) Display Mode to refresh the display.",
+      "page": 5
+    }
+  ]
+}

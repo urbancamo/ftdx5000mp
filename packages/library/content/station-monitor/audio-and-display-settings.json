@@ -1,0 +1,295 @@
+{
+  "id": "station-monitor/audio-and-display-settings",
+  "source": "manual",
+  "authority": "official",
+  "collection": "station-monitor",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/station-monitor/audio-and-display-settings",
+    "title": "SM-5000 Station Monitor Manual — Audio Setting and Display Setting",
+    "container": {
+      "title": "SM-5000 Station Monitor Operating Manual (EAG02X104)",
+      "url": "/library/station-monitor"
+    }
+  },
+  "path": [],
+  "pages": [
+    6,
+    7
+  ],
+  "reviewed": false,
+  "accepted": [
+    "…switch is unpressed [the left] speaker produces audio…"
+  ],
+  "figures": {
+    "figures/audio-muting.png": {
+      "page": 6,
+      "box": [
+        303,
+        105,
+        543,
+        240
+      ]
+    },
+    "figures/audio-mixing.png": {
+      "page": 6,
+      "box": [
+        303,
+        298,
+        543,
+        422
+      ]
+    },
+    "figures/sound-quality.png": {
+      "page": 6,
+      "box": [
+        303,
+        470,
+        543,
+        605
+      ]
+    },
+    "figures/phase-inversion.png": {
+      "page": 7,
+      "box": [
+        320,
+        93,
+        562,
+        240
+      ]
+    },
+    "figures/adjusting-the-contrast.png": {
+      "page": 7,
+      "box": [
+        320,
+        328,
+        562,
+        463
+      ]
+    },
+    "figures/spectrum-scope-display-on-off.png": {
+      "page": 7,
+      "box": [
+        320,
+        548,
+        562,
+        696
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "audio-setting",
+      "text": "Audio Setting",
+      "page": 6
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "audio-muting",
+      "text": "Audio Muting",
+      "page": 6
+    },
+    {
+      "type": "p",
+      "text": "The Audio Mute feature be particularly useful during Dual Receive operation, when you want to concentrate on just one receiver for a moment.",
+      "page": 6
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press the **[MUTE-A]** switch to toggle the VFO-A receiver audio “on” and “off”.",
+        "Press the **[MUTE-B]** switch to toggle the VFO-B receive audio “on” and “off”."
+      ],
+      "page": 6
+    },
+    {
+      "type": "figure",
+      "src": "figures/audio-muting.png",
+      "alt": "Outline of the SM-5000 on top of the FTDX5000, with the [MUTE-A] Switch and [MUTE-B] Switch marked on the SM-5000 front panel.",
+      "page": 6
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "audio-mixing",
+      "text": "Audio Mixing",
+      "page": 6
+    },
+    {
+      "type": "p",
+      "text": "The Audio Mixing feature combines the left and right speakers to project excellent fidelity audio across a broad listening area.",
+      "page": 6
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "When the **[A+B]** switch is depressed (▄), mixed audio from VFO-A and VFO-B receivers is produced from both speakers, creating excellent fidelity audio in a wide range.",
+        "When the **[A+B]** switch is un-pressed (█), the left speaker produces audio from VFO-A receiver, while the right speaker produces audio from VFO-B receiver."
+      ],
+      "page": 6
+    },
+    {
+      "type": "figure",
+      "src": "figures/audio-mixing.png",
+      "alt": "Outline of the SM-5000 on top of the FTDX5000, with the [A+B] Switch marked on the SM-5000 front panel.",
+      "page": 6
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "sound-quality",
+      "text": "Sound Quality",
+      "page": 6
+    },
+    {
+      "type": "p",
+      "text": "You may control the received audio with four additional choices:",
+      "page": 6
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "If needed, press both **[CONTRAST(+)]** and **[CONTRAST(–)]** switches to change the adjustment mode to “Audio Setting”.\nThe Audio Setting window will appear on the display.\n***Note***: Pressing of the **[CONTRAST(+)]**/**[CONTRAST(–)]** switch will store the last selected “Contrast Setting Mode” or “Audio Setting Mode” to memory.",
+        "Press the **[CONTRAST(–)]** switch repeatedly to choose the desired audio response. Available selections are:\nCLEAR: High Fidelity receiver audio, full quality, clear, readable sound.\nMILD: The high pitch tones of the receiver audio are reduced, without changing the low base sound quality.\nSOFT: The low frequency base range of the receiver audio is boosted and the high pitch tones are reduced.\nLOUDNESS: The low frequency base range of the received audio is boosted while preserving clear sound quality, with high readability.",
+        "A few seconds after pressing the **[CONTRAST(–)]** switch, the Audio Setting window will close."
+      ],
+      "page": 6
+    },
+    {
+      "type": "figure",
+      "src": "figures/sound-quality.png",
+      "alt": "Outline of the SM-5000 on top of the FTDX5000, with the [CONTRAST(–)] Switch and [CONTRAST(+)] Switch marked on the SM-5000 front panel.",
+      "page": 6
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "phase-inversion",
+      "text": "Phase Inversion",
+      "page": 7
+    },
+    {
+      "type": "p",
+      "text": "When the received audio phase is reversed, the **SM-5000** gives depth to the audio sound.",
+      "page": 7
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "If needed, press both **[CONTRAST(+)]** and **[CONTRAST(–)]** switches to change the adjustment mode to “Audio Setting”.\nThe Audio Setting window will appear on the display.\n***Note***: Pressing of the **[CONTRAST(+)]**/**[CONTRAST(–)]** switch will store the last selected “Contrast Setting Mode” or “Audio Setting Mode” to memory.",
+        "Press the **[CONTRAST(+)]** switch to toggle the audio phase “ON (reversed phase)” or “OFF (normal response)”.",
+        "A few seconds after pressing the **[CONTRAST(+)]** switch, the Audio Setting window will close."
+      ],
+      "page": 7
+    },
+    {
+      "type": "figure",
+      "src": "figures/phase-inversion.png",
+      "alt": "Outline of the SM-5000 on top of the FTDX5000, with the [CONTRAST(–)] Switch and [CONTRAST(+)] Switch marked on the SM-5000 front panel.",
+      "page": 7
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "display-setting",
+      "text": "Display Setting",
+      "page": 7
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "adjusting-the-contrast",
+      "text": "Adjusting the Contrast",
+      "page": 7
+    },
+    {
+      "type": "p",
+      "text": "You may adjust the contrast for best viewing in sunlight, dusk, or night allowing for best readability.",
+      "page": 7
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "If needed, press both **[CONTRAST(+)]** and **[CONTRAST(–)]** switches to change the adjustment mode to “LCD Contrast Setting”.\nThe Contrast window will appear on the display.\n***Note***: Pressing of the **[CONTRAST(+)]**/**[CONTRAST(–)]** switch will store the last selected “Contrast Setting Mode” or “Audio Setting Mode” to memory.",
+        "Press the **[CONTRAST(+)]** switch to increase the contrast of the display.",
+        "Press the **[CONTRAST(–)]** switch to reduce the contrast of the display.",
+        "A few seconds after pressing the **[CONTRAST(+)]**/**[CONTRAST(–)]** switch, the Contrast window will close."
+      ],
+      "page": 7
+    },
+    {
+      "type": "figure",
+      "src": "figures/adjusting-the-contrast.png",
+      "alt": "Outline of the SM-5000 on top of the FTDX5000, with the [CONTRAST(–)] Switch and [CONTRAST(+)] Switch marked on the SM-5000 front panel.",
+      "page": 7
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "ADVICE",
+      "text": "When a contrast level is too high, it is difficult to watch the “Average” and “Peak hold” indication (See page 3).",
+      "page": 7
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "spectrum-scope-display-on-off",
+      "text": "Spectrum Scope Display “ON/OFF”",
+      "page": 7
+    },
+    {
+      "type": "p",
+      "text": "You may turn off the Spectrum Scope Display.",
+      "page": 7
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press and hold the **FTDX5000** **[C.S]** key for 2 seconds to engage the Scope Menu mode.\nThe **SUB DISPLAY-I** window will show the Group name (SCOPE), while the **SUB DISPLAY-II** window will show the Menu item. The **SUB DISPLAY-III** window shows the current setting of the currently-selected Menu item.",
+        "Rotate the **(VFO-A)[SELECT]** knob to select the Menu item “DISPLAY”, then rotate the **(VFO-B)[SELECT]** knob to select “OFF”.\nThe Spectrum Scope Display turns off.",
+        "Press the **[C.S]** key briefly to save the new setting and exit to normal operation."
+      ],
+      "page": 7
+    },
+    {
+      "type": "p",
+      "text": "To turn the Spectrum Scope Display on, repeat the above procedure, rotating the **(VFO-B)[SELECT]** knob to select “ON” as in step “2” above.",
+      "page": 7
+    },
+    {
+      "type": "figure",
+      "src": "figures/spectrum-scope-display-on-off.png",
+      "alt": "Outline of the SM-5000 on top of the FTDX5000. Labels in the drawing: [C.S] Switch, (VFO-A)[SELECT] Knob, (VFO-B)[SELECT] Knob.",
+      "page": 7
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "display-dimmer",
+      "text": "Display Dimmer",
+      "page": 7
+    },
+    {
+      "type": "p",
+      "text": "When the **FTDX5000** **[DIM]** button is pressed, the illumination level of the **SM-5000** will also be reduced.",
+      "page": 7
+    },
+    {
+      "type": "p",
+      "text": "The amount of brightness may be set via **FTDX5000** Menu item “**011 DISP DIM ELCD**”.",
+      "page": 7
+    }
+  ]
+}

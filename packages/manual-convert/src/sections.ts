@@ -1,5 +1,5 @@
 // Which printed pages make up each section of each publication. The operating manual's map follows its table of
-// contents (printed pp. 2–3); the CAT reference's follows its headings.
+// contents (printed pp. 2–3); the CAT reference's and the SM-5000 manual's follow their headings.
 
 export interface SectionSpec {
   slug: string;
@@ -85,6 +85,15 @@ export const CAT_SECTIONS: SectionSpec[] = [
   { slug: 'command-tables-fa-mr', title: 'Control Command Tables (FA–MR)', path: ['Control Command Tables'], printed: [10, 12] },
   { slug: 'command-tables-ms-rm', title: 'Control Command Tables (MS–RM)', path: ['Control Command Tables'], printed: [13, 15] },
   { slug: 'command-tables-ro-xt', title: 'Control Command Tables (RO–XT)', path: ['Control Command Tables'], printed: [16, 18] },
+];
+
+// SM-5000 Station Monitor manual: eight printed pages (printed page = PDF page), grouped by its headings.
+export const SM_SECTIONS: SectionSpec[] = [
+  { slug: 'installation', title: 'Safety Information and Installation', path: [], printed: [1, 1] },
+  { slug: 'front-and-rear-panels', title: 'Front Panel Switches and Rear Panel Connections', path: [], printed: [2, 2] },
+  { slug: 'spectrum-scope', title: 'Spectrum Scope', path: [], printed: [3, 5] },
+  { slug: 'audio-and-display-settings', title: 'Audio Setting and Display Setting', path: [], printed: [6, 7] },
+  { slug: 'options-reset-specifications', title: 'Supplied Option, Resetting the Microprocessor and Specifications', path: [], printed: [8, 8] },
 ];
 
 export function printedPages(s: SectionSpec): number[] {

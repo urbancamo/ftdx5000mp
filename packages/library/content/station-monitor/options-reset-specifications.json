@@ -1,0 +1,146 @@
+{
+  "id": "station-monitor/options-reset-specifications",
+  "source": "manual",
+  "authority": "official",
+  "collection": "station-monitor",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/station-monitor/options-reset-specifications",
+    "title": "SM-5000 Station Monitor Manual — Supplied Option, Resetting the Microprocessor and Specifications",
+    "container": {
+      "title": "SM-5000 Station Monitor Operating Manual (EAG02X104)",
+      "url": "/library/station-monitor"
+    }
+  },
+  "path": [],
+  "pages": [
+    8
+  ],
+  "reviewed": false,
+  "accepted": [
+    "missing:0",
+    "missing:1",
+    "missing:2",
+    "missing:4",
+    "missing:a",
+    "missing:e",
+    "missing:g",
+    "missing:x"
+  ],
+  "figures": {},
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "supplied-option",
+      "text": "Supplied Option",
+      "page": 8
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "DC POWER Cable (USA/EXP version: T9101593) … 1\n(European version: T9101596) … 1",
+        "Mini-DIN Cable (USA/EXP version: T9101526) … 1\n(European version: T9101594) … 1",
+        "V-AF Cable (T9101595) … 1",
+        "Side Plate-L (RA1227300 + RA1231900) … 1",
+        "Side Plate-R (RA1227400 + RA1231900) … 1",
+        "Screw (M3x4: U9900264) … 4",
+        "Operating Manual … 1"
+      ],
+      "page": 8
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "resetting-the-microprocessor",
+      "text": "Resetting the Microprocessor",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "text": "Press and hold the **[CONTRAST(+)]** and **[CONTRAST(–)]** switches while turning the **FTDX5000** transceiver on to reset the Sound Quality, Phase Inversion, and Contrast settings to their factory default.",
+      "page": 8
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "specifications",
+      "text": "Specifications",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "text": "**Input Voltage**: 13.8 VDC, 1 A (max); Supplied from FTDX5000 Transceiver",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "text": "**Operating Temperature Range**: +14 °F to +122 °F (–10 °C to +50 °C)",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "text": "**Speaker Aperture**: 2.6” x 1” (65 x 25 mm); Left and right speakers are identical",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "text": "**Maximum Audio Output**: 1.5 W + 1.5 W (@8 Ω)",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "text": "**Case Size** (WxHxD): 18” x 1.8” x 7.1” (462 x 45 x 181 mm)",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "text": "**Weight** (Approx.): 5.5 lbs (2.5 kg)",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "text": "**VERTEX STANDARD CO., LTD.**\n4-8-8 Nakameguro, Meguro-Ku, Tokyo 153-8644, Japan",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "text": "**VERTEX STANDARD**\n**US Headquarters**\n10900 Walker Street, Cypress, CA 90630, U.S.A.",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "text": "**YAESU UK LTD.**\nUnit 12, Sun Valley Business Park, Winnall Close\nWinchester, Hampshire, SO23 0LB, U.K.",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "text": "**VERTEX STANDARD HK LTD.**\nUnit 1306-1308, 13F., Millennium City 2, 378 Kwun Tong Road,\nKwun Tong, Kowloon, Hong Kong",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "text": "**VERTEX STANDARD (AUSTRALIA) PTY., LTD.**\nTally Ho Business Park, 10 Wesley Court, East Burwood, VIC, 3151",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "text": "Copyright 2011\nVERTEX STANDARD CO., LTD.\nAll rights reserved",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "text": "No portion of this manual may be reproduced without the permission of VERTEX STANDARD CO., LTD.",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "text": "Printed in Japan.",
+      "page": 8
+    }
+  ]
+}

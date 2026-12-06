@@ -2,12 +2,14 @@
 // The publication itself (title, edition, publisher) is described in packages/library/src/publications.ts.
 import { publicationById, type Publication } from '@ftdx5000/library/publications';
 import { openPdf, type Pdf, type PdfInfo } from './pdf.ts';
-import { CAT_SECTIONS, OM_SECTIONS, type SectionSpec } from './sections.ts';
+import { CAT_SECTIONS, OM_SECTIONS, SM_SECTIONS, type SectionSpec } from './sections.ts';
 
 export interface PdfPublication extends PdfInfo {
   id: string;
   /** Lines that are running footers or headers, not content: removed before checking. */
   furniture: RegExp[];
+  /** False when the first line of a page is content, not a running header (the default drops it). */
+  runningHeader?: boolean;
   sections: SectionSpec[];
 }
 
@@ -26,6 +28,14 @@ export const PDF_PUBLICATIONS: PdfPublication[] = [
     symbols: { '\uf020': ' ', '\uf03a': ':', '\uf05f': '_', '\uf07d': '}', '\uf06e': '↔' },
     furniture: [/^\s*(Page \d+)?\s*(FTDX5000 SERIES CAT OPERATION REFERENCE)?\s*(Page \d+)?\s*$/, /^\s*CAT \(COMPUTER AIDED TRANSCEIVER\) OPERATION\s*$/],
     sections: CAT_SECTIONS,
+  },
+  {
+    id: 'station-monitor',
+    pdf: 'SM-5000_OM_ENG_EAG02X104_V2-1.pdf',
+    printedOffset: 0,
+    furniture: [/^\s*-\d+-\s*$/],
+    runningHeader: false,
+    sections: SM_SECTIONS,
   },
 ];
 
