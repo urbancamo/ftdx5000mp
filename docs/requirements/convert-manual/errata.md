@@ -25,3 +25,5 @@ publishing a note.
 | 107 | VFO Scanning figures | The squelch knob is labelled “(VFO-B)[PICTH] Knob” in both drawings. | (VFO-A)[SQL] / (VFO-B)[SQL] knob |
 | 112 | PSK Operation, Basic Setup steps 1–3 | Steps describe recalling the 5 MHz memory channels “US-1” through “US-5”. | Appear to be copied from the 60 m procedure (p. 41); PSK setup probably means selecting PKT mode as on p. 110. |
 | 114 | Transverter Setup, step 2 | “151 TUNE MY BAND” | “151 TUN MY BAND” (as on p. 46 and in the menu table) |
+| 133–135 | Menu items 144, 152, 155, 158, 161, 164, 167 | Cross-references are one item number too low: e.g. 144 cites “142 TUN DIAL STP”; 152 cites “152 TAUD EQ1 LVL” and “153 TAUD EQ1 BW”. | 143 TUN DIAL STP; 153 TAUD EQ1 LVL and 154 TAUD EQ1 BW (and likewise for the others) |
+| 136 vs 106 | 177 TGEN EMRGNCY | Channel found between “P-1” and “01 (or 1-01)”; cites §97.401(c). | p. 106 says between “P-9U” and “01” and cites §97.401(d). |
