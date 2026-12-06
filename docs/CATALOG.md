@@ -1,0 +1,71 @@
+# Source catalogue
+
+Every source this project uses or plans to use, with its attribution. **A source must be listed here before any of
+its content is converted, indexed or shown.** Each entry's *Attribution* line is what the site displays when citing it.
+
+Status values: **in use** (content converted or indexed) · **planned** (agreed, not started) · **candidate**
+(to be confirmed: existence, terms, or permission) · **reference only** (for us to consult, not to republish).
+
+## Reference documents in `docs/assets/`
+
+All PDFs and images in `docs/assets/` are stored with Git LFS.
+
+| ID | Title | Publisher / author | Edition / code | Date | Pages | File |
+|---|---|---|---|---|---|---|
+| `om` | FTDX5000 Series Operating Manual (HF/50 MHz Transceiver) | Yaesu Musen Co., Ltd. | EH036H207 | © 2013 | 148 | [`FTDX5000_OM_ENG_EH036H207.pdf`](assets/FTDX5000_OM_ENG_EH036H207.pdf) |
+| `cat` | FTDX5000 Series CAT Operation Reference Book | Yaesu Musen Co., Ltd. | 1907-D | © 2019 | 20 | [`FTDX5000_CAT_OM_ENG_1907-D.pdf`](assets/FTDX5000_CAT_OM_ENG_1907-D.pdf) |
+| `sm5000` | SM-5000 Station Monitor Operating Manual | Yaesu Musen Co., Ltd. | EAG02X104 (V2-1) | 2011 (file date) | 8 | [`SM-5000_OM_ENG_EAG02X104_V2-1.pdf`](assets/SM-5000_OM_ENG_EAG02X104_V2-1.pdf) |
+| `scu17` | SCU-17 USB Interface Unit Instruction Manual | Yaesu Musen Co., Ltd. | EAK21X704, 1801R-ES | 2018 | 36 | [`SCU-17_EAK21X704_1801R-ES.pdf`](assets/SCU-17_EAK21X704_1801R-ES.pdf) |
+| `brochure` | FTDX5000 Series brochure (“The Answer …”) | Yaesu / Vertex Standard Co., Ltd. | — | 2010 (file date) | 16 | [`FTDX5000 Brochure.pdf`](assets/FTDX5000%20Brochure.pdf) |
+| `photo-front` | FTDX5000 with SM-5000, front view (photograph) | Unknown, probably a Yaesu press image | — | 2009-12-03 (EXIF) | — | [`FTDX5000Front_Detail2.JPG`](assets/FTDX5000Front_Detail2.JPG) |
+
+### Per-source notes
+
+**`om` — Operating Manual.** *Status: in use (conversion trial).* The primary source: the basis of the site.
+Text layer is clean; PDF page = printed page + 2. Back cover: “Copyright 2013 YAESU MUSEN CO., LTD. All rights reserved.
+No portion of this manual may be reproduced without the permission of YAESU MUSEN CO., LTD.”
+Attribution: *Yaesu Musen Co., Ltd., FTDX5000 Series Operating Manual (EH036H207), p. N.*
+
+**`cat` — CAT Operation Reference Book.** *Status: planned.* The computer-control command set (CAT commands, parameters,
+answers). Text layer present (~11,000 words); its command tables are the main content and get the same cell-by-cell
+check as the menu table. Back cover carries the same Yaesu copyright notice (2019).
+Attribution: *Yaesu Musen Co., Ltd., FTDX5000 Series CAT Operation Reference Book (1907-D), p. N.*
+
+**`sm5000` — SM-5000 Station Monitor manual.** *Status: planned.* The optional station monitor (spectrum display,
+speakers), referenced by the operating manual (e.g. menu item 011 DISP DIM ELCD). Text layer present.
+Attribution: *Yaesu Musen Co., Ltd., SM-5000 Station Monitor Operating Manual (EAG02X104), p. N.*
+
+**`scu17` — SCU-17 USB Interface Unit manual.** *Status: planned.* USB interface used for CAT control and
+digital-mode audio with the FTDX5000; covers driver installation and connection. Text layer present. It covers several
+transceivers; only the generic and FTDX5000-relevant parts should be used.
+Attribution: *Yaesu Musen Co., Ltd., SCU-17 USB Interface Unit Instruction Manual (1801R-ES), p. N.*
+
+**`brochure` — Product brochure.** *Status: reference only (for now).* Marketing material from the Vertex Standard era:
+feature overview, rear panel layout, specifications and options list. **No text layer** (text is outlined in the
+artwork), so anything used must be transcribed and marked `transcribed`. Specifications here may differ from the
+operating manual; the manual wins on any conflict.
+Attribution: *Vertex Standard Co., Ltd. / Yaesu, FTDX5000 Series brochure (2010).*
+
+**`photo-front` — Front-panel photograph.** *Status: candidate.* 4256 × 2107 photo of the FTDX5000 with the SM-5000
+on top. EXIF: Nikon D3, 2009-12-03, edited in Photoshop 7.0; no artist or copyright field. **Provenance to confirm
+before publishing** (likely a Yaesu press image).
+Attribution: *to be confirmed.*
+
+## Online sources
+
+None of these have been checked yet. Each needs its URL, terms of use and (for forums) permission confirmed before it
+moves from **candidate** to **planned**.
+
+| ID | Source | What it adds | Status | Notes |
+|---|---|---|---|---|
+| `yaesu-web` | Yaesu's website, FTDX5000 product and support pages | Firmware updates, errata, manual revisions, FAQ | candidate | Find the current product/support URLs; record each downloaded file here as an asset. |
+| `groupsio` | groups.io FTDX5000 user group(s) | Operating experience, CAT and software set-up, accessories, faults and fixes | candidate | Access via the documented API, <https://groups.io/api> (ALPHA), with a member account’s API key; details in [`plan.md`](requirements/convert-manual/plan.md) §4.3. Still to confirm: which group(s), that the account has `archives_visible` (and `download_archives` for backfill), the group’s terms, and moderators’ agreement before republishing excerpts. The group page itself needs a login (automated fetch got HTTP 402). Each post is attributed to its author (`name`, display name or callsign) and linked to the message. |
+| `other-web` | Other web pages (reviews, mods, interfacing notes) | Supplementary material | candidate | Added one at a time, each with its own entry here. |
+
+## Adding a source
+
+1. Add a row (and a per-source note for documents) with ID, title, publisher or author, edition, date and location.
+2. Record the copyright notice or terms of use, and whether we may quote, summarise or only link.
+3. Give the exact *Attribution* line the site will show.
+4. For files: put them in `docs/assets/` (Git LFS), and note whether there is a text layer.
+5. Only then convert, ingest or index it. The `Document.attribution` of every converted piece must match this entry.

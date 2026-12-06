@@ -10,6 +10,8 @@ A pnpm + Turborepo monorepo:
 - `packages/manual-convert` — the PDF conversion pipeline.
 - `apps/web` — *(planned)* React + Vite site with a Convex backend.
 
+Sources and their attributions: [`docs/CATALOG.md`](docs/CATALOG.md).
+
 See [`docs/requirements/convert-manual/`](docs/requirements/convert-manual/plan.md) for the plan.
 
 ## Develop

@@ -19,25 +19,34 @@ export interface Author {
 /** A citation target: always a link a reader can follow. */
 export interface Attribution {
   author: Author;
-  url: string;           // the page, post or manual section; for the manual also see `pdfPage`
+  url: string;           // the page, post or manual section (site-relative for our own pages: `/manual/<slug>`)
   title: string;
   publishedAt?: string;  // ISO 8601
   updatedAt?: string;    // ISO 8601
 }
 
-/** Inline text supports only **bold**, *italic* and `code`; renderers turn it into elements, never raw HTML. */
+/**
+ * Inline text supports only **bold**, *italic* and `code`, and `\n` for a paragraph break inside a list item or note;
+ * renderers turn it into elements, never raw HTML.
+ */
 export type Inline = string;
 
-/** One unit of content. Every block keeps the original PDF page it came from (manual only). */
+/** One unit of content. Paged sources (the manual) record the printed page each block came from. */
 export type Block = (
   | { type: 'heading'; level: 2 | 3 | 4; text: Inline; id: string }
   | { type: 'p'; text: Inline }
-  | { type: 'list'; ordered: boolean; items: Inline[] }
-  | { type: 'note'; tone: 'note' | 'caution' | 'warning' | 'tip'; text: Inline }
-  | { type: 'table'; caption?: Inline; header: Inline[]; rows: Inline[][] }
+  /** `start` continues a numbered procedure after a block placed between its steps. */
+  | { type: 'list'; ordered: boolean; start?: number; items: Inline[] }
+  /** A boxed aside. `label` keeps the source's own word ("Advice", "Note", "Important Note"); text, items or both. */
+  | { type: 'note'; tone: 'note' | 'caution' | 'warning' | 'tip'; label?: string; text?: Inline; items?: Inline[] }
+  | { type: 'table'; caption?: Inline; header: Inline[]; rows: Inline[][]; footnotes?: Inline[] }
   | { type: 'figure'; src: string; alt: string; caption?: Inline }
   | { type: 'quote'; text: Inline; cite?: Attribution }
-) & { pdfPage?: number };
+) & {
+  page?: number;
+  /** Read from a drawing rather than the source's text layer (e.g. connector pin labels): needs a human check. */
+  transcribed?: true;
+};
 
 /** One citable thing: a manual section, a forum topic or post, a web page. */
 export interface Document {
@@ -60,5 +69,6 @@ export interface Chunk {
   text: string;
   /** Deep link within the document (a heading id or post id), so a citation lands on the right place. */
   anchor?: string;
-  pdfPages?: number[];
+  /** Printed pages the chunk spans, for paged sources. */
+  pages?: number[];
 }

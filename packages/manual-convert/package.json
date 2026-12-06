@@ -5,10 +5,15 @@
   "type": "module",
   "scripts": {
     "test": "vitest run --passWithNoTests",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "extract": "node src/extract.ts",
+    "crop": "node src/crop.ts",
+    "verify": "node src/verify.ts",
+    "menu-table": "node src/menu-table.ts"
   },
   "dependencies": {
-    "@ftdx5000/corpus": "workspace:*"
+    "@ftdx5000/corpus": "workspace:*",
+    "@ftdx5000/manual": "workspace:*"
   },
   "devDependencies": {
     "@types/node": "^25.9.3",

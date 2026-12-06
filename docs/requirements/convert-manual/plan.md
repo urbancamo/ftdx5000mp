@@ -93,9 +93,24 @@ stored without `url` + `author` (manual chunks are attributed to Yaesu Musen Co.
 
 - Runs on a schedule (e.g. nightly). Per source: fetch new/changed items since last cursor → normalise
   → dedupe by `externalId` + `contentHash` → chunk → embed → upsert.
-- **groups.io**: use the groups.io API with a member account rather than HTML scraping; confirm the
-  group's terms and moderator consent before republishing excerpts. Respect robots.txt and rate limits
-  for any web sources.
+- **groups.io**: use the documented API (<https://groups.io/api>, labelled ALPHA, under active development)
+  with a member account, not HTML scraping. Confirm the group's terms and moderator consent before
+  republishing excerpts. Respect robots.txt and rate limits for any web sources. From the API reference:
+  - Auth: an API key from groups.io account settings, sent as `Authorization: Bearer …` (no login, CSRF or 2FA
+    step). Held only in the Convex environment (`GROUPSIO_API_KEY`), never in the repo or client.
+  - Base `https://groups.io/api/v1/`. Reads need the group's `archives_visible` permission; whether a plain
+    member has it on a members-only group must be checked with the real account.
+  - **Backfill**: `downloadarchives` (needs `download_archives` permission) returns the whole archive as an
+    mbox in a ZIP, from `start_msg_num` / `start_time`; limited to one call per person per group per 24 h.
+  - **Incremental**: `getmessages` / `gettopics` sorted newest first, cursor-paged (`page_token` →
+    `next_page_token`, `limit` ≤ 100), stopping at the last `msg_num` seen; `searcharchives` also takes
+    `start_date` / `end_date`.
+  - Message fields used: `msg_num`, `topic_id`, `subject`, `name` + `user_id` (author), `created` /
+    `updated`, `body`, `is_plain_text`, `hashtags`. No permalink field: build it from the group name and
+    `msg_num` (confirm the URL pattern against a real message).
+  - HTTP 429 (empty body) means back off exponentially; numeric limits aren't stated.
+  - Adapter lives in `packages/source-groupsio`: API client + mapping to corpus `Document`s (one per topic,
+    posts as blocks with their own anchors and attribution), with quoted replies and signatures stripped.
 - Relevance filter: a cheap Claude classification pass to drop off-topic posts (e.g. for-sale
   threads, chatter) and tag topics (CAT, digital modes, accessories, faults/repairs).
 - Where it runs: Convex scheduled actions are fine for API-based fetches. If any source needs a

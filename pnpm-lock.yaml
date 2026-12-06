@@ -30,6 +30,9 @@ importers:
         specifier: workspace:*
         version: link:../corpus
     devDependencies:
+      '@types/node':
+        specifier: ^25.9.3
+        version: 25.9.12
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -42,6 +45,9 @@ importers:
       '@ftdx5000/corpus':
         specifier: workspace:*
         version: link:../corpus
+      '@ftdx5000/manual':
+        specifier: workspace:*
+        version: link:../manual
     devDependencies:
       '@types/node':
         specifier: ^25.9.3

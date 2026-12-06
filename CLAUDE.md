@@ -9,7 +9,9 @@ the official operating manual converted to a web site, plus a public "Ask" featu
 from a search index of that content, citing and hyperlinking every source.
 
 Requirements and plan: `docs/requirements/convert-manual/` (`requirements.md`, `plan.md`).
-Source PDF: `docs/assets/FTDX5000_OM_ENG_EH036H207.pdf` (Git LFS).
+Source PDF: `docs/assets/FTDX5000_OM_ENG_EH036H207.pdf` (Git LFS). Every source we use — documents in `docs/assets/`
+and online sources — is listed with its attribution in [`docs/CATALOG.md`](docs/CATALOG.md). **Catalogue a source
+before converting, ingesting or indexing anything from it.**
 
 **Current phase: the manual only.** External sources (groups.io first, then other web sources) come later through
 a scheduled ingest. Build everything so that adding a source is a new adapter, not a redesign — see
@@ -34,6 +36,11 @@ A pnpm + Turborepo monorepo, the same framework as `~/code/sorcerers-cave`:
 pnpm install
 pnpm test          # all packages via turbo
 pnpm typecheck
+# manual conversion (packages/manual-convert; see docs/requirements/convert-manual/trial-report.md):
+pnpm --filter @ftdx5000/manual-convert extract [slug…]   # page text + renders into work/
+pnpm --filter @ftdx5000/manual-convert crop [slug…]      # cut figures from the PDF
+pnpm --filter @ftdx5000/manual-convert verify [slug…]    # check sections against the PDF text layer
+node packages/manual-convert/src/preview.ts              # local side-by-side review page
 # once apps/web exists:
 pnpm --filter web convex   # Convex dev deployment, keeps functions in sync
 pnpm --filter web dev      # http://localhost:5173
@@ -59,9 +66,11 @@ manual text: it is a separate `Document`, optionally linked to manual sections v
 ### Manual fidelity
 
 `packages/manual/content` is the source of truth for the site. Its wording must match the PDF; every block keeps its
-`pdfPage`. Once a section has been reviewed by a human it is marked reviewed and the pipeline must not overwrite it —
+printed `page` (PDF page = printed page + 2). Once a section has been reviewed by a human it is marked reviewed and the pipeline must not overwrite it —
 re-running conversion produces a diff to inspect, not a silent replacement. Corrections and errata are added as
-attributed notes, not by changing Yaesu's text. Tables (menu settings, CAT commands, specifications) are checked cell by cell.
+attributed notes, not by changing Yaesu's text. Add no headings or captions the manual does not print. Content read
+from a drawing (pin labels, etc.) is marked `transcribed`. `verify` must report nothing invented or out of sequence
+before a section is offered for review. Tables (menu settings, CAT commands, specifications) are checked cell by cell.
 
 ### Claude API
 

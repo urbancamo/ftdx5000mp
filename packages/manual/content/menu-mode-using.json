@@ -1,0 +1,473 @@
+{
+  "id": "manual/menu-mode-using",
+  "source": "manual",
+  "authority": "official",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/manual/menu-mode-using",
+    "title": "FTDX5000 Operating Manual — Menu Mode: Using the Menu, and Menu Items 001–051"
+  },
+  "path": [
+    "Menu Mode"
+  ],
+  "pages": [
+    116,
+    117
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/menu-controls.png": {
+      "page": 116,
+      "box": [
+        295,
+        125,
+        526,
+        242
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "The Menu system of the FTDX5000 provides extensive customization capability, so you can set up your transceiver just the way you want to operate it. The Menu items are grouped by general utilization category, and are numbered from “**001 AGC FST DLY**” to “**177 TGEN EMRGNCY**.”",
+      "page": 116
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "using-the-menu",
+      "text": "Using the Menu",
+      "page": 116
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "page": 116,
+      "items": [
+        "Press the **[MENU]** button momentarily, to engage the Menu mode.\nThe **SUB DISPLAY-I** window will show the Menu Number and Menu Group name, while the **SUB DISPLAY-II** window will show the Menu item; the **SUB DISPLAY-III** window shows the current setting of the currently-selected Menu item.",
+        "Rotate the **(VFO-A)[SELECT]** knob to select the Menu item you wish to work on.",
+        "Rotate the **(VFO-B)[SELECT]** knob to change the current setting of the selected Menu item."
+      ]
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "page": 116,
+      "text": "Press the **[CLEAR]** button momentarily to reset the selected Menu item to the factory default value."
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "start": 4,
+      "page": 116,
+      "items": [
+        "When you have finished making your adjustments, press and hold in the **[MENU]** button for two seconds to save the new setting and exit to normal operation. If you only ***momentarily*** press the **[MENU]** button, the new settings will ***not*** be retained."
+      ]
+    },
+    {
+      "type": "figure",
+      "page": 116,
+      "src": "figures/menu-controls.png",
+      "alt": "Outline of the front panel showing the [CLEAR] Button, the (VFO-A)[SELECT] Knob, the [MENU] Button and the (VFO-B)[SELECT] Knob."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-mode-reset",
+      "text": "Menu Mode Reset",
+      "page": 116
+    },
+    {
+      "type": "p",
+      "text": "You may reset all the Menu settings to their original factory defaults, if desired.",
+      "page": 116
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "page": 116,
+      "items": [
+        "Turn the front panel **[POWER]** switch off.",
+        "Press and hold in the **[MENU]** button, and while holding it in, press the **[POWER]** switch to turn the transceiver back on. Now release the **[MENU]** button."
+      ]
+    },
+    {
+      "type": "table",
+      "page": 117,
+      "header": [
+        "No.",
+        "Group",
+        "Menu Function",
+        "Available Values",
+        "Default Setting"
+      ],
+      "rows": [
+        [
+          "001",
+          "AGC",
+          "FST DLY",
+          "20ms ~ 4000ms (msec) (20msec step)",
+          "300ms"
+        ],
+        [
+          "002",
+          "AGC",
+          "FST HLD",
+          "0ms ~ 2000ms (msec) (20msec step)",
+          "20ms"
+        ],
+        [
+          "003",
+          "AGC",
+          "MID DLY",
+          "20ms ~ 4000ms (msec) (20msec step)",
+          "700ms"
+        ],
+        [
+          "004",
+          "AGC",
+          "MID HLD",
+          "0ms ~ 2000ms (msec) (20msec step)",
+          "20ms"
+        ],
+        [
+          "005",
+          "AGC",
+          "SLW DLY",
+          "20ms ~ 4000ms (msec) (20msec step)",
+          "3000ms"
+        ],
+        [
+          "006",
+          "AGC",
+          "SLW HLD",
+          "0ms ~ 2000ms (msec) (20msec step)",
+          "20ms"
+        ],
+        [
+          "007",
+          "DISP",
+          "COLOR¹",
+          "BLUE1(COOL BLUE) / BLUE2(CONTRAST BLUE) / WHITE(FLASH WHITE) / UMBER1(CONTRAST UMBER) / UMBER2(UMBER)",
+          "BLUE1 (COOL BLUE)"
+        ],
+        [
+          "008",
+          "DISP",
+          "DIM MTR",
+          "0 ~ 15",
+          "8"
+        ],
+        [
+          "009",
+          "DISP",
+          "DIM VFD",
+          "0 ~ 15",
+          "8"
+        ],
+        [
+          "010",
+          "DISP",
+          "DIM OEL",
+          "0 ~ 15",
+          "8"
+        ],
+        [
+          "011",
+          "DISP",
+          "DIM ELCD",
+          "0 ~ 15",
+          "8"
+        ],
+        [
+          "012",
+          "DISP",
+          "BAR SEL",
+          "CLAR / CW TUNE",
+          "CW TUNE"
+        ],
+        [
+          "013",
+          "DISP",
+          "S PK HLD",
+          "OFF / 0.5s / 1.0s / 2.0s (sec)",
+          "OFF"
+        ],
+        [
+          "014",
+          "DISP",
+          "RTR STU",
+          "0° /90° / 180° / 270°",
+          "0°"
+        ],
+        [
+          "015",
+          "DISP",
+          "RTR ADJ",
+          "0° ~ -30° (-2° step)",
+          "0°"
+        ],
+        [
+          "016",
+          "DISP",
+          "QMB MKR¹",
+          "DISABLE/ENABLE",
+          "ENABLE"
+        ],
+        [
+          "017",
+          "DISP",
+          "LVL IND",
+          "PTCH / SPED / CDLY / VDLY / RPWR /MICG / PROC",
+          "PTCH"
+        ],
+        [
+          "018",
+          "DISP",
+          "INDI",
+          "VFD /OEL",
+          "VFD"
+        ],
+        [
+          "019",
+          "DISP",
+          "SELECT",
+          "PTN1 / PTN2 / PTN3",
+          "PTN2"
+        ],
+        [
+          "020",
+          "DVS",
+          "RX LVL",
+          "0 ~ 100",
+          "50"
+        ],
+        [
+          "021",
+          "DVS",
+          "TX LVL",
+          "0 ~ 100",
+          "50"
+        ],
+        [
+          "022",
+          "KEY",
+          "BEACON",
+          "OFF/1s~240s (sec) (1sec step)\n270s~690s (sec) (30sec step)",
+          "OFF"
+        ],
+        [
+          "023",
+          "KEY",
+          "NUM STL",
+          "1290 / AUNO / AUNT / A2NO / A2NT / 12NO / 12NT",
+          "1290"
+        ],
+        [
+          "024",
+          "KEY",
+          "CONTEST",
+          "0 ~ 9999",
+          "1"
+        ],
+        [
+          "025",
+          "KEY",
+          "CW MEM1",
+          "TEXT / MESSAGE",
+          "MESSAGE"
+        ],
+        [
+          "026",
+          "KEY",
+          "CW MEM2",
+          "TEXT / MESSAGE",
+          "MESSAGE"
+        ],
+        [
+          "027",
+          "KEY",
+          "CW MEM3",
+          "TEXT / MESSAGE",
+          "MESSAGE"
+        ],
+        [
+          "028",
+          "KEY",
+          "CW MEM4",
+          "TEXT / MESSAGE",
+          "MESSAGE"
+        ],
+        [
+          "029",
+          "KEY",
+          "CW MEM5",
+          "TEXT / MESSAGE",
+          "MESSAGE"
+        ],
+        [
+          "030",
+          "GENE",
+          "ANT SEL",
+          "BAND / STACK",
+          "BAND"
+        ],
+        [
+          "031",
+          "GENE",
+          "BEEP LVL",
+          "0 ~ 100",
+          "40"
+        ],
+        [
+          "032",
+          "GENE",
+          "CAT BPS",
+          "4800bps / 9600bps / 19200bps / 38400bps",
+          "4800bps"
+        ],
+        [
+          "033",
+          "GENE",
+          "CAT TOT",
+          "10ms / 100ms / 1000ms / 3000ms (msec)",
+          "10ms"
+        ],
+        [
+          "034",
+          "GENE",
+          "CAT RTS",
+          "DISABLE / ENABLE",
+          "ENABLE"
+        ],
+        [
+          "035",
+          "GENE",
+          "CAT IND",
+          "DISABLE / ENABLE",
+          "ENABLE"
+        ],
+        [
+          "036",
+          "GENE",
+          "MEM GRP",
+          "DISABLE / ENABLE",
+          "DISABLE"
+        ],
+        [
+          "037",
+          "GENE",
+          "Q SPLIT",
+          "-20kHz ~ 0kHz ~ 20kHz (1 kHz step)",
+          "5kHz"
+        ],
+        [
+          "038",
+          "GENE",
+          "TRACK",
+          "OFF / BAND / FREQ",
+          "OFF"
+        ],
+        [
+          "039",
+          "GENE",
+          "TX TOT",
+          "OFF / 1min ~ 30min",
+          "OFF"
+        ],
+        [
+          "040",
+          "GENE",
+          "TRV 14M",
+          "30MHz ~ 46MHz",
+          "44MHz"
+        ],
+        [
+          "041",
+          "GENE",
+          "TRV 28M",
+          "30MHz ~ 46MHz",
+          "44MHz"
+        ],
+        [
+          "042",
+          "GENE",
+          "TRV 50M",
+          "30MHz ~ 46MHz",
+          "44MHz"
+        ],
+        [
+          "043",
+          "GENE",
+          "T DIAL²",
+          "STEP-2 / STEP-1 / OFF",
+          "STEP-1"
+        ],
+        [
+          "044",
+          "GENE",
+          "MIC SCN",
+          "DISABLE / ENABLE",
+          "ENABLE"
+        ],
+        [
+          "045",
+          "GENE",
+          "SCAN RSM",
+          "PAUSE / TIME",
+          "TIME"
+        ],
+        [
+          "046",
+          "GENE",
+          "FREQ ADJ",
+          "-25 ~ 0 ~ +25",
+          "0"
+        ],
+        [
+          "047",
+          "A3E",
+          "LCUT FRQ",
+          "OFF / 100Hz ~ 1000Hz (50Hz step)",
+          "OFF"
+        ],
+        [
+          "048",
+          "A3E",
+          "LCUT SLP",
+          "6dB/oct / 18dB/oct",
+          "6dB/oct"
+        ],
+        [
+          "049",
+          "A3E",
+          "HCUT FRQ",
+          "700Hz ~ 4000Hz / OFF (50Hz step)",
+          "OFF"
+        ],
+        [
+          "050",
+          "A3E",
+          "HCUT SLP",
+          "6dB/oct / 18dB/oct",
+          "6dB/oct"
+        ],
+        [
+          "051",
+          "A3E",
+          "MIC GAIN",
+          "MCVR / 0 ~ 100",
+          "30"
+        ]
+      ],
+      "footnotes": [
+        "¹ Requires optional DMU-2000 Data Management Unit.",
+        "² Requires optional RF μTuning Kit."
+      ]
+    }
+  ]
+}

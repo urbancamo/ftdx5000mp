@@ -1,0 +1,565 @@
+{
+  "id": "manual/connector-pinouts",
+  "source": "manual",
+  "authority": "official",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/manual/connector-pinouts",
+    "title": "FTDX5000 Operating Manual — Plug/Connector Pinout Diagrams"
+  },
+  "path": [],
+  "pages": [
+    15
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/connector-pinouts.png": {
+      "page": 15,
+      "box": [
+        72,
+        58,
+        551,
+        712
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "figure",
+      "page": 15,
+      "src": "figures/connector-pinouts.png",
+      "caption": "Plug/Connector Pinout Diagrams",
+      "alt": "Pinout drawings for the MIC, CAT, ROTATOR, BAND DATA, PACKET and RTTY sockets, and the PHONE, RCA PLUG, REMOTE, V-AF, AF OUT, EXT SPKR and KEY plugs. The pin assignments are given in the tables below.",
+      "transcribed": true
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "mic",
+      "text": "MIC",
+      "page": 15,
+      "transcribed": true
+    },
+    {
+      "type": "table",
+      "page": 15,
+      "transcribed": true,
+      "caption": "MIC (as viewed from front panel)",
+      "header": [
+        "Pin",
+        "Signal"
+      ],
+      "rows": [
+        [
+          "1",
+          "UP"
+        ],
+        [
+          "2",
+          "+5V"
+        ],
+        [
+          "3",
+          "DOWN"
+        ],
+        [
+          "4",
+          "FAST"
+        ],
+        [
+          "5",
+          "GND"
+        ],
+        [
+          "6",
+          "PTT"
+        ],
+        [
+          "7",
+          "MIC GND"
+        ],
+        [
+          "8",
+          "MIC"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "cat",
+      "text": "CAT",
+      "page": 15,
+      "transcribed": true
+    },
+    {
+      "type": "table",
+      "page": 15,
+      "transcribed": true,
+      "caption": "CAT (as viewed from rear panel)",
+      "header": [
+        "Pin",
+        "Signal"
+      ],
+      "rows": [
+        [
+          "1",
+          "N/A"
+        ],
+        [
+          "2",
+          "SERIAL OUT"
+        ],
+        [
+          "3",
+          "SERIAL IN"
+        ],
+        [
+          "4",
+          "N/A"
+        ],
+        [
+          "5",
+          "GND"
+        ],
+        [
+          "6",
+          "N/A"
+        ],
+        [
+          "7",
+          "RTS"
+        ],
+        [
+          "8",
+          "CTS"
+        ],
+        [
+          "9",
+          "NC"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "rotator",
+      "text": "ROTATOR",
+      "page": 15,
+      "transcribed": true
+    },
+    {
+      "type": "table",
+      "page": 15,
+      "transcribed": true,
+      "caption": "ROTATOR (as viewed from rear panel)",
+      "header": [
+        "Pin",
+        "Signal"
+      ],
+      "rows": [
+        [
+          "1",
+          "CW ROTATION"
+        ],
+        [
+          "2",
+          "CCW ROTATION"
+        ],
+        [
+          "3",
+          "SPEED"
+        ],
+        [
+          "4",
+          "DIRECTION"
+        ],
+        [
+          "5",
+          "GND"
+        ],
+        [
+          "6",
+          "NC"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "band-data",
+      "text": "BAND DATA",
+      "page": 15,
+      "transcribed": true
+    },
+    {
+      "type": "table",
+      "page": 15,
+      "transcribed": true,
+      "caption": "BAND DATA (as viewed from rear panel)",
+      "header": [
+        "Pin",
+        "Signal"
+      ],
+      "rows": [
+        [
+          "1",
+          "+13V"
+        ],
+        [
+          "2",
+          "TX GND"
+        ],
+        [
+          "3",
+          "GND"
+        ],
+        [
+          "4",
+          "BAND DATA A"
+        ],
+        [
+          "5",
+          "BAND DATA B"
+        ],
+        [
+          "6",
+          "BAND DATA C"
+        ],
+        [
+          "7",
+          "BAND DATA D"
+        ],
+        [
+          "8",
+          "TX INH"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "packet",
+      "text": "PACKET",
+      "page": 15,
+      "transcribed": true
+    },
+    {
+      "type": "table",
+      "page": 15,
+      "transcribed": true,
+      "caption": "PACKET (as viewed from rear panel)",
+      "header": [
+        "Pin",
+        "Signal"
+      ],
+      "rows": [
+        [
+          "1",
+          "DATA IN"
+        ],
+        [
+          "2",
+          "GND"
+        ],
+        [
+          "3",
+          "PACKET PTT"
+        ],
+        [
+          "4",
+          "DATA OUT"
+        ],
+        [
+          "5",
+          "BUSY"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "rtty",
+      "text": "RTTY",
+      "page": 15,
+      "transcribed": true
+    },
+    {
+      "type": "table",
+      "page": 15,
+      "transcribed": true,
+      "caption": "RTTY (as viewed from rear panel)",
+      "header": [
+        "Pin",
+        "Signal"
+      ],
+      "rows": [
+        [
+          "1",
+          "SHIFT"
+        ],
+        [
+          "2",
+          "RX OUT"
+        ],
+        [
+          "3",
+          "PTT"
+        ],
+        [
+          "4",
+          "GND"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "phone",
+      "text": "PHONE",
+      "page": 15,
+      "transcribed": true
+    },
+    {
+      "type": "table",
+      "page": 15,
+      "transcribed": true,
+      "caption": "PHONE",
+      "header": [
+        "Contact",
+        "Signal"
+      ],
+      "rows": [
+        [
+          "Tip",
+          "VFO-A AUDIO"
+        ],
+        [
+          "Ring",
+          "VFO-B AUDIO"
+        ],
+        [
+          "Sleeve",
+          "GND"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "rca-plug",
+      "text": "RCA PLUG",
+      "page": 15,
+      "transcribed": true
+    },
+    {
+      "type": "table",
+      "page": 15,
+      "transcribed": true,
+      "caption": "RCA PLUG",
+      "header": [
+        "Contact",
+        "Signal"
+      ],
+      "rows": [
+        [
+          "Centre pin",
+          "SIGNAL or (+)"
+        ],
+        [
+          "Shell",
+          "GND or (−)"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "remote",
+      "text": "REMOTE",
+      "page": 15,
+      "transcribed": true
+    },
+    {
+      "type": "table",
+      "page": 15,
+      "transcribed": true,
+      "caption": "REMOTE",
+      "header": [
+        "Contact",
+        "Signal"
+      ],
+      "rows": [
+        [
+          "Tip",
+          "SIGNAL"
+        ],
+        [
+          "Sleeve",
+          "GND"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "v-af",
+      "text": "V-AF",
+      "page": 15,
+      "transcribed": true
+    },
+    {
+      "type": "table",
+      "page": 15,
+      "transcribed": true,
+      "caption": "V-AF",
+      "header": [
+        "Contact",
+        "Signal"
+      ],
+      "rows": [
+        [
+          "Tip",
+          "VFO-A AUDIO"
+        ],
+        [
+          "Ring",
+          "VFO-B AUDIO"
+        ],
+        [
+          "Sleeve",
+          "GND"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "af-out",
+      "text": "AF OUT",
+      "page": 15,
+      "transcribed": true
+    },
+    {
+      "type": "table",
+      "page": 15,
+      "transcribed": true,
+      "caption": "AF OUT",
+      "header": [
+        "Contact",
+        "Signal"
+      ],
+      "rows": [
+        [
+          "Tip",
+          "VFO-A AUDIO"
+        ],
+        [
+          "Ring",
+          "VFO-B AUDIO"
+        ],
+        [
+          "Sleeve",
+          "GND"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "ext-spkr",
+      "text": "EXT SPKR",
+      "page": 15,
+      "transcribed": true
+    },
+    {
+      "type": "table",
+      "page": 15,
+      "transcribed": true,
+      "caption": "EXT SPKR",
+      "header": [
+        "Contact",
+        "Signal"
+      ],
+      "rows": [
+        [
+          "Tip",
+          "SIGNAL"
+        ],
+        [
+          "Sleeve",
+          "GND"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "key",
+      "text": "KEY",
+      "page": 15,
+      "transcribed": true
+    },
+    {
+      "type": "table",
+      "page": 15,
+      "transcribed": true,
+      "caption": "KEY: For Internal Keyer",
+      "header": [
+        "Contact",
+        "Signal"
+      ],
+      "rows": [
+        [
+          "Tip",
+          "DOT"
+        ],
+        [
+          "Ring",
+          "DASH"
+        ],
+        [
+          "Sleeve",
+          "COMMON"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "page": 15,
+      "transcribed": true,
+      "caption": "KEY: For Straight Key",
+      "header": [
+        "Contact",
+        "Signal"
+      ],
+      "rows": [
+        [
+          "Tip",
+          "KEY"
+        ],
+        [
+          "Sleeve",
+          "GND"
+        ]
+      ]
+    },
+    {
+      "type": "note",
+      "page": 15,
+      "transcribed": true,
+      "tone": "warning",
+      "text": "Do not use 2-conductor type plug"
+    },
+    {
+      "type": "note",
+      "page": 15,
+      "tone": "caution",
+      "label": "Important Note",
+      "text": "The **μ-TUNE** and **DMU** use special connectors for this transceiver. Do not connect any accessory or other device not specifically approved by Yaesu Musen. Failure to observe this precaution may cause damage not covered by the Limited Warranty on this apparatus."
+    }
+  ]
+}
