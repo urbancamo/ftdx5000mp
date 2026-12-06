@@ -4,13 +4,32 @@ Requirements: [`requirements.md`](requirements.md). The API notes from the earli
 [`../convert-manual/plan.md`](../convert-manual/plan.md) §4.3 (auth, `downloadarchives`, `getmessages`/`gettopics`
 paging, message fields, 429 back-off).
 
+## What the API showed (2026-12-06, member account)
+
+- Group `FTdx-5000` (id 11025), created 2018-01-22: **965 topics, 6,497 messages**, still active (latest message
+  2026-12-04). Membership is restricted (approval needed); archive privacy `group_privacy_none`.
+- Account permissions: `archives_visible: true`, **`download_archives: false`** (and the group sets
+  `allow_downloads: no`). So the backfill pages through the API (`gettopics`, then `gettopic` per topic, 100 per
+  page) instead of the mbox download: about 1,000 calls, well within reason with back-off.
+- Messages carry `msg_num`, `topic_id`, `subject`, `name` (display name, e.g. a first name), `user_id`, `created`,
+  `updated`, `body` (HTML unless `is_plain_text`), `num_likes`, `hashtags`, and groups.io's own split of each body
+  into new text and quoted text (`quoted`, `remainder`). Cleaning starts from that split; `num_likes` is a signal for
+  `agreeing`.
+- Permalinks: `https://groups.io/g/FTdx-5000/message/<msg_num>` and `/topic/<topic_id>`. Both redirect through
+  groups.io's browser check (`/probe?r=…`) for automated clients; they open normally in a browser.
+- The group's rules ask members to identify themselves with their call sign, and forbid unsigned posts, so
+  attribution is "display name, call sign" with the call sign taken from the post's signature when present.
+- The group's description: “FT DX 5000 User Group. Devoted to the Yaesu FT DX 5000 HF transceiver …”; rules: no
+  politics, religion or crude content; no selling right after joining. Its separate guidelines page is not visible to
+  the account (`guidelines_visible: false`): ask the moderators for it with the consent request.
+- At this size the whole backfill (triage of 965 topics and summaries of the relevant ones) is expected to cost a few
+  dollars; the pilot measures it.
+
 ## Phase 0: access and consent (owner)
 
 - Ask the FTdx-5000 owner/moderators for agreement; record it in `docs/CATALOG.md` (`groupsio` entry).
-- Create an API key on the member account; store it as `GROUPSIO_API_KEY` in the Convex environment and in the local
-  `.env` (never in the repo). Check the account's `archives_visible` and `download_archives` with a first API call.
-- Confirm the message permalink pattern against a real message (`https://groups.io/g/FTdx-5000/message/<msg_num>`
-  expected) and the topic pattern (`/topic/<topic_id>`).
+- API key: done (in the local `.env` as `ftdx5000mp-groupsio`; goes into the Convex environment as `GROUPSIO_API_KEY`
+  when the cron is built). Permissions and permalinks checked (above).
 
 ## Phase 1: pilot (offline, no site changes)
 
