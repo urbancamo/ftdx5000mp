@@ -1,0 +1,594 @@
+{
+  "id": "manual/receiver-front-end",
+  "source": "manual",
+  "authority": "official",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/manual/receiver-front-end",
+    "title": "FTDX5000 Operating Manual — Receiver Front End: IPO, ATT and RF Gain"
+  },
+  "path": [
+    "Convenience Features"
+  ],
+  "pages": [
+    50,
+    51,
+    52,
+    53
+  ],
+  "reviewed": false,
+  "accepted": [
+    "invented:direct",
+    "missing:diipo2",
+    "missing:rect",
+    "…improves the ipo [ipo2] bypasses the rf…",
+    "…increases receiver sensitivity [ipo1] improves the ipo…",
+    "…rf preamplifier yielding [direct] feed to the…"
+  ],
+  "figures": {
+    "figures/front-end-block-diagram.png": {
+      "page": 50,
+      "box": [
+        45,
+        654,
+        527,
+        801
+      ]
+    },
+    "figures/ipo-a-controls.png": {
+      "page": 51,
+      "box": [
+        71,
+        422,
+        299,
+        516
+      ]
+    },
+    "figures/ipo-a-circuit.png": {
+      "page": 51,
+      "box": [
+        71,
+        523,
+        299,
+        626
+      ]
+    },
+    "figures/ipo-b-controls.png": {
+      "page": 51,
+      "box": [
+        325,
+        422,
+        554,
+        516
+      ]
+    },
+    "figures/ipo-b-circuit.png": {
+      "page": 51,
+      "box": [
+        325,
+        523,
+        554,
+        626
+      ]
+    },
+    "figures/att-a-controls.png": {
+      "page": 52,
+      "box": [
+        42,
+        441,
+        271,
+        538
+      ]
+    },
+    "figures/att-b-controls.png": {
+      "page": 52,
+      "box": [
+        296,
+        441,
+        526,
+        538
+      ]
+    },
+    "figures/rf-gain-a-control.png": {
+      "page": 53,
+      "box": [
+        69,
+        187,
+        299,
+        286
+      ]
+    },
+    "figures/rf-gain-b-controls.png": {
+      "page": 53,
+      "box": [
+        325,
+        233,
+        554,
+        330
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "receiver-front-end-block-diagram",
+      "text": "Receiver Operation (Front End Block Diagram)",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "The FTDX5000 includes a wide range of special features to suppress the many types of interference that may be encountered on the HF bands. However, real world interference conditions are constantly changing, so optimum setting of the controls is somewhat of an art, requiring familiarity with the types of interference and the subtle effects of some of the controls. Therefore, the following information is provided as a general guideline for typical situations, and a starting point for your own experimentation.",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "Yaesu provides the optional RF-μTUNING Unit (Narrow-bandwidth High-Q RF Filter) for additional protection from strong signal interference.",
+      "page": 50
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "fe-vrf",
+      "text": "VRF (See page 54)",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "On the 1.9 - 28 MHz amateur bands, Yaesu’s powerful VRF (Variable RF Filter) preselector circuit provides excellent suppression of out-of-band interference. The passband is much narrower than that provided by traditional fixed bandpass filters.",
+      "page": 50
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "fe-r-flt",
+      "text": "R. FLT (IF Roofing Filters) (See page 56)",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "On the VFO-A receiver, Roofing filters, in bandwidths of 15 kHz, 6 kHz, 3 kHz, 600Hz, and 300 Hz (optional in some models), are provided in the 9 MHz First IF, right after the first mixer. These filters provide narrow-band selectivity to protect the following IF and DSP stages. The 15 kHz, 6 kHz, or 3 kHz filters are automatically selected for typical operating modes, and may be manually changed by the operator, if desired, for special operating circumstances.\nThe VFO-B receiver 40 MHz IF includes three Roofing filters, with bandwidths of 15 kHz, 6 kHz, and 3 kHz.",
+      "page": 50
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "fe-contour",
+      "text": "CONTOUR Filter (See page 58)",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "The DSP Contour filter is a unique capability of the FTDX5000, providing either nulling or peaking of tunable segments of the receiver passband. The Contour filter can suppress interference, or excessive frequency components on an incoming signal, or it can peak those tunable frequency segments. The amount of nulling/peaking, and the bandwidth over which it is applied, are adjustable via the Menu.",
+      "page": 50
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "fe-if-shift",
+      "text": "IF SHIFT (See page 60)",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "The passband center frequency response of the IF DSP filtering may be adjusted using this control.",
+      "page": 50
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "fe-if-width",
+      "text": "IF WIDTH (See page 61)",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "The width of the IF DSP filtering may be adjusted using this control.",
+      "page": 50
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "fe-if-notch",
+      "text": "IF NOTCH (See page 63)",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "The IF Notch filter is a high-Q notch filter that can significantly reduce, or eliminate, an interfering carrier. The Q (sharpness) of the filter may be adjusted using the Menu.",
+      "page": 50
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "fe-dnr",
+      "text": "DNR (Digital Noise Reduction) (See page 64)",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "The DSP’s Digital Noise Reduction (DNR) feature utilizes sixteen different mathematical algorithms to analyze and suppress different noise profiles encountered on the HF/50 MHz bands. Choose the selection that provides the best noise suppression, which concurrently will allow the signal to rise up out of the noise.",
+      "page": 50
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "fe-dnf",
+      "text": "DNF (Digital Notch filter) (See page 64)",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "When multiple interfering carriers are encountered during reception, the Digital Notch Filter can significantly reduce the level of these signals.",
+      "page": 50
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "fe-agc",
+      "text": "AGC (See page 67)",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "The AGC system is highly adaptable to changing signal and fading characteristics, making reception possible under the most difficult conditions.",
+      "page": 50
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "fe-sloped-agc",
+      "text": "SLOPED AGC (See page 68)",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "Instead of limiting a wide range of audio output signals to a fixed upper bound, the sloped AGC system actually allows the audio output to rise, very gently, with ever-increasing signal strength. This capability allows you to mentally separate signals, according to signal strength, in addition to slight frequency differences.",
+      "page": 50
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "fe-if-filter-quality",
+      "text": "IF Filter Quality Adjustment (See page 131)",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "The “Q” (quality factor) of the IF DSP filters may be adjusted using the Menu.",
+      "page": 50
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "fe-if-shape-factor",
+      "text": "Variable IF Filter Shape Factor (See page 131)",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "You may adjust the shape factor of the receiver IF DSP filters using the Menu.",
+      "page": 50
+    },
+    {
+      "type": "figure",
+      "src": "figures/front-end-block-diagram.png",
+      "alt": "Front end block diagram. VFO-A Receiver: the ANTENNA SELECTOR feeds ATT, then a THRU path or the OPTION μ-TUNE or the VRF, then BPF and RF AMP/IPO; the 1st Local mixes to the 1st IF (9 MHz) where the ROOFING FILTER offers 300Hz, 600Hz, 3kHz, 6kHz and 15kHz; then 1st IF AMP, the 2nd Local mixes to the 2nd IF (DSP) at 30 kHz (SSB/CW) or 24 kHz (AM/FM), then 2nd IF AMP and DSP UNIT. SCOPE and IF OUT taps follow the RF stage. VFO-B Receiver: ATT, THRU or VRF, BPF, RF AMP/IPO, 1st Local to the 1st IF at 40.455 MHz with a ROOFING FILTER of 3kHz, 6kHz or 15kHz and 1st IF AMP; the 2nd Local to the 2nd IF at 455 kHz with CF; the 3rd Local to the 3rd IF (DSP) at 30 kHz (SSB/CW) or 24 kHz (AM/FM), then 3rd IF AMP and DSP UNIT. Labels: RF, RF, 1st IF, 1st IF, 2rd IF (DSP), 2nd IF, 3rd IF (DSP).",
+      "page": 50
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ipo",
+      "text": "IPO (Intercept Point Optimization)",
+      "page": 51
+    },
+    {
+      "type": "p",
+      "text": "The IPO feature allows the operator to optimize the characteristics of the receiver front end, depending on the current noise level and the strength of incoming signals.",
+      "page": 51
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "vfo-a-ipo-setup",
+      "text": "VFO-A IPO Setup",
+      "page": 51
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press the **[A]** button to activate VFO-A receiver (The **[A]** button will glow red).",
+        "Move the **[IPO]** knob up or down to set the desired characteristic of the VFO-A receiver front end, per the chart below."
+      ],
+      "page": 51
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**AMP1**: Amplifies the incoming signal, using a low distortion RF preamplifier (normally, the IPO is set to this position).",
+        "**AMP2**: Increases receiver sensitivity.",
+        "**IPO1**: Improves the IPO.",
+        "**IPO2**: Bypasses the RF preamplifier, yielding direct feed to the first mixer. As a result, the IPO is improved more."
+      ],
+      "page": 51
+    },
+    {
+      "type": "p",
+      "text": "The selected receiver RF preamplifier will be indicated in the IPO column of the Block Diagram Display.",
+      "page": 51
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press the **[IPO]** knob briefly, to quickly set the IPO to “AMP1”."
+      ],
+      "page": 51
+    },
+    {
+      "type": "figure",
+      "src": "figures/ipo-a-controls.png",
+      "alt": "Front panel outline showing the [IPO] Knob and [A] Button.",
+      "page": 51
+    },
+    {
+      "type": "figure",
+      "src": "figures/ipo-a-circuit.png",
+      "alt": "VFO-A front-end switching: AMP1 routes the signal through one AMP stage, AMP2 through two AMP stages, IPO1 through the IPO1 path and IPO2 through the IPO2 bypass path.",
+      "page": 51
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "vfo-b-ipo-setup",
+      "text": "VFO-B IPO Setup",
+      "page": 51
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press the **[B]** button to activate VFO-B receiver (The **[B]** button will glow orange).",
+        "Move the **[IPO]** knob up or down to set the desired characteristic of the VFO-B receiver front end, per the chart below."
+      ],
+      "page": 51
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**AMP1**: Amplifies the incoming signal, using a low distortion RF preamplifier (normally, the IPO is set to this position).",
+        "**AMP2**: Increases receiver sensitivity.",
+        "**IPO1**: Improves the IPO."
+      ],
+      "page": 51
+    },
+    {
+      "type": "p",
+      "text": "The selected receiver RF preamplifier will be indicated in the IPO column of the Block Diagram Display.",
+      "page": 51
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press the **[IPO]** knob briefly, to quickly set the IPO to “AMP1”."
+      ],
+      "page": 51
+    },
+    {
+      "type": "figure",
+      "src": "figures/ipo-b-controls.png",
+      "alt": "Front panel outline showing the [IPO] Knob and [B] Button.",
+      "page": 51
+    },
+    {
+      "type": "figure",
+      "src": "figures/ipo-b-circuit.png",
+      "alt": "VFO-B front-end switching: AMP1 routes the signal through one AMP stage, AMP2 through two AMP stages, and IPO1 through the IPO1 path.",
+      "page": 51
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "On the 10 MHz and lower bands, it generally is not necessary to use any preamplifier at all; selecting the “**IPO**” position as described above will increase the strong-signal-handling capability of the receiver, and usually result in more pleasant reception due to reduced noise. If you can hear band noise with the preamplifiers disengaged, then a preamplifier is generally not needed.",
+      "page": 51
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "att",
+      "text": "ATT",
+      "page": 52
+    },
+    {
+      "type": "p",
+      "text": "Even with the IPO function on, extremely strong local signals or high noise can still degrade reception. In such situations, you can use the **[ATT]** button to insert 6, 12, or 18-dB of RF attenuation in front of the RF amplifier.",
+      "page": 52
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "vfo-a-att-setup",
+      "text": "VFO-A ATT Setup",
+      "page": 52
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press the **[A]** button to activate VFO-A receiver (The **[A]** button will glow red).",
+        "Move the **[ATT]** knob up or down to set the desired attenuation level of the VFO-A receiver, per the chart below."
+      ],
+      "page": 52
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**OFF**: Attenuator is Off",
+        "**–6 dB**: The incoming signal power is reduced by 6 dB (Signal voltage reduced by 1/2)",
+        "**–12 dB**: The incoming signal power is reduced by 12 dB (Signal voltage reduced to 1/4)",
+        "**–18 dB**: The incoming signal power is reduced by 18 dB (Signal voltage reduced to 1/8)"
+      ],
+      "page": 52
+    },
+    {
+      "type": "p",
+      "text": "The selected attenuation level will be indicated in the ATT column of the Block Diagram Display.",
+      "page": 52
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "To quickly restore full signal strength through the Attenuator circuit, press the **[ATT]** knob in briefly to restore the ATT display to the “OFF”."
+      ],
+      "page": 52
+    },
+    {
+      "type": "figure",
+      "src": "figures/att-a-controls.png",
+      "alt": "Front panel outline showing the [ATT] Knob and [A] Button.",
+      "page": 52
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "vfo-b-att-setup",
+      "text": "VFO-B ATT Setup",
+      "page": 52
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press the **[B]** button to activate VFO-B receiver (The **[B]** button will glow orange).",
+        "Move the **[ATT]** knob up or down to set the desired attenuation level of the VFO-B receiver, per the chart below."
+      ],
+      "page": 52
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**OFF**: Attenuator is Off",
+        "**–6 dB**: The incoming signal power is reduced by 6 dB (Signal voltage reduced by 1/2)",
+        "**–12 dB**: The incoming signal power is reduced by 12 dB (Signal voltage reduced to 1/4)",
+        "**–18 dB**: The incoming signal power is reduced by 18 dB (Signal voltage reduced to 1/8)"
+      ],
+      "page": 52
+    },
+    {
+      "type": "p",
+      "text": "The selected attenuation level will be indicated in the ATT column of the Block Diagram Display.",
+      "page": 52
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "To quickly restore full signal strength through the Attenuator circuit, press the **[ATT]** knob in briefly to restore the ATT display to the “OFF”."
+      ],
+      "page": 52
+    },
+    {
+      "type": "figure",
+      "src": "figures/att-b-controls.png",
+      "alt": "Front panel outline showing the [ATT] Knob and [B] Button.",
+      "page": 52
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "text": "If background noise causes the S-meter to deflect on clear frequencies, move the **[ATT]** knob until the S-meter drops to about “S-1”. This setting optimizes the trade-offs between sensitivity, noise, and interference immunity. Also, once you have tuned in a station you want to work, you may want to reduce sensitivity further (or add more attenuation) by moving the **[ATT]** knob to a greater setting. This reduces the strength of all signals (and noise) and can make reception more comfortable, important especially during long QSOs. When looking for weak signals on a quiet band, you will want maximum sensitivity, so the IPO should be disabled and the **[ATT]** knob should be set to “**OFF**” by pressing the **[ATT]** knob. This situation is typical during quiet times on frequencies above 21 MHz, and when using a small or negative-gain receiving antenna on other bands.",
+      "page": 52
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "rf-gain",
+      "text": "RF Gain (SSB/CW/AM Modes)",
+      "page": 53
+    },
+    {
+      "type": "p",
+      "text": "The RF Gain controls permit manual adjustment of the receiver RF and IF stages gain levels, to account for noise and/or signal strength conditions.",
+      "page": 53
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "vfo-a-rf-gain-adjustment",
+      "text": "VFO-A Receiver RF GAIN Adjustment",
+      "page": 53
+    },
+    {
+      "type": "p",
+      "text": "The **(VFO-A)[RF GAIN]** knob should, be rotated, initially, to the clockwise position. This is the point of maximum sensitivity, and counter-clockwise rotation will gradually reduce the receiver RF gain.",
+      "page": 53
+    },
+    {
+      "type": "figure",
+      "src": "figures/rf-gain-a-control.png",
+      "alt": "Front panel outline showing the (VFO-A)[RF GAIN] Knob.",
+      "page": 53
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "vfo-b-rf-gain-adjustment",
+      "text": "VFO-B Receiver RF GAIN Adjustment",
+      "page": 53
+    },
+    {
+      "type": "p",
+      "text": "The VFO-B receiver RF Gain operates identically to the VFO-A receiver RF Gain.",
+      "page": 53
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press the **(VFO-B)[RX]** button to engage the Dual Receive operation. The **(VFO-B)[RX]** button will glow green.",
+        "Always utilize the fully clockwise position of the **(VFO-B)[RF GAIN]** knob as the starting point for operation."
+      ],
+      "page": 53
+    },
+    {
+      "type": "figure",
+      "src": "figures/rf-gain-b-controls.png",
+      "alt": "Front panel outline showing the (VFO-B)[RF GAIN] Knob and (VFO-B)[RX] Button.",
+      "page": 53
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Advice",
+      "items": [
+        "As the **[RF GAIN]** knob is rotated counterclockwise to reduce the gain, the S-meter reading will rise. This indicates that the AGC voltage being applied to the receiver is increasing (which causes a ***reduction*** in receiver gain).",
+        "Rotating the **[RF GAIN]** knob control to the fully counter-clockwise position will essentially disable the receiver, as the gain will be greatly reduced. In this case, as well, the S-meter will appear to be “pegged” against the right edge of the analog S-meter scale.",
+        "The **(VFO-B)[RF GAIN]** knob operates identically to the **(VFO-A)[RF GAIN]** knob. The effects of counter-clockwise rotation of the VFO-B receiver RF Gain control may be observed visually on the VFO-B S-meter."
+      ],
+      "page": 53
+    },
+    {
+      "type": "note",
+      "tone": "tip",
+      "label": "Quick Point",
+      "items": [
+        "Reception can often be optimized by rotating the **[RF GAIN]** knob slightly counter-clockwise, to the point where the S-meter stationary needles position is just about the same as the receiver noise level. This setting ensures incoming signals will be heard with minimal noise. The S/N (signal to noise) of the receiver will be improved, without so much gain reduction that weak signals cannot be heard.",
+        "The RF GAIN control, along with the IPO and ATT (attenuator) features, all affect the system receiver gain in different ways. As a first step in dealing with high noise or a crowded, high-level signal environment, the IPO generally should be the first feature engaged, if the frequency is low enough to allow the preamplifier to be bypassed. Thereafter, the RF GAIN and ATT (attenuator) features may be employed to provide precise, delicate adjustment of the receiver, and fully optimize performance."
+      ],
+      "page": 53
+    }
+  ]
+}
