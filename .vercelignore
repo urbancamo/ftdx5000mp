@@ -1,0 +1,8 @@
+# Not needed to build the site: source PDFs, conversion scratch, local build output.
+docs/
+packages/manual-convert/work/
+.turbo/
+**/dist/
+**/node_modules/
+.env
+.env.*
