@@ -1,0 +1,1494 @@
+{
+  "id": "technical-supplement/alignment-transmitter-mode",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/alignment-transmitter-mode",
+    "title": "FTDX5000 Technical Supplement — Transmitter Section Alignment Mode and Meter Adjustment",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Alignment"
+  ],
+  "pages": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+  ],
+  "reviewed": false,
+  "accepted": [
+    "row “27-04 CAL10”: ours has [10 100 mhz cwu 75 w w ± 5], PDF has []"
+  ],
+  "figures": {
+    "figures/alignment-p36-mic.png": {
+      "page": 36,
+      "box": [
+        205,
+        254,
+        286,
+        314
+      ]
+    },
+    "figures/alignment-p37-mic.png": {
+      "page": 37,
+      "box": [
+        510,
+        396,
+        592,
+        454
+      ]
+    },
+    "figures/alignment-p39-points.png": {
+      "page": 39,
+      "box": [
+        330,
+        226,
+        574,
+        490
+      ]
+    },
+    "figures/alignment-p41-mic.png": {
+      "page": 41,
+      "box": [
+        236,
+        124,
+        314,
+        184
+      ]
+    },
+    "figures/alignment-p42-points.png": {
+      "page": 42,
+      "box": [
+        300,
+        206,
+        576,
+        540
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "transmitter-section-alignment-mode",
+      "text": "Transmitter Section Alignment Mode",
+      "page": 36
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "preparation",
+      "text": "Preparation",
+      "page": 36
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Referring to table below, tune the Main Band (VFO-A) to each frequency listed."
+      ],
+      "page": 36
+    },
+    {
+      "type": "table",
+      "header": [
+        "Band",
+        "VFO-A Frequency",
+        "Mode"
+      ],
+      "rows": [
+        [
+          "1.8 MHz Band",
+          "1.820 MHz",
+          "USB"
+        ],
+        [
+          "3.5 MHz Band",
+          "3.570 MHz",
+          "USB"
+        ],
+        [
+          "7 MHz Band",
+          "7.050 MHz",
+          "USB"
+        ],
+        [
+          "10 MHz Band",
+          "10.100 MHz",
+          "USB"
+        ],
+        [
+          "14 MHz Band",
+          "14.200 MHz",
+          "USB"
+        ],
+        [
+          "18 MHz Band",
+          "18.100 MHz",
+          "USB"
+        ],
+        [
+          "21 MHz Band",
+          "21.200 MHz",
+          "USB"
+        ],
+        [
+          "24.5 MHz Band",
+          "24.900 MHz",
+          "USB"
+        ],
+        [
+          "28 MHz Band",
+          "28.010 MHz",
+          "USB"
+        ],
+        [
+          "50 MHz Band",
+          "53.900 MHz",
+          "USB"
+        ]
+      ],
+      "page": 36
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Connect the 50-Ohm Dummy Load and Wattmeter to the “ANT 1” jack.",
+        "Connect the Audio Generator to pin 8 of the MIC jack (pin 7: GND), then set the output level to 0.5 mV @1 kHz."
+      ],
+      "page": 36
+    },
+    {
+      "type": "figure",
+      "src": "figures/alignment-p36-mic.png",
+      "alt": "MIC jack pinout, marking the MIC IN and MIC GND pins.",
+      "page": 36,
+      "transcribed": true
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "alc-adjustment",
+      "text": "ALC Adjustment",
+      "page": 36
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “15-01 IALC1.8” for the 1.8 MHz amateur band ALC Adjustment, then rotate the (VFO-B)[SELECT] knob so that the VFO-B frequency display shows “20.”",
+        "Rotate the [MIC] knob to the fully counter-clockwise position.",
+        "Press the PTT switch, then gently rotate the [MIC] knob to the fully clockwise position.",
+        "Rotate the (VFO-B)[SELECT] knob for 240 W (+10W/–0W)) on the Wattmeter.",
+        "Release the PTT switch.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “15-02 IALC3.5” for the 3.5 MHz amateur band ALC Adjustment, then rotate the (VFO-B)[SELECT] knob so that the VFO-B frequency display shows “020.”",
+        "Rotate the [MIC] knob to the fully counter-clockwise position.",
+        "Press the PTT switch and then gently rotate the [MIC] knob to the fully clockwise position.",
+        "Rotate the [SUB(VFO-B)] knob for 240 W (+10W/–0W)) on the Wattmeter.",
+        "Release the PTT switch.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “15-03 IALC7”for the 7 MHz amateur band ALC Adjustment, then rotate the (VFO-B)[SELECT] knob so that the VFO-B frequency display shows “020.”"
+      ],
+      "page": 36
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Rotate the [MIC] knob to the fully counter-clockwise position.",
+        "Press the PTT switch and then gently rotate the [MIC] knob to the fully clockwise position.",
+        "Rotate the (VFO-B)[SELECT] knob for 240 W (+10W/–0W)) on the Wattmeter.",
+        "Release the PTT switch.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “15-04 IALC10”for the 10 MHz amateur band´s ALC Adjustment, then rotate the (VFO-B)[SELECT] knob so that the VFO-B frequency display shows “020.”",
+        "Rotate the [MIC] knob to the fully counter-clockwise position.",
+        "Press the PTT switch and then gently rotate the [MIC] knob to the fully clockwise position.",
+        "Rotate the (VFO-B)[SELECT] knob for 220 W (+10W/–0W)) on the Wattmeter.",
+        "Release the PTT switch.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “15-05 IALC14”for the 14 MHz amateur band ALC Adjustment, then rotate the (VFO-B)[SELECT] knob so that the VFO-B frequency display shows “020.”",
+        "Rotate the [MIC] knob to the fully counter-clockwise position.",
+        "Press the PTT switch and then gently rotate the [MIC] knob to the fully clockwise position.",
+        "Rotate the (VFO-B)[SELECT] knob for 240 W (+10W/–0W) on the Wattmeter.",
+        "Release the PTT switch.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “15-06 IALC18”for the 18 MHz amateur band ALC Adjustment, then rotate the (VFO-B)[SELECT] knob so that the VFO-B frequency display shows “020.”",
+        "Rotate the [MIC] knob to the fully counter-clockwise position.",
+        "Press the PTT switch and then gently rotate the [MIC] knob to the fully clockwise position.",
+        "Rotate the (VFO-B)[SELECT] knob for 240 W (+10W/–0W)) on the Wattmeter.",
+        "Release the PTT switch.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “15-07 IALC21”for the 21 MHz amateur band ALC Adjustment, then rotate the (VFO-B)[SELECT] knob so that the VFO-B frequency display shows “020.”"
+      ],
+      "page": 36
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Rotate the [MIC] knob to the fully counter-clockwise position.",
+        "Press the PTT switch and then gently rotate the [MIC] knob to the fully clockwise position.",
+        "Rotate the (VFO-B)[SELECT] knob for 240 W (+10W/–0W)) on the Wattmeter.",
+        "Release the PTT switch.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “15-08 IALC24”for the 24 MHz amateur band ALC Adjustment, then rotate the (VFO-B)[SELECT] knob so that the VFO-B frequency display shows “020.”",
+        "Rotate the [MIC] knob to the fully counter-clockwise position.",
+        "Press the PTT switch and then gently rotate the [MIC] knob to the fully clockwise position.",
+        "Rotate the (VFO-B)[SELECT] knob for 240 W (+10W/–0W) on the Wattmeter.",
+        "Release the PTT switch.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “15-09 IALC28”for the 28 MHz amateur band ALC Adjustment, then rotate the (VFO-B)[SELECT] knob so that the VFO-B frequency display shows “020.”",
+        "Rotate the [MIC] knob to the fully counter-clockwise position.",
+        "Press the PTT switch and then gentl rotate the [MIC] knob to the fully clockwise position.",
+        "Rotate the (VFO-B)[SELECT] knob for 240 W (+10W/–0W) on the Wattmeter.",
+        "Release the PTT switch.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “15-10 IALC50”for the 50 MHz amateur band ALC Adjustment, then rotate the (VFO-B)[SELECT] knob so that the VFO-B frequency display shows “020.”",
+        "Rotate the [MIC] knob to the fully counter-clockwise position.",
+        "Press the PTT switch and then gentl rotate the [MIC] knob to the fully clockwise position.",
+        "Rotate the (VFO-B)[SELECT] knob for 240 W (+10W/–0W) on the Wattmeter.",
+        "Release the PTT switch.",
+        "Press and hold in the [MENU] button for 2 seconds to save the new setting and exit from the alignment mode."
+      ],
+      "page": 37
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "power-adjustment",
+      "text": "Power Adjustment",
+      "page": 37
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Connect the 50-Ohm Dummy Load and Wattmeter to the “ANT 1” jack.",
+        "Rotate the [RF PWR] knob to fully clockwise.",
+        "Set the Main Band (VFO-A) frequency to 14.200 MHz in the CW mode.",
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “20-01 200F14.”",
+        "Rotate the (VFO-B)[SELECT] knob so that the VFO-B frequency display shows “0.”",
+        "Press the PTT switch, rotate the (VFO-B)[SELECT] knob for 200 W (+10W/–0W) on the Wattmeter, and confirm that the Sub S-meter deflects.",
+        "Release the PTT switch.",
+        "Press and hold in the [MENU] button for 2 seconds to save the new setting and exit from the alignment mode."
+      ],
+      "page": 37
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "alc-meter-adjustment",
+      "text": "ALC Meter Adjustment",
+      "page": 37
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Connect the 50-Ohm Dummy Load and Wattmeter to the “ANT 1” jack.",
+        "Connect the Audio Generator to pin 8 of the MIC jack (pin 7: GND), then set the output level to +0 mV @1 kHz."
+      ],
+      "page": 37
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "Site note",
+      "text": "“+0 mV” is as printed and appears to be a misprint. The intended level is not clear from the page; do not rely on this figure.",
+      "by": {
+        "author": {
+          "name": "FTDX5000MP Information Repository"
+        },
+        "url": "/about",
+        "title": "Site note"
+      },
+      "page": 37
+    },
+    {
+      "type": "figure",
+      "src": "figures/alignment-p37-mic.png",
+      "alt": "MIC jack pinout, marking the MIC IN and MIC GND pins.",
+      "page": 37,
+      "transcribed": true
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Set the Main Band (VFO-A) frequency to 14.200 MHz in the USB mode.",
+        "Rotate the [MIC] knob to the 12 o’clock position, and rotate the [RF PWR] knob to the fully clockwise position.",
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “29-01 ALCMTR.”",
+        "Press the PTT switch and adjust the Audio Generator output level to the position where the ALC meter just starts to deflect.",
+        "Release the PTT switch, and increase the Audio Generator output level for “12 dB.”",
+        "Press the [ENT] key, while pressing and holding in the PTT switch and rotate the (VFO-B)[SELECT] knob for maximum deflection in the ALC meter zone (S9+10dB).",
+        "Release the PTT switch, then press and hold in the [MENU] button for 2 seconds to save the new setting and exit from the alignment mode."
+      ],
+      "page": 37
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "ssb-tx-ifgain-car-adjustment",
+      "text": "SSB TX IFGAIN (CAR) Adjustment",
+      "page": 38
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “26-01 TCAR USB.”",
+        "Rotate the (VFO-B)[SELECT] knob so that the VFO-B frequency display shows “255.”",
+        "Press and hold in the [MENU] button for 2 seconds to save the new setting and exit from the alignment mode."
+      ],
+      "page": 38
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "tx-output-power-po-meter-txg-adjustment",
+      "text": "TX Output Power/PO Meter/TXG Adjustment",
+      "page": 38
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Referring to table below, tune the transceiver to each frequency listed."
+      ],
+      "page": 38
+    },
+    {
+      "type": "table",
+      "header": [
+        "Band",
+        "VFO-A Frequency",
+        "Mode"
+      ],
+      "rows": [
+        [
+          "1.8 MHz Band",
+          "1.820 MHz",
+          "CW"
+        ],
+        [
+          "3.5 MHz Band",
+          "3.570 MHz",
+          "CW"
+        ],
+        [
+          "7 MHz Band",
+          "7.050 MHz",
+          "CW"
+        ],
+        [
+          "10 MHz Band",
+          "10.100 MHz",
+          "CW"
+        ],
+        [
+          "14 MHz Band",
+          "14.200 MHz",
+          "CW"
+        ],
+        [
+          "18 MHz Band",
+          "18.100 MHz",
+          "CW"
+        ],
+        [
+          "21 MHz Band",
+          "21.200 MHz",
+          "CW"
+        ],
+        [
+          "24.5 MHz Band",
+          "24.900 MHz",
+          "CW"
+        ],
+        [
+          "28 MHz Band",
+          "28.700 MHz",
+          "CW"
+        ],
+        [
+          "50 MHz Band",
+          "52.000 MHz",
+          "CW"
+        ]
+      ],
+      "page": 38
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Connect the 50-Ohm Dummy Load and Wattmeter to the “ANT 1” jack.",
+        "Set the Main Band (VFO-A) frequency to 1.820 MHz in the CW mode.",
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “16-01 200F1.8.”",
+        "Press the PTT switch and rotate the (VFO-B)[SELECT] knob for 200W (+10W/-0W) on the Wattmeter.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “16-02 200M1.8.”",
+        "Rotate the (VFO-B)[SELECT] knob for 200W on the PO meter.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “16-03 200T1.8.”",
+        "Rotate the (VFO-B)[SELECT] knob so that the ALC-meter deflects to maximum.",
+        "Release the PTT switch."
+      ],
+      "page": 38
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “16-04 100F1.8.”",
+        "Press the PTT switch and rotate the (VFO-B)[SELECT] knob for 100W (+5W/-0W) on the Wattmeter.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “16-05 100M1.8.”",
+        "Rotate the (VFO-B)[SELECT] knob for 100W on the PO meter.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “16-06 100T1.8.”",
+        "Rotate the (VFO-B)[SELECT] knob so that the ALC-meter deflects to maximum.",
+        "Release the PTT switch.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “16-07 50F1.8.”",
+        "Press the PTT switch and rotate the (VFO-B)[SELECT] knob for 50W (+5W/-0W) on the Wattmeter.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “16-08 50M1.8.”",
+        "Rotate the (VFO-B)[SELECT] knob for 200W on the PO meter.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “16-09 50T1.8.”",
+        "Rotate the (VFO-B)[SELECT] knob so that the ALC-meter deflects to maximum.",
+        "Release the PTT switch.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “16-10 20F1.8.”",
+        "Press the PTT switch and rotate the (VFO-B)[SELECT] knob for 20W (+2W/-0W) on the Wattmeter.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “16-11 20M1.8.”",
+        "Rotate the (VFO-B)[SELECT] knob for 20W on the PO meter.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “16-12 20T1.8.”",
+        "Rotate the (VFO-B)[SELECT] knob so that the ALC-meter deflects to maximum.",
+        "Release the PTT switch."
+      ],
+      "page": 38
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “16-13 10F1.8.”",
+        "Press the PTT switch and rotate the (VFO-B)[SELECT] knob for 10W (+1W/-0W) on the Wattmeter.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “16-14 10M1.8.”",
+        "Rotate the (VFO-B)[SELECT] knob for 10W on the PO meter.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “16-15 10T1.8.”",
+        "Rotate the (VFO-B)[SELECT] knob so that the ALC-meter deflects to maximum.",
+        "Release the PTT switch.",
+        "Perform the same procedures for the Alignment Menus “17-01 200F3.5” through “25-10T50,” per the chart below."
+      ],
+      "page": 39
+    },
+    {
+      "type": "table",
+      "header": [
+        "",
+        "Alignment Menu",
+        "",
+        "",
+        "Wattmeter",
+        "PO meter",
+        "ALC-meter"
+      ],
+      "rows": [
+        [
+          "1.9 MHz",
+          "16-01 200F1.8",
+          "16-02 200M1.8",
+          "16-03 200T1.8",
+          "200 W (+10 W/-0 W)",
+          "200 W",
+          "maximum"
+        ],
+        [
+          "",
+          "16-04 100F1.8",
+          "16-05 100M1.8",
+          "16-06 100T1.8",
+          "100 W (+5 W/-0 W)",
+          "100 W",
+          "maximum"
+        ],
+        [
+          "",
+          "16-07 50F1.8",
+          "16-08 50M1.8",
+          "16-09 50T1.8",
+          "50 W (+5 W/-0 W)",
+          "50 W",
+          "maximum"
+        ],
+        [
+          "",
+          "16-10 20F1.8",
+          "16-11 20M1.8",
+          "16-12 20T1.8",
+          "20 W (+2 W/-0 W)",
+          "20 W",
+          "maximum"
+        ],
+        [
+          "",
+          "16-13 10F1.8",
+          "16-14 10M1.8",
+          "16-15 10T1.8",
+          "10 W (+1 W/-0 W)",
+          "10 W",
+          "maximum"
+        ],
+        [
+          "3.5 MHz",
+          "17-01 200F3.5",
+          "17-02 200M3.5",
+          "17-03 200T3.5",
+          "200 W (+10 W/-0 W)",
+          "200 W",
+          "maximum"
+        ],
+        [
+          "",
+          "17-04 100F3.5",
+          "17-05 100M3.5",
+          "17-06 100T3.5",
+          "100 W (+5 W/-0 W)",
+          "100 W",
+          "maximum"
+        ],
+        [
+          "",
+          "17-07 50F3.5",
+          "17-08 50M3.5",
+          "17-09 50T3.5",
+          "50 W (+5 W/-0 W)",
+          "50 W",
+          "maximum"
+        ],
+        [
+          "",
+          "17-10 20F3.5",
+          "17-11 20M3.5",
+          "17-12 20T3.5",
+          "20 W (+2 W/-0 W)",
+          "20 W",
+          "maximum"
+        ],
+        [
+          "",
+          "17-13 10F3.5",
+          "17-14 10M3.5",
+          "17-15 10T3.5",
+          "10 W (+1 W/-0 W)",
+          "10 W",
+          "maximum"
+        ],
+        [
+          "7 MHz",
+          "18-01 200F7",
+          "18-02 200M7",
+          "18-03 200T7",
+          "200 W (+10 W/-0 W)",
+          "200 W",
+          "maximum"
+        ],
+        [
+          "",
+          "18-04 100F7",
+          "18-05 100M7",
+          "18-06 100T7",
+          "100 W (+5 W/-0 W)",
+          "100 W",
+          "maximum"
+        ],
+        [
+          "",
+          "18-07 50F7",
+          "18-08 50M7",
+          "18-09 50T7",
+          "50 W (+5 W/-0 W)",
+          "50 W",
+          "maximum"
+        ],
+        [
+          "",
+          "18-10 20F7",
+          "18-11 20M7",
+          "18-12 20T7",
+          "20 W (+2 W/-0 W)",
+          "20 W",
+          "maximum"
+        ],
+        [
+          "",
+          "18-13 10F7",
+          "18-14 10M7",
+          "18-15 10T7",
+          "10 W (+1 W/-0 W)",
+          "10 W",
+          "maximum"
+        ],
+        [
+          "10 MHz",
+          "19-01 200F10",
+          "19-02 200M10",
+          "19-03 200T10",
+          "200 W (+10 W/-0 W)",
+          "200 W",
+          "maximum"
+        ],
+        [
+          "",
+          "19-04 100F10",
+          "19-05 100M10",
+          "19-06 100T10",
+          "100 W (+5 W/-0 W)",
+          "100 W",
+          "maximum"
+        ],
+        [
+          "",
+          "19-07 50F10",
+          "19-08 50M10",
+          "19-09 50T10",
+          "50 W (+5 W/-0 W)",
+          "50 W",
+          "maximum"
+        ],
+        [
+          "",
+          "19-10 20F10",
+          "19-11 20M10",
+          "19-12 20T10",
+          "20 W (+2 W/-0 W)",
+          "20 W",
+          "maximum"
+        ],
+        [
+          "",
+          "19-13 10F10",
+          "19-14 10M10",
+          "19-15 10T10",
+          "10 W (+1 W/-0 W)",
+          "10 W",
+          "maximum"
+        ],
+        [
+          "14 MHz",
+          "20-01 200F14",
+          "20-02 200M14",
+          "20-03 200T14",
+          "200 W (+10 W/-0 W)",
+          "200 W",
+          "maximum"
+        ],
+        [
+          "",
+          "20-04 100F14",
+          "20-05 100M14",
+          "20-06 100T14",
+          "100 W (+5 W/-0 W)",
+          "100 W",
+          "maximum"
+        ],
+        [
+          "",
+          "20-07 50F14",
+          "20-08 50M14",
+          "20-09 50T14",
+          "50 W (+5 W/-0 W)",
+          "50 W",
+          "maximum"
+        ],
+        [
+          "",
+          "20-10 20F14",
+          "20-11 20M14",
+          "20-12 20T14",
+          "20 W (+2 W/-0 W)",
+          "20 W",
+          "maximum"
+        ],
+        [
+          "",
+          "20-13 10F14",
+          "20-14 10M14",
+          "20-15 10T14",
+          "10 W (+1 W/-0 W)",
+          "10 W",
+          "maximum"
+        ],
+        [
+          "18 MHz",
+          "21-01 200F18",
+          "21-02 200M18",
+          "21-03 200T18",
+          "200 W (+10 W/-0 W)",
+          "200 W",
+          "maximum"
+        ],
+        [
+          "",
+          "21-04 100F18",
+          "21-05 100M18",
+          "21-06 100T18",
+          "100 W (+5 W/-0 W)",
+          "100 W",
+          "maximum"
+        ],
+        [
+          "",
+          "21-07 50F18",
+          "21-08 50M18",
+          "21-09 50T18",
+          "50 W (+5 W/-0 W)",
+          "50 W",
+          "maximum"
+        ],
+        [
+          "",
+          "21-10 20F18",
+          "21-11 20M18",
+          "21-12 20T18",
+          "20 W (+2 W/-0 W)",
+          "20 W",
+          "maximum"
+        ],
+        [
+          "",
+          "21-13 10F18",
+          "21-14 10M18",
+          "21-15 10T18",
+          "10 W (+1 W/-0 W)",
+          "10 W",
+          "maximum"
+        ],
+        [
+          "21 MHz",
+          "22-01 200F21",
+          "22-02 200M21",
+          "22-03 200T21",
+          "200 W (+10 W/-0 W)",
+          "200 W",
+          "maximum"
+        ],
+        [
+          "",
+          "22-04 100F21",
+          "22-05 100M21",
+          "22-06 100T21",
+          "100 W (+5 W/-0 W)",
+          "100 W",
+          "maximum"
+        ],
+        [
+          "",
+          "22-07 50F21",
+          "22-08 50M21",
+          "22-09 50T21",
+          "50 W (+5 W/-0 W)",
+          "50 W",
+          "maximum"
+        ],
+        [
+          "",
+          "22-10 20F21",
+          "22-11 20M21",
+          "22-12 20T21",
+          "20 W (+2 W/-0 W)",
+          "20 W",
+          "maximum"
+        ],
+        [
+          "",
+          "22-13 10F21",
+          "22-14 10M21",
+          "22-15 10T21",
+          "10 W (+1 W/-0 W)",
+          "10 W",
+          "maximum"
+        ],
+        [
+          "24 MHz",
+          "23-01 200F24",
+          "23-02 200M24",
+          "23-03 200T24",
+          "200 W (+10 W/-0 W)",
+          "200 W",
+          "maximum"
+        ],
+        [
+          "",
+          "2304 100F24",
+          "23-05 100M24",
+          "23-06 100T24",
+          "100 W (+5 W/-0 W)",
+          "100 W",
+          "maximum"
+        ],
+        [
+          "",
+          "23-07 50F24",
+          "23-08 50M24",
+          "23-09 50T24",
+          "50 W (+5 W/-0 W)",
+          "50 W",
+          "maximum"
+        ],
+        [
+          "",
+          "23-10 20F24",
+          "23-11 20M24",
+          "23-12 20T24",
+          "20 W (+2 W/-0 W)",
+          "20 W",
+          "maximum"
+        ],
+        [
+          "",
+          "23-13 10F24",
+          "23-14 10M24",
+          "23-15 10T24",
+          "10 W (+1 W/-0 W)",
+          "10 W",
+          "maximum"
+        ],
+        [
+          "28 MHz",
+          "24-01 200F28",
+          "24-02 200M28",
+          "24-03 200T28",
+          "200 W (+10 W/-0 W)",
+          "200 W",
+          "maximum"
+        ],
+        [
+          "",
+          "2404 100F28",
+          "24-05 100M28",
+          "24-06 100T28",
+          "100 W (+5 W/-0 W)",
+          "100 W",
+          "maximum"
+        ],
+        [
+          "",
+          "24-07 50F28",
+          "24-08 50M28",
+          "24-09 50T28",
+          "50 W (+5 W/-0 W)",
+          "50 W",
+          "maximum"
+        ],
+        [
+          "",
+          "24-10 20F28",
+          "24-11 20M28",
+          "24-12 20T28",
+          "20 W (+2 W/-0 W)",
+          "20 W",
+          "maximum"
+        ],
+        [
+          "",
+          "24-13 10F28",
+          "24-14 10M28",
+          "24-15 10T28",
+          "10 W (+1 W/-0 W)",
+          "10 W",
+          "maximum"
+        ],
+        [
+          "50 MHz",
+          "25-01 200F50",
+          "25-02 200M50",
+          "25-03 200T50",
+          "200 W (+10 W/-0 W)",
+          "200 W",
+          "maximum"
+        ],
+        [
+          "",
+          "25-04 100F50",
+          "25-05 100M50",
+          "25-06 100T50",
+          "100 W (+5 W/-0 W)",
+          "100 W",
+          "maximum"
+        ],
+        [
+          "",
+          "25-07 50F50",
+          "25-08 50M50",
+          "25-09 50T50",
+          "50 W (+5 W/-0 W)",
+          "50 W",
+          "maximum"
+        ],
+        [
+          "",
+          "25-10 20F50",
+          "25-11 20M50",
+          "25-12 20T50",
+          "20 W (+2 W/-0 W)",
+          "20 W",
+          "maximum"
+        ],
+        [
+          "",
+          "25-13 10F50",
+          "25-14 10M50",
+          "25-15 10T50",
+          "10 W (+1 W/-0 W)",
+          "10 W",
+          "maximum"
+        ]
+      ],
+      "page": 39
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "cm-coupler-balance-adjustment",
+      "text": "CM Coupler Balance Adjustment",
+      "page": 39
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Connect the Digital DC voltmeter (high-Z) to pin 3 of J6002 on the TUNER Unit.",
+        "Turn off the [TUNE] switch, then set the Main band (VFO-A) frequency to 24.900 MHz in the FM mode.",
+        "Press the PTT switch and rotate the [RF PWR] knob for 50 Watts on the Wattmeter.",
+        "Adjust TC6001 on the TUNER-MAIN Unit for minimum deflection on the DC voltmeter."
+      ],
+      "page": 39
+    },
+    {
+      "type": "figure",
+      "src": "figures/alignment-p39-points.png",
+      "alt": "Board drawing marking the alignment points TC6001 and pin 3 of J6002.",
+      "caption": "TUNER Unit Alignment Points",
+      "page": 39,
+      "transcribed": true
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "class-a-txg-adjustment",
+      "text": "CLASS-A/TXG Adjustment",
+      "page": 40
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Connect the 50-Ohm Dummy Load and Wattmeter to the “ANT 1” jack.",
+        "Rotate the [RF PWR] knob to fully clockwise.",
+        "Set the Main Band (VFO-A) frequency to 1.820 MHz in the CW-U mode.",
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “27-01 CLA1.8.”"
+      ],
+      "page": 40
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "Site note",
+      "text": "The step prints “27-01 CLA1.8”; the table for this procedure prints “27-01 CAL1.8”.",
+      "by": {
+        "author": {
+          "name": "FTDX5000MP Information Repository"
+        },
+        "url": "/about",
+        "title": "Site note"
+      },
+      "page": 40
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Rotate the (VFO-B)[SELECT] knob so that the VFO-B frequency display shows “0.”",
+        "Press the PTT switch without microphone input, then rotate the (VFO-B)[SELECT] knob for 75 W (±5 W) on the Wattmeter.",
+        "Release the PTT switch.",
+        "Perform the same procedures for the Alignment Menus “27-02 CAL3.5” through “27-10 CAL50.”",
+        "Press and hold in the [MENU] button for 2 seconds to save the new setting and exit from the alignment mode."
+      ],
+      "page": 40
+    },
+    {
+      "type": "table",
+      "header": [
+        "Alignment Menu",
+        "Alignment Menu",
+        "Mode",
+        "Wattmeter"
+      ],
+      "rows": [
+        [
+          "27-01 CAL1.8",
+          "1.820 MHz",
+          "CW-U",
+          "75 W ± 5 W"
+        ],
+        [
+          "27-02 CAL3.5",
+          "3.570 MHz",
+          "CW-U",
+          "75 W ± 5 W"
+        ],
+        [
+          "27-03 CAL7",
+          "7.050 MHz",
+          "CW-U",
+          "75 W ± 5 W"
+        ],
+        [
+          "27-04 CAL10",
+          "10.100 MHz",
+          "CW-U",
+          "75 W ± 5 W"
+        ],
+        [
+          "27-05 CAL14",
+          "14.200 MHz",
+          "CW-U",
+          "75 W ± 5 W"
+        ],
+        [
+          "27-06 CAL18",
+          "18.100 MHz",
+          "CW-U",
+          "75 W ± 5 W"
+        ],
+        [
+          "27-07 CAL21",
+          "21.200 MHz",
+          "CW-U",
+          "75 W ± 5 W"
+        ],
+        [
+          "27-08 CAL24",
+          "24.900 MHz",
+          "CW-U",
+          "75 W ± 5 W"
+        ],
+        [
+          "27-09 CAL28",
+          "29.690 MHz",
+          "CW-U",
+          "75 W ± 5 W"
+        ],
+        [
+          "27-10 CAL50",
+          "53.900 MHz",
+          "CW-U",
+          "75 W ± 5 W"
+        ]
+      ],
+      "page": 40
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "am-tx-gain-car-adjustment",
+      "text": "AM TX GAIN (CAR) Adjustment",
+      "page": 40
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Connect the 50-Ohm Dummy Load and Wattmeter to the “ANT 1” jack.",
+        "Rotate the [RF PWR] knob to fully clockwise.",
+        "Set the Main Band (VFO-A) frequency to 14.200 MHz in the AM mode.",
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Rotate the Main Tuning Dial knob to select the alignment parameter “26-02 TCAR AM.”",
+        "Rotate the (VFO-B)[SELECT] knob so that the VFO-B frequency display shows “0.”",
+        "Press the PTT switch without microphone input, then rotate the (VFO-B)[SELECT] knob for 75 W (±5 W) on the Wattmeter.",
+        "Release the PTT switch.",
+        "Press the [ENT] key, and then release the PTT switch."
+      ],
+      "page": 40
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press and hold in the [MENU] button for 2 seconds to save the new setting and exit from the alignment mode."
+      ],
+      "page": 40
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "class-a-tx-gain-car-adjustment",
+      "text": "Class-A TX GAIN (CAR) Adjustment",
+      "page": 40
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Connect the 50-Ohm Dummy Load and Wattmeter to the “ANT 1” jack, then set the METER switch to the \"ALC\" position.",
+        "Set the Main Band (VFO-A) frequency to 14.200 MHz in the CW-U mode.",
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “26-03 TCAR CLA.”",
+        "Press the PTT switch and rotate the (VFO-B)[SELECT] knob for maximum deflection on the ALC meter.",
+        "Press the [ENT] key, and then release the PTT switch.",
+        "Press and hold in the [MENU] button for 2 seconds to save the new setting and exit from the alignment mode."
+      ],
+      "page": 40
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "rev-alc-adjustment",
+      "text": "REV-ALC Adjustment",
+      "page": 40
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Connect the 100-Ohm Dummy Load and Wattmeter to the “ANT 1” jack.",
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “28-01 RAC1.8.”",
+        "Rotate the (VFO-B)[SELECT] knob so that the VFO-B frequency display shows “0.”",
+        "Press the PTT switch without microphone input, then rotate the (VFO-B)[SELECT] knob for 160 W (±10 W) on the Wattmeter.",
+        "Release the PTT switch.",
+        "Perform the same procedures for the Alignment Menus “d40 rAC” through “d49 rAC.”"
+      ],
+      "page": 40
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "Site note",
+      "text": "“d40 rAC” through “d49 rAC” do not match this chapter’s numbering. The table for this procedure lists 28-01 RAC1.8 to 28-10 RAC50.",
+      "by": {
+        "author": {
+          "name": "FTDX5000MP Information Repository"
+        },
+        "url": "/about",
+        "title": "Site note"
+      },
+      "page": 40
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press and hold in the [MENU] button for 2 seconds to save the new setting and exit from the alignment mode."
+      ],
+      "page": 40
+    },
+    {
+      "type": "table",
+      "header": [
+        "Alignment Menu",
+        "Alignment Menu",
+        "Mode",
+        "Wattmeter"
+      ],
+      "rows": [
+        [
+          "28-01 RAC1.8",
+          "1.820 MHz",
+          "CW-U",
+          "160 W ± 10 W"
+        ],
+        [
+          "28-02 RAC3.5",
+          "3.570 MHz",
+          "CW-U",
+          "160 W ± 5 W"
+        ],
+        [
+          "28-03 RAC7",
+          "7.050 MHz",
+          "CW-U",
+          "160 W ± 5 W"
+        ],
+        [
+          "28-04 RAC10",
+          "10.100 MHz",
+          "CW-U",
+          "160 W ± 5 W"
+        ],
+        [
+          "28-05 RAC14",
+          "14.200 MHz",
+          "CW-U",
+          "160 W ± 5 W"
+        ],
+        [
+          "28-06 RAC18",
+          "18.100 MHz",
+          "CW-U",
+          "160 W ± 5 W"
+        ],
+        [
+          "28-07 RAC21",
+          "21.200 MHz",
+          "CW-U",
+          "160 W ± 5 W"
+        ],
+        [
+          "28-08 RAC24",
+          "24.900 MHz",
+          "CW-U",
+          "160 W ± 5 W"
+        ],
+        [
+          "28-09 RAC28",
+          "29.690 MHz",
+          "CW-U",
+          "160 W ± 5 W"
+        ],
+        [
+          "28-10 RAC50",
+          "53.900 MHz",
+          "CW-U",
+          "160 W ± 5 W"
+        ]
+      ],
+      "page": 40
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "fm-max-deviation-adjustment",
+      "text": "FM MAX Deviation Adjustment",
+      "page": 41
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Connect the Dummy Load, Wattmeter, and Deviation Meter to the “ANT 1” Jack.",
+        "Set the Main Band (VFO-A) frequency to 28.700 MHz in the FM mode.",
+        "Connect the Audio Generator to pin 8 of the MIC jack (pin 7: GND), then set the output level to 10 mV @1 kHz."
+      ],
+      "page": 41
+    },
+    {
+      "type": "figure",
+      "src": "figures/alignment-p41-mic.png",
+      "alt": "MIC jack pinout, marking the MIC IN and MIC GND pins.",
+      "page": 41,
+      "transcribed": true
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “29-02 FM DEV.”",
+        "Press the PTT switch and rotate the (VFO-B)[SELECT] knob for 4.5 kHz (±0.2 kHz) on the Deviation Meter.",
+        "Release the PTT switch.",
+        "Set the Main Band (VFO-A) operating mode to the FM-N mode.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “29-03 FM DEV N.”",
+        "Press the PTT switch and rotate the (VFO-B)[SELECT] knob for 2.25 kHz (±0.15 kHz) on the Deviation Meter.",
+        "Release the PTT switch.",
+        "Press and hold in the [MENU] button for 2 seconds to save the new setting and exit from the alignment mode."
+      ],
+      "page": 41
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "meter-adjustment",
+      "text": "Meter Adjustment",
+      "page": 41
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "idd-meter-adjustment",
+      "text": "IDD Meter Adjustment",
+      "page": 41
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Connect the 50-Ohm Dummy Load and Wattmeter to the \"ANT 1\" Jack, then set the METER switch to the \"ID\" position.",
+        "Connect the DC ammeter between J0006 (pin 2) and Pin 2 Connector on the PS Unit.",
+        "Set the Main Band (VFO-A) frequency to 18.100 MHz in the CW mode, then set the [RF PWR] knob to the fully clockwise position.",
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “31-01 IDD.”",
+        "Press the PTT switch and rotate the (VFO-B)[SELECT] knob so that the ID meter reading is same as that on the DC ammeter.",
+        "Press the [ENT] key, and then release the PTT switch.",
+        "Press and hold in the [MENU] button for 2 seconds to save the new setting and exit from the alignment mode."
+      ],
+      "page": 41
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "comp-meter-adjustment",
+      "text": "COMP Meter Adjustment",
+      "page": 41
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “31-02 COMP10,” then rotate the (VFO-B)[SELECT] knob for “10 dB” on the COMP meter.",
+        "Rotate the Main Tuning Dial knob to select the alignment parameter “31-03 COMP20,” then rotate the (VFO-B)[SELECT] knob for “20 dB” on the COMP meter.",
+        "Rotate the Main Tuning Dial knob to select the alignment parameter “31-04 COMP30,” then rotate the (VFO-B)[SELECT] knob so that the COMP meter deflects to full scale.",
+        "Press and hold in the [MNU] key for 2 seconds to exit from the alignment mode."
+      ],
+      "page": 41
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "swr-meter-adjustment",
+      "text": "SWR Meter Adjustment",
+      "page": 42
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Switch the external display to the “SWR Monitor” screen.",
+        "Connect the DMU-2000, then set the [METER] switch to the “SWR” position.",
+        "Connect the 50-Ohm Dummy Load and Wattmeter to the “ANT 1” Jack, then set the [METER] switch to the “SWR” position.",
+        "Disconnect the 3-pin plug from J1020 on the MAIN Unit, then apply a 4.2 V DC voltage to pin 2 of J1020, and 2.1 V DC to pin 3 of J1020.",
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “30-04 REV-CO.”",
+        "Press the PTT switch and rotate the (VFO-B)[SELECT] knob so that the SWR meter (on the external display) reading is “3.0.” (The SWR meter reading may be a few points broad).",
+        "Release the PTT switch.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “30-03 SWR3.0.”",
+        "Rotate the [SUB(VFO-B)] knob so that the SWR meter (on the front panel) reading is “3.0.”",
+        "Release the PTT switch.",
+        "Apply a 4.2 V DC voltage to pin 2 of J1020, and 1.4 V DC to pin 3 of J1020.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “30-02 SWR2.0.”",
+        "Press the PTT switch and rotate the (VFO-B)[SELECT] knob so that the SWR meter (on the front panel) reading is “2.0.”",
+        "Release the PTT switch.",
+        "Apply a 4.2 V DC voltage to pin 2 of J1020, and 0.84 V DC to pin 3 of J1020.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “30-01 SWR1.5.”",
+        "Press the PTT switch and rotate the (VFO-B)[SELECT] knob so that the SWR meter (on the front panel) reading is “1.5.”",
+        "Release the PTT switch.",
+        "Perform the same procedures for the Alignment Menus “30-05 SWR1.5” and “30-12 REV-CO.”",
+        "Press and hold in the [MENU] button for 2 seconds to save the new setting and exit from the alignment mode."
+      ],
+      "page": 42
+    },
+    {
+      "type": "table",
+      "header": [
+        "Frequency",
+        "Alignment Menu",
+        "SWR",
+        "J1020 VF",
+        "J1020 VR"
+      ],
+      "rows": [
+        [
+          "1.820 MHz",
+          "30-04 REV-CO",
+          "3.0",
+          "4.2 V",
+          "2.1 V"
+        ],
+        [
+          "",
+          "30-03 SWR3.0",
+          "3.0",
+          "4.2 V",
+          "2.1 V"
+        ],
+        [
+          "",
+          "30-02 SWR2.0",
+          "2.0",
+          "4.2 V",
+          "1.4 V"
+        ],
+        [
+          "",
+          "30-01 SWR1.5",
+          "1.5",
+          "4.2 V",
+          "0.84 V"
+        ],
+        [
+          "14.200MHz",
+          "30-08 REV-CO",
+          "3.0",
+          "4.2 V",
+          "2.1 V"
+        ],
+        [
+          "",
+          "30-07 SWR3.0",
+          "3.0",
+          "4.2 V",
+          "2.1 V"
+        ],
+        [
+          "",
+          "30-06 SWR2.0",
+          "2.0",
+          "4.2 V",
+          "1.4 V"
+        ],
+        [
+          "",
+          "30-05 SWR1.5",
+          "1.5",
+          "4.2 V",
+          "0.84 V"
+        ],
+        [
+          "50.200MHz",
+          "30-12 REV-CO",
+          "3.0",
+          "4.2 V",
+          "2.1 V"
+        ],
+        [
+          "",
+          "30-11 SWR3.0",
+          "3.0",
+          "4.2 V",
+          "2.1 V"
+        ],
+        [
+          "",
+          "30-10 SWR2.0",
+          "2.0",
+          "4.2 V",
+          "1.4 V"
+        ],
+        [
+          "",
+          "30-09 SWR1.5",
+          "1.5",
+          "4.2 V",
+          "0.84 V"
+        ]
+      ],
+      "page": 42
+    },
+    {
+      "type": "figure",
+      "src": "figures/alignment-p42-points.png",
+      "alt": "Board drawing marking the alignment points J1020.",
+      "caption": "TRX Unit Alignment Points",
+      "page": 42,
+      "transcribed": true
+    }
+  ]
+}

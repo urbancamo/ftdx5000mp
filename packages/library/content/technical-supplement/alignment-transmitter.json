@@ -1,0 +1,117 @@
+{
+  "id": "technical-supplement/alignment-transmitter",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/alignment-transmitter",
+    "title": "FTDX5000 Technical Supplement — Transmitter Adjustment",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Alignment"
+  ],
+  "pages": [
+    33
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/alignment-p33-points.png": {
+      "page": 33,
+      "box": [
+        74,
+        384,
+        572,
+        730
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "transmitter-adjustment",
+      "text": "Transmitter Adjustment",
+      "page": 33
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "tx-ift-adjustment",
+      "text": "TX IFT Adjustment",
+      "page": 33
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Disconnect the coaxial cable from J1002 on the MAIN Unit, then connect the RF millivoltmeter to J1002.",
+        "Set the Main Band (VFO-A) frequency to 14.200 MHz in the FM mode, then rotate the [RF PWR] knob to the fully clockwise position.",
+        "Press the PTT button and then adjust T1024, T1017, T1011 and T1010 for maximum deflection on the RF millivoltmeter.",
+        "Release the PTT button.",
+        "Disconnect the RF millivoltmeter from J1002, then re-connect the coaxial cable to J1002."
+      ],
+      "page": 33
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "tx-scope-circuit-adjustment",
+      "text": "TX Scope Circuit Adjustment",
+      "page": 33
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Disconnect the coaxial cable from J1043 on the TRX Unit, then connect the RF millivoltmeter to J1043.",
+        "Set the Main Band (VFO-A) frequency to 14.200 MHz in the CW mode, then rotate the [RF PWR] knob to the fully clockwise position."
+      ],
+      "page": 33
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press the PTT button and then adjust T1007 for maximum deflection on the RF millivoltmeter.",
+        "Release the PTT button.",
+        "Disconnect the RF millivoltmeter from J1043, then re-connect the coaxial cable to J1043."
+      ],
+      "page": 33
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "ift-adjustment",
+      "text": "IFT Adjustment",
+      "page": 33
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Disconnect the coaxial cable from J1002 on the MAIN Unit, then connect the RF millivoltmeter to J1002.",
+        "Set the Main Band (VFO-A) frequency to 50.000 MHz in the FM mode, then rotate the [RF PWR] knob to the fully clockwise position.",
+        "Press the PTT button and then adjust T1004 on the Spurious for minimum deflection on the Spectrum Analyzer.",
+        "Release the PTT button.",
+        "Disconnect the RF millivoltmeter from J1002, then re-connect the coaxial cable to J1002."
+      ],
+      "page": 33
+    },
+    {
+      "type": "figure",
+      "src": "figures/alignment-p33-points.png",
+      "alt": "Board drawing marking the alignment points TP1043, T1011, T1017, T1007, J1043, T1024 and J1002.",
+      "caption": "TRX Unit Alignment Points",
+      "page": 33,
+      "transcribed": true
+    }
+  ]
+}

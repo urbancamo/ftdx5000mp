@@ -21,6 +21,13 @@ describe("buildRequest", () => {
     expect(content[0]).toMatchObject({ type: "document", citations: { enabled: true }, title: "FTDX5000 Operating Manual — X › H0" });
     expect(content[2]).toEqual({ type: "text", text: "How do I ground it?" });
   });
+
+  it("tells the model which publication to prefer where a passage defers to another", () => {
+    const deferring = { ...passage(0), defersTo: { title: "FTDX5000 Operating Manual — Specifications", url: "/library/operating-manual/specifications" } };
+    const content = buildRequest("What supply voltage?", [deferring, passage(1)]).messages[0]!.content as Anthropic.Beta.BetaRequestDocumentBlock[];
+    expect(content[0]!.context).toMatch(/Where it differs from “FTDX5000 Operating Manual — Specifications”, prefer that\.$/);
+    expect(content[1]!.context).not.toContain("prefer");
+  });
 });
 
 describe("parseAnswer", () => {

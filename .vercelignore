@@ -1,5 +1,9 @@
-# Not needed to build the site: source PDFs, conversion scratch, local build output.
-docs/
+# Not needed to build the site: documents, source PDFs, conversion scratch, local build output. The one exception is
+# a PDF the site offers for download.
+docs/*
+!docs/assets
+docs/assets/*
+!docs/assets/yaesu_ftdx5000_sm.pdf
 packages/manual-convert/work/
 packages/source-groupsio/work/
 .turbo/

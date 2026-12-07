@@ -1,0 +1,20 @@
+{"id":"technical-supplement/parts-mic","collection":"technical-supplement","attribution":{"author":{"name":"Vertex Standard Co., Ltd.","url":"https://www.yaesu.com"},"url":"/parts/mic","title":"FTDX5000 Technical Supplement — MIC Unit Parts List","container":{"title":"FTDX5000 Series Technical Supplement (EH036H90C)","url":"/library/technical-supplement"}},"unit":"MIC","pages":[266],"parts":[
+{"ref":"C8851","description":"CHIP CAP.","value":"0.001uF","rating":"50V","tolerance":"B","maker":"GRM188B11H102KA01D","partNumber":"K22174821","lot":"1-","side":"B","page":266},
+{"ref":"C8852","description":"CHIP CAP.","value":"0.001uF","rating":"50V","tolerance":"B","maker":"GRM188B11H102KA01D","partNumber":"K22174821","lot":"1-","side":"B","page":266},
+{"ref":"C8853","description":"CHIP CAP.","value":"100pF","rating":"50V","tolerance":"CH","maker":"GRM1882C1H101JA01D","partNumber":"K22174235","lot":"1-","side":"B","page":266},
+{"ref":"C8855","description":"CHIP CAP.","value":"0.001uF","rating":"50V","tolerance":"B","maker":"GRM188B11H102KA01D","partNumber":"K22174821","lot":"1-","side":"B","page":266},
+{"ref":"C8856","description":"CHIP CAP.","value":"0.001uF","rating":"50V","tolerance":"B","maker":"GRM188B11H102KA01D","partNumber":"K22174821","lot":"1-","side":"B","page":266},
+{"ref":"C8857","description":"CHIP CAP.","value":"100pF","rating":"50V","tolerance":"CH","maker":"GRM1882C1H101JA01D","partNumber":"K22174235","lot":"1-","side":"B","page":266},
+{"ref":"C8858","description":"CHIP CAP.","value":"100pF","rating":"50V","tolerance":"CH","maker":"GRM1882C1H101JA01D","partNumber":"K22174235","lot":"1-","side":"B","page":266},
+{"ref":"C8859","description":"CHIP CAP.","value":"100pF","rating":"50V","tolerance":"CH","maker":"GRM1882C1H101JA01D","partNumber":"K22174235","lot":"1-","side":"B","page":266},
+{"ref":"C8860","description":"CHIP CAP.","value":"100pF","rating":"50V","tolerance":"CH","maker":"GRM1882C1H101JA01D","partNumber":"K22174235","lot":"1-","side":"B","page":266},
+{"ref":"C8861","description":"CHIP CAP.","value":"100pF","rating":"50V","tolerance":"CH","maker":"GRM1882C1H101JA01D","partNumber":"K22174235","lot":"1-","side":"B","page":266},
+{"ref":"C8862","description":"CHIP CAP.","value":"0.001uF","rating":"50V","tolerance":"B","maker":"GRM188B11H102KA01D","partNumber":"K22174821","lot":"1-","side":"B","page":266},
+{"ref":"C8864","description":"CHIP CAP.","value":"0.001uF","rating":"50V","tolerance":"B","maker":"GRM188B11H102KA01D","partNumber":"K22174821","lot":"1-","side":"B","page":266},
+{"ref":"C8865","description":"CHIP CAP.","value":"100pF","rating":"50V","tolerance":"CH","maker":"GRM1882C1H101JA01D","partNumber":"K22174235","lot":"1-","side":"B","page":266},
+{"ref":"D8851","description":"DIODE","maker":"1SS357(TPH3.F)","partNumber":"G2070346","lot":"1-","side":"B","page":266},
+{"ref":"J8851","description":"CONNECTOR","maker":"FM214-8SMPT-NI","partNumber":"P0091074A","lot":"1-","side":"A","page":266},
+{"ref":"J8852","description":"CONNECTOR","maker":"SB20-02WS","partNumber":"P0090609","lot":"1-","side":"B","page":266},
+{"ref":"JP8851","description":"WIRE ASSY","maker":"AH031H 90MM6P","partNumber":"T9207443","lot":"1","side":"B","page":266},
+{"ref":"JP8851","description":"WIRE ASSY","maker":"AH036H 190MM6P","partNumber":"T9207521","lot":"2-","side":"B","page":266}
+]}

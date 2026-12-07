@@ -39,6 +39,12 @@ export function SectionPage() {
         Printed {pageRange(info.pages)} of the {pub.title}
         {!info.reviewed && <span className="badge" title="Converted automatically and checked against the PDF text; not yet reviewed by a person.">not yet reviewed</span>}
       </p>
+      {info.defersTo && (
+        // The site's note, not part of the printed text.
+        <p className="note defers">
+          Where this differs from <Link to={info.defersTo.url}>{info.defersTo.title}</Link>, go by that: it takes precedence over this section.
+        </p>
+      )}
       {section ? section.blocks.map((b, j) => <BlockView key={j} block={b} base={base} />) : <p className="muted" aria-busy="true">Loading…</p>}
       <footer className="attribution">
         <p>

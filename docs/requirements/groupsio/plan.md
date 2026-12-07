@@ -58,7 +58,9 @@ labelling page, `work/review.html`), `score.ts` (triage against the owner's labe
 - Cost $4.24 (triage $0.15, summaries $4.09); summaries average about 10K input tokens, mostly the manual passages sent
   for comparison. Projected for the whole archive (965 topics): about $20 at standard rates; with the Batch API (half
   price) and manual passages cut to the relevant part, about $5–8. Daily updates afterwards: cents.
-- Awaiting: the owner's labels on about 100 threads, then `score.ts`.
+- 2026-12-07: the owner accepted triage's own answers (keep / drop, kind, outcome, summary) as they stand, without
+  labelling threads one by one. So triage's precision and recall are **not measured**; `score.ts` was not run, since
+  scoring triage against its own answers would show nothing. Wrong keeps or drops will have to be caught in use.
 
 ### Full run results (2026-12-07)
 

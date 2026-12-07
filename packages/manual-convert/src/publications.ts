@@ -2,7 +2,7 @@
 // The publication itself (title, edition, publisher) is described in packages/library/src/publications.ts.
 import { publicationById, type Publication } from '@ftdx5000/library/publications';
 import { openPdf, type Pdf, type PdfInfo } from './pdf.ts';
-import { CAT_SECTIONS, OM_SECTIONS, SM_SECTIONS, type SectionSpec } from './sections.ts';
+import { CAT_SECTIONS, OM_SECTIONS, SM_SECTIONS, TS_SECTIONS, type SectionSpec } from './sections.ts';
 
 export interface PdfPublication extends PdfInfo {
   id: string;
@@ -36,6 +36,15 @@ export const PDF_PUBLICATIONS: PdfPublication[] = [
     furniture: [/^\s*-\d+-\s*$/],
     runningHeader: false,
     sections: SM_SECTIONS,
+  },
+  {
+    // Parts lists are converted by parts.ts and drawings by layouts.ts; these are the text sections.
+    id: 'technical-supplement',
+    pdf: 'yaesu_ftdx5000_sm.pdf',
+    printedOffset: 0,
+    furniture: [/Technical Supplement/],
+    runningHeader: false,
+    sections: TS_SECTIONS,
   },
 ];
 

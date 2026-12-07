@@ -1,0 +1,5 @@
+{"id":"technical-supplement/parts-enc","collection":"technical-supplement","attribution":{"author":{"name":"Vertex Standard Co., Ltd.","url":"https://www.yaesu.com"},"url":"/parts/enc","title":"FTDX5000 Technical Supplement — ENC Unit Parts List","container":{"title":"FTDX5000 Series Technical Supplement (EH036H90C)","url":"/library/technical-supplement"}},"unit":"ENC","pages":[236],"parts":[
+{"ref":"JP8201","description":"WIRE ASSY","maker":"AH036H 70MM5P","partNumber":"T9207510","lot":"1-","side":"B","page":236},
+{"ref":"S8201","description":"ROTARY ENCODER","maker":"EC11G1520401","partNumber":"Q9000850","lot":"1-","side":"A","page":236},
+{"ref":"S8202","description":"ROTARY ENCODER","maker":"EC11G1520401","partNumber":"Q9000850","lot":"1-","side":"A","page":236}
+]}

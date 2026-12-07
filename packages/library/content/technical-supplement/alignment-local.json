@@ -1,0 +1,185 @@
+{
+  "id": "technical-supplement/alignment-local",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/alignment-local",
+    "title": "FTDX5000 Technical Supplement — Local Adjustment",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Alignment"
+  ],
+  "pages": [
+    20,
+    21
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/alignment-p21-points.png": {
+      "page": 21,
+      "box": [
+        70,
+        66,
+        570,
+        434
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "local-adjustment",
+      "text": "Local Adjustment",
+      "page": 20
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "2nd-local-oscillator-adjustment",
+      "text": "2nd Local Oscillator Adjustment",
+      "page": 20
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Disconnect the coaxial cable from J4002 on the LOCAL Unit, then connect the Frequency counter to J4002.",
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “01-06 FREQ.”",
+        "Rotate the (VFO-B)[SELECT] knob so that the Frequency counter reading is “40.000 MHz (± 2Hz).”",
+        "Press and hold in the [MENU] button for 2 seconds to save the new setting and exit from the alignment mode."
+      ],
+      "page": 20
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "ocxo-only",
+      "text": "OCXO Only",
+      "page": 20
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Disconnect the Frequency counter from J4002, then connect the RF millivoltmeter to J4002.",
+        "Connect the RF millivoltmeter to TP4010.",
+        "Adjust T4003, T4004 and T4006 on the LOCAL Unit for maximum deflection on the RF millivoltmeter (more than –10 dBm).",
+        "Disconnect the RF millivoltmeter from TP4010."
+      ],
+      "page": 20
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "pll-main-adjustment",
+      "text": "PLL (Main) Adjustment",
+      "page": 20
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Connect the Digital DC voltmeter (high-Z) to TP4004 on the LOCAL Unit.",
+        "Confirm that the voltmeter reads 3.0 V ± 1.5 V."
+      ],
+      "page": 20
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "2nd-local-sub-scp-adjustment",
+      "text": "2nd Local (Sub, SCP) Adjustment",
+      "page": 20
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Disconnect the coaxial cable from J4001 on the LOCAL Unit, then connect the RF millivoltmeter to J4001.",
+        "Confirm that the RF millivoltmeter reads –3 dBm ± 3dBm.",
+        "Disconnect the RF millivoltmeter from J4001, then re-connect the coaxial cable to J4001.",
+        "Disconnect the coaxial cable from J4002 on the LOCAL Unit, then connect the RF millivoltmeter to J4002.",
+        "Confirm that the RF millivoltmeter reads –3 dBm ± 3dBm.",
+        "Disconnect the RF millivoltmeter from J4002, then re-connect the coaxial cable to J4002."
+      ],
+      "page": 20
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "main-2nd-local-adjustment",
+      "text": "Main 2nd Local Adjustment",
+      "page": 20
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Connect the RF millivoltmeter to TP4003.",
+        "Adjust T4002 on the LOCAL Unit for maximum deflection on the RF millivoltmeter (more than 0.42 dBm).",
+        "Disconnect the RF millivoltmeter from TP4003."
+      ],
+      "page": 20
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "sub-3nd-local-adjustment",
+      "text": "Sub 3nd Local Adjustment",
+      "page": 20
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Connect the RF millivoltmeter to TP4001.",
+        "Confirm that the RF millivoltmeter reads –0.42 Vrms ± 0.13 Vrms.",
+        "Disconnect the RF millivoltmeter from TP4001."
+      ],
+      "page": 20
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "1st-local-main-sub-scp-adjustment",
+      "text": "1st Local (Main, Sub, SCP) Adjustment",
+      "page": 20
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Set the Main Band (VFO-A) frequency to 14.000 MHz in the SSB mode.",
+        "Connect the RF millivoltmeter to TP4012.",
+        "Confirm that the RF millivoltmeter reads –0.28 Vrms ± 0.08 Vrms.",
+        "Disconnect the RF millivoltmeter from TP4012.",
+        "Connect the RF millivoltmeter to TP4013.",
+        "Confirm that the RF millivoltmeter reads –0.28 Vrms ± 0.08 Vrms.",
+        "Disconnect the RF millivoltmeter from TP4013.",
+        "Connect the RF millivoltmeter to TP4014.",
+        "Confirm that the RF millivoltmeter reads –0.28 Vrms ± 0.08 Vrms.",
+        "Disconnect the RF millivoltmeter from TP4014."
+      ],
+      "page": 20
+    },
+    {
+      "type": "figure",
+      "src": "figures/alignment-p21-points.png",
+      "alt": "Board drawing marking the alignment points TP4012, TP4013, T4003, T4004, T4006, T4002, J4001, J4002, TP4014, TP4004, TP4010, TP4003 and TP4001.",
+      "caption": "LOCAL Unit Alignment Points",
+      "page": 21,
+      "transcribed": true
+    }
+  ]
+}

@@ -33,6 +33,7 @@ function toPassage(chunk: Doc<"chunks">, doc: Doc<"documents">): Passage {
     authority: doc.authority,
     containerTitle: doc.containerTitle ?? null,
     containerUrl: doc.containerUrl ?? null,
+    ...(doc.defersTo ? { defersTo: doc.defersTo } : {}),
   };
 }
 

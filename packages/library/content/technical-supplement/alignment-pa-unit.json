@@ -1,0 +1,168 @@
+{
+  "id": "technical-supplement/alignment-pa-unit",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/alignment-pa-unit",
+    "title": "FTDX5000 Technical Supplement — PA-B Unit Adjustment",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Alignment"
+  ],
+  "pages": [
+    34,
+    35
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/alignment-p35-points.png": {
+      "page": 35,
+      "box": [
+        44,
+        152,
+        592,
+        740
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "pa-b-unit-adjustment",
+      "text": "PA-B Unit Adjustment",
+      "page": 34
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "preparation",
+      "text": "Preparation",
+      "page": 34
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Disconnect the coaxial cables from J5501 and J5517 on the PA-B Unit, then terminate J5501 and J5517 with 50-Ohm resistors.",
+        "Disconnect the jumper plugs from J5531 and J5004 on the PA-B Unit."
+      ],
+      "page": 34
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "pre-drive-stage-idling-current-adjustment",
+      "text": "Pre-Drive Stage Idling Current Adjustment",
+      "page": 34
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Connect the DC ammeter to J5531 on the PA-B Unit.",
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Rotate the Main Tuning Dial knob to select the alignment parameter “14-01 PDR-BIAS.”",
+        "Press the PTT button and then adjust the (VFO-B)[SELECT] knob so that the DC ammeter reading is “50 mA (±5 mA).”",
+        "Release the PTT button."
+      ],
+      "page": 34
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "drive-stage-idling-current-adjustment",
+      "text": "Drive Stage Idling Current Adjustment",
+      "page": 34
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Disconnect the 13.8 V Power cable from J5531.",
+        "Connect the DC ammeter between J5531.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “14-02 DR1-BIAS.”",
+        "Press the PTT button and then adjust the (VFO-B)[SELECT] knob so that the DC ammeter reading is “700 mA (±50 mA).”",
+        "Release the PTT button.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “14-03 DR2-BIAS.”",
+        "Rotate the (VFO-B)[SELECT] knob so that the VFO-B frequency display shows “0.”"
+      ],
+      "page": 34
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "final-stage-idling-current-adjustment",
+      "text": "Final Stage Idling Current Adjustment",
+      "page": 34
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Connect the DC ammeter between J0006 (pin 2) and Pin 2 Connector on the PS Unit.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “14-04 F1-BAIAS.”",
+        "Press the PTT button and then adjust the (VFO-B)[SELECT] knob so that the DC ammeter reading is “500 mA (±50 mA).”",
+        "Release the PTT button.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “14-05 F2-BAIAS.”",
+        "Press the PTT button and then adjust the (VFO-B)[SELECT] knob so that the DC ammeter reading is “500 A (±50 mA).”",
+        "Release the PTT button."
+      ],
+      "page": 34
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "class-a-final-stage-idling-current-adjustment",
+      "text": "CLASS-A Final Stage Idling Current Adjustment",
+      "page": 34
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Connect the DC ammeter between J0006 (pin 2) and Pin 2 Connector on the PS Unit.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “14-06 F1A-BAIAS.”",
+        "Press the PTT button and then adjust the [SUB(VFO-B)] knob so that the DC ammeter reading is “3.3 A (±0.1 A).”",
+        "Release the PTT button.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “14-07 F2A-BAIAS.”",
+        "Press the PTT button and then adjust the (VFO-B)[SELECT] knob so that the DC ammeter reading is “3.0 A (±0.1 A).”",
+        "Release the PTT button."
+      ],
+      "page": 34
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "termination",
+      "text": "Termination",
+      "page": 34
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press and hold in the [MENU] button for 2 seconds to save the new setting and exit from the alignment mode.",
+        "Disconnect the 50-Ohm resistors from J5501 and J5517, then connect the coaxial cables to J5501 and J5517."
+      ],
+      "page": 34
+    },
+    {
+      "type": "figure",
+      "src": "figures/alignment-p35-points.png",
+      "alt": "Board drawing marking the alignment points J5520, TP5520, TP5519, J5517, J5530, TP5518, TP5517, J5501 and J5531, on the solder side.",
+      "caption": "PA-B Unit (200 W Type) Alignment Points",
+      "page": 35,
+      "transcribed": true
+    }
+  ]
+}

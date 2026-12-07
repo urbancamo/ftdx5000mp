@@ -1,5 +1,6 @@
 /// <reference types="vite/client" />
 import { convexTest } from "convex-test";
+import { vi } from "vitest";
 import schema from "./schema";
 import { api, internal } from "./_generated/api";
 
@@ -45,6 +46,22 @@ describe("corpus", () => {
     await t.mutation(internal.ingest.upsertDocument, { doc: doc("a"), chunks: [chunk(0, "X\ngone soon")] });
     expect(await t.mutation(internal.ingest.removeMissing, { source: "manual", keep: [], max: 5 })).toBe(1);
     expect(await t.query(api.search.search, { q: "gone" })).toHaveLength(0);
+  });
+
+  it("loads the parts lists with the library, so a part can be searched for and cited", async () => {
+    vi.useFakeTimers(); // keeps the scheduled embedding (a paid API) from running
+    const t = convexTest(schema, modules);
+    await t.action(internal.ingest.syncLibrary, {});
+    const hits = await t.query(api.search.search, { q: "Q1010", collection: "technical-supplement" });
+    expect(hits[0]).toMatchObject({ docId: "technical-supplement/parts-trx", url: "/parts/trx", authorName: "Vertex Standard Co., Ltd.", containerTitle: "FTDX5000 Series Technical Supplement (EH036H90C)", pages: [71] });
+    vi.useRealTimers();
+  }, 120_000);
+
+  it("carries a document's deference to another into its search hits", async () => {
+    const t = convexTest(schema, modules);
+    const defersTo = { title: "FTDX5000 Operating Manual — Specifications", url: "/library/operating-manual/specifications" };
+    await t.mutation(internal.ingest.upsertDocument, { doc: { ...doc("a"), defersTo }, chunks: [chunk(0, "X\nsupply voltage")] });
+    expect((await t.query(api.search.search, { q: "voltage" }))[0]!.defersTo).toEqual(defersTo);
   });
 
   it("ignores queries shorter than two characters", async () => {

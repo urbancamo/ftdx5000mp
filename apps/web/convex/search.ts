@@ -17,6 +17,8 @@ export interface SearchHit {
   collection: string | null;
   containerTitle: string | null;
   containerUrl: string | null;
+  /** Another document to prefer where the two differ. */
+  defersTo?: { title: string; url: string };
 }
 
 const MAX_RESULTS = 20;
@@ -64,6 +66,7 @@ export const search = query({
         collection: d.collection ?? null,
         containerTitle: d.containerTitle ?? null,
         containerUrl: d.containerUrl ?? null,
+        ...(d.defersTo ? { defersTo: d.defersTo } : {}),
       };
     });
   },

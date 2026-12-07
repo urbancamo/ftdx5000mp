@@ -1,0 +1,63 @@
+{
+  "id": "technical-supplement/introduction",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/introduction",
+    "title": "FTDX5000 Technical Supplement — Introduction",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [],
+  "pages": [
+    1
+  ],
+  "reviewed": false,
+  "figures": {},
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "introduction",
+      "text": "Introduction",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "This manual provides technical information necessary for servicing the FTDX5000 Series HF/50 MHz Transceiver.",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "Servicing this equipment requires expertise in handling surface-mount chip components. Attempts by non-qualified persons to service this equipment may result in permanent damage not covered by the warranty, and may be illegal in some countries.",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "Two PCB layout diagrams are provided for each double-sided circuit board in the Transceiver. Each side of is referred to by the type of the majority of components installed on that side (“leaded” or “chip-only”). In most cases one side has only chip components, and the other has either a mixture of both chip and leaded components (trimmers, coils, electrolytic capacitors, ICs, etc.), or leaded components only.",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "While we believe the technical information in this manual to be correct, VERTEX STANDARD assumes no liability for damage that may occur as a result of typographical or other errors that may be present. Your cooperation in pointing out any inconsistencies in the technical information would be appreciated.",
+      "page": 1
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "Important Note",
+      "page": 1,
+      "items": [
+        "This transceiver was assembled using Pb (lead) free solder, based on the RoHS specification.\nOnly lead-free solder (Alloy Composition: Sn-3.0Ag-0.5Cu) should be used for repairs performed on this apparatus. The solder stated above utilizes the alloy composition required for compliance with the lead-free specification, and any solder with the above alloy composition may be used.",
+        "Risk of explosion if battery is replaced by an incorrect type. Dispose of used batteries according to the instructions."
+      ]
+    }
+  ]
+}

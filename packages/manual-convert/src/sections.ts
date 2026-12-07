@@ -96,6 +96,21 @@ export const SM_SECTIONS: SectionSpec[] = [
   { slug: 'options-reset-specifications', title: 'Supplied Option, Resetting the Microprocessor and Specifications', path: [], printed: [8, 8] },
 ];
 
+// The Technical Supplement's text sections; its parts lists are converted by parts.ts. Its pages are cited by PDF page.
+export const TS_SECTIONS: SectionSpec[] = [
+  { slug: 'introduction', title: 'Introduction', path: [], printed: [1, 1] },
+  { slug: 'specifications', title: 'Specifications', path: [], printed: [2, 3] },
+  { slug: 'alignment-preparation', title: 'Introduction, Test Equipment and Preparation', path: ['Alignment'], printed: [17, 17] },
+  { slug: 'alignment-meters', title: 'Analog Meter and Cooling Fan Adjustment', path: ['Alignment'], printed: [18, 19] },
+  { slug: 'alignment-local', title: 'Local Adjustment', path: ['Alignment'], printed: [20, 21] },
+  { slug: 'alignment-main-receiver', title: 'Main Receiver Adjustment', path: ['Alignment'], printed: [22, 27] },
+  { slug: 'alignment-sub-receiver', title: 'Sub Receiver Adjustment', path: ['Alignment'], printed: [28, 32] },
+  { slug: 'alignment-transmitter', title: 'Transmitter Adjustment', path: ['Alignment'], printed: [33, 33] },
+  { slug: 'alignment-pa-unit', title: 'PA-B Unit Adjustment', path: ['Alignment'], printed: [34, 35] },
+  { slug: 'alignment-transmitter-mode', title: 'Transmitter Section Alignment Mode and Meter Adjustment', path: ['Alignment'], printed: [36, 42] },
+  { slug: 'alignment-scp-unit', title: 'SCP Unit Adjustment', path: ['Alignment'], printed: [43, 44] },
+];
+
 export function printedPages(s: SectionSpec): number[] {
   const out: number[] = [];
   for (let p = s.printed[0]; p <= s.printed[1]; p++) out.push(p);

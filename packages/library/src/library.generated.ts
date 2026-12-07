@@ -71,6 +71,17 @@ import s067 from '../content/station-monitor/front-and-rear-panels.json' with { 
 import s068 from '../content/station-monitor/spectrum-scope.json' with { type: 'json' };
 import s069 from '../content/station-monitor/audio-and-display-settings.json' with { type: 'json' };
 import s070 from '../content/station-monitor/options-reset-specifications.json' with { type: 'json' };
+import s071 from '../content/technical-supplement/introduction.json' with { type: 'json' };
+import s072 from '../content/technical-supplement/specifications.json' with { type: 'json' };
+import s073 from '../content/technical-supplement/alignment-preparation.json' with { type: 'json' };
+import s074 from '../content/technical-supplement/alignment-meters.json' with { type: 'json' };
+import s075 from '../content/technical-supplement/alignment-local.json' with { type: 'json' };
+import s076 from '../content/technical-supplement/alignment-main-receiver.json' with { type: 'json' };
+import s077 from '../content/technical-supplement/alignment-sub-receiver.json' with { type: 'json' };
+import s078 from '../content/technical-supplement/alignment-transmitter.json' with { type: 'json' };
+import s079 from '../content/technical-supplement/alignment-pa-unit.json' with { type: 'json' };
+import s080 from '../content/technical-supplement/alignment-transmitter-mode.json' with { type: 'json' };
+import s081 from '../content/technical-supplement/alignment-scp-unit.json' with { type: 'json' };
 
 /** Every converted section of every publication, in reading order. */
-export const LIBRARY: ManualSection[] = [s000, s001, s002, s003, s004, s005, s006, s007, s008, s009, s010, s011, s012, s013, s014, s015, s016, s017, s018, s019, s020, s021, s022, s023, s024, s025, s026, s027, s028, s029, s030, s031, s032, s033, s034, s035, s036, s037, s038, s039, s040, s041, s042, s043, s044, s045, s046, s047, s048, s049, s050, s051, s052, s053, s054, s055, s056, s057, s058, s059, s060, s061, s062, s063, s064, s065, s066, s067, s068, s069, s070] as unknown as ManualSection[];
+export const LIBRARY: ManualSection[] = [s000, s001, s002, s003, s004, s005, s006, s007, s008, s009, s010, s011, s012, s013, s014, s015, s016, s017, s018, s019, s020, s021, s022, s023, s024, s025, s026, s027, s028, s029, s030, s031, s032, s033, s034, s035, s036, s037, s038, s039, s040, s041, s042, s043, s044, s045, s046, s047, s048, s049, s050, s051, s052, s053, s054, s055, s056, s057, s058, s059, s060, s061, s062, s063, s064, s065, s066, s067, s068, s069, s070, s071, s072, s073, s074, s075, s076, s077, s078, s079, s080, s081] as unknown as ManualSection[];

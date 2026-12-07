@@ -1,9 +1,11 @@
 import { v } from "convex/values";
 import { internalAction, internalMutation, type MutationCtx } from "./_generated/server";
 import { internal } from "./_generated/api";
-import { chunkDocument } from "@ftdx5000/corpus";
+import { chunkDocument, type Document } from "@ftdx5000/corpus";
 import { LIBRARY } from "@ftdx5000/library";
-import { authority, sourceKind } from "./schema";
+import { partsDocument } from "@ftdx5000/library/parts";
+import { PARTS_LISTS } from "@ftdx5000/library/parts-data";
+import { authority, defersTo, sourceKind } from "./schema";
 import type { Id } from "./_generated/dataModel";
 
 const docArg = v.object({
@@ -19,6 +21,7 @@ const docArg = v.object({
   authorUrl: v.optional(v.string()),
   path: v.array(v.string()),
   pages: v.array(v.number()),
+  defersTo: v.optional(defersTo),
   hash: v.string(),
 });
 const chunkArg = v.object({
@@ -88,6 +91,9 @@ export function contentHash(value: unknown): string {
   return (h >>> 0).toString(16).padStart(8, "0");
 }
 
+// Everything the library puts in the corpus: its sections, and each parts list as a document of its own.
+const DOCUMENTS: (Document & { pages: number[] })[] = [...LIBRARY, ...PARTS_LISTS.map(partsDocument)];
+
 /**
  * Load the bundled library (every publication) into the corpus tables, remove sections that are gone, then embed new
  * or changed chunks (in the background). Run after deploying new content: `npx convex run ingest:syncLibrary`.
@@ -96,7 +102,7 @@ export const syncLibrary = internalAction({
   args: {},
   handler: async (ctx): Promise<{ inserted: number; updated: number; unchanged: number; removed: number }> => {
     const counts = { inserted: 0, updated: 0, unchanged: 0, removed: 0 };
-    for (const section of LIBRARY) {
+    for (const section of DOCUMENTS) {
       const container = section.attribution.container;
       const result: "unchanged" | "inserted" | "updated" = await ctx.runMutation(internal.ingest.upsertDocument, {
         doc: {
@@ -111,7 +117,8 @@ export const syncLibrary = internalAction({
           ...(section.attribution.author.url ? { authorUrl: section.attribution.author.url } : {}),
           path: section.path,
           pages: section.pages,
-          hash: contentHash({ blocks: section.blocks, attribution: section.attribution, collection: section.collection }),
+          ...(section.defersTo ? { defersTo: section.defersTo } : {}),
+          hash: contentHash({ blocks: section.blocks, attribution: section.attribution, collection: section.collection, defersTo: section.defersTo }),
         },
         chunks: chunkDocument(section).map((c) => ({
           chunkId: c.id,
@@ -124,7 +131,7 @@ export const syncLibrary = internalAction({
       counts[result]++;
     }
     // A few documents per mutation: each takes its chunks and their vectors with it.
-    const keep = LIBRARY.map((s) => s.id);
+    const keep = DOCUMENTS.map((s) => s.id);
     for (;;) {
       const n: number = await ctx.runMutation(internal.ingest.removeMissing, { source: "manual", keep, max: 5 });
       counts.removed += n;

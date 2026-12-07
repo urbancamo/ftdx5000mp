@@ -1,0 +1,8 @@
+{"id":"technical-supplement/parts-sw-d","collection":"technical-supplement","attribution":{"author":{"name":"Vertex Standard Co., Ltd.","url":"https://www.yaesu.com"},"url":"/parts/sw-d","title":"FTDX5000 Technical Supplement — SW-D Unit Parts List","container":{"title":"FTDX5000 Series Technical Supplement (EH036H90C)","url":"/library/technical-supplement"}},"unit":"SW-D","pages":[261],"parts":[
+{"ref":"J8771","description":"CONNECTOR","maker":"SB20-09WS","partNumber":"P0090616","lot":"1-","side":"B","grid":"c2","page":261},
+{"ref":"S8771","description":"LEVER SWITCH","maker":"RKJXL1004","partNumber":"N3090025","lot":"1-","side":"A","grid":"A1","page":261},
+{"ref":"S8772","description":"LEVER SWITCH","maker":"RKJXL1004","partNumber":"N3090025","lot":"1-","side":"A","grid":"B1","page":261},
+{"ref":"S8773","description":"LEVER SWITCH","maker":"RKJXL1004","partNumber":"N3090025","lot":"1-","side":"A","grid":"C1","page":261},
+{"ref":"S8774","description":"LEVER SWITCH","maker":"RKJXL1004","partNumber":"N3090025","lot":"1-","side":"A","grid":"D1","page":261},
+{"ref":"S8775","description":"LEVER SWITCH","maker":"RKJXL1004","partNumber":"N3090025","lot":"1-","side":"A","grid":"E1","page":261}
+]}

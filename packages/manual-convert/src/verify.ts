@@ -163,7 +163,8 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       const layoutWords = new Map(s.pages.map((p) => [p, words(body(pdf.pageLayoutText(p)))]));
       const pdfWords = [...pageWords.values()].flat();
       const pdfBag = bag(pdfWords);
-      const checked = s.blocks.filter((b) => !b.transcribed);
+      // Notes added by someone else are not the PDF's text, so there is nothing to check them against.
+      const checked = s.blocks.filter((b) => !b.transcribed && !(b.type === 'note' && b.by));
       const transcribed = s.blocks.filter((b) => b.transcribed);
       const ours = bag(words(checked.map((b) => blockText(b, { dropCode: true })).join('\n')));
       // Word order is checked within each block, against its own page: the text layer's column order need not match ours.
@@ -186,7 +187,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
         const stream = b.page ? (b.type === 'table' ? layoutWords : pageWords).get(b.page) : undefined;
         return unaligned(words(blockText(b, { dropCode: true })), stream ?? pdfWords);
       });
-      const withAlt = bag(words(s.blocks.map((b) => blockText(b, { includeAlt: true })).join('\n')));
+      const withAlt = bag(words(s.blocks.filter((b) => !(b.type === 'note' && b.by)).map((b) => blockText(b, { includeAlt: true })).join('\n')));
       const accepted = new Set(s.accepted ?? []);
       const rejoined = rejoin(minus(ours, pdfBag), minus(pdfBag, withAlt));
       const invented = rejoined.invented.filter((w) => !accepted.has(`invented:${w}`));

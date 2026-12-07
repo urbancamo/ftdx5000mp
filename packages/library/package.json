@@ -6,7 +6,9 @@
   "exports": {
     ".": "./src/index.ts",
     "./outline": "./src/outline.ts",
-    "./publications": "./src/publications.ts"
+    "./publications": "./src/publications.ts",
+    "./parts": "./src/parts.ts",
+    "./parts-data": "./src/parts.generated.ts"
   },
   "types": "./src/index.ts",
   "scripts": {

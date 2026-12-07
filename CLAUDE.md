@@ -40,6 +40,9 @@ A pnpm + Turborepo monorepo, the same framework as `~/code/sorcerers-cave`:
 - To add a publication: catalogue it, add it to `packages/library/src/publications.ts` and
   `packages/manual-convert/src/publications.ts`, convert into `content/<id>/`, `build-index`, `syncLibrary`. The site,
   search and Ask pick it up with no other changes.
+- The service manual's parts lists and board layouts are not sections: `content/technical-supplement/parts` and
+  `layouts` (from `manual-convert/src/parts.ts` and `layouts.ts`), types in `@ftdx5000/library/parts`, pages under
+  `/parts`. See `docs/requirements/convert-manual/service-manual-plan.md` (published with its PDF by the owner's decision, 2026-12-07).
 - Future source adapters go in their own packages (e.g. `packages/source-groupsio`), each producing corpus `Document`s.
 - `docs/` — `requirements/<topic>/` (requirements + plan per piece of work), `specs/`, `assets/`, `deployment/`
   (Vercel + Convex, `pnpm release`; see `docs/deployment/README.md`).

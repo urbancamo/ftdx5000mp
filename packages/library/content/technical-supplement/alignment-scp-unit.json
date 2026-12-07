@@ -1,0 +1,150 @@
+{
+  "id": "technical-supplement/alignment-scp-unit",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/alignment-scp-unit",
+    "title": "FTDX5000 Technical Supplement — SCP Unit Adjustment",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Alignment"
+  ],
+  "pages": [
+    43,
+    44
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/alignment-p43-points.png": {
+      "page": 43,
+      "box": [
+        148,
+        422,
+        494,
+        726
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "scp-unit-adjustment",
+      "text": "SCP Unit Adjustment",
+      "page": 43
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "sc-l02-adjustment",
+      "text": "SC-L02 Adjustment",
+      "page": 43
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Connect the RF millivoltmeter to TP2703 on the",
+        "Adjust T2701 on the SCP Unit for maximum deflection on the RF millivoltmeter (more than 4.5 Vems )."
+      ],
+      "page": 43
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "sc-rxif-adjustment",
+      "text": "SC-RXIF Adjustment",
+      "page": 43
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Connect the DC voltmeter to TP2702 on the SCP",
+        "Set the RF Signal Generator output to +36 dBµ at 14.200 MHz.",
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “32-01 SCP.”",
+        "Adjust T2707 and T2704 on the SCP Unit for maximum deflection on the RF millivoltmeter (more than 4.5 Vems )."
+      ],
+      "page": 43
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "sc-output-adjustment",
+      "text": "SC-Output Adjustment",
+      "page": 43
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Connect the Digital DC voltmeter (high-Z) to TP2701 on the SCP Unit.",
+        "Set the RF Signal Generator output to +80 dBµ at 14.200 MHz.",
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “32-01 SCP.”",
+        "Adjust VR2701 on the SCP Unit for 3.10 ± 0.02V on the Digital DC voltmeter."
+      ],
+      "page": 43
+    },
+    {
+      "type": "figure",
+      "src": "figures/alignment-p43-points.png",
+      "alt": "Board drawing marking the alignment points TP2703, TP2702, VR2701, TP2701, T2704 and T2707.",
+      "caption": "SCP Unit Alignment Points",
+      "page": 43,
+      "transcribed": true
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "sc-txif-adjustment",
+      "text": "SC-TXIF Adjustment",
+      "page": 44
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Connect the 50-Ohm Dummy Load and Wattmeter to the “ANT 1” jack.",
+        "Set the Main Band (VFO-A) frequency to 14.200 MHz in the CW mode.",
+        "Rotate the [RF PWR] knob fully counterclockwise.",
+        "Connect the DC voltmeter to TP2702 on the SCP Unit.",
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “32-01 SCP.”",
+        "Press the PTT switch and adjust T2706 on the SCP Unit for maximum deflection on the DC voltmeter (more than 1.5 V).",
+        "Release the PTT switch."
+      ],
+      "page": 44
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "sc-output-2-adjustment",
+      "text": "SC-Output (2) Adjustment",
+      "page": 44
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Connect the DMU-2000 to the FTDX5000.",
+        "Connect the Digital DC voltmeter (high-Z) to TP1061 on the TRX Unit.",
+        "Set the RF Signal Generator output to +80 dBµ at 14.200 MHz.",
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “32-01 SCP.”",
+        "Adjust VR2701 on the SCP Unit for 3.10 ± 0.02V on the Digital DC voltmeter."
+      ],
+      "page": 44
+    }
+  ]
+}

@@ -16,7 +16,7 @@ export function Layout() {
         <Link to="/" className="brand">FTDX5000MP <span>Information Repository</span></Link>
         <SearchBox />
         <nav className="toplinks">
-          <NavLink to="/library">Library</NavLink> <NavLink to="/ask">Ask</NavLink> <NavLink to="/about">About &amp; sources</NavLink>
+          <NavLink to="/library">Library</NavLink> <NavLink to="/parts">Parts</NavLink> <NavLink to="/ask">Ask</NavLink> <NavLink to="/about">About &amp; sources</NavLink>
         </nav>
       </header>
       <div className="body">

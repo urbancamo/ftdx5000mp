@@ -17,6 +17,8 @@ export interface Passage {
   /** The publication or other work the passage is from (cited with it), when the source names one. */
   containerTitle: string | null;
   containerUrl: string | null;
+  /** Another document to prefer where the two differ. */
+  defersTo?: { title: string; url: string };
 }
 
 /** The request parameters for one question (passed to a ModelCall). */
@@ -29,7 +31,9 @@ Answer only from the documents provided with the question; each is a passage fro
 Cite the passages you rely on. If the documents do not contain the answer, say that the passages found do not cover it, and do not answer from general knowledge.
 Keep answers short and practical: the steps, menu items or settings the operator needs, using the control names as the manual prints them (for example [MENU] or menu item “063 A1A BK-IN”).
 For CAT (computer control) questions, give the command exactly as the reference prints it (for example FA14250000;).
-Where official Yaesu text and community sources differ, prefer Yaesu's text and say so.`;
+Where official Yaesu text and community sources differ, prefer Yaesu's text and say so.
+Text that begins “Note added by …” inside a passage is not Yaesu's: if you rely on it, say whose it is.
+Some documents' context says to prefer another publication where they differ. Give the preferred one's figure; if only the other was found, give its figure and say that the preferred publication takes precedence over it.`;
 
 /** One document block per passage, with citations on, then the question. */
 export function buildRequest(question: string, passages: Passage[]): AskRequest {
@@ -37,7 +41,7 @@ export function buildRequest(question: string, passages: Passage[]): AskRequest 
     type: "document",
     source: { type: "text", media_type: "text/plain", data: p.text },
     title: [p.title, ...p.heading.slice(1)].join(" › "),
-    context: `${p.authority === "official" ? "Official" : "Community source"}: ${p.containerTitle ?? p.title} — ${p.authorName}${p.pages.length ? `, printed page ${p.pages.join(", ")}` : ""}`,
+    context: `${p.authority === "official" ? "Official" : "Community source"}: ${p.containerTitle ?? p.title} — ${p.authorName}${p.pages.length ? `, printed page ${p.pages.join(", ")}` : ""}${p.defersTo ? `. Where it differs from “${p.defersTo.title}”, prefer that.` : ""}`,
     citations: { enabled: true },
   }));
   return {

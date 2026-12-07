@@ -27,4 +27,4 @@ export interface ManualSection extends Document {
 }
 
 /** What the contents, links and pager need to know about a section, without its blocks: loaded up front by the site. */
-export type SectionInfo = Pick<ManualSection, 'id' | 'collection' | 'attribution' | 'path' | 'pages' | 'reviewed'>;
+export type SectionInfo = Pick<ManualSection, 'id' | 'collection' | 'attribution' | 'path' | 'pages' | 'reviewed' | 'defersTo'>;

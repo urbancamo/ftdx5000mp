@@ -11,6 +11,9 @@ import { pageRange } from "./library/citation";
 import { excerpt } from "./library/excerpt";
 import { FrontPanel } from "./home/FrontPanel";
 import { FRONT_PANEL } from "./home/frontPanelData";
+import { PartsPage, PartsUnitPage } from "./pages/PartsPage";
+import { PartPage } from "./pages/PartPage";
+import { PartHits } from "./pages/SearchPage";
 
 const SECTION_ROUTE = "library/:pub/:slug";
 const at = (path: string, element: React.ReactNode, route = SECTION_ROUTE) =>
@@ -22,7 +25,7 @@ describe("section pages", () => {
       const pub = publicationById(s.collection)!;
       const { unmount, container } = at(s.attribution.url, <SectionPage />);
       await waitFor(() => expect(container.querySelector("[aria-busy]")).toBeNull(), { timeout: 5000 });
-      expect(container.querySelectorAll(".prose > :not(nav, h1, .meta, footer)").length).toBeGreaterThan(0);
+      expect(container.querySelectorAll(".prose > :not(nav, h1, .meta, .defers, footer)").length).toBeGreaterThan(0);
       expect(container.querySelector("h1")?.textContent).toBe(shortTitle(s));
       expect(container.querySelector(".attribution")?.textContent).toContain(`${pub.publisher.name}, ${citationTitle(pub)}`);
       expect(container.querySelector(".meta")?.textContent).toContain(pageRange(s.pages));
@@ -57,6 +60,15 @@ describe("section pages", () => {
   });
 });
 
+describe("a section that defers to another publication", () => {
+  it("says which to go by, with a link, above the printed text", async () => {
+    const { container } = at("/library/technical-supplement/specifications", <SectionPage />);
+    const note = container.querySelector(".defers")!;
+    expect(note.textContent).toContain("Where this differs");
+    expect(within(note as HTMLElement).getByRole("link")).toHaveAttribute("href", "/library/operating-manual/specifications");
+  });
+});
+
 describe("publication pages", () => {
   it("list every section of the publication", () => {
     for (const p of PUBLICATIONS) {
@@ -65,6 +77,17 @@ describe("publication pages", () => {
       expect(hrefs).toEqual(LIBRARY.filter((s) => s.collection === p.id).map((s) => s.attribution.url));
       unmount();
     }
+  });
+});
+
+describe("the technical supplement's cover page", () => {
+  it("links to the parts lists and offers the manual's PDF, which the build copies", () => {
+    at("/library/technical-supplement", <PublicationPage />, "library/:pub");
+    expect(screen.getByRole("link", { name: "Parts lists and board layouts" })).toHaveAttribute("href", "/parts");
+    const pdf = screen.getByRole("link", { name: /Download the PDF/ });
+    expect(pdf).toHaveAttribute("href", "/library/technical-supplement/yaesu_ftdx5000_sm.pdf");
+    expect(pdf).toHaveAttribute("download");
+    expect(pdf.parentElement!.textContent).toContain("35 MB");
   });
 });
 
@@ -85,6 +108,12 @@ describe("blocks", () => {
     expect(container.querySelector("kbd")?.textContent).toBe("MONI");
     expect(container.querySelector("script")).toBeNull();
     expect(container.textContent).toContain("<script>x</script>");
+  });
+
+  it("name who added a note that is not part of the printed text", () => {
+    const { container } = render(<BlockView base="/" block={{ type: "note", tone: "note", text: "Printed as 05-04.", by: { author: { name: "FTDX5000MP Information Repository" }, url: "/about", title: "Site note" } }} />);
+    expect(container.querySelector(".note-by")?.textContent).toBe("Added by FTDX5000MP Information Repository; not part of the printed text.");
+    expect(container.querySelector(".note-by a")).toHaveAttribute("href", "/about");
   });
 
   it("continues numbered lists from their start", () => {
@@ -172,5 +201,49 @@ describe("ask answers", () => {
   it("say so when nothing relevant was found", () => {
     at("/ask", <AskAnswer question="zz" result={{ kind: "no_passages" }} />, "/ask");
     expect(screen.getByText(/Nothing in the sources/)).toBeInTheDocument();
+  });
+});
+
+describe("parts", () => {
+  const loaded = (container: HTMLElement) => waitFor(() => expect(container.querySelector("[aria-busy]")).toBeNull(), { timeout: 10_000 });
+  const SOURCE = "Vertex Standard Co., Ltd., FTDX5000 Series Technical Supplement (EH036H90C)";
+
+  it("show what a part is, mark its square on the drawing, and cite the pages", async () => {
+    const { container } = at("/parts/trx/Q1010", <PartPage />, "parts/:unit/:ref");
+    await loaded(container);
+    expect(container.querySelector("h1")?.textContent).toBe("Q1010 transistor");
+    expect(container.querySelector(".part-facts")?.textContent).toContain("G3070298");
+    expect(container.querySelector(".part-square")).not.toBeNull();
+    expect(container.querySelector(".drawing img")?.getAttribute("src")).toBe("/library/technical-supplement/layouts/p055.png");
+    expect(screen.getAllByRole("button", { name: /^Side A/ })).toHaveLength(3);
+    expect(container.querySelector(".attribution")?.textContent).toContain(`${SOURCE}, parts list p. 71; layout drawings pp. 47, 51, 55.`);
+  });
+
+  it("say when a board's squares cannot be placed", async () => {
+    const { PARTS_LISTS } = await import("@ftdx5000/library/parts-data");
+    const row = PARTS_LISTS.find((l) => l.id.endsWith("parts-tuner"))!.parts.find((p) => p.grid)!;
+    const { container } = at(`/parts/tuner/${row.ref}`, <PartPage />, "parts/:unit/:ref");
+    await loaded(container);
+    expect(container.querySelector(".part-square")).toBeNull();
+    expect(container.querySelector(".part-where")?.textContent).toContain("No square is marked");
+  });
+
+  it("look up a reference typed loosely", async () => {
+    const { container } = at("/parts?q=q%201010", <PartsPage />, "parts");
+    await loaded(container);
+    expect(container.querySelector(".part-matches a")?.getAttribute("href")).toBe("/parts/trx/Q1010");
+  });
+
+  it("give each reference in a unit's list an anchor, as search results link to it", async () => {
+    const { container } = at("/parts/enc", <PartsUnitPage />, "parts/:unit");
+    await loaded(container);
+    const ids = [...container.querySelectorAll("tbody tr[id]")].map((r) => r.id);
+    expect(ids.length).toBeGreaterThan(0);
+    expect(new Set(ids).size).toBe(ids.length);
+  });
+
+  it("are offered above the search results for a reference", async () => {
+    const { container } = at("/search?q=Q1010", <PartHits q="Q1010" />, "search");
+    await waitFor(() => expect(container.querySelector(".part-matches a")?.getAttribute("href")).toBe("/parts/trx/Q1010"), { timeout: 10_000 });
   });
 });

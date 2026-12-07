@@ -25,7 +25,9 @@ export function PublicationPage() {
       <form role="search" className="searchbox inline-search" onSubmit={submit}>
         <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={`Search the ${pub.shortTitle}…`} aria-label={`Search the ${pub.title}`} />
       </form>
-      <h2>Contents</h2>
+      {pub.partsUrl && <p><Link to={pub.partsUrl} className="button">Parts lists and board layouts</Link></p>}
+      {pub.pdf && <p><a href={pub.pdf.url} download>Download the PDF</a> <span className="muted">({pub.publisher.name}’s original, {pub.pdf.size})</span></p>}
+      {outlineOf(pub.id).length > 0 && <h2>Contents</h2>}
       <ol className="contents">
         {chapters(outlineOf(pub.id)).map((ch) => (
           <li key={ch.title}>

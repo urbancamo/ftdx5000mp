@@ -1,3 +1,4 @@
+import { blockText } from './text.ts';
 import { chunkDocument } from './chunk.ts';
 import { parseInline } from './inline.ts';
 import type { Document } from './types.ts';
@@ -51,5 +52,12 @@ describe('chunkDocument', () => {
   it('prefixes the heading path and leaves alt text out', () => {
     expect(chunks[3]!.text).toBe('Manual — X › A one › B\nz');
     expect(chunks.map((c) => c.text).join()).not.toContain('secret alt');
+  });
+});
+
+describe('a note added by someone other than the author', () => {
+  const by = { author: { name: 'FTDX5000MP Information Repository' }, url: '/about', title: 'Site note' };
+  it('says whose it is wherever its words go, so it is never read as the source’s own', () => {
+    expect(blockText({ type: 'note', tone: 'note', text: 'Printed as 05-04.', by })).toBe('Note added by FTDX5000MP Information Repository, not part of the printed text:\nPrinted as 05-04.');
   });
 });

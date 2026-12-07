@@ -9,6 +9,8 @@ import { EMBED_DIMENSIONS } from "./askConfig";
 
 export const sourceKind = v.union(v.literal("manual"), v.literal("groupsio"), v.literal("web"));
 export const authority = v.union(v.literal("official"), v.literal("community"));
+/** The document to prefer where two differ (corpus Document.defersTo). */
+export const defersTo = v.object({ title: v.string(), url: v.string() });
 
 export default defineSchema({
   documents: defineTable({
@@ -25,6 +27,7 @@ export default defineSchema({
     authorUrl: v.optional(v.string()),
     path: v.array(v.string()),
     pages: v.array(v.number()),
+    defersTo: v.optional(defersTo),
     hash: v.string(), // of the source content, so an unchanged document is skipped on re-ingest
   }).index("by_docId", ["docId"]),
 

@@ -1,0 +1,8 @@
+{"id":"technical-supplement/parts-jack","collection":"technical-supplement","attribution":{"author":{"name":"Vertex Standard Co., Ltd.","url":"https://www.yaesu.com"},"url":"/parts/jack","title":"FTDX5000 Technical Supplement — JACK Unit Parts List","container":{"title":"FTDX5000 Series Technical Supplement (EH036H90C)","url":"/library/technical-supplement"}},"unit":"JACK","pages":[264],"parts":[
+{"ref":"C8801","description":"CHIP CAP.","value":"0.01uF","rating":"50V","tolerance":"B","maker":"GRM188B11H103KA01D","partNumber":"K22174823","lot":"14-","side":"A","page":264},
+{"ref":"C8802","description":"CHIP CAP.","value":"0.01uF","rating":"50V","tolerance":"B","maker":"GRM188B11H103KA01D","partNumber":"K22174823","lot":"14-","side":"A","page":264},
+{"ref":"J8801","description":"CONNECTOR","maker":"SB20-05WS","partNumber":"P0090612","lot":"1-","side":"A","page":264},
+{"ref":"J8802","description":"CONNECTOR","maker":"HLJ2305-0130609","partNumber":"P1090823","lot":"1-","side":"A","page":264},
+{"ref":"J8803","description":"CONNECTOR","maker":"HLJ2305-0130609","partNumber":"P1090823","lot":"1-","side":"A","page":264},
+{"ref":"JP8801","description":"WIRE ASSY","maker":"AH036H 80MM4P","partNumber":"T9207506","lot":"1-","page":264}
+]}

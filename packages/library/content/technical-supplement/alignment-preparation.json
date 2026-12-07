@@ -1,0 +1,131 @@
+{
+  "id": "technical-supplement/alignment-preparation",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/alignment-preparation",
+    "title": "FTDX5000 Technical Supplement — Introduction, Test Equipment and Preparation",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Alignment"
+  ],
+  "pages": [
+    17
+  ],
+  "reviewed": false,
+  "figures": {},
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "introduction-and-precautions",
+      "text": "Introduction and Precautions",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "The following procedures cover adjustments that are not normally required once the transceiver has left the factory. However, If a problem occurs during normal operation due to component failure; realignment may be required after the faulty components have been replaced.",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "We recommend that authorized Vertex Standard Technicians, who are experienced with the circuitry and fully equipped to repair and align our products, perform repairs. If a fault is suspected, contact the selling dealer for instructions regarding repair. Authorized Vertex Standard Technicians have the latest information to align all circuits and make complete performance checks to ensure compliance with factory specifications after repairs.",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "Those who do undertake any of the following alignments are cautioned and proceed at their own risk. Problems caused by unauthorized attempts at realignment are not covered by the warranty policy.",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "Vertex Standard must reserve the right to change circuits and alignment procedures in the interest of improved performance, without notifying owners.",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "Under no circumstances should any alignment be attempted unless the normal functions and operation of the transceiver are clearly understood, the cause of the malfunction has been clearly identified and all faulty components replaced. The need for realignment should be determined to be absolutely necessary.",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "The following test equipment (and a thorough familiarity with its correct use) is necessary for correct realignment. Most steps do not require all of the equipment listed. The interactions of some adjustments may require that more complex adjustments be performed in a sequence. Do not attempt to perform only a single step unless it is clearly isolated electrically from all other steps. Have all test equipment ready before beginning, and follow all of the steps in a section in the order they are presented.",
+      "page": 17
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "required-test-equipment",
+      "text": "Required Test Equipment",
+      "page": 17
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "RF Signal Generator",
+        "AF Signal Generator",
+        "Spectrum Analyzer good to at least 1 GHz.",
+        "Frequency Counter",
+        "SINAD Meter",
+        "RF Millivoltmeter",
+        "Digital DC Voltmeter (high-Z, 1 M-Ohm/V)",
+        "DC Voltmeter",
+        "DC Ammeter (30 A)",
+        "Ohmmeter",
+        "DMU-2000 Data Management Unit",
+        "50-Ohm Dummy Load (200 watts)",
+        "100-Ohm Dummy Load (200 watts)",
+        "150-Ohm Dummy Load (200 watts)",
+        "In-Line Wattmeter (200 watts, 50-Ohm)",
+        "Linear Detector",
+        "RF Coupler",
+        "4-Ohm AF Dummy Load (3 watts)"
+      ],
+      "page": 17
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "alignment-preparation-precautions",
+      "text": "Alignment Preparation & Precautions",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "A 50-ohm RF Dummy load and in-line wattmeter must be connected to the “ANT 1” jack in all procedures that call for transmission, except where specified otherwise. Correct alignment is not possible with an antenna.",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "After completing one step, read the following step to determine whether the same test equipment will be required. If not, remove the unneeded test equipment before proceeding. (except the dummy load and wattmeter).",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "Correct alignment requires that the ambient temperature be maintained constant between 68 °F ~ 86 °F (20 °C ~ 30 °C). When the transceiver is brought into the shop from a hot or cold environment, it should be allowed time to come to room temperature before alignment. Also, the test equipment must be thoroughly warmed up before beginning.",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "Whenever possible, alignments should be made with oscillator shields and circuit boards firmly affixed in place. Also, the test equipment must be thoroughly warmed up before beginning.",
+      "page": 17
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "Signal levels in dB referred to in this procedure are based on 0 dBµ = 0.5 µV (closed circuit).",
+      "page": 17
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "id": "technical-supplement/alignment-meters",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/alignment-meters",
+    "title": "FTDX5000 Technical Supplement — Analog Meter and Cooling Fan Adjustment",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Alignment"
+  ],
+  "pages": [
+    18,
+    19
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/alignment-p18-panel.png": {
+      "page": 18,
+      "box": [
+        48,
+        232,
+        254,
+        414
+      ]
+    },
+    "figures/alignment-p18-points.png": {
+      "page": 18,
+      "box": [
+        30,
+        422,
+        548,
+        761
+      ]
+    },
+    "figures/alignment-p19-panel.png": {
+      "page": 19,
+      "box": [
+        76,
+        344,
+        294,
+        526
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "analog-meter-adjustment",
+      "text": "Analog Meter Adjustment",
+      "page": 18
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "meter-full-adjustment",
+      "text": "Meter Full Adjustment",
+      "page": 18
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Rotate the (VFO-A)[SELECT] Knob to select the alignment parameter “01-01 MTR FULL.”",
+        "Rotate the (VFO-B)[SELECT] knob so that the Main S-meter deflects to full scale.",
+        "Press and hold in the [MENU] button for 2 seconds to save the new setting and exit from the alignment mode."
+      ],
+      "page": 18
+    },
+    {
+      "type": "figure",
+      "src": "figures/alignment-p18-panel.png",
+      "alt": "Front panel, showing the [1(1.8)], [2(3.5)] and [3(7)] keys, the (VFO-A) and (VFO-B) [SELECT] knobs, and the sub displays reading 01-01, MTR FULL, 141.",
+      "page": 18,
+      "transcribed": true
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "vdd-meter-adjustment",
+      "text": "VDD Meter Adjustment",
+      "page": 18
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Connect the DC voltmeter to TP5518 on the PA-B Unit.",
+        "Switch the external display to “SWR Monitor” page.",
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “01-02 VDD MTR.”",
+        "Press the [ENT] key, then rotate the (VFO-B)[SELECT] knob so that the VDD meter reading is the same as that on the DC voltmeter.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “01-03 VDD TFT.”",
+        "Rotate the (VFO-B)[SELECT] knob so that the VDD meter (on the external display) reading is the same as that on the DC voltmeter.",
+        "Press and hold in the [MENU] button for 2 seconds to save the new setting and exit from the alignment mode."
+      ],
+      "page": 18
+    },
+    {
+      "type": "figure",
+      "src": "figures/alignment-p18-points.png",
+      "alt": "Board drawing marking the alignment points pin 1 of J5520 and TP5518.",
+      "caption": "PA-A Unit Points",
+      "page": 18,
+      "transcribed": true
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "temp-meter-adjustment",
+      "text": "TEMP Meter Adjustment",
+      "page": 19
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Connect the DMU-2000 to the FTDX5000, and set the external display screen to the SWR page to view the temperature indication.",
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “01-04 TEMP.”",
+        "Rotate the (VFO-B)[SELECT] knob so that the SUB DISPLAY-III is reads \"70.\"",
+        "Confirm that the temperature-meter reads 80 °C ± 5 °C.",
+        "Rotate the (VFO-B)[SELECT] knob so that the SUB DISPLAY-III is reads \"125.\"",
+        "Confirm that the temperature-meter reads 20 °C ± 5 °C.",
+        "Press and hold in the [MENU] button for 2 seconds to save the new setting and exit from the alignment mode."
+      ],
+      "page": 19
+    },
+    {
+      "type": "figure",
+      "src": "figures/alignment-p19-panel.png",
+      "alt": "Front panel, showing the [1(1.8)], [2(3.5)] and [3(7)] keys, the (VFO-A) and (VFO-B) [SELECT] knobs, and the sub displays reading 01-04, TEMP, 70.",
+      "page": 19,
+      "transcribed": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cooling-fan-adjustment",
+      "text": "Cooling fan Adjustment",
+      "page": 19
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Connect the DC voltmeter to pin 1 of J5520 on the PA-B Unit.",
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “01-05 FAN.”",
+        "Rotate the (VFO-B)[SELECT] knob so that the SUB display-III reads \"110\" or less.",
+        "Confirm the fan is stopped.",
+        "Rotate the (VFO-B)[SELECT] knob so that the SUB display-III display is reads \"127.\"",
+        "Confirm that the voltmeter reads 7.2 V ± 0.3 V.",
+        "Rotate the (VFO-B)[SELECT] knob so that the SUB display-III display is reads \"146.\"",
+        "Confirm that the voltmeter reads 6.3 V ± 0.3 V.",
+        "Rotate the (VFO-B)[SELECT] knob so that the SUB display-III display is reads \"165.\"",
+        "Confirm that the voltmeter reads 4.3 V ± 0.3 V.",
+        "Rotate the (VFO-B)[SELECT] knob so that the SUB display-III display is reads \"187.\"",
+        "Confirm that the voltmeter reads less than 0.5 V.",
+        "Press and hold in the [MENU] button for 2 seconds to save the new setting and exit from the alignment mode."
+      ],
+      "page": 19
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{"id":"technical-supplement/parts-sw-a","collection":"technical-supplement","attribution":{"author":{"name":"Vertex Standard Co., Ltd.","url":"https://www.yaesu.com"},"url":"/parts/sw-a","title":"FTDX5000 Technical Supplement — SW-A Unit Parts List","container":{"title":"FTDX5000 Series Technical Supplement (EH036H90C)","url":"/library/technical-supplement"}},"unit":"SW-A","pages":[243],"parts":[
+{"ref":"D8401","description":"LED","maker":"SML-310FTT86KL","partNumber":"G2071026","lot":"1-","side":"A","page":243},
+{"ref":"D8402","description":"LED","maker":"SML-310YTT86KL","partNumber":"G2071034","lot":"1-","side":"A","page":243},
+{"ref":"D8403","description":"LED","maker":"SML-310VTT86JK","partNumber":"G2071032","lot":"1-","side":"A","page":243},
+{"ref":"D8404","description":"LED","maker":"SML-310VTT86JK","partNumber":"G2071032","lot":"1-","side":"A","page":243},
+{"ref":"J8401","description":"CONNECTOR","maker":"30FLT-SM2-TB(LF)(SN)(M)","partNumber":"P1091142","lot":"1-","side":"B","page":243},
+{"ref":"J8402","description":"CONNECTOR","maker":"08FLT-SM2-TB(LF)(SN)","partNumber":"P1091201","lot":"1-","side":"B","page":243},
+{"ref":"J8403","description":"CONNECTOR","maker":"SB20-04WS","partNumber":"P0090611","lot":"1-","side":"B","page":243},
+{"ref":"J8404","description":"CONNECTOR","maker":"SB20-06WS","partNumber":"P0090613","lot":"1-","side":"B","page":243},
+{"ref":"R8401","description":"CHIP RES.","value":"270","rating":"1/16W","tolerance":"5%","maker":"RMC1/16 271JATP","partNumber":"J24185271","lot":"1-","side":"B","page":243},
+{"ref":"R8402","description":"CHIP RES.","value":"270","rating":"1/16W","tolerance":"5%","maker":"RMC1/16 271JATP","partNumber":"J24185271","lot":"1-","side":"B","page":243},
+{"ref":"R8403","description":"CHIP RES.","value":"470","rating":"1/16W","tolerance":"5%","maker":"RMC1/16 471JATP","partNumber":"J24185471","lot":"1-","side":"B","page":243},
+{"ref":"R8404","description":"CHIP RES.","value":"470","rating":"1/16W","tolerance":"5%","maker":"RMC1/16 471JATP","partNumber":"J24185471","lot":"1-","side":"B","page":243},
+{"ref":"S8401","description":"TACT SWITCH","maker":"SKPMAPE010","partNumber":"N5090139","lot":"1-","side":"A","page":243},
+{"ref":"S8402","description":"TACT SWITCH","maker":"SKQYPAE010","partNumber":"N5090144","lot":"1-","side":"A","page":243},
+{"ref":"S8403","description":"TACT SWITCH","maker":"SKQYPAE010","partNumber":"N5090144","lot":"1-","side":"A","page":243},
+{"ref":"S8404","description":"TACT SWITCH","maker":"SKQYPAE010","partNumber":"N5090144","lot":"1-","side":"A","page":243},
+{"ref":"S8405","description":"TACT SWITCH","maker":"SKQYPAE010","partNumber":"N5090144","lot":"1-","side":"A","page":243},
+{"ref":"S8406","description":"TACT SWITCH","maker":"SKQYPAE010","partNumber":"N5090144","lot":"1-","side":"A","page":243},
+{"ref":"S8407","description":"TACT SWITCH","maker":"SKQYPAE010","partNumber":"N5090144","lot":"1-","side":"A","page":243},
+{"ref":"S8408","description":"TACT SWITCH","maker":"SKQYPAE010","partNumber":"N5090144","lot":"1-","side":"A","page":243}
+]}

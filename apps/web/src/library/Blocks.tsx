@@ -30,6 +30,7 @@ export function BlockView({ block: b, base }: { block: Block; base: string }) {
           {b.label && <div className="note-label">{b.label}</div>}
           {b.text && <p><Inline text={b.text} /></p>}
           {b.items && <ul>{b.items.map((it, i) => <li key={i}><Inline text={it} /></li>)}</ul>}
+          {b.by && <p className="note-by">Added by <a href={b.by.url}>{b.by.author.name}</a>; not part of the printed text.</p>}
         </aside>
       );
     case "table":

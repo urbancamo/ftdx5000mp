@@ -1,0 +1,678 @@
+{
+  "id": "technical-supplement/alignment-main-receiver",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/alignment-main-receiver",
+    "title": "FTDX5000 Technical Supplement — Main Receiver Adjustment",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Alignment"
+  ],
+  "pages": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/alignment-p23-points.png": {
+      "page": 23,
+      "box": [
+        124,
+        400,
+        540,
+        722
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "main-receiver-adjustment",
+      "text": "Main Receiver Adjustment",
+      "page": 22
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "1st-local-oscillator-adjustment",
+      "text": "1st Local Oscillator Adjustment",
+      "page": 22
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Set the following controls as indicated:\n[IPO] button: AMP1\n[ATT] button: OFF\n[FLT] button: THRU\n[R.FLT] button: AUTO\n[AGC] button: AUTO\n[RF GAIN] knob: Fully clockwise\n[MODE] button: CW",
+        "Connect the RF millivoltmeter to TP3038 on the RX-1 Unit.",
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Select the appropriate “Alignment Parameter” using the (VFO-A)[SELECT] knob per the chart below, and adjust the (VFO-B)[SELECT] knob for the corresponding RF millivoltmeter reading at each frequency."
+      ],
+      "page": 22
+    },
+    {
+      "type": "table",
+      "header": [
+        "Alignment Parameter",
+        "VFO-A Frequency",
+        "RF Millivoltmeter"
+      ],
+      "rows": [
+        [
+          "02-01 M-L1.8",
+          "1.850 MHz",
+          "1.10 Vrms (±0.05 Vrms)"
+        ],
+        [
+          "02-02 M-L3.5",
+          "3.750 MHz",
+          "1.10 Vrms (±0.05 Vrms)"
+        ],
+        [
+          "02-03 M-L7",
+          "7.100 MHz",
+          "1.10 Vrms (±0.05 Vrms)"
+        ],
+        [
+          "02-04 M-L14",
+          "14.200 MHz",
+          "1.10 Vrms (±0.05 Vrms)"
+        ],
+        [
+          "02-05 M-L21",
+          "21.200 MHz",
+          "1.0 Vrms (±0.05 Vrms)"
+        ],
+        [
+          "02-06 M-L28",
+          "28.700 MHz",
+          "1.0 Vrms (±0.05 Vrms)"
+        ],
+        [
+          "02-07 M-L50",
+          "50.100 MHz",
+          "0.6 Vrms (+0.05 Vrms/–0.1 Vrms)"
+        ]
+      ],
+      "page": 22
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press and hold in the [MENU] button for 2 seconds to save the new setting and exit from the alignment mode."
+      ],
+      "page": 22
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "2nd-3rd-local-level-adjustment",
+      "text": "2nd/3rd Local Level Adjustment",
+      "page": 22
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Set the following controls as indicated:\n[IPO] button: AMP1\n[ATT] button: OFF\n[FLT] button: THRU\n[R.FLT] button: AUTO\n[AGC] button: AUTO\n[RF GAIN] knob: Fully clockwise",
+        "Connect the RF millivoltmeter to TP3023 on the RX-1 Unit.",
+        "Adjust T3020 on the RX-1 Unit for maximum deflection on the RF millivoltmeter (more than +0.5 dBm)."
+      ],
+      "page": 22
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "if-transformer-adjustment",
+      "text": "IF Transformer Adjustment",
+      "page": 22
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Set the following controls as indicated:\n[IPO] button: AMP1\n[ATT] button: OFF\n[FLT] button: THRU\n[AGC] button: AUTO\n[RF GAIN] knob: Fully clockwise\n[MODE] button: CW",
+        "Set the Main Band (VFO-A) frequency to 14.200 MHz in the CW mode.",
+        "Connect the AF millivoltmeter and 4 Ohm dummy load to the EXT SP jack.",
+        "Connect the RF Signal Generator to the “ANT 1” jack, then set the output level to 0 dBµ at the 14.200 MHz.",
+        "Set the Roofing filter bandwidth to “3 kHz” by pressing the [R.FLT] Switch.",
+        "Adjust T3025, T3021 and T3018 on the RX-1 Unit in succession several times for maximum deflection on the AF millivoltmeter.\nIf the Main S-meter deflects while adjusting, reduce the RF Signal Generator output so that the Main S-meter does not deflect.",
+        "Set the Roofing filter bandwidth to “6 kHz” by pressing the [R.FLT] Switch.",
+        "Adjust T3032 and T3027 on the RX-1 Unit in succession several times for maximum deflection on the AF millivoltmeter.\nIf the Main S-meter deflects while adjusting, reduce the RF Signal Generator output so that the Main S-meter does not deflect.",
+        "Set the Roofing filter bandwidth to “15 kHz” by pressing the [R.FLT] Switch.",
+        "Adjust T3031 and T3026 on the RX-1 Unit in succession several times for maximum deflection on the AF millivoltmeter.\nIf the Main S-meter deflects while adjusting, reduce the RF Signal Generator output so that the Main S-meter does not deflect."
+      ],
+      "page": 22
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "mcf-adjustment",
+      "text": "MCF Adjustment",
+      "page": 23
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Set the following controls as indicated:\n[IPO] button: AMP2\n[ATT] button: OFF\n[FLT] button: THRU\n[R.FLT] button: AUTO\n[AGC] button: AUTO\n[RF GAIN] knob: Fully clockwise",
+        "Set the Main Band (VFO-A) frequency to 28.000 MHz in the FM-W mode.",
+        "Connect the AC millivoltmeter, SINAD meter, and 4 Ohm dummy load to the EXT SP jack.",
+        "Connect the RF Signal Generator to the “ANT 1” jack, then set the output level to 0 dBµ at 28.000 MHz.",
+        "Set the Roofing filter bandwidth to “15 kHz” by pressing the [R.FLT] button."
+      ],
+      "page": 23
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Adjust T3031,T3026, T3021 and T3018 on the RX-1 Unit in succession several times for maximum deflection on the SINAD meter.\nIf the Main S-meter deflects while adjusting, reduce the RF Signal Generator output so that the Main S-meter does not deflect.",
+        "Set the Main Band (VFO-A) frequency to 28.000 MHz in the AM mode, and set the IPO to “AMP2” by pressing the [IPO] button.",
+        "Set the Roofing filter bandwidth to “6 kHz” by pressing the [R.FLT] button, and set the IPO to “AMP2” by pressing the [IPO] button.",
+        "Set the RF Signal Generator output to +36 dBµ (AM: 1kHz, 30%) at 28.000 MHz.",
+        "Adjust T3032 and T3027 on the RX-1 Unit in succession several times for maximum deflection on the AF millivoltmeter.\nIf the Main S-meter deflects while adjusting, reduce the RF Signal Generator output so that the Main S-meter does not deflect."
+      ],
+      "page": 23
+    },
+    {
+      "type": "figure",
+      "src": "figures/alignment-p23-points.png",
+      "alt": "Board drawing marking the alignment points T3026, T3027, T3020, TP3023, T3018, T3021, T3025, TP3038, T3031, T3032 and TP3020.",
+      "caption": "RX-1 Unit (Receiver Section) Alignment Points",
+      "page": 23,
+      "transcribed": true
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "noise-blanker-circuit-adjustment",
+      "text": "Noise Blanker Circuit Adjustment",
+      "page": 24
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Set the following controls as indicated:\n[IPO] button: AMP1\n[ATT] button: OFF\n[R.FLT] button: AUTO\n[AGC] button: AUTO\n[NB] button: ON (for short-duration pulse noise) [NB] knob: 12 o' clock\n[RF GAIN] knob: Fully clockwise\n[VRF] button: THRU",
+        "Set the Main Band (VFO-A) frequency to 14.200 MHz in the CW mode.",
+        "Connect the DC voltmeter to TP3020 on the MAIN Unit.",
+        "Connect the RF Signal Generator to the “ANT 1” jack, then set the output level to 20 dBµ at 14.200 MHz.",
+        "Adjust T1019, T3023 and T3028 on the RX-1 Unit for minimum deflection on the DC voltmeter.",
+        "Turn the NB to “OFF” by pressing the [NB] button.",
+        "Disconnect the RF millivoltmeter from TP3020."
+      ],
+      "page": 24
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "if-trap-9mhz-adjustment",
+      "text": "IF Trap (9MHz) Adjustment",
+      "page": 24
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Set the following controls as indicated:\n[IPO] button: AMP2\n[ATT] button: OFF\n[R.FLT] button: AUTO\n[AGC] button: AUTO\n[RF GAIN] knob: Fully clockwise\n[VRF] button: THRU",
+        "Set the Main Band (VFO-A) frequency to 10.000 MHz in the CW mode.",
+        "Connect the AC millivoltmeter and 4 Ohm dummy load to the EXT SP jack.",
+        "Connect the RF Signal Generator to the “ANT 1” jack, then set the output level to 60 dBµ ~ 90 dBµ at 9.000 MHz.",
+        "Adjust T3005 on the MAIN Unit for minimum deflection on the AC millivoltmeter.\nIf the Main S-meter deflects while adjusting, reduce the RF Signal Generator output so that the Main S-meter does not deflect."
+      ],
+      "page": 24
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "if-out-adjustment",
+      "text": "IF OUT Adjustment",
+      "page": 24
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Set the following controls as indicated:\nMenu item: 109 RGEN IF OUT (ENABLE)\n[IPO] button: AMP2\n[ATT] button: OFF\n[R.FLT] button: AUTO\n[AGC] button: AUTO\n[RF GAIN] knob: Fully clockwise\n[VRF] button: THRU",
+        "Connect the RF millivoltmeter to TP3037 on the RX-1 Unit.",
+        "Set the Main Band (VFO-A) frequency to 14.200 MHz in the CW mode.",
+        "Then set the output level to 80 dBµ ~ 100 dBµ at 14.200 MHz.",
+        "Adjust T3034 on the MAIN Unit for minimum deflection on the RF millivoltmeter.",
+        "Disconnect the RF millivoltmeter from TP3037."
+      ],
+      "page": 24
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "if-trap-scope-adjustment",
+      "text": "IF Trap (Scope) Adjustment",
+      "page": 24
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Set the following controls as indicated:\n[IPO] button: AMP2\n[ATT] button: OFF\n[R.FLT] button: AUTO\n[AGC] button: AUTO\n[RF GAIN] knob: Fully clockwise\n[VRF] button: THRU",
+        "Set the Main Band (VFO-A) frequency to 40.455 MHz in the CW mode.",
+        "Disconnect the coaxial cable from J3015 on the RX-1 Unit, then connect the RF millivoltmeter to J3015.",
+        "Connect the RF Signal Generator to the “ANT 1” jack, then set the output level to 100 dBµ ~ 130 dBµ at 40.455 MHz.",
+        "Adjust T3003 on the MAIN Unit for maximum deflection on the RF millivoltmeter.",
+        "Disconnect the RF millivoltmeter from J3015, then re-connect the coaxial cable to J3015."
+      ],
+      "page": 24
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "rf-agc-adjustment",
+      "text": "RF AGC Adjustment",
+      "page": 25
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Set the following controls as indicated:\n[ANT 1/2] button: ANT 1\n[IPO] button: AMP1\n[ATT] button: OFF\n[R.FLT] button: AUTO\n[AGC] button: AUTO\n[RF GAIN] knob: Fully clockwise\n[FLT] button: THRU\n[MODE] button: CW",
+        "Connect the RF Signal Generator to the “ANT 1” jack, and connect the Digital DC voltmeter (high-Z) to J3016 pin 5 on the RX-1 Unit.",
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Select the appropriate “Alignment Parameter” using the (VFO-A)[SELECT] knob per the chart below, then set the RF Signal Generator output to each frequency & level, and adjust the (VFO-B)[SELECT] knob for the corresponding DC voltmeter reading at each frequency."
+      ],
+      "page": 25
+    },
+    {
+      "type": "table",
+      "header": [
+        "Alignment Parameter",
+        "RF Signal Generator",
+        "VFO-A Frequency",
+        "DC Voltmeter"
+      ],
+      "rows": [
+        [
+          "03-01 M-RGC1.8",
+          "1.900 MHz, 76 dBµ",
+          "1.900 MHz",
+          "0.2 V (±0.05V)"
+        ],
+        [
+          "03-02 M-RGC3.5",
+          "3.750 MHz, 76 dBµ",
+          "3.750 MHz",
+          "0.2 V (±0.05V)"
+        ],
+        [
+          "03-03 M-RGC7",
+          "7.150 MHz, 76 dBµ",
+          "7.150 MHz",
+          "0.2 V (±0.05V)"
+        ],
+        [
+          "03-04 M-RGC10",
+          "10.125 MHz, 76 dBµ",
+          "10.125 MHz",
+          "0.2 V (±0.05V)"
+        ],
+        [
+          "03-05 M-RGC14",
+          "14.175 MHz, 76 dBµ",
+          "14.175 MHz",
+          "0.2 V (±0.05V)"
+        ],
+        [
+          "03-06 M-RGC18",
+          "18.117 MHz, 76 dBµ",
+          "18.117 MHz",
+          "0.2 V (±0.05V)"
+        ],
+        [
+          "03-07 M-RGC21",
+          "21.255 MHz, 76 dBµ",
+          "21.255 MHz",
+          "0.2 V (±0.05V)"
+        ],
+        [
+          "03-08 M-RGC24",
+          "24.940 MHz, 76 dBµ",
+          "24.940 MHz",
+          "0.2 V (±0.05V)"
+        ],
+        [
+          "03-09 M-RGC28",
+          "28.850 MHz, 76 dBµ",
+          "28.850 MHz",
+          "0.2 V (±0.05V)"
+        ],
+        [
+          "03-10 M-RGC50",
+          "52.000 MHz, 76 dBµ",
+          "52.000 MHz",
+          "0.2 V (±0.05V)"
+        ]
+      ],
+      "page": 25
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press and hold in the [MENU] button for 2 seconds to save the new setting and exit from the alignment mode."
+      ],
+      "page": 25
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "if-gain-adjustment",
+      "text": "IF Gain Adjustment",
+      "page": 25
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Set the following controls as indicated:\n[IPO] button: AMP1\n[ATT] button: OFF\n[R.FLT] button: 3 kHz\n[AGC] button: AUTO\n[PITCH] knob: 700 Hz\n[RF GAIN] knob: Fully clockwise\n[FLT] button: THRU\n[MODE] button: CW",
+        "Connect the AC millivoltmeter and 4 Ohm dummy load to the EXT SP jack.",
+        "Connect the RF Signal Generator to the “ANT 1” jack, then set the output level to 36 dBµ at 1.900 MHz.",
+        "Set the Main Band (VFO-A) frequency to 1.900 MHz in the CW mode.",
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Adjust the Main [AF GAIN] knob so that the AC millivoltmeter reading is “0 dB.”",
+        "Select the appropriate “Alignment Parameter” using the (VFO-A)[SELECT] knob per the chart below, then set the RF Signal Generator output to each frequency & level, and adjust the (VFO-B)[SELECT] knob for the corresponding AC millivoltmeter reading at each frequency."
+      ],
+      "page": 25
+    },
+    {
+      "type": "table",
+      "header": [
+        "Alignment Parameter",
+        "RF Signal Generator",
+        "VFO-A Frequency",
+        "AC Millivoltmeter"
+      ],
+      "rows": [
+        [
+          "04-01 M-IGN1.8",
+          "1.900 MHz, 10 dBµ",
+          "1.900 MHz",
+          "–1.5 dB (±0.5 dB)"
+        ],
+        [
+          "04-02 M-IGN3.5",
+          "3.750 MHz, 10 dBµ",
+          "3.750 MHz",
+          "–1.5 dB (±0.5 dB)"
+        ],
+        [
+          "04-03 M-IGN7",
+          "7.150 MHz, 10 dBµ",
+          "7.150 MHz",
+          "–1.5 dB (±0.5 dB)"
+        ],
+        [
+          "04-04 M-IGN10",
+          "10.125 MHz, 10 dBµ",
+          "10.125 MHz",
+          "–1.5 dB (±0.5 dB)"
+        ],
+        [
+          "04-05 M-IGN14",
+          "14.175 MHz, 10 dBµ",
+          "14.175 MHz",
+          "–1.5 dB (±0.5 dB)"
+        ],
+        [
+          "04-06 M-IGN18",
+          "18.117 MHz, 10 dBµ",
+          "18.117 MHz",
+          "–1.5 dB (±0.5 dB)"
+        ],
+        [
+          "04-07 M-IGN21",
+          "21.255 MHz, 10 dBµ",
+          "21.255 MHz",
+          "–1.5 dB (±0.5 dB)"
+        ],
+        [
+          "04-08 M-IGN24",
+          "24.940 MHz, 10 dBµ",
+          "24.940 MHz",
+          "–1.5 dB (±0.5 dB)"
+        ],
+        [
+          "04-09 M-IGN28",
+          "28.850 MHz, 10 dBµ",
+          "28.850 MHz",
+          "–1.5 dB (±0.5 dB)"
+        ],
+        [
+          "04-10 M-IGN50",
+          "52.000 MHz, 10 dBµ",
+          "52.000 MHz",
+          "–1.5 dB (±0.5 dB)"
+        ]
+      ],
+      "page": 25
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press and hold in the [MENU] button for 2 seconds to save the new setting and exit from the alignment mode."
+      ],
+      "page": 25
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "s-meter-adjustment",
+      "text": "S-meter Adjustment",
+      "page": 26
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Set the following controls as indicated:\n[IPO] button: AMP1\n[ATT] button: OFF\n[R.FLT] button: 3 kHz\n[AGC] button: AUTO\n[RF GAIN] knob: Fully clockwise\n[FLT] button: THRU",
+        "Connect the RF Signal Generator to the “ANT 1” jack, then set the frequency to 14.200 MHz.",
+        "Set the Main Band (VFO-A) frequency to 14.200 MHz in the CW mode.",
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Select the appropriate “Alignment Parameter” using the (VFO-A)[SELECT] knob per the chart below, then set the RF Signal Generator output to each level, and adjust the (VFO-B)[SELECT] knob for the corresponding Main S-meter deflection, then press the [ENT] key to save the new setting at each frequency."
+      ],
+      "page": 26
+    },
+    {
+      "type": "table",
+      "header": [
+        "Alignment Parameter",
+        "RF Signal Generator",
+        "Main S-meter"
+      ],
+      "rows": [
+        [
+          "05-01 M-S0",
+          "OFF",
+          "S-0"
+        ],
+        [
+          "05-02 M-S1",
+          "14 dBµ",
+          "S-1"
+        ],
+        [
+          "05-03 M-S5",
+          "24 dBµ",
+          "S-5"
+        ],
+        [
+          "05-04 M-S7",
+          "30 dBµ",
+          "S-7"
+        ],
+        [
+          "05-05 M-S9",
+          "36 dBµ",
+          "S-9"
+        ],
+        [
+          "05-06 M-S10",
+          "46 dBµ",
+          "S-9+10dB"
+        ],
+        [
+          "05-07 M-S20",
+          "56 dBµ",
+          "S-9+20dB"
+        ],
+        [
+          "05-08 M-S30",
+          "66 dBµ",
+          "S-9+30dB"
+        ],
+        [
+          "05-09 M-S40",
+          "76 dBµ",
+          "S-9+40dB"
+        ],
+        [
+          "05-10 M-S50",
+          "86 dBµ",
+          "S-9+50dB"
+        ],
+        [
+          "05-11 M-S60",
+          "96 dBµ",
+          "S-9+60dB"
+        ]
+      ],
+      "page": 26
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press and hold in the [MENU] button for 2 seconds to save the new setting and exit from the alignment mode."
+      ],
+      "page": 26
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "filter-gain-adjustment",
+      "text": "FILTER Gain Adjustment",
+      "page": 26
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Set the following controls as indicated:\n[IPO] button: AMP1\n[ATT] button: OFF\n[R.FLT] button: 3 kHz\n[AGC] button: AUTO\n[RF GAIN] knob: Fully clockwise\n[FLT] button: THRU",
+        "Connect the AF millivoltmeter to the “ANT 1” jack, then set the frequency to 14.200 MHz.",
+        "Set the Main Band (VFO-A) frequency to 14.200 MHz in the CW mode.",
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Select the appropriate “Alignment Parameter” using the (VFO-A)[SELECT] knob per the chart below, then set the RF Signal Generator output to each level, and adjust the (VFO-B)[SELECT] knob for the corresponding Main S-meter deflection, then press the [ENT] key to save the new setting at each frequency."
+      ],
+      "page": 26
+    },
+    {
+      "type": "table",
+      "header": [
+        "Alignment Parameter",
+        "Roofing Filter",
+        "AF Signal Generator"
+      ],
+      "rows": [
+        [
+          "06-01 M-RF300",
+          "300 Hz",
+          "0 dB (±0.5 dB)"
+        ],
+        [
+          "06-02 M-RF600",
+          "600 Hz",
+          "0 dB (±0.5 dB)"
+        ],
+        [
+          "06-03 M-RF3k",
+          "3 kHz",
+          "Confirm 0 dB"
+        ],
+        [
+          "05-04 M-RF6k",
+          "6 kHz",
+          "0 dB (±0.5 dB)"
+        ],
+        [
+          "06-05 M-RF15k",
+          "15 kHz",
+          "0 dB (±0.5 dB)"
+        ]
+      ],
+      "page": 26
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "Site note",
+      "text": "The table prints “05-04 M-RF6k” between 06-03 and 06-05, so 06-04 appears to be meant. 05-04 is also the number of M-S7 in the S-meter table above.",
+      "by": {
+        "author": {
+          "name": "FTDX5000MP Information Repository"
+        },
+        "url": "/about",
+        "title": "Site note"
+      },
+      "page": 26
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press and hold in the [MENU] button for 2 seconds to save the new setting and exit from the alignment mode."
+      ],
+      "page": 26
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "fm-gain-adjustment",
+      "text": "FM Gain Adjustment",
+      "page": 27
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Set the following controls as indicated:\n[IPO] button: AMP1\n[ATT] button: OFF\n[R.FLT] button: 15 kHz\n[AGC] button: AUTO\n[RF GAIN] knob: Fully clockwise\n[FLT] button: THRU",
+        "Set the RF Signal Generator to 12 dBµ at 28.8500 MHz with ±3.5 kHz deviation FM modulation of a 1 kHz audio signal.",
+        "Set the Main Band (VFO-A) frequency to 28.850 MHz in the FM-W mode.",
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode.",
+        "Rotate the (VFO-A)[SELECT] knob to select the alignment parameter “07-01 M-FMG28.”",
+        "Rotate the (VFO-B)[SELECT] knob so that the Main S-meter reading is “S-3.”",
+        "Press and hold in the [MENU] button for 2 seconds to save the new setting and exit from the alignment mode.",
+        "Set the RF Signal Generator to 12 dBµ at 52.000 MHz with ±3.5 kHz deviation FM modulation of a 1 kHz audio signal.",
+        "Set the Main Band (VFO-A) frequency to 52.000 MHz in the FM-W mode.",
+        "Press and hold in the [1(1.8)], [2(3.5)], and [3(7)] keys, while turning the radio on, to enter the alignment mode again.",
+        "Rotate the Main Tuning Dial knob to select the alignment parameter “07-02 M-FMG50.”",
+        "Rotate the [SUB(VFO-B)] knob so that the Main S-meter reading is “S-3.”",
+        "Press and hold in the [MENU] button for 2 seconds to save the new setting and exit from the alignment mode."
+      ],
+      "page": 27
+    }
+  ]
+}

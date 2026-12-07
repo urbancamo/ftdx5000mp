@@ -41,7 +41,8 @@ export type Block = (
   /** `start` continues a numbered procedure after a block placed between its steps. */
   | { type: 'list'; ordered: boolean; start?: number; items: Inline[] }
   /** A boxed aside. `label` keeps the source's own word ("Advice", "Note", "Important Note"); text, items or both. */
-  | { type: 'note'; tone: 'note' | 'caution' | 'warning' | 'tip'; label?: string; text?: Inline; items?: Inline[] }
+  /** `by` marks a note added to the source by someone else (an erratum): never the source's own words. */
+  | { type: 'note'; tone: 'note' | 'caution' | 'warning' | 'tip'; label?: string; text?: Inline; items?: Inline[]; by?: Attribution }
   | { type: 'table'; caption?: Inline; header: Inline[]; rows: Inline[][]; footnotes?: Inline[] }
   | { type: 'figure'; src: string; alt: string; caption?: Inline }
   | { type: 'quote'; text: Inline; cite?: Attribution }
@@ -65,6 +66,8 @@ export interface Document {
   /** Heading path for context in chunks and search results: ["Operation", "CW", "Keyer"]. */
   path: string[];
   blocks: Block[];
+  /** Another document to prefer where the two differ (an older printing of the same facts). Shown with this one. */
+  defersTo?: { title: string; url: string };
   /** Manual sections a community document is about, so the viewer can link "community notes" to them. */
   relatesTo?: string[];
 }

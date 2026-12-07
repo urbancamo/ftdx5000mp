@@ -1,0 +1,22 @@
+{"id":"technical-supplement/parts-vr-a","collection":"technical-supplement","attribution":{"author":{"name":"Vertex Standard Co., Ltd.","url":"https://www.yaesu.com"},"url":"/parts/vr-a","title":"FTDX5000 Technical Supplement — VR-A Unit Parts List","container":{"title":"FTDX5000 Series Technical Supplement (EH036H90C)","url":"/library/technical-supplement"}},"unit":"VR-A","pages":[229],"parts":[
+{"ref":"C8001","description":"CHIP TA.CAP.","value":"1uF","rating":"35V","maker":"TEESVA1V105M8R","partNumber":"K78160032","lot":"1-","side":"A","grid":"C1","page":229},
+{"ref":"C8008","description":"CHIP CAP.","value":"0.1uF","rating":"16V","tolerance":"B","maker":"GRM188B11C104KA01D","partNumber":"K22124805","lot":"1-","side":"A","grid":"E1","page":229},
+{"ref":"C8009","description":"CHIP CAP.","value":"0.01uF","rating":"50V","tolerance":"B","maker":"GRM188B11H103KA01D","partNumber":"K22174823","lot":"1-","side":"A","grid":"C1","page":229},
+{"ref":"C8010","description":"CHIP CAP.","value":"0.01uF","rating":"50V","tolerance":"B","maker":"GRM188B11H103KA01D","partNumber":"K22174823","lot":"1-","side":"A","grid":"C1","page":229},
+{"ref":"C8011","description":"CHIP CAP.","value":"0.01uF","rating":"50V","tolerance":"B","maker":"GRM188B11H103KA01D","partNumber":"K22174823","lot":"1-","side":"A","grid":"D1","page":229},
+{"ref":"C8012","description":"CHIP CAP.","value":"0.01uF","rating":"50V","tolerance":"B","maker":"GRM188B11H103KA01D","partNumber":"K22174823","lot":"1-","side":"A","grid":"D1","page":229},
+{"ref":"C8013","description":"CHIP CAP.","value":"0.01uF","rating":"50V","tolerance":"B","maker":"GRM188B11H103KA01D","partNumber":"K22174823","lot":"1-","side":"A","grid":"E1","page":229},
+{"ref":"C8014","description":"CHIP CAP.","value":"0.01uF","rating":"50V","tolerance":"B","maker":"GRM188B11H103KA01D","partNumber":"K22174823","lot":"1-","side":"A","grid":"E1","page":229},
+{"ref":"D8001","description":"DIODE","maker":"BAS316","partNumber":"G2070716","lot":"1-","side":"A","grid":"A1","page":229},
+{"ref":"J8001","description":"CONNECTOR","maker":"9637S-20-Y905","partNumber":"P1091199","lot":"1-","side":"A","grid":"C2","page":229},
+{"ref":"R8001","description":"CHIP RES.","value":"470","rating":"1/16W","tolerance":"5%","maker":"RMC1/16 471JATP","partNumber":"J24185471","lot":"1-","side":"A","grid":"C1","page":229},
+{"ref":"R8002","description":"CHIP RES.","value":"470","rating":"1/16W","tolerance":"5%","maker":"RMC1/16 471JATP","partNumber":"J24185471","lot":"1-","side":"A","grid":"C1","page":229},
+{"ref":"R8003","description":"CHIP RES.","value":"470","rating":"1/16W","tolerance":"5%","maker":"RMC1/16 471JATP","partNumber":"J24185471","lot":"1-","side":"A","grid":"D1","page":229},
+{"ref":"R8004","description":"CHIP RES.","value":"470","rating":"1/16W","tolerance":"5%","maker":"RMC1/16 471JATP","partNumber":"J24185471","lot":"1-","side":"A","grid":"D1","page":229},
+{"ref":"R8005","description":"CHIP RES.","value":"470","rating":"1/16W","tolerance":"5%","maker":"RMC1/16 471JATP","partNumber":"J24185471","lot":"1-","side":"A","grid":"E1","page":229},
+{"ref":"R8006","description":"CHIP RES.","value":"470","rating":"1/16W","tolerance":"5%","maker":"RMC1/16 471JATP","partNumber":"J24185471","lot":"1-","side":"A","grid":"E1","page":229},
+{"ref":"S8001","description":"ROTARY SWITCH","maker":"SRBM160700","partNumber":"N0190189","lot":"1-","side":"A","grid":"A1","page":229},
+{"ref":"VR8001","description":"POT.","maker":"RK0972210-F25-C0-B103","partNumber":"J62800144","lot":"1-","side":"A","grid":"B1","page":229},
+{"ref":"VR8002","description":"POT.","maker":"RK0972210-F25-C0-B103","partNumber":"J62800144","lot":"1-","side":"A","grid":"D1","page":229},
+{"ref":"VR8003","description":"POT.","maker":"RK0972210-F25-C0-B103","partNumber":"J62800144","lot":"1-","side":"A","grid":"E1","page":229}
+]}

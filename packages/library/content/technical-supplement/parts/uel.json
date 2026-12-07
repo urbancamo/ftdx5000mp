@@ -1,0 +1,20 @@
+{"id":"technical-supplement/parts-uel","collection":"technical-supplement","attribution":{"author":{"name":"Vertex Standard Co., Ltd.","url":"https://www.yaesu.com"},"url":"/parts/uel","title":"FTDX5000 Technical Supplement — UEL Unit Parts List","container":{"title":"FTDX5000 Series Technical Supplement (EH036H90C)","url":"/library/technical-supplement"}},"unit":"UEL","pages":[269],"parts":[
+{"ref":"C8901","description":"CHIP CAP.","value":"1uF","rating":"25V","tolerance":"B","maker":"GRM21BB31E105KA98L","partNumber":"K22140826","lot":"1-","side":"A","grid":"A1","page":269},
+{"ref":"C8902","description":"CHIP CAP.","value":"0.1uF","rating":"16V","tolerance":"B","maker":"GRM188B11C104KA01D","partNumber":"K22124805","lot":"1-","side":"A","grid":"A1","page":269},
+{"ref":"C8903","description":"CHIP CAP.","value":"1uF","rating":"25V","tolerance":"B","maker":"GRM21BB31E105KA98L","partNumber":"K22140826","lot":"1-","side":"A","grid":"E1","page":269},
+{"ref":"C8904","description":"CHIP TA.CAP.","value":"10uF","rating":"25V","maker":"TEESVC1E106M12R","partNumber":"K78140021","lot":"1-","side":"A","grid":"C1","page":269},
+{"ref":"C8905","description":"CHIP TA.CAP.","value":"10uF","rating":"25V","maker":"TEESVC1E106M12R","partNumber":"K78140021","lot":"1-","side":"A","grid":"D1","page":269},
+{"ref":"C8906","description":"CHIP CAP.","value":"0.1uF","rating":"16V","tolerance":"B","maker":"GRM188B11C104KA01D","partNumber":"K22124805","lot":"1-","side":"A","grid":"D1","page":269},
+{"ref":"C8907","description":"CHIP CAP.","value":"1uF","rating":"25V","tolerance":"B","maker":"GRM21BB31E105KA98L","partNumber":"K22140826","lot":"1-","side":"A","grid":"G1","page":269},
+{"ref":"C8908","description":"CHIP CAP.","value":"0.1uF","rating":"16V","tolerance":"B","maker":"GRM188B11C104KA01D","partNumber":"K22124805","lot":"1-","side":"A","grid":"G1","page":269},
+{"ref":"D8901","description":"DIODE","maker":"HZU2.0BTRF","partNumber":"G2070844","lot":"1-","side":"A","grid":"G1","page":269},
+{"ref":"D8902","description":"DIODE","maker":"HZU2.0BTRF","partNumber":"G2070844","lot":"1-","side":"A","grid":"E1","page":269},
+{"ref":"D8903","description":"DIODE","maker":"HZU2.0BTRF","partNumber":"G2070844","lot":"1-","side":"A","grid":"B1","page":269},
+{"ref":"J8901","description":"CONNECTOR","maker":"24FLT-SM2-TB(LF)(SN)(M)","partNumber":"P1091128","lot":"1-","side":"A","grid":"D1","page":269},
+{"ref":"J8902","description":"CONNECTOR","maker":"FF12-23A-R11B","partNumber":"P1091379","lot":"1-","side":"A","grid":"G1","page":269},
+{"ref":"J8903","description":"CONNECTOR","maker":"FF12-23A-R11B","partNumber":"P1091379","lot":"1-","side":"A","grid":"D1","page":269},
+{"ref":"J8904","description":"CONNECTOR","maker":"FF12-23A-R11B","partNumber":"P1091379","lot":"1-","side":"A","grid":"B1","page":269},
+{"ref":"R8901","description":"CHIP RES.","value":"68k","rating":"1/16W","tolerance":"5%","maker":"RMC1/16 683JATP","partNumber":"J24185683","lot":"1-","side":"A","grid":"G1","page":269},
+{"ref":"R8902","description":"CHIP RES.","value":"68k","rating":"1/16W","tolerance":"5%","maker":"RMC1/16 683JATP","partNumber":"J24185683","lot":"1-","side":"A","grid":"E1","page":269},
+{"ref":"R8903","description":"CHIP RES.","value":"68k","rating":"1/16W","tolerance":"5%","maker":"RMC1/16 683JATP","partNumber":"J24185683","lot":"1-","side":"A","grid":"B1","page":269}
+]}

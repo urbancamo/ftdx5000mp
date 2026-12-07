@@ -18,6 +18,10 @@ export interface Publication {
   publisher: Author;
   /** One or two sentences for the library page. */
   description: string;
+  /** Where its parts lists are browsed, for a publication that has them. */
+  partsUrl?: string;
+  /** The publisher's PDF, where the site offers it (copied by apps/web/scripts/sync-figures.mjs). */
+  pdf?: { url: string; size: string };
 }
 
 const YAESU: Author = { name: 'Yaesu Musen Co., Ltd.', url: 'https://www.yaesu.com' };
@@ -55,6 +59,19 @@ export const PUBLICATIONS: Publication[] = [
     // company name then, so the link goes to Yaesu.
     publisher: VERTEX_STANDARD,
     description: 'The optional SM-5000 Station Monitor: installation, front and rear panels, the spectrum scope display modes, audio and display settings, and specifications.',
+  },
+  {
+    id: 'technical-supplement',
+    catalogId: 'ts',
+    title: 'FTDX5000 Series Technical Supplement',
+    shortTitle: 'FTDX5000 Technical Supplement',
+    edition: 'EH036H90C',
+    year: 2011,
+    // Its cover reads "©2011 VERTEX STANDARD CO., LTD.": credited as printed, like the station monitor manual.
+    publisher: VERTEX_STANDARD,
+    description: 'The service manual: introduction, specifications and alignment procedures, and the parts lists of every board unit with each part’s position on its board.',
+    partsUrl: '/parts',
+    pdf: { url: '/library/technical-supplement/yaesu_ftdx5000_sm.pdf', size: '35 MB' },
   },
 ];
 
