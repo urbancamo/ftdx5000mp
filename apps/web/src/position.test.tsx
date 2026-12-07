@@ -102,4 +102,12 @@ describe("the reading position", () => {
     expect(img).toHaveAttribute("width", "1133");
     expect(img).toHaveAttribute("height", "1308");
   });
+
+  it("hands scroll restoring back to the browser on leaving a section", async () => {
+    window.history.scrollRestoration = "auto";
+    const { go } = await open(SECTION);
+    expect(window.history.scrollRestoration).toBe("manual");
+    await go("/ref/menu/143"); // any page that is not a section: the browser looks after its place on Back
+    expect(window.history.scrollRestoration).toBe("auto");
+  });
 });

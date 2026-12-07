@@ -26,6 +26,9 @@ ignored `work/` folders. Update it or delete it once it is out of date.
   "Loading…" indefinitely if its section fails to download; no automated test of the narrow layout.
 - Stage 2, page references (69 links), the Back fix and held figure space are built on branch `hyperlinks-pages`: not
   merged, pushed or released. `stage-2-sample.md` lists every link. Then `pnpm release minor` (no index sync).
+- Left for later from the stage 2 review (none new with stage 2): reloading a section opens it at the top; a mangled
+  address such as `#%E0` breaks the section page; item pages (`/ref/…`) open at the top even on Back; a page reached by
+  a link from far down a section can open part-way down instead of at the top (seen on the home page).
 - Stages 3–9 (controls, connectors, accessories, features, display indications, modes, parts) get a
   plan each, after the one before is accepted. Schematics are parked as a future feature.
 

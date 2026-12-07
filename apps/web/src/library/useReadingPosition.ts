@@ -18,6 +18,8 @@ export function useReadingPosition(ready: boolean): void {
   // A layout effect, so the listener is gone before a shorter next page can move the window and overwrite the place.
   useLayoutEffect(() => {
     if (!ready) return;
+    // Only while a section is shown: the mode belongs to the history entry and new entries inherit it, so left on it
+    // would stop the browser restoring the place on the site's other pages.
     window.history.scrollRestoration = "manual";
     const held = type === "POP" ? positions.get(entry) : undefined;
     const target = hash ? document.getElementById(decodeURIComponent(hash.slice(1))) : null;
@@ -27,6 +29,9 @@ export function useReadingPosition(ready: boolean): void {
 
     const keep = () => { positions.set(entry, window.scrollY); };
     window.addEventListener("scroll", keep);
-    return () => window.removeEventListener("scroll", keep);
+    return () => {
+      window.removeEventListener("scroll", keep);
+      window.history.scrollRestoration = "auto";
+    };
   }, [ready, entry, hash, type]);
 }
