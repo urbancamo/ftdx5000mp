@@ -18,6 +18,13 @@ ignored `work/` folders. Update it or delete it once it is out of date.
   be given (recorded in `docs/CATALOG.md` and `docs/requirements/groupsio/requirements.md`). Record who agreed, when and
   any conditions there when it arrives; also ask them for the group's guidelines.
 
+## Hyperlinking (`docs/requirements/hyperlink/`)
+
+- Stage 1, menu items, is built on branch `hyperlinks`: not merged, pushed or released. Before release the owner reads a
+  sample of the links; then `pnpm release minor` from a clean `main` (no index sync: content is unchanged).
+- Stages 2–9 (page references, controls, connectors, accessories, features, display indications, modes, parts) get a
+  plan each, after the one before is accepted. Schematics are parked as a future feature.
+
 ## Technical Supplement (plan in `docs/requirements/convert-manual/service-manual-plan.md`)
 
 - Awaiting human review, the alignment procedures first: a wrong setting there could affect a radio. Five places where
@@ -26,8 +33,7 @@ ignored `work/` folders. Update it or delete it once it is out of date.
   "matters less"). Holding Ask more strictly to the text for procedures is an open question.
 - "All assets should be available as a separate downloadable item" (the requirements): only the service manual's PDF
   is offered so far.
-- Not agreed yet: finding parts on the schematics, exact positions on boards, following connections. New requirements
-  to look at: `docs/requirements/convert-manual/hyperlink.md`.
+- Not agreed yet: finding parts on the schematics (parked), exact positions on boards, following connections.
 
 ## groups.io work (`packages/source-groupsio`, plan in `docs/requirements/groupsio/plan.md`)
 

@@ -17,7 +17,12 @@ export function RefLink({ span, children }: { span: LinkSpan; children: ReactNod
 
   useEffect(() => {
     if (!open) return;
-    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") setOpen(false); };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      // Focus inside the summary goes back to the word, not to the top of the page when the summary goes.
+      if (wrap.current?.contains(document.activeElement)) wrap.current.querySelector<HTMLAnchorElement>("a.ref")?.focus();
+      setOpen(false);
+    };
     const onPress = (e: PointerEvent) => { if (!wrap.current?.contains(e.target as Node)) setOpen(false); };
     document.addEventListener("keydown", onKey);
     document.addEventListener("pointerdown", onPress);

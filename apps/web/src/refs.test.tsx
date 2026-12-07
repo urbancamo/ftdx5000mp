@@ -1,4 +1,4 @@
-import { fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { act, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { RefLink } from "./library/RefLink";
 import { createMemoryRouter, RouterProvider } from "react-router";
 import { Inline } from "./library/Inline";
@@ -74,6 +74,17 @@ describe("the summary of a linked item", () => {
     expect(screen.getByRole("link", { name: "Everything about this item" })).toHaveAttribute("href", "/ref/menu/143");
     fireEvent.keyDown(link, { key: "Escape" });
     expect(screen.queryByRole("dialog")).toBeNull();
+  });
+
+  it("returns focus to the word when Escape is pressed inside the summary", () => {
+    const { container } = word();
+    const link = container.querySelector<HTMLAnchorElement>("a.ref")!;
+    act(() => link.focus());
+    const onward = screen.getByRole("link", { name: "Everything about this item" });
+    act(() => onward.focus());
+    fireEvent.keyDown(onward, { key: "Escape" });
+    expect(screen.queryByRole("dialog")).toBeNull();
+    expect(document.activeElement).toBe(link);
   });
 
   it("opens on mouse hover and closes when the pointer leaves", () => {
