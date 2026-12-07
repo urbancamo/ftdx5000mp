@@ -1,4 +1,5 @@
-import { render, waitFor } from "@testing-library/react";
+import { fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { RefLink } from "./library/RefLink";
 import { createMemoryRouter, RouterProvider } from "react-router";
 import { Inline } from "./library/Inline";
 import { SectionPage } from "./pages/SectionPage";
@@ -52,5 +53,52 @@ describe("links in the text", () => {
     const { container } = at("/library/operating-manual/menu-groups-5", <SectionPage />);
     await waitFor(() => expect(container.querySelector("#menu-143")).not.toBeNull(), { timeout: 5000 });
     expect(container.querySelector("a.ref")).toBeNull();
+  });
+});
+
+const NOTE = "The manual prints 142; the item with this name is 143 (site note).";
+const word = () => inRouter(<p>See <RefLink span={{ ...SPAN, note: NOTE }}>143 TUN DIAL STP</RefLink>.</p>);
+
+describe("the summary of a linked item", () => {
+  it("opens on focus with the item, its note and what there is, and closes on Escape", async () => {
+    const { container } = word();
+    const link = container.querySelector("a.ref")!;
+    expect(screen.queryByRole("dialog")).toBeNull();
+    fireEvent.focus(link);
+    const dialog = await screen.findByRole("dialog", { name: "Menu item 143 · TUN DIAL STP" }, { timeout: 5000 });
+    expect(dialog).toHaveTextContent(NOTE);
+    expect(dialog).toHaveTextContent("Description · Menu list entry");
+    expect(dialog).toHaveTextContent(/Mentioned in \d+ sections?/);
+    expect(screen.getByRole("link", { name: "Everything about this item" })).toHaveAttribute("href", "/ref/menu/143");
+    fireEvent.keyDown(link, { key: "Escape" });
+    expect(screen.queryByRole("dialog")).toBeNull();
+  });
+
+  it("opens on mouse hover and closes when the pointer leaves", () => {
+    const { container } = word();
+    const wrap = container.querySelector(".ref-wrap")!;
+    fireEvent.pointerOver(wrap, { pointerType: "mouse" });
+    expect(screen.getByRole("dialog")).toBeInTheDocument();
+    fireEvent.pointerOut(wrap, { pointerType: "mouse" });
+    expect(screen.queryByRole("dialog")).toBeNull();
+  });
+
+  it("opens on a touch tap without leaving the page, and closes on a tap elsewhere", () => {
+    const { container, router } = word();
+    const link = container.querySelector("a.ref")!;
+    fireEvent.pointerDown(link, { pointerType: "touch" });
+    fireEvent.click(link);
+    expect(screen.getByRole("dialog")).toBeInTheDocument();
+    expect(router.state.location.pathname).toBe("/");
+    fireEvent.pointerDown(document.body, { pointerType: "touch" });
+    expect(screen.queryByRole("dialog")).toBeNull();
+  });
+
+  it.each(["mouse", "keyboard"])("follows the link on %s activation", async (how) => {
+    const { container, router } = word();
+    const link = container.querySelector("a.ref")!;
+    if (how === "mouse") fireEvent.pointerDown(link, { pointerType: "mouse" });
+    fireEvent.click(link);
+    await waitFor(() => expect(router.state.location.pathname).toBe("/ref/menu/143"));
   });
 });
