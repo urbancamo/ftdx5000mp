@@ -69,7 +69,7 @@ export const PUBLICATIONS: Publication[] = [
     year: 2011,
     // Its cover reads "©2011 VERTEX STANDARD CO., LTD.": credited as printed, like the station monitor manual.
     publisher: VERTEX_STANDARD,
-    description: 'The service manual: introduction, specifications and alignment procedures, and the parts lists of every board unit with each part’s position on its board.',
+    description: 'The service manual: introduction, specifications, exploded views, block, connection and circuit diagrams, parts layouts, alignment procedures, and the parts lists of every board unit with each part’s position on its board.',
     partsUrl: '/parts',
     pdf: { url: '/library/technical-supplement/yaesu_ftdx5000_sm.pdf', size: '35 MB' },
   },

@@ -61,3 +61,35 @@ describe('a note added by someone other than the author', () => {
     expect(blockText({ type: 'note', tone: 'note', text: 'Printed as 05-04.', by })).toBe('Note added by FTDX5000MP Information Repository, not part of the printed text:\nPrinted as 05-04.');
   });
 });
+
+describe('a heading with only a picture under it', () => {
+  it('still gets a chunk, saying it is a drawing, so that search and Ask can point to it', () => {
+    const doc: Document = {
+      id: 'p/s', source: 'manual', authority: 'official', collection: 'p', path: [],
+      attribution: { author: { name: 'A' }, url: '/library/p/s', title: 'Book — DSP Unit Circuit Diagram' },
+      blocks: [
+        { type: 'heading', level: 2, id: 'dsp-unit', text: 'DSP Unit', page: 211 },
+        { type: 'figure', src: 'figures/a.png', alt: 'the site’s description', page: 211 },
+        { type: 'heading', level: 2, id: 'empty', text: 'Nothing under this', page: 212 },
+      ],
+    };
+    expect(chunkDocument(doc)).toEqual([{
+      id: 'p/s#0', documentId: 'p/s', heading: ['Book — DSP Unit Circuit Diagram', 'DSP Unit'],
+      text: 'Book — DSP Unit Circuit Diagram › DSP Unit\n[A drawing, with no text to quote.]', anchor: 'dsp-unit', pages: [211],
+    }]);
+  });
+
+  it('adds none to a document that has words of its own', () => {
+    const doc: Document = {
+      id: 'p/s', source: 'manual', authority: 'official', collection: 'p', path: [],
+      attribution: { author: { name: 'A' }, url: '/library/p/s', title: 'T' },
+      blocks: [
+        { type: 'heading', level: 2, id: 'a', text: 'A', page: 1 },
+        { type: 'figure', src: 'figures/a.png', alt: 'x', page: 1 },
+        { type: 'heading', level: 2, id: 'b', text: 'B', page: 1 },
+        { type: 'p', text: 'Words.', page: 1 },
+      ],
+    };
+    expect(chunkDocument(doc).map((c) => c.anchor)).toEqual(['b']);
+  });
+});

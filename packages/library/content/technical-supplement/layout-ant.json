@@ -1,0 +1,138 @@
+{
+  "id": "technical-supplement/layout-ant",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/layout-ant",
+    "title": "FTDX5000 Technical Supplement — ANT Unit Parts Layout",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Parts Layouts"
+  ],
+  "pages": [
+    195,
+    196,
+    199,
+    200
+  ],
+  "reviewed": false,
+  "figures": {
+    "layouts/p195.png": {
+      "page": 195,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p196.png": {
+      "page": 196,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p199.png": {
+      "page": 199,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p200.png": {
+      "page": 200,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ant-unit-lot-1-20",
+      "text": "ANT Unit (Lot. 1 ~ 20)",
+      "page": 195
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-a",
+      "text": "Parts Layout (Side A)",
+      "page": 195
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p195.png",
+      "alt": "Technical Supplement drawing: ANT Unit (Lot. 1 ~ 20), Parts Layout (Side A)",
+      "page": 195
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-b",
+      "text": "Parts Layout (Side B)",
+      "page": 196
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p196.png",
+      "alt": "Technical Supplement drawing: ANT Unit (Lot. 1 ~ 20), Parts Layout (Side B)",
+      "page": 196
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "ant-unit-lot-21",
+      "text": "ANT Unit (Lot. 21 ~ )",
+      "page": 199
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-a-2",
+      "text": "Parts Layout (Side A)",
+      "page": 199
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p199.png",
+      "alt": "Technical Supplement drawing: ANT Unit (Lot. 21 ~ ), Parts Layout (Side A)",
+      "page": 199
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-b-2",
+      "text": "Parts Layout (Side B)",
+      "page": 200
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p200.png",
+      "alt": "Technical Supplement drawing: ANT Unit (Lot. 21 ~ ), Parts Layout (Side B)",
+      "page": 200
+    }
+  ]
+}

@@ -29,7 +29,7 @@ export interface Pdf {
   /** Each word on the page with its box, in points from the top left. */
   pageWords(printed: number): Word[];
   /** Render one page (or a region of it, in pixels at `dpi`) to a PNG at `outBase`.png. */
-  renderPage(printed: number, outBase: string, dpi: number, crop?: { x: number; y: number; w: number; h: number }): void;
+  renderPage(printed: number, outBase: string, dpi: number, crop?: { x: number; y: number; w: number; h: number }, gray?: boolean): void;
 }
 
 export interface Word { text: string; x0: number; y0: number; x1: number; y1: number }
@@ -52,9 +52,10 @@ export function openPdf(info: PdfInfo): Pdf {
       return [...html.matchAll(/<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="([\d.]+)">([^<]*)<\/word>/g)]
         .map((m) => ({ x0: +m[1]!, y0: +m[2]!, x1: +m[3]!, y1: +m[4]!, text: unescape(m[5]!) }));
     },
-    renderPage: (printed, outBase, dpi, crop) => {
+    renderPage: (printed, outBase, dpi, crop, gray) => {
       const args = ['-f', String(pdfPage(printed)), '-l', String(pdfPage(printed)), '-r', String(dpi), '-png', '-singlefile'];
       if (crop) args.push('-x', String(crop.x), '-y', String(crop.y), '-W', String(crop.w), '-H', String(crop.h));
+      if (gray) args.push('-gray');
       execFileSync('pdftoppm', [...args, file, outBase]);
     },
   };

@@ -1,0 +1,219 @@
+{
+  "id": "technical-supplement/exploded-view",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/exploded-view",
+    "title": "FTDX5000 Technical Supplement — Exploded View",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Mechanical Drawings"
+  ],
+  "pages": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p005.png": {
+      "page": 5,
+      "box": [
+        255,
+        47,
+        1047,
+        760
+      ]
+    },
+    "figures/drawing-p006.png": {
+      "page": 6,
+      "box": [
+        22,
+        47,
+        1112,
+        766
+      ]
+    },
+    "figures/drawing-p007.png": {
+      "page": 7,
+      "box": [
+        67,
+        73,
+        1138,
+        761
+      ]
+    },
+    "figures/drawing-p008.png": {
+      "page": 8,
+      "box": [
+        78,
+        112,
+        922,
+        743
+      ]
+    },
+    "figures/drawing-p009.png": {
+      "page": 9,
+      "box": [
+        290,
+        76,
+        1129,
+        751
+      ]
+    },
+    "figures/drawing-p010.png": {
+      "page": 10,
+      "box": [
+        22,
+        70,
+        1132,
+        766
+      ]
+    },
+    "figures/drawing-p011.png": {
+      "page": 11,
+      "box": [
+        50,
+        93,
+        1148,
+        668
+      ]
+    },
+    "figures/drawing-p012.png": {
+      "page": 12,
+      "box": [
+        56,
+        85,
+        777,
+        740
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "exploded-view",
+      "text": "Exploded View",
+      "page": 5
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "case-assy",
+      "text": "Case ASSY",
+      "page": 5
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p005.png",
+      "alt": "Technical Supplement drawing: Exploded View, Case ASSY",
+      "page": 5
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "panel-assy-1-2",
+      "text": "Panel ASSY (1/2)",
+      "page": 6
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p006.png",
+      "alt": "Technical Supplement drawing: Exploded View, Panel ASSY (1/2)",
+      "page": 6
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "panel-assy-2-2",
+      "text": "Panel ASSY (2/2)",
+      "page": 7
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p007.png",
+      "alt": "Technical Supplement drawing: Exploded View, Panel ASSY (2/2)",
+      "page": 7
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "panel-frame-assy",
+      "text": "Panel Frame ASSY",
+      "page": 8
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p008.png",
+      "alt": "Technical Supplement drawing: Exploded View, Panel Frame ASSY",
+      "page": 8
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "chassis-assy-1-4",
+      "text": "CHASSIS ASSY (1/4)",
+      "page": 9
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p009.png",
+      "alt": "Technical Supplement drawing: Exploded View, CHASSIS ASSY (1/4)",
+      "page": 9
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "chassis-assy-2-4",
+      "text": "CHASSIS ASSY (2/4)",
+      "page": 10
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p010.png",
+      "alt": "Technical Supplement drawing: Exploded View, CHASSIS ASSY (2/4)",
+      "page": 10
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "chassis-assy-3-4",
+      "text": "CHASSIS ASSY (3/4)",
+      "page": 11
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p011.png",
+      "alt": "Technical Supplement drawing: Exploded View, CHASSIS ASSY (3/4)",
+      "page": 11
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "chassis-assy-4-4",
+      "text": "CHASSIS ASSY (4/4)",
+      "page": 12
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p012.png",
+      "alt": "Technical Supplement drawing: Exploded View, CHASSIS ASSY (4/4)",
+      "page": 12
+    }
+  ]
+}

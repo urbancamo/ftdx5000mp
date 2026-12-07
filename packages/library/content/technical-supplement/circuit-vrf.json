@@ -1,0 +1,60 @@
+{
+  "id": "technical-supplement/circuit-vrf",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/circuit-vrf",
+    "title": "FTDX5000 Technical Supplement — VRF Unit (VFO-B) Circuit Diagram",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Circuit Diagrams"
+  ],
+  "pages": [
+    85
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p085.png": {
+      "page": 85,
+      "box": [
+        79,
+        84,
+        1133,
+        755
+      ],
+      "dpi": 300,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vrf-unit-vfo-b",
+      "text": "VRF Unit (VFO-B)",
+      "page": 85
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram",
+      "text": "Circuit Diagram",
+      "page": 85
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p085.png",
+      "alt": "Technical Supplement drawing: VRF Unit (VFO-B), Circuit Diagram",
+      "page": 85
+    }
+  ]
+}

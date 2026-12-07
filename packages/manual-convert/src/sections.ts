@@ -100,6 +100,8 @@ export const SM_SECTIONS: SectionSpec[] = [
 export const TS_SECTIONS: SectionSpec[] = [
   { slug: 'introduction', title: 'Introduction', path: [], printed: [1, 1] },
   { slug: 'specifications', title: 'Specifications', path: [], printed: [2, 3] },
+  { slug: 'exploded-view', title: 'Exploded View', path: ['Mechanical Drawings'], printed: [5, 12] },
+  { slug: 'block-connection-diagrams', title: 'Block and Connection Diagrams', path: [], printed: [13, 16] },
   { slug: 'alignment-preparation', title: 'Introduction, Test Equipment and Preparation', path: ['Alignment'], printed: [17, 17] },
   { slug: 'alignment-meters', title: 'Analog Meter and Cooling Fan Adjustment', path: ['Alignment'], printed: [18, 19] },
   { slug: 'alignment-local', title: 'Local Adjustment', path: ['Alignment'], printed: [20, 21] },
@@ -109,7 +111,80 @@ export const TS_SECTIONS: SectionSpec[] = [
   { slug: 'alignment-pa-unit', title: 'PA-B Unit Adjustment', path: ['Alignment'], printed: [34, 35] },
   { slug: 'alignment-transmitter-mode', title: 'Transmitter Section Alignment Mode and Meter Adjustment', path: ['Alignment'], printed: [36, 42] },
   { slug: 'alignment-scp-unit', title: 'SCP Unit Adjustment', path: ['Alignment'], printed: [43, 44] },
+  { slug: 'circuit-trx', title: 'TRX Unit Circuit Diagram', path: ['Circuit Diagrams'], printed: [45, 54] },
+  { slug: 'circuit-vrf', title: 'VRF Unit (VFO-B) Circuit Diagram', path: ['Circuit Diagrams'], printed: [85, 85] },
+  { slug: 'circuit-bpf', title: 'BPF Unit Circuit Diagram', path: ['Circuit Diagrams'], printed: [91, 91] },
+  { slug: 'circuit-scp', title: 'SCP Unit Circuit Diagram', path: ['Circuit Diagrams'], printed: [99, 99] },
+  { slug: 'circuit-dvs', title: 'DVS Unit Circuit Diagram', path: ['Circuit Diagrams'], printed: [105, 105] },
+  { slug: 'circuit-rx-1', title: 'RX-1 Unit Circuit Diagram', path: ['Circuit Diagrams'], printed: [107, 115] },
+  { slug: 'circuit-local', title: 'LOCAL Unit Circuit Diagram', path: ['Circuit Diagrams'], printed: [133, 133] },
+  { slug: 'circuit-cntl', title: 'CNTL Unit Circuit Diagram', path: ['Circuit Diagrams'], printed: [149, 153] },
+  { slug: 'circuit-pa-b', title: 'PA-B Unit Circuit Diagram', path: ['Circuit Diagrams'], printed: [167, 167] },
+  { slug: 'circuit-tuner', title: 'TUNER Unit Circuit Diagram', path: ['Circuit Diagrams'], printed: [177, 181] },
+  { slug: 'circuit-tuner-c', title: 'TUNER-C Unit Circuit Diagram', path: ['Circuit Diagrams'], printed: [187, 187] },
+  { slug: 'circuit-ant', title: 'ANT Unit Circuit Diagram', path: ['Circuit Diagrams'], printed: [193, 197] },
+  { slug: 'circuit-vrf-a', title: 'VRF-A Unit (VFO-A) Circuit Diagram', path: ['Circuit Diagrams'], printed: [205, 205] },
+  { slug: 'circuit-dsp', title: 'DSP Unit Circuit Diagram', path: ['Circuit Diagrams'], printed: [211, 216] },
+  { slug: 'circuit-vr-a', title: 'VR-A Unit Circuit Diagram', path: ['Circuit Diagrams'], printed: [227, 227] },
+  { slug: 'circuit-vr-b', title: 'VR-B Unit Circuit Diagram', path: ['Circuit Diagrams'], printed: [231, 231] },
+  { slug: 'circuit-enc', title: 'ENC Unit Circuit Diagram', path: ['Circuit Diagrams'], printed: [235, 235] },
+  { slug: 'circuit-back-light', title: 'BACK-LIGHT Unit Circuit Diagram', path: ['Circuit Diagrams'], printed: [237, 237] },
+  { slug: 'circuit-sw-a', title: 'SW-A Unit Circuit Diagram', path: ['Circuit Diagrams'], printed: [239, 239] },
+  { slug: 'circuit-sw-b', title: 'SW-B Unit Circuit Diagram', path: ['Circuit Diagrams'], printed: [245, 245] },
+  { slug: 'circuit-sw-c', title: 'SW-C Unit Circuit Diagram', path: ['Circuit Diagrams'], printed: [251, 251] },
+  { slug: 'circuit-sw-d', title: 'SW-D Unit Circuit Diagram', path: ['Circuit Diagrams'], printed: [259, 259] },
+  { slug: 'circuit-jack', title: 'JACK Unit Circuit Diagram', path: ['Circuit Diagrams'], printed: [263, 263] },
+  { slug: 'circuit-mic', title: 'MIC Unit Circuit Diagram', path: ['Circuit Diagrams'], printed: [265, 265] },
+  { slug: 'circuit-uel', title: 'UEL Unit Circuit Diagram', path: ['Circuit Diagrams'], printed: [267, 267] },
+  { slug: 'circuit-link', title: 'LINK Unit Circuit Diagram', path: ['Circuit Diagrams'], printed: [271, 275] },
 ];
+
+/** The pages of each section that is made of drawings (see diagrams.ts). */
+export const DIAGRAM_PAGES: Record<string, number[]> = {
+  'exploded-view': [5, 6, 7, 8, 9, 10, 11, 12],
+  'block-connection-diagrams': [13, 14, 15, 16],
+  'circuit-trx': [45, 46, 49, 50, 53, 54],
+  'circuit-vrf': [85],
+  'circuit-bpf': [91],
+  'circuit-scp': [99],
+  'circuit-dvs': [105],
+  'circuit-rx-1': [107, 111, 115],
+  'circuit-local': [133],
+  'circuit-cntl': [149, 153],
+  'circuit-pa-b': [167],
+  'circuit-tuner': [177, 181],
+  'circuit-tuner-c': [187],
+  'circuit-ant': [193, 197],
+  'circuit-vrf-a': [205],
+  'circuit-dsp': [211, 212, 215, 216],
+  'circuit-vr-a': [227],
+  'circuit-vr-b': [231],
+  'circuit-enc': [235],
+  'circuit-back-light': [237],
+  'circuit-sw-a': [239],
+  'circuit-sw-b': [245],
+  'circuit-sw-c': [251],
+  'circuit-sw-d': [259],
+  'circuit-jack': [263],
+  'circuit-mic': [265],
+  'circuit-uel': [267],
+  'circuit-link': [271, 275],
+};
+
+/** The pages each unit's parts layout is printed on. The DVS unit's shares the page of its circuit diagram. */
+export const LAYOUT_PAGES: Record<string, number[]> = {
+  trx: [47, 48, 51, 52, 55, 56], vrf: [86], bpf: [93, 94], scp: [100], dvs: [105], 'rx-1': [109, 110, 113, 114, 117, 118],
+  local: [135, 136], cntl: [151, 152, 155, 156], 'pa-b': [169, 170], tuner: [179, 180, 183, 184], 'tuner-c': [189, 190],
+  ant: [195, 196, 199, 200], 'vrf-a': [206], dsp: [213, 214, 217, 218], 'vr-a': [228], 'vr-b': [232], enc: [236],
+  'back-light': [238], 'sw-a': [241, 242], 'sw-b': [247, 248], 'sw-c': [253, 254], 'sw-d': [260], jack: [264],
+  mic: [266], uel: [268], link: [273, 274, 277, 278],
+};
+
+// A parts layout section for each unit that has a circuit diagram, in the same order.
+TS_SECTIONS.push(...TS_SECTIONS.filter((s) => s.slug.startsWith('circuit-')).map((s): SectionSpec => {
+  const unit = s.slug.slice('circuit-'.length), pages = LAYOUT_PAGES[unit]!;
+  return { slug: `layout-${unit}`, title: s.title.replace('Circuit Diagram', 'Parts Layout'), path: ['Parts Layouts'], printed: [pages[0]!, pages.at(-1)!] };
+}));
 
 export function printedPages(s: SectionSpec): number[] {
   const out: number[] = [];

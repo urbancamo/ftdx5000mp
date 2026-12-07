@@ -48,7 +48,8 @@ Attribution: *Vertex Standard Co., Ltd., SM-5000 Station Monitor Operating Manua
 
 **`ts` — Technical Supplement.** *Status: published, with the PDF offered for download (owner's decision,
 2026-12-07).* Converted:
-introduction, specifications (the operating manual's take precedence), alignment, parts lists, parts-layout drawings;
+introduction, specifications (the operating manual's take precedence), exploded views, block, connection and circuit
+diagrams, alignment, parts lists, parts-layout drawings;
 not yet reviewed (see `requirements/convert-manual/service-manual-plan.md`). The
 service manual: specifications, exploded views, diagrams, alignment, and per board unit its schematics, parts layouts
 and parts lists. PDF page = the page number we cite (its own labels restart per chapter, e.g. “ALIGNMENT-1”). The

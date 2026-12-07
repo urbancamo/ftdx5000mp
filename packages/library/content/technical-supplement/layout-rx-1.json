@@ -1,0 +1,193 @@
+{
+  "id": "technical-supplement/layout-rx-1",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/layout-rx-1",
+    "title": "FTDX5000 Technical Supplement — RX-1 Unit Parts Layout",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Parts Layouts"
+  ],
+  "pages": [
+    109,
+    110,
+    113,
+    114,
+    117,
+    118
+  ],
+  "reviewed": false,
+  "figures": {
+    "layouts/p109.png": {
+      "page": 109,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p110.png": {
+      "page": 110,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p113.png": {
+      "page": 113,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p114.png": {
+      "page": 114,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p117.png": {
+      "page": 117,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p118.png": {
+      "page": 118,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "rx-1-unit-lot-1-3",
+      "text": "RX-1 Unit (Lot. 1 ~ 3)",
+      "page": 109
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-a",
+      "text": "Parts Layout (Side A)",
+      "page": 109
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p109.png",
+      "alt": "Technical Supplement drawing: RX-1 Unit (Lot. 1 ~ 3), Parts Layout (Side A)",
+      "page": 109
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-b",
+      "text": "Parts Layout (Side B)",
+      "page": 110
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p110.png",
+      "alt": "Technical Supplement drawing: RX-1 Unit (Lot. 1 ~ 3), Parts Layout (Side B)",
+      "page": 110
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "rx-1-unit-lot-4-7",
+      "text": "RX-1 Unit (Lot. 4 ~ 7)",
+      "page": 113
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-a-2",
+      "text": "Parts Layout (Side A)",
+      "page": 113
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p113.png",
+      "alt": "Technical Supplement drawing: RX-1 Unit (Lot. 4 ~ 7), Parts Layout (Side A)",
+      "page": 113
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-b-2",
+      "text": "Parts Layout (Side B)",
+      "page": 114
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p114.png",
+      "alt": "Technical Supplement drawing: RX-1 Unit (Lot. 4 ~ 7), Parts Layout (Side B)",
+      "page": 114
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "rx-1-unit-lot-8",
+      "text": "RX-1 Unit (Lot. 8 ~ )",
+      "page": 117
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-a-3",
+      "text": "Parts Layout (Side A)",
+      "page": 117
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p117.png",
+      "alt": "Technical Supplement drawing: RX-1 Unit (Lot. 8 ~ ), Parts Layout (Side A)",
+      "page": 117
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-b-3",
+      "text": "Parts Layout (Side B)",
+      "page": 118
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p118.png",
+      "alt": "Technical Supplement drawing: RX-1 Unit (Lot. 8 ~ ), Parts Layout (Side B)",
+      "page": 118
+    }
+  ]
+}

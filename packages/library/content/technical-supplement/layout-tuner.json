@@ -1,0 +1,138 @@
+{
+  "id": "technical-supplement/layout-tuner",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/layout-tuner",
+    "title": "FTDX5000 Technical Supplement — TUNER Unit Parts Layout",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Parts Layouts"
+  ],
+  "pages": [
+    179,
+    180,
+    183,
+    184
+  ],
+  "reviewed": false,
+  "figures": {
+    "layouts/p179.png": {
+      "page": 179,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p180.png": {
+      "page": 180,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p183.png": {
+      "page": 183,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p184.png": {
+      "page": 184,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "tuner-unit-lot-1-20",
+      "text": "TUNER Unit (Lot. 1 ~ 20)",
+      "page": 179
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-a",
+      "text": "Parts Layout (Side A)",
+      "page": 179
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p179.png",
+      "alt": "Technical Supplement drawing: TUNER Unit (Lot. 1 ~ 20), Parts Layout (Side A)",
+      "page": 179
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-b",
+      "text": "Parts Layout (Side B)",
+      "page": 180
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p180.png",
+      "alt": "Technical Supplement drawing: TUNER Unit (Lot. 1 ~ 20), Parts Layout (Side B)",
+      "page": 180
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "tuner-unit-lot-21",
+      "text": "TUNER Unit (Lot. 21 ~ )",
+      "page": 183
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-a-2",
+      "text": "Parts Layout (Side A)",
+      "page": 183
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p183.png",
+      "alt": "Technical Supplement drawing: TUNER Unit (Lot. 21 ~ ), Parts Layout (Side A)",
+      "page": 183
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-b-2",
+      "text": "Parts Layout (Side B)",
+      "page": 184
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p184.png",
+      "alt": "Technical Supplement drawing: TUNER Unit (Lot. 21 ~ ), Parts Layout (Side B)",
+      "page": 184
+    }
+  ]
+}

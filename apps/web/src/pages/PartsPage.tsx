@@ -73,6 +73,10 @@ export function PartsUnitPage() {
     <article className="prose parts parts-unit">
       <nav className="breadcrumb" aria-label="Breadcrumb"><Link to="/parts">Parts</Link></nav>
       <h1>{list.unit} Unit parts list</h1>
+      <p>
+        <Link to={`/library/technical-supplement/circuit-${unit}`}>Circuit diagram</Link>{" · "}
+        <Link to={`/library/technical-supplement/layout-${unit}`}>Parts layout</Link>
+      </p>
       <div className="table-wrap">
         <table>
           <thead><tr>{["Ref", "Description", "Value", "Rating", "Tol.", "Maker's designation", "Part number", "Version", "Lot", "Side", "Square", "Page"].map((h) => <th key={h}>{h}</th>)}</tr></thead>

@@ -1,0 +1,60 @@
+{
+  "id": "technical-supplement/circuit-bpf",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/circuit-bpf",
+    "title": "FTDX5000 Technical Supplement — BPF Unit Circuit Diagram",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Circuit Diagrams"
+  ],
+  "pages": [
+    91
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p091.png": {
+      "page": 91,
+      "box": [
+        261,
+        76,
+        1016,
+        765
+      ],
+      "dpi": 300,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "bpf-unit",
+      "text": "BPF Unit",
+      "page": 91
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram",
+      "text": "Circuit Diagram",
+      "page": 91
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p091.png",
+      "alt": "Technical Supplement drawing: BPF Unit, Circuit Diagram",
+      "page": 91
+    }
+  ]
+}

@@ -69,4 +69,6 @@ export const LINK_LOADERS: Record<string, () => Promise<{ default: unknown }>> =
   'technical-supplement/alignment-pa-unit': () => import('../links/technical-supplement/alignment-pa-unit.json'),
   'technical-supplement/alignment-transmitter-mode': () => import('../links/technical-supplement/alignment-transmitter-mode.json'),
   'technical-supplement/alignment-scp-unit': () => import('../links/technical-supplement/alignment-scp-unit.json'),
+  'technical-supplement/circuit-vrf': () => import('../links/technical-supplement/circuit-vrf.json'),
+  'technical-supplement/layout-vrf': () => import('../links/technical-supplement/layout-vrf.json'),
 };

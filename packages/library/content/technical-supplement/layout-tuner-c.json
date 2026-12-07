@@ -1,0 +1,83 @@
+{
+  "id": "technical-supplement/layout-tuner-c",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/layout-tuner-c",
+    "title": "FTDX5000 Technical Supplement — TUNER-C Unit Parts Layout",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Parts Layouts"
+  ],
+  "pages": [
+    189,
+    190
+  ],
+  "reviewed": false,
+  "figures": {
+    "layouts/p189.png": {
+      "page": 189,
+      "box": [
+        0,
+        0,
+        1191.2727272727273,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p190.png": {
+      "page": 190,
+      "box": [
+        0,
+        0,
+        1191.2727272727273,
+        792
+      ],
+      "dpi": 220
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "tuner-c-unit",
+      "text": "TUNER-C Unit",
+      "page": 189
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-a",
+      "text": "Parts Layout (Side A)",
+      "page": 189
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p189.png",
+      "alt": "Technical Supplement drawing: TUNER-C Unit, Parts Layout (Side A)",
+      "page": 189
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-b",
+      "text": "Parts Layout (Side B)",
+      "page": 190
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p190.png",
+      "alt": "Technical Supplement drawing: TUNER-C Unit, Parts Layout (Side B)",
+      "page": 190
+    }
+  ]
+}

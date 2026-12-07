@@ -310,6 +310,18 @@ describe("parts", () => {
     expect(new Set(ids).size).toBe(ids.length);
   });
 
+  it("link each unit's list to its circuit diagram, which exists", async () => {
+    const { PARTS_LISTS } = await import("@ftdx5000/library/parts-data");
+    for (const l of PARTS_LISTS) {
+      const unit = l.id.replace("technical-supplement/parts-", "");
+      expect(LIBRARY.some((s) => s.id === `technical-supplement/circuit-${unit}`), unit).toBe(true);
+    }
+    const { container } = at("/parts/enc", <PartsUnitPage />, "parts/:unit");
+    await loaded(container);
+    expect(screen.getByRole("link", { name: "Circuit diagram" })).toHaveAttribute("href", "/library/technical-supplement/circuit-enc");
+    expect(screen.getByRole("link", { name: "Parts layout" })).toHaveAttribute("href", "/library/technical-supplement/layout-enc");
+  });
+
   it("are offered above the search results for a reference", async () => {
     const { container } = at("/search?q=Q1010", <PartHits q="Q1010" />, "search");
     await waitFor(() => expect(container.querySelector(".part-matches a")?.getAttribute("href")).toBe("/parts/trx/Q1010"), { timeout: 10_000 });

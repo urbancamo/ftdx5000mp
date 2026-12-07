@@ -1,0 +1,92 @@
+{
+  "id": "technical-supplement/circuit-cntl",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/circuit-cntl",
+    "title": "FTDX5000 Technical Supplement — CNTL Unit Circuit Diagram",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Circuit Diagrams"
+  ],
+  "pages": [
+    149,
+    153
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p149.png": {
+      "page": 149,
+      "box": [
+        120,
+        76,
+        1123,
+        765
+      ],
+      "dpi": 300,
+      "gray": true
+    },
+    "figures/drawing-p153.png": {
+      "page": 153,
+      "box": [
+        135,
+        76,
+        1137,
+        765
+      ],
+      "dpi": 300,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cntl-unit-lot-1-7",
+      "text": "CNTL Unit (Lot. 1 ~ 7)",
+      "page": 149
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram",
+      "text": "Circuit Diagram",
+      "page": 149
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p149.png",
+      "alt": "Technical Supplement drawing: CNTL Unit (Lot. 1 ~ 7), Circuit Diagram",
+      "page": 149
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cntl-unit-lot-8",
+      "text": "CNTL Unit (Lot. 8 ~ )",
+      "page": 153
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram-2",
+      "text": "Circuit Diagram",
+      "page": 153
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p153.png",
+      "alt": "Technical Supplement drawing: CNTL Unit (Lot. 8 ~ ), Circuit Diagram",
+      "page": 153
+    }
+  ]
+}

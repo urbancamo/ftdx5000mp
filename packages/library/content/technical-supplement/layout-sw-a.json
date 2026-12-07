@@ -1,0 +1,83 @@
+{
+  "id": "technical-supplement/layout-sw-a",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/layout-sw-a",
+    "title": "FTDX5000 Technical Supplement — SW-A Unit Parts Layout",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Parts Layouts"
+  ],
+  "pages": [
+    241,
+    242
+  ],
+  "reviewed": false,
+  "figures": {
+    "layouts/p241.png": {
+      "page": 241,
+      "box": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p242.png": {
+      "page": 242,
+      "box": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "dpi": 220
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "sw-a-unit",
+      "text": "SW-A Unit",
+      "page": 241
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-a",
+      "text": "Parts Layout (Side A)",
+      "page": 241
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p241.png",
+      "alt": "Technical Supplement drawing: SW-A Unit, Parts Layout (Side A)",
+      "page": 241
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-b",
+      "text": "Parts Layout (Side B)",
+      "page": 242
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p242.png",
+      "alt": "Technical Supplement drawing: SW-A Unit, Parts Layout (Side B)",
+      "page": 242
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "id": "technical-supplement/layout-cntl",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/layout-cntl",
+    "title": "FTDX5000 Technical Supplement — CNTL Unit Parts Layout",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Parts Layouts"
+  ],
+  "pages": [
+    151,
+    152,
+    155,
+    156
+  ],
+  "reviewed": false,
+  "figures": {
+    "layouts/p151.png": {
+      "page": 151,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p152.png": {
+      "page": 152,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p155.png": {
+      "page": 155,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p156.png": {
+      "page": 156,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cntl-unit-lot-1-7",
+      "text": "CNTL Unit (Lot. 1 ~ 7)",
+      "page": 151
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-a",
+      "text": "Parts Layout (Side A)",
+      "page": 151
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p151.png",
+      "alt": "Technical Supplement drawing: CNTL Unit (Lot. 1 ~ 7), Parts Layout (Side A)",
+      "page": 151
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-b",
+      "text": "Parts Layout (Side B)",
+      "page": 152
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p152.png",
+      "alt": "Technical Supplement drawing: CNTL Unit (Lot. 1 ~ 7), Parts Layout (Side B)",
+      "page": 152
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cntl-unit-lot-8",
+      "text": "CNTL Unit (Lot. 8 ~ )",
+      "page": 155
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-a-2",
+      "text": "Parts Layout (Side A)",
+      "page": 155
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p155.png",
+      "alt": "Technical Supplement drawing: CNTL Unit (Lot. 8 ~ ), Parts Layout (Side A)",
+      "page": 155
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-b-2",
+      "text": "Parts Layout (Side B)",
+      "page": 156
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p156.png",
+      "alt": "Technical Supplement drawing: CNTL Unit (Lot. 8 ~ ), Parts Layout (Side B)",
+      "page": 156
+    }
+  ]
+}

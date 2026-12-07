@@ -1,0 +1,193 @@
+{
+  "id": "technical-supplement/layout-trx",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/layout-trx",
+    "title": "FTDX5000 Technical Supplement — TRX Unit Parts Layout",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Parts Layouts"
+  ],
+  "pages": [
+    47,
+    48,
+    51,
+    52,
+    55,
+    56
+  ],
+  "reviewed": false,
+  "figures": {
+    "layouts/p047.png": {
+      "page": 47,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p048.png": {
+      "page": 48,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p051.png": {
+      "page": 51,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p052.png": {
+      "page": 52,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p055.png": {
+      "page": 55,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p056.png": {
+      "page": 56,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "trx-unit-lot-1-3",
+      "text": "TRX Unit (Lot. 1 ~ 3)",
+      "page": 47
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-a",
+      "text": "Parts Layout (Side A)",
+      "page": 47
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p047.png",
+      "alt": "Technical Supplement drawing: TRX Unit (Lot. 1 ~ 3), Parts Layout (Side A)",
+      "page": 47
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-b",
+      "text": "Parts Layout (Side B)",
+      "page": 48
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p048.png",
+      "alt": "Technical Supplement drawing: TRX Unit (Lot. 1 ~ 3), Parts Layout (Side B)",
+      "page": 48
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "trx-unit-lot-4-7",
+      "text": "TRX Unit (Lot. 4 ~ 7)",
+      "page": 51
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-a-2",
+      "text": "Parts Layout (Side A)",
+      "page": 51
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p051.png",
+      "alt": "Technical Supplement drawing: TRX Unit (Lot. 4 ~ 7), Parts Layout (Side A)",
+      "page": 51
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-b-2",
+      "text": "Parts Layout (Side B)",
+      "page": 52
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p052.png",
+      "alt": "Technical Supplement drawing: TRX Unit (Lot. 4 ~ 7), Parts Layout (Side B)",
+      "page": 52
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "trx-unit-lot-8",
+      "text": "TRX Unit (Lot. 8 ~ )",
+      "page": 55
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-a-3",
+      "text": "Parts Layout (Side A)",
+      "page": 55
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p055.png",
+      "alt": "Technical Supplement drawing: TRX Unit (Lot. 8 ~ ), Parts Layout (Side A)",
+      "page": 55
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-b-3",
+      "text": "Parts Layout (Side B)",
+      "page": 56
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p056.png",
+      "alt": "Technical Supplement drawing: TRX Unit (Lot. 8 ~ ), Parts Layout (Side B)",
+      "page": 56
+    }
+  ]
+}

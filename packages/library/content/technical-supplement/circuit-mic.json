@@ -1,0 +1,60 @@
+{
+  "id": "technical-supplement/circuit-mic",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/circuit-mic",
+    "title": "FTDX5000 Technical Supplement — MIC Unit Circuit Diagram",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Circuit Diagrams"
+  ],
+  "pages": [
+    265
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p265.png": {
+      "page": 265,
+      "box": [
+        51,
+        203,
+        588,
+        541
+      ],
+      "dpi": 300,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "mic-unit",
+      "text": "MIC Unit",
+      "page": 265
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram",
+      "text": "Circuit Diagram",
+      "page": 265
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p265.png",
+      "alt": "Technical Supplement drawing: MIC Unit, Circuit Diagram",
+      "page": 265
+    }
+  ]
+}

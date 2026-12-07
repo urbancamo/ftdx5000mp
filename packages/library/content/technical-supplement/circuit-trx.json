@@ -1,0 +1,199 @@
+{
+  "id": "technical-supplement/circuit-trx",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/circuit-trx",
+    "title": "FTDX5000 Technical Supplement — TRX Unit Circuit Diagram",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Circuit Diagrams"
+  ],
+  "pages": [
+    45,
+    46,
+    49,
+    50,
+    53,
+    54
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p045.png": {
+      "page": 45,
+      "box": [
+        101,
+        76,
+        1097,
+        765
+      ],
+      "dpi": 300,
+      "gray": true
+    },
+    "figures/drawing-p046.png": {
+      "page": 46,
+      "box": [
+        44,
+        87,
+        744,
+        453
+      ],
+      "dpi": 300,
+      "gray": true
+    },
+    "figures/drawing-p049.png": {
+      "page": 49,
+      "box": [
+        102,
+        76,
+        1099,
+        765
+      ],
+      "dpi": 300,
+      "gray": true
+    },
+    "figures/drawing-p050.png": {
+      "page": 50,
+      "box": [
+        53,
+        89,
+        752,
+        455
+      ],
+      "dpi": 300,
+      "gray": true
+    },
+    "figures/drawing-p053.png": {
+      "page": 53,
+      "box": [
+        119,
+        76,
+        1115,
+        765
+      ],
+      "dpi": 300,
+      "gray": true
+    },
+    "figures/drawing-p054.png": {
+      "page": 54,
+      "box": [
+        51,
+        90,
+        750,
+        456
+      ],
+      "dpi": 300,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "trx-unit-lot-1-3",
+      "text": "TRX Unit (Lot. 1 ~ 3)",
+      "page": 45
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram-1",
+      "text": "Circuit Diagram (1)",
+      "page": 45
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p045.png",
+      "alt": "Technical Supplement drawing: TRX Unit (Lot. 1 ~ 3), Circuit Diagram (1)",
+      "page": 45
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram-2",
+      "text": "Circuit Diagram (2)",
+      "page": 46
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p046.png",
+      "alt": "Technical Supplement drawing: TRX Unit (Lot. 1 ~ 3), Circuit Diagram (2)",
+      "page": 46
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "trx-unit-lot-4-7",
+      "text": "TRX Unit (Lot. 4 ~ 7)",
+      "page": 49
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram-1-2",
+      "text": "Circuit Diagram (1)",
+      "page": 49
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p049.png",
+      "alt": "Technical Supplement drawing: TRX Unit (Lot. 4 ~ 7), Circuit Diagram (1)",
+      "page": 49
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram-2-2",
+      "text": "Circuit Diagram (2)",
+      "page": 50
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p050.png",
+      "alt": "Technical Supplement drawing: TRX Unit (Lot. 4 ~ 7), Circuit Diagram (2)",
+      "page": 50
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "trx-unit-lot-8",
+      "text": "TRX Unit (Lot. 8 ~ )",
+      "page": 53
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram-1-3",
+      "text": "Circuit Diagram (1)",
+      "page": 53
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p053.png",
+      "alt": "Technical Supplement drawing: TRX Unit (Lot. 8 ~ ), Circuit Diagram (1)",
+      "page": 53
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram-2-3",
+      "text": "Circuit Diagram (2)",
+      "page": 54
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p054.png",
+      "alt": "Technical Supplement drawing: TRX Unit (Lot. 8 ~ ), Circuit Diagram (2)",
+      "page": 54
+    }
+  ]
+}

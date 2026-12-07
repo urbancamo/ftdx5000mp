@@ -1,0 +1,138 @@
+{
+  "id": "technical-supplement/layout-link",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/layout-link",
+    "title": "FTDX5000 Technical Supplement — LINK Unit Parts Layout",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Parts Layouts"
+  ],
+  "pages": [
+    273,
+    274,
+    277,
+    278
+  ],
+  "reviewed": false,
+  "figures": {
+    "layouts/p273.png": {
+      "page": 273,
+      "box": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p274.png": {
+      "page": 274,
+      "box": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p277.png": {
+      "page": 277,
+      "box": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p278.png": {
+      "page": 278,
+      "box": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "dpi": 220
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "link-unit-lot-1",
+      "text": "LINK Unit (Lot. 1 )",
+      "page": 273
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-a",
+      "text": "Parts Layout (Side A)",
+      "page": 273
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p273.png",
+      "alt": "Technical Supplement drawing: LINK Unit (Lot. 1 ), Parts Layout (Side A)",
+      "page": 273
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-b",
+      "text": "Parts Layout (Side B)",
+      "page": 274
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p274.png",
+      "alt": "Technical Supplement drawing: LINK Unit (Lot. 1 ), Parts Layout (Side B)",
+      "page": 274
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "link-unit-lot-2",
+      "text": "LINK Unit (Lot. 2~ )",
+      "page": 277
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-a-2",
+      "text": "Parts Layout (Side A)",
+      "page": 277
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p277.png",
+      "alt": "Technical Supplement drawing: LINK Unit (Lot. 2~ ), Parts Layout (Side A)",
+      "page": 277
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-b-2",
+      "text": "Parts Layout (Side B)",
+      "page": 278
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p278.png",
+      "alt": "Technical Supplement drawing: LINK Unit (Lot. 2~ ), Parts Layout (Side B)",
+      "page": 278
+    }
+  ]
+}

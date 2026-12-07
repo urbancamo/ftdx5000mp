@@ -1,7 +1,14 @@
 import type { Document } from '@ftdx5000/corpus';
 
 /** Where a figure was cut from: a printed page and a box in PDF points (A4: 595 × 842, origin top-left). */
-export interface FigureSource { page: number; box: [x0: number, y0: number, x1: number, y1: number] }
+export interface FigureSource {
+  page: number;
+  box: [x0: number, y0: number, x1: number, y1: number];
+  /** Resolution of the cut image, 200 if not said; finely lettered drawings need more. */
+  dpi?: number;
+  /** Black on white: kept in sixteen shades of grey. */
+  gray?: boolean;
+}
 
 /**
  * One section of a publication, stored as `content/<publication>/<slug>.json`: a corpus Document plus its provenance.

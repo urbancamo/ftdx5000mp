@@ -1,0 +1,59 @@
+{
+  "id": "technical-supplement/layout-vrf",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/layout-vrf",
+    "title": "FTDX5000 Technical Supplement — VRF Unit (VFO-B) Parts Layout",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Parts Layouts"
+  ],
+  "pages": [
+    86
+  ],
+  "reviewed": false,
+  "figures": {
+    "layouts/p086.png": {
+      "page": 86,
+      "box": [
+        0,
+        0,
+        1191.2727272727273,
+        792
+      ],
+      "dpi": 220
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vrf-unit-vfo-b",
+      "text": "VRF Unit (VFO-B)",
+      "page": 86
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout",
+      "text": "Parts Layout",
+      "page": 86
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p086.png",
+      "alt": "Technical Supplement drawing: VRF Unit (VFO-B), Parts Layout",
+      "page": 86
+    }
+  ]
+}

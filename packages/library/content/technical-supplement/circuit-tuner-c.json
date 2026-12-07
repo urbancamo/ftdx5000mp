@@ -1,0 +1,60 @@
+{
+  "id": "technical-supplement/circuit-tuner-c",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/circuit-tuner-c",
+    "title": "FTDX5000 Technical Supplement — TUNER-C Unit Circuit Diagram",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Circuit Diagrams"
+  ],
+  "pages": [
+    187
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p187.png": {
+      "page": 187,
+      "box": [
+        93,
+        83,
+        1113,
+        732
+      ],
+      "dpi": 300,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "tuner-c-unit",
+      "text": "TUNER-C Unit",
+      "page": 187
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram",
+      "text": "Circuit Diagram",
+      "page": 187
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p187.png",
+      "alt": "Technical Supplement drawing: TUNER-C Unit, Circuit Diagram",
+      "page": 187
+    }
+  ]
+}

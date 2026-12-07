@@ -56,6 +56,22 @@ precedence** (owner's decision, 2026-12-07: it is more likely to be revised). Th
 tells Claude which to prefer. Ask does not fetch the preferred section itself: if retrieval finds only this one,
 Claude is told to say the operating manual takes precedence.
 
+## Stage 2: the drawings (asked for 2026-12-07)
+
+Every page not already on the site: the exploded views (pp. 5–12), the block and connection diagrams (pp. 13–16) and
+the circuit diagrams of all 26 units. 28 sections, 52 drawings, about 23 MB. Each unit also has a parts layout section
+(contents group “Parts Layouts”) showing the images the part pages already use, so they add nothing to the download; the
+DVS unit's shows the page it shares with its circuit diagram. The exploded view is listed under “Mechanical Drawings”. What remains unconverted is blank pages
+headed “Note” and the back cover; `library/src/supplement.test.ts` checks this.
+
+- `manual-convert/src/diagrams.ts` (pages listed in `DIAGRAM_PAGES`, `sections.ts`) → `…/exploded-view.json`,
+  `block-connection-diagrams.json`, `circuit-<unit>.json`, `layout-<unit>.json` and `figures/drawing-p*.png`. Each page is one picture under
+  the titles it prints; the page's title and footer are cropped off. Black-and-white drawings are cut at 300 dpi in
+  sixteen greys (needs ImageMagick as well as poppler); the exploded views at 200 dpi in colour.
+- They are ordinary sections: contents, zoom viewer, search and Ask. A document made only of drawings is indexed by
+  its headings (`chunkDocument`). Each unit's parts list links to its circuit diagram and parts layout.
+- Not searchable: the lettering inside the drawings, including the small screw tables on the exploded views.
+
 ## Later stages (not agreed yet)
 
 Finding each part on the schematics; exact positions on the boards; following connections (net list walking).

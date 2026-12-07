@@ -1,0 +1,138 @@
+{
+  "id": "technical-supplement/layout-dsp",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/layout-dsp",
+    "title": "FTDX5000 Technical Supplement — DSP Unit Parts Layout",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Parts Layouts"
+  ],
+  "pages": [
+    213,
+    214,
+    217,
+    218
+  ],
+  "reviewed": false,
+  "figures": {
+    "layouts/p213.png": {
+      "page": 213,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p214.png": {
+      "page": 214,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p217.png": {
+      "page": 217,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p218.png": {
+      "page": 218,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dsp-unit-lot-1-4",
+      "text": "DSP Unit (Lot. 1 ~ 4)",
+      "page": 213
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-a",
+      "text": "Parts Layout (Side A)",
+      "page": 213
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p213.png",
+      "alt": "Technical Supplement drawing: DSP Unit (Lot. 1 ~ 4), Parts Layout (Side A)",
+      "page": 213
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-b",
+      "text": "Parts Layout (Side B)",
+      "page": 214
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p214.png",
+      "alt": "Technical Supplement drawing: DSP Unit (Lot. 1 ~ 4), Parts Layout (Side B)",
+      "page": 214
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "dsp-unit-lot-5",
+      "text": "DSP Unit (Lot. 5 ~ )",
+      "page": 217
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-a-2",
+      "text": "Parts Layout (Side A)",
+      "page": 217
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p217.png",
+      "alt": "Technical Supplement drawing: DSP Unit (Lot. 5 ~ ), Parts Layout (Side A)",
+      "page": 217
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-b-2",
+      "text": "Parts Layout (Side B)",
+      "page": 218
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p218.png",
+      "alt": "Technical Supplement drawing: DSP Unit (Lot. 5 ~ ), Parts Layout (Side B)",
+      "page": 218
+    }
+  ]
+}

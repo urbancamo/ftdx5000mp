@@ -1,0 +1,59 @@
+{
+  "id": "technical-supplement/layout-scp",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/layout-scp",
+    "title": "FTDX5000 Technical Supplement — SCP Unit Parts Layout",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Parts Layouts"
+  ],
+  "pages": [
+    100
+  ],
+  "reviewed": false,
+  "figures": {
+    "layouts/p100.png": {
+      "page": 100,
+      "box": [
+        0,
+        0,
+        1191.2727272727273,
+        792
+      ],
+      "dpi": 220
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "scp-unit",
+      "text": "SCP Unit",
+      "page": 100
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout",
+      "text": "Parts Layout",
+      "page": 100
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p100.png",
+      "alt": "Technical Supplement drawing: SCP Unit, Parts Layout",
+      "page": 100
+    }
+  ]
+}

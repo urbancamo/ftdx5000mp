@@ -1,0 +1,124 @@
+{
+  "id": "technical-supplement/circuit-rx-1",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/circuit-rx-1",
+    "title": "FTDX5000 Technical Supplement — RX-1 Unit Circuit Diagram",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Circuit Diagrams"
+  ],
+  "pages": [
+    107,
+    111,
+    115
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p107.png": {
+      "page": 107,
+      "box": [
+        67,
+        76,
+        1165,
+        765
+      ],
+      "dpi": 300,
+      "gray": true
+    },
+    "figures/drawing-p111.png": {
+      "page": 111,
+      "box": [
+        66,
+        77,
+        1164,
+        765
+      ],
+      "dpi": 300,
+      "gray": true
+    },
+    "figures/drawing-p115.png": {
+      "page": 115,
+      "box": [
+        83,
+        79,
+        1163,
+        762
+      ],
+      "dpi": 300,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "rx-1-unit-lot-1-3",
+      "text": "RX-1 Unit (Lot. 1 ~ 3)",
+      "page": 107
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram",
+      "text": "Circuit Diagram",
+      "page": 107
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p107.png",
+      "alt": "Technical Supplement drawing: RX-1 Unit (Lot. 1 ~ 3), Circuit Diagram",
+      "page": 107
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "rx-1-unit-lot-4-7",
+      "text": "RX-1 Unit (Lot. 4 ~ 7)",
+      "page": 111
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram-2",
+      "text": "Circuit Diagram",
+      "page": 111
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p111.png",
+      "alt": "Technical Supplement drawing: RX-1 Unit (Lot. 4 ~ 7), Circuit Diagram",
+      "page": 111
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "rx-1-unit-lot-8",
+      "text": "RX-1 Unit (Lot. 8 ~ )",
+      "page": 115
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram-3",
+      "text": "Circuit Diagram",
+      "page": 115
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p115.png",
+      "alt": "Technical Supplement drawing: RX-1 Unit (Lot. 8 ~ ), Circuit Diagram",
+      "page": 115
+    }
+  ]
+}

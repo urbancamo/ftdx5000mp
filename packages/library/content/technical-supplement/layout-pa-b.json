@@ -1,0 +1,83 @@
+{
+  "id": "technical-supplement/layout-pa-b",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/layout-pa-b",
+    "title": "FTDX5000 Technical Supplement — PA-B Unit Parts Layout",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Parts Layouts"
+  ],
+  "pages": [
+    169,
+    170
+  ],
+  "reviewed": false,
+  "figures": {
+    "layouts/p169.png": {
+      "page": 169,
+      "box": [
+        0,
+        0,
+        1191.2727272727273,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p170.png": {
+      "page": 170,
+      "box": [
+        0,
+        0,
+        1191.2727272727273,
+        792
+      ],
+      "dpi": 220
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "pa-b-unit",
+      "text": "PA-B Unit",
+      "page": 169
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-a",
+      "text": "Parts Layout (Side A)",
+      "page": 169
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p169.png",
+      "alt": "Technical Supplement drawing: PA-B Unit, Parts Layout (Side A)",
+      "page": 169
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-b",
+      "text": "Parts Layout (Side B)",
+      "page": 170
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p170.png",
+      "alt": "Technical Supplement drawing: PA-B Unit, Parts Layout (Side B)",
+      "page": 170
+    }
+  ]
+}

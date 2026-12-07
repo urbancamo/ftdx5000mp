@@ -60,6 +60,7 @@ ignored `work/` folders. Update it or delete it once it is out of date.
   "matters less"). Holding Ask more strictly to the text for procedures is an open question.
 - "All assets should be available as a separate downloadable item" (the requirements): only the service manual's PDF
   is offered so far.
+- The exploded views and all diagrams are converted (2026-12-07, not yet released): see "Stage 2" in the plan.
 - Not agreed yet: finding parts on the schematics (parked), exact positions on boards, following connections.
 
 ## groups.io work (`packages/source-groupsio`, plan in `docs/requirements/groupsio/plan.md`)

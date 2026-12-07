@@ -1,0 +1,83 @@
+{
+  "id": "technical-supplement/layout-local",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/layout-local",
+    "title": "FTDX5000 Technical Supplement — LOCAL Unit Parts Layout",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Parts Layouts"
+  ],
+  "pages": [
+    135,
+    136
+  ],
+  "reviewed": false,
+  "figures": {
+    "layouts/p135.png": {
+      "page": 135,
+      "box": [
+        0,
+        0,
+        1191.2727272727273,
+        792
+      ],
+      "dpi": 220
+    },
+    "layouts/p136.png": {
+      "page": 136,
+      "box": [
+        0,
+        0,
+        1191.2727272727273,
+        792
+      ],
+      "dpi": 220
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "local-unit",
+      "text": "LOCAL Unit",
+      "page": 135
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-a",
+      "text": "Parts Layout (Side A)",
+      "page": 135
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p135.png",
+      "alt": "Technical Supplement drawing: LOCAL Unit, Parts Layout (Side A)",
+      "page": 135
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-side-b",
+      "text": "Parts Layout (Side B)",
+      "page": 136
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p136.png",
+      "alt": "Technical Supplement drawing: LOCAL Unit, Parts Layout (Side B)",
+      "page": 136
+    }
+  ]
+}

@@ -72,11 +72,11 @@ describe('page anchors', () => {
 });
 
 describe('figure sizes', () => {
-  it('are the crop box at 200 dpi, which the site relies on to reserve their space', () => {
-    const px = (points: number) => Math.round((points * 200) / 72);
+  it('are the crop box at the dpi each says (200 if not), which the site relies on to reserve their space', () => {
     const wrong = sections.flatMap(([, s]) => s.blocks.flatMap((b) => {
       if (b.type !== 'figure') return [];
-      const [x0, y0, x1, y1] = s.figures[b.src]!.box;
+      const { box: [x0, y0, x1, y1], dpi = 200 } = s.figures[b.src]!;
+      const px = (points: number) => Math.round((points * dpi) / 72);
       const png = readFileSync(join(CONTENT, s.collection, b.src));
       const [w, h] = [png.readUInt32BE(16), png.readUInt32BE(20)];
       return w === px(x1 - x0) && h === px(y1 - y0) ? [] : [`${s.collection}/${b.src}: ${w}×${h}`];

@@ -6,6 +6,8 @@ export interface ChunkOptions {
   maxChars?: number;
 }
 
+const DRAWING = '[A drawing, with no text to quote.]';
+
 /**
  * Split a document into chunks for search and retrieval. A chunk never crosses a heading, and never splits a block
  * (a table, list or procedure stays in one piece). Each chunk carries its heading path, the anchor of the nearest
@@ -17,9 +19,12 @@ export function chunkDocument(doc: Document, { maxChars = 1500 }: ChunkOptions =
   const stack: { level: number; text: string; id: string }[] = [];
   let pending: Block[] = [];
   let size = 0;
+  const onlyDrawings = doc.blocks.every((b) => b.type === 'heading' || !blockText(b).trim());
 
   const flush = () => {
-    const body = pending.map((b) => blockText(b)).filter((t) => t.trim()).join('\n');
+    const words = pending.map((b) => blockText(b)).filter((t) => t.trim()).join('\n');
+    // A document of drawings has nothing to index but where each one is: without this it could never be found or cited.
+    const body = onlyDrawings && pending.some((b) => b.type === 'figure') ? DRAWING : words;
     if (body.trim()) {
       const heading = [title, ...stack.map((h) => h.text)];
       const pages = [...new Set(pending.flatMap((b) => (b.page === undefined ? [] : [b.page])))].sort((a, b) => a - b);

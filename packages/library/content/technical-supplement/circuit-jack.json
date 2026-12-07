@@ -1,0 +1,60 @@
+{
+  "id": "technical-supplement/circuit-jack",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/circuit-jack",
+    "title": "FTDX5000 Technical Supplement — JACK Unit Circuit Diagram",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Circuit Diagrams"
+  ],
+  "pages": [
+    263
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p263.png": {
+      "page": 263,
+      "box": [
+        66,
+        161,
+        576,
+        561
+      ],
+      "dpi": 300,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "jack-unit",
+      "text": "JACK Unit",
+      "page": 263
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram",
+      "text": "Circuit Diagram",
+      "page": 263
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p263.png",
+      "alt": "Technical Supplement drawing: JACK Unit, Circuit Diagram",
+      "page": 263
+    }
+  ]
+}

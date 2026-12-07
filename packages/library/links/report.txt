@@ -2990,3 +2990,5 @@ technical-supplement/alignment-scp-unit p44 “[1(1.8)]” -> control/band
 technical-supplement/alignment-scp-unit p44 “[2(3.5)]” -> control/band
 technical-supplement/alignment-scp-unit p44 “[3(7)]” -> control/band
 technical-supplement/alignment-scp-unit p44 “[SELECT]” -> control/select
+technical-supplement/circuit-vrf p85 “VRF” -> feature/vrf
+technical-supplement/layout-vrf p86 “VRF” -> feature/vrf

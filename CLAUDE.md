@@ -42,7 +42,8 @@ A pnpm + Turborepo monorepo, the same framework as `~/code/sorcerers-cave`:
   search and Ask pick it up with no other changes.
 - The service manual's parts lists and board layouts are not sections: `content/technical-supplement/parts` and
   `layouts` (from `manual-convert/src/parts.ts` and `layouts.ts`), types in `@ftdx5000/library/parts`, pages under
-  `/parts`. See `docs/requirements/convert-manual/service-manual-plan.md` (published with its PDF by the owner's decision, 2026-12-07).
+  `/parts`. Its exploded views and diagrams are ordinary sections of drawings (`manual-convert/src/diagrams.ts`).
+  See `docs/requirements/convert-manual/service-manual-plan.md` (published with its PDF by the owner's decision, 2026-12-07).
 - Links from names in the operating manual's, SM-5000 manual's and Technical Supplement's text (the publications in `LINKED`, `links/record.ts`) (menu items, page references, controls, connectors, indications, accessories, features, modes;
   `docs/requirements/hyperlink/`) are a record
   beside the content, never markup inside it: `manual-convert/src/links/` finds them (one `Category` per kind of thing,

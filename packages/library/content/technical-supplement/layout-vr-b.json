@@ -1,0 +1,59 @@
+{
+  "id": "technical-supplement/layout-vr-b",
+  "source": "manual",
+  "authority": "official",
+  "collection": "technical-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/technical-supplement/layout-vr-b",
+    "title": "FTDX5000 Technical Supplement — VR-B Unit Parts Layout",
+    "container": {
+      "title": "FTDX5000 Series Technical Supplement (EH036H90C)",
+      "url": "/library/technical-supplement"
+    }
+  },
+  "path": [
+    "Parts Layouts"
+  ],
+  "pages": [
+    232
+  ],
+  "reviewed": false,
+  "figures": {
+    "layouts/p232.png": {
+      "page": 232,
+      "box": [
+        0,
+        0,
+        1190.6181818181817,
+        792
+      ],
+      "dpi": 220
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vr-b-unit",
+      "text": "VR-B Unit",
+      "page": 232
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout",
+      "text": "Parts Layout",
+      "page": 232
+    },
+    {
+      "type": "figure",
+      "src": "layouts/p232.png",
+      "alt": "Technical Supplement drawing: VR-B Unit, Parts Layout",
+      "page": 232
+    }
+  ]
+}
