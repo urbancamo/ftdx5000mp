@@ -1,3 +1,5 @@
 public/library/
 .claude/
 .agents/
+
+.env.local
