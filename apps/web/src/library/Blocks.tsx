@@ -2,13 +2,20 @@ import type { Block, SectionLinks } from "@ftdx5000/corpus";
 import { Link } from "react-router";
 import { Inline } from "./Inline";
 
+/** Figures are cut from the PDF at 200 dpi (manual-convert's crop step; a library test checks every file). */
+const px = (points: number) => Math.round((points * 200) / 72);
+
 const NOTE_TONE: Record<string, string> = { tip: "note-tip", note: "note-note", caution: "note-caution", warning: "note-warning" };
 
 /**
  * One block of a library section. Figure paths are relative to the publication's folder: `base` is `/library/<id>/`
- * (figures are synced there from packages/library/content/<id>/figures). `links` are this block's, by slot.
+ * (figures are synced there from packages/library/content/<id>/figures). `links` are this block's, by slot. `box` is a
+ * figure's crop box in PDF points: it gives the picture's size, so its space is held while it loads and the text below
+ * (and any jump to it) does not move.
  */
-export function BlockView({ block: b, base, links, id }: { block: Block; base: string; links?: SectionLinks; id?: string }) {
+export function BlockView({ block: b, base, links, id, box }: {
+  block: Block; base: string; links?: SectionLinks; id?: string; box?: [number, number, number, number];
+}) {
   const text = (slot: string, value: string) => <Inline text={value} links={links?.[slot]} />;
   switch (b.type) {
     case "heading": {
@@ -54,7 +61,7 @@ export function BlockView({ block: b, base, links, id }: { block: Block; base: s
       return (
         <figure>
           <a href={`${base}${b.src}`} target="_blank" rel="noopener">
-            <img src={`${base}${b.src}`} alt={b.alt} loading="lazy" />
+            <img src={`${base}${b.src}`} alt={b.alt} loading="lazy" width={box && px(box[2] - box[0])} height={box && px(box[3] - box[1])} />
           </a>
           {b.caption && <figcaption><Inline text={b.caption} /></figcaption>}
         </figure>

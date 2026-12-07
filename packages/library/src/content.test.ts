@@ -70,3 +70,17 @@ describe('page anchors', () => {
     expect(sections.flatMap(([, s]) => s.blocks).filter((b) => b.type === 'heading' && /^page-\d+$/.test(b.id))).toEqual([]);
   });
 });
+
+describe('figure sizes', () => {
+  it('are the crop box at 200 dpi, which the site relies on to reserve their space', () => {
+    const px = (points: number) => Math.round((points * 200) / 72);
+    const wrong = sections.flatMap(([, s]) => s.blocks.flatMap((b) => {
+      if (b.type !== 'figure') return [];
+      const [x0, y0, x1, y1] = s.figures[b.src]!.box;
+      const png = readFileSync(join(CONTENT, s.collection, b.src));
+      const [w, h] = [png.readUInt32BE(16), png.readUInt32BE(20)];
+      return w === px(x1 - x0) && h === px(y1 - y0) ? [] : [`${s.collection}/${b.src}: ${w}×${h}`];
+    }));
+    expect(wrong).toEqual([]);
+  });
+});

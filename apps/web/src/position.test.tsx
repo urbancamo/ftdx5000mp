@@ -93,4 +93,13 @@ describe("the reading position", () => {
     await act(async () => { fireEvent.click(hashLink); });
     expect(scrolledTo.filter((id) => id === "phones-jack")).toHaveLength(2);
   });
+
+  it("reserves each figure’s space, so a jump is not moved when the pictures arrive", async () => {
+    const { container } = await openAt("/library/operating-manual/installation-connections");
+    await waitFor(() => expect(container.querySelector("figure img")).not.toBeNull(), { timeout: 5000 });
+    // antenna-power-connections: crop box 408 × 471 points, cut at 200 dpi.
+    const img = container.querySelector("figure img")!;
+    expect(img).toHaveAttribute("width", "1133");
+    expect(img).toHaveAttribute("height", "1308");
+  });
 });

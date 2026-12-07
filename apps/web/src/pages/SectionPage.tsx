@@ -47,7 +47,7 @@ export function SectionPage() {
       {section ? section.blocks.map((b, j) => (
         <Fragment key={j}>
           {b.page !== undefined && b.page !== section.blocks[j - 1]?.page && <span id={`page-${b.page}`} className="page-start" />}
-          <BlockView block={b} base={base} links={linksOfBlock(links, j)} id={tableId(section.blocks, j)} />
+          <BlockView block={b} base={base} links={linksOfBlock(links, j)} id={tableId(section.blocks, j)} box={b.type === "figure" ? section.figures[b.src]?.box : undefined} />
         </Fragment>
       )) : <p className="muted" aria-busy="true">Loading…</p>}
       <footer className="attribution">
