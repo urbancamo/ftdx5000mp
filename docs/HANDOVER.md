@@ -1,26 +1,40 @@
 # Handover / working memory
 
-Written 2026-12-07 after the IDE crashed, so work can resume on another machine. It records state that is not in the
-code, the commits or the ignored `work/` folders. Update it or delete it once it is out of date.
+Last updated 2026-12-07, after the `v0.4.0` release. It records state that is not in the code, the commits or the
+ignored `work/` folders. Update it or delete it once it is out of date.
 
 ## Where things stand
 
-- Library: operating manual, CAT reference and SM-5000 Station Monitor manual are live in `v0.3.0` (released
-  2026-12-07, the first release to include the SM-5000). It is credited as printed, to *Vertex Standard Co., Ltd.*
-  (owner's decision 2026-12-06). The production index has 71 documents.
-- The vector index is complete (755 of 755 chunks). Voyage limits an account with no payment method to 3 requests
-  and 10K tokens a minute, which stalls indexing; a card was added on 2026-12-07.
+- Library, live in `v0.4.0`: operating manual, CAT reference, SM-5000 Station Monitor manual and the Technical
+  Supplement (introduction, specifications, alignment, parts lists, board drawings, and its PDF to download). Both
+  Vertex Standard publications are credited as printed. The production index has 108 documents and its vector index is
+  complete.
+- Publishing the Technical Supplement and its PDF, on the site and in the public repository, was the owner's decision
+  (2026-12-07). `docs/deployment/README.md` says how to withdraw it.
+- The development Convex deployment (`pleasant-crab-673`) has **not** had `v0.4.0`'s functions or content.
+- Voyage limits an account with no payment method to 3 requests and 10K tokens a minute, which stalls indexing; a card
+  was added on 2026-12-07.
 - groups.io consent: the owner is seeking the moderators' agreement and has said to proceed on the assumption it will
   be given (recorded in `docs/CATALOG.md` and `docs/requirements/groupsio/requirements.md`). Record who agreed, when and
   any conditions there when it arrives; also ask them for the group's guidelines.
+
+## Technical Supplement (plan in `docs/requirements/convert-manual/service-manual-plan.md`)
+
+- Awaiting human review, the alignment procedures first: a wrong setting there could affect a radio. Five places where
+  the manual appears to be wrong carry attributed site notes.
+- Seen once on the live site: Ask added an inference of its own to an alignment answer (that a misprinted starting level
+  "matters less"). Holding Ask more strictly to the text for procedures is an open question.
+- "All assets should be available as a separate downloadable item" (the requirements): only the service manual's PDF
+  is offered so far.
+- Not agreed yet: finding parts on the schematics, exact positions on boards, following connections. New requirements
+  to look at: `docs/requirements/convert-manual/hyperlink.md`.
 
 ## groups.io work (`packages/source-groupsio`, plan in `docs/requirements/groupsio/plan.md`)
 
 - Phase 1 pilot done, and the full run finished on 2026-12-07 (results of both in plan.md). Its output is in the ignored
   `work/full/results.json` on the Mac.
-- **Still awaiting the owner's labels** on about 100 threads, then `node src/score.ts <labels.json>` for triage
-  precision and recall. The review page and `score.ts` read `work/pilot.json`, which was copied to the Mac on
-  2026-12-07; the page is rebuilt as `work/review.html`.
+- The owner accepted triage's pre-filled answers without labelling (2026-12-07), so precision and recall are not
+  measured and `score.ts` has not been run. The review page and `score.ts` read `work/pilot.json`, on the Mac.
 - Next phases (plan.md "Order of work"): 2 adapter/mapping to corpus `Document`s, 3 triage/summary pipeline, 4 Convex
   tables + daily sync cron + withdrawal, 5 retrieval weighting and Ask prompt, 6 `/community` web pages, 7 docs.
 
@@ -29,5 +43,5 @@ code, the commits or the ignored `work/` folders. Update it or delete it once it
 - Keys go in the repo-root `.env` (ignored): `ftdx5000mp` (Anthropic), `ftdx5000mp-groupsio`, `ftdx5000mp-voyage` and
   `ftdx5000mp-convex-deploy` (production deploy key); see `packages/source-groupsio/src/env.ts` for the format.
 - Releasing needs `vercel link` (project `agilemindswork/ftdx5000mp`) and `urbancamo` as the active `gh` account.
-- To load the production index without `.env.local`, set `CONVEX_DEPLOY_KEY` to the deploy key and run
-  `npx convex run ingest:syncLibrary` from `apps/web`.
+- Source PDFs, figures and drawings are Git LFS: run `git lfs pull` before building or releasing.
+- Releasing and loading the production index, with or without `.env.local`: `docs/deployment/README.md`.

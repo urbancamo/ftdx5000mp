@@ -4,7 +4,7 @@
 //   pnpm release <patch|minor|x.y.z> [--dry-run]
 //
 // Runs only from a clean `main` that matches GitHub. Nothing is pushed until the deploy has succeeded: if the build fails, the
-// version commit and tag are taken back off `main` and production keeps running the previous release. See docs/deployment/releasing.md.
+// version commit and tag are taken back off `main` and production keeps running the previous release. See docs/deployment/README.md.
 
 import { execFileSync, spawnSync } from "node:child_process";
 import { readFileSync, writeFileSync } from "node:fs";

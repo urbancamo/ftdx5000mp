@@ -1,9 +1,15 @@
 # Deployment
 
 The site is a static SPA on **Vercel** with its backend on **Convex**, set up as in sorcerers-cave. **Status: live** at
-https://ftdx5000mp.vercel.app (`v0.3.0`, 2026-12-07). Copyright: the operating manual says "No
-portion of this manual may be reproduced without the permission of YAESU MUSEN CO., LTD."; see
-[`../CATALOG.md`](../CATALOG.md).
+https://ftdx5000mp.vercel.app (`v0.4.0`, 2026-12-07: the operating manual, CAT reference, station monitor manual and
+Technical Supplement, with the parts lists and the Technical Supplement's PDF).
+
+**Copyright.** The operating manual says "No portion of this manual may be reproduced without the permission of YAESU
+MUSEN CO., LTD."; the Technical Supplement is © Vertex Standard and its PDF is marked as not to be copied. Publishing
+the supplement and offering its PDF was the owner's decision (2026-12-07); see [`../CATALOG.md`](../CATALOG.md). To
+withdraw it, remove the publication, `Publication.pdf`, the asset and its lines in `.vercelignore` and
+`apps/web/scripts/sync-figures.mjs`, then release and sync. The repository is public and keeps the files in its history
+until that is rewritten.
 
 ## How it works
 
@@ -14,10 +20,14 @@ portion of this manual may be reproduced without the permission of YAESU MUSEN C
   site later, add a `dev` branch and enable it as sorcerers-cave does.
 - SPA routes rewrite to `index.html`. Hashed `assets/` are cached for a year. The response headers set a strict CSP (scripts from the
   site itself, network access only to `*.convex.cloud`), `nosniff`, `DENY` framing and a restrictive permissions policy.
-- The build copies each publication's figures (`packages/library/content/<id>/figures`, **Git LFS**) to
-  `public/library/<id>/figures`. `vercel`
-  from the CLI uploads your working tree, so run `git lfs pull` first. A Git-triggered build would need LFS enabled in the
-  Vercel project settings.
+- The build copies each publication's figures and parts-layout drawings
+  (`packages/library/content/<id>/{figures,layouts}`) and the one downloadable PDF (`docs/assets/`) to
+  `public/library/<id>/` (`apps/web/scripts/sync-figures.mjs`). All are **Git LFS** files and `vercel` from the CLI uploads
+  your working tree, so run `git lfs pull` first (the build stops if the PDF is only an LFS pointer). A Git-triggered build
+  would need LFS enabled in the Vercel project settings.
+- `.vercelignore` keeps `docs/` out of the upload except that PDF. A new download needs a line there and in
+  `sync-figures.mjs`.
+- Run `vercel` only through `pnpm release`: a bare `vercel` uploads whatever is in the folder, including uncommitted work.
 
 ## Deployments
 
@@ -46,8 +56,24 @@ pnpm release minor            # or patch, or an exact version; --dry-run to prev
 `apps/web/package.json`, then commits and tags it locally and runs `vercel --prod`. If the deploy fails, it removes the commit
 and tag. If the deploy succeeds, it pushes `main` and the tag together and creates a GitHub Release. You need the Vercel CLI and `gh`.
 
-After a release that changes library content, run `npx convex run ingest:syncLibrary --prod` (from `apps/web`) so the index
-matches.
+After a release that changes library content, load it into the production index so search and Ask match the pages.
+From `apps/web`:
+
+```bash
+npx convex run ingest:syncLibrary --prod
+npx convex run embeddings:embedMissing --prod   # 0 embedded = the vector index is complete
+```
+
+`--prod` needs a checkout with a configured deployment (`.env.local`, written by `pnpm --filter web convex`). Without
+one, drop `--prod` and put the production deploy key in the environment instead, here read from the ignored root `.env`
+so it is never printed:
+
+```bash
+CONVEX_DEPLOY_KEY="$(sed -n 's/^ftdx5000mp-convex-deploy=//p' ../../.env | tr -d '"\r')" npx convex run ingest:syncLibrary
+```
+
+`syncLibrary` reports what it inserted, updated, left unchanged and removed (v0.4.0: 37 inserted, 71 unchanged). Then
+check the live site: a new section, search, a part (`Q1010`) and one Ask question with its cited sources.
 
 The backend deploys a moment before the new front end goes live. Make schema and function changes compatible with the live front
 end: add first, and remove in a later release.
