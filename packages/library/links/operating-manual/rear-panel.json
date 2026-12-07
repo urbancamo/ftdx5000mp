@@ -1,4 +1,12 @@
 {
+ "1:text": [
+  {
+   "start": 2,
+   "end": 8,
+   "text": "IF OUT",
+   "to": "connector/if-out"
+  }
+ ],
  "2:text": [
   {
    "start": 81,
@@ -13,6 +21,14 @@
    "to": "feature/roofing-filters"
   }
  ],
+ "3:text": [
+  {
+   "start": 2,
+   "end": 16,
+   "text": "ANT 1, 2, 3, 4",
+   "to": "connector/ant"
+  }
+ ],
  "4:text": [
   {
    "start": 237,
@@ -25,6 +41,14 @@
    "end": 305,
    "text": "antenna tuner",
    "to": "feature/antenna-tuner"
+  }
+ ],
+ "6:text": [
+  {
+   "start": 2,
+   "end": 11,
+   "text": "RX ANT IN",
+   "to": "connector/rx-ant-in"
   }
  ],
  "7:text": [
@@ -44,12 +68,44 @@
    "href": "/library/operating-manual/installation-antenna-coax-grounding#page-9"
   }
  ],
+ "10:text": [
+  {
+   "start": 2,
+   "end": 8,
+   "text": "μ-TUNE",
+   "to": "connector/mu-tune"
+  }
+ ],
+ "12:text": [
+  {
+   "start": 2,
+   "end": 9,
+   "text": "ROTATOR",
+   "to": "connector/rotator"
+  }
+ ],
+ "14:text": [
+  {
+   "start": 2,
+   "end": 11,
+   "text": "BAND DATA",
+   "to": "connector/band-data"
+  }
+ ],
  "15:text": [
   {
    "start": 118,
    "end": 125,
    "text": "VL-1000",
    "to": "accessory/vl-1000"
+  }
+ ],
+ "16:text": [
+  {
+   "start": 2,
+   "end": 8,
+   "text": "PACKET",
+   "to": "connector/packet"
   }
  ],
  "17:text": [
@@ -67,6 +123,14 @@
    "href": "/library/operating-manual/connector-pinouts#page-15"
   }
  ],
+ "19:text": [
+  {
+   "start": 2,
+   "end": 6,
+   "text": "RTTY",
+   "to": "connector/rtty"
+  }
+ ],
  "20:text": [
   {
    "start": 96,
@@ -74,6 +138,14 @@
    "text": "page 15",
    "to": "page/15",
    "href": "/library/operating-manual/connector-pinouts#page-15"
+  }
+ ],
+ "21:text": [
+  {
+   "start": 2,
+   "end": 8,
+   "text": "AF OUT",
+   "to": "connector/af-out"
   }
  ],
  "22:text": [
@@ -84,12 +156,28 @@
    "to": "control/af-gain"
   }
  ],
+ "23:text": [
+  {
+   "start": 2,
+   "end": 6,
+   "text": "V-AF",
+   "to": "connector/v-af"
+  }
+ ],
  "24:text": [
   {
    "start": 67,
    "end": 74,
    "text": "SM-5000",
    "to": "accessory/sm-5000"
+  }
+ ],
+ "25:text": [
+  {
+   "start": 2,
+   "end": 10,
+   "text": "EXT SPKR",
+   "to": "connector/ext-spkr"
   }
  ],
  "26:text": [
@@ -114,12 +202,36 @@
    "to": "connector/rtty"
   }
  ],
+ "31:text": [
+  {
+   "start": 2,
+   "end": 5,
+   "text": "TRV",
+   "to": "connector/trv"
+  }
+ ],
  "32:text": [
   {
    "start": 60,
    "end": 71,
    "text": "transverter",
    "to": "feature/transverter"
+  }
+ ],
+ "33:text": [
+  {
+   "start": 2,
+   "end": 9,
+   "text": "EXT ALC",
+   "to": "connector/ext-alc"
+  }
+ ],
+ "35:text": [
+  {
+   "start": 2,
+   "end": 8,
+   "text": "TX GND",
+   "to": "connector/tx-gnd"
   }
  ],
  "36:text": [
@@ -130,6 +242,22 @@
    "to": "menu/173"
   }
  ],
+ "37:text": [
+  {
+   "start": 2,
+   "end": 13,
+   "text": "MIC (PATCH)",
+   "to": "connector/mic-patch"
+  }
+ ],
+ "39:text": [
+  {
+   "start": 2,
+   "end": 5,
+   "text": "REC",
+   "to": "connector/rec"
+  }
+ ],
  "40:text": [
   {
    "start": 98,
@@ -138,12 +266,36 @@
    "to": "control/moni-switch"
   }
  ],
+ "41:text": [
+  {
+   "start": 2,
+   "end": 8,
+   "text": "TX REQ",
+   "to": "connector/tx-req"
+  }
+ ],
  "42:text": [
   {
    "start": 112,
    "end": 114,
    "text": "CW",
    "to": "mode/cw"
+  }
+ ],
+ "43:text": [
+  {
+   "start": 2,
+   "end": 9,
+   "text": "+13.8 V",
+   "to": "connector/13-8-v"
+  }
+ ],
+ "45:text": [
+  {
+   "start": 2,
+   "end": 5,
+   "text": "KEY",
+   "to": "connector/key"
   }
  ],
  "46:text": [
@@ -175,6 +327,22 @@
    "to": "control/power"
   }
  ],
+ "55:text": [
+  {
+   "start": 2,
+   "end": 8,
+   "text": "μ-TUNE",
+   "to": "connector/mu-tune"
+  }
+ ],
+ "57:text": [
+  {
+   "start": 2,
+   "end": 5,
+   "text": "DMU",
+   "to": "connector/dmu"
+  }
+ ],
  "58:text": [
   {
    "start": 66,
@@ -187,6 +355,22 @@
    "end": 106,
    "text": "SM-5000",
    "to": "accessory/sm-5000"
+  }
+ ],
+ "59:text": [
+  {
+   "start": 2,
+   "end": 5,
+   "text": "CAT",
+   "to": "connector/cat"
+  }
+ ],
+ "63:text": [
+  {
+   "start": 2,
+   "end": 8,
+   "text": "REMOTE",
+   "to": "connector/remote"
   }
  ],
  "64:text": [

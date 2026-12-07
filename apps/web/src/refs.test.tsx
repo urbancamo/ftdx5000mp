@@ -184,6 +184,15 @@ describe("the summary of a linked item", () => {
   });
 });
 
+describe("a heading that names a thing", () => {
+  it("leads to the thing’s page, and keeps its link to itself", async () => {
+    const { container } = at("/library/operating-manual/front-panel-controls-5", <SectionPage />);
+    await waitFor(() => expect(container.querySelector("#clear-switch a.ref")).not.toBeNull(), { timeout: 5000 });
+    expect(container.querySelector("#clear-switch a.ref")).toHaveAttribute("href", "/ref/control/clear");
+    expect(container.querySelector("#clear-switch a.anchor")).toHaveAttribute("href", expect.stringContaining("#clear-switch"));
+  });
+});
+
 describe("the page that gathers an item", () => {
   const page = (path: string) => at(path, <RefPage />, "ref/:category/:id");
 
@@ -198,6 +207,14 @@ describe("the page that gathers an item", () => {
     expect(container.textContent!.match(/Yaesu Musen Co\., Ltd\./g)!.length).toBeGreaterThanOrEqual(2);
     expect(container.querySelector('.mentions a[href^="/library/operating-manual/front-panel-controls-4"]')).not.toBeNull();
     expect(container.querySelector("a.ref")).toBeNull();
+  });
+
+  it("names the manual of a mention that is not in the one describing the item", async () => {
+    const { container } = page("/ref/control/c-s");
+    await waitFor(() => expect(container.querySelector(".mentions")).not.toBeNull(), { timeout: 5000 });
+    const mention = (path: string) => container.querySelector(`.mentions a[href^="/library/${path}"]`)!.closest("li")!.textContent;
+    expect(mention("station-monitor/spectrum-scope")).toMatch(/SM-5000 Station Monitor Manual, p\. \d/);
+    expect(mention("operating-manual/")).not.toMatch(/Manual, p/);
   });
 
   it("has its route", () => {

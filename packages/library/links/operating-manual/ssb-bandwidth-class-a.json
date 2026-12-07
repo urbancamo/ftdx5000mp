@@ -1,4 +1,18 @@
 {
+ "0:text": [
+  {
+   "start": 14,
+   "end": 17,
+   "text": "SSB",
+   "to": "mode/ssb"
+  },
+  {
+   "start": 41,
+   "end": 44,
+   "text": "SSB",
+   "to": "mode/ssb"
+  }
+ ],
  "1:text": [
   {
    "start": 4,
@@ -73,6 +87,20 @@
    "end": 207,
    "text": "Parametric Microphone Equalizer",
    "to": "feature/mic-equalizer"
+  }
+ ],
+ "7:text": [
+  {
+   "start": 16,
+   "end": 23,
+   "text": "CLASS-A",
+   "to": "feature/class-a"
+  },
+  {
+   "start": 35,
+   "end": 38,
+   "text": "SSB",
+   "to": "mode/ssb"
   }
  ],
  "9:items.0": [

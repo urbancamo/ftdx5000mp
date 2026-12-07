@@ -61,10 +61,13 @@ export function RefPage() {
           <ul>
             {entry.mentions.map((m) => {
               const info = infoById(m.section);
+              // Page numbers are each manual's own, so a mention in another one says which.
+              const publication = m.section.split("/")[0]!;
+              const other = publication === entry.home.section.split("/")[0] ? undefined : publicationById(publication);
               return (
                 <li key={`${m.section}#${m.anchor}`}>
                   <Link to={href(m)}>{info ? shortTitle(info) : m.section}{m.heading ? ` › ${m.heading}` : ""}</Link>
-                  {m.page !== undefined && <span className="muted">, {pageRange([m.page])}</span>}
+                  <span className="muted">{other && `, ${other.shortTitle}`}{m.page !== undefined && `, ${pageRange([m.page])}`}</span>
                 </li>
               );
             })}

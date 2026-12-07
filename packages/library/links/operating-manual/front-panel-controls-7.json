@@ -1,4 +1,12 @@
 {
+ "1:text": [
+  {
+   "start": 12,
+   "end": 19,
+   "text": "[NOTCH]",
+   "to": "control/notch"
+  }
+ ],
  "2:text": [
   {
    "start": 40,
@@ -13,12 +21,36 @@
    "to": "control/select"
   }
  ],
+ "3:text": [
+  {
+   "start": 12,
+   "end": 19,
+   "text": "[WIDTH]",
+   "to": "control/width"
+  }
+ ],
  "4:text": [
   {
    "start": 116,
    "end": 124,
    "text": "[SELECT]",
    "to": "control/select"
+  }
+ ],
+ "5:text": [
+  {
+   "start": 12,
+   "end": 19,
+   "text": "[RESET]",
+   "to": "control/reset"
+  }
+ ],
+ "7:text": [
+  {
+   "start": 12,
+   "end": 17,
+   "text": "[DNR]",
+   "to": "control/dnr"
   }
  ],
  "8:text": [
@@ -33,6 +65,22 @@
    "end": 162,
    "text": "[SELECT]",
    "to": "control/select"
+  }
+ ],
+ "9:text": [
+  {
+   "start": 12,
+   "end": 20,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "11:text": [
+  {
+   "start": 12,
+   "end": 17,
+   "text": "[DNF]",
+   "to": "control/dnf"
   }
  ],
  "12:text": [
@@ -51,6 +99,14 @@
    "to": "control/select"
   }
  ],
+ "15:text": [
+  {
+   "start": 12,
+   "end": 17,
+   "text": "[VRF]",
+   "to": "control/vrf"
+  }
+ ],
  "16:text": [
   {
    "start": 37,
@@ -65,12 +121,28 @@
    "to": "control/select"
   }
  ],
+ "17:text": [
+  {
+   "start": 12,
+   "end": 19,
+   "text": "[SHIFT]",
+   "to": "control/shift"
+  }
+ ],
  "18:text": [
   {
    "start": 106,
    "end": 114,
    "text": "[SELECT]",
    "to": "control/select"
+  }
+ ],
+ "19:text": [
+  {
+   "start": 12,
+   "end": 22,
+   "text": "[CONT/APF]",
+   "to": "control/cont-apf"
   }
  ],
  "20:text": [
@@ -123,12 +195,28 @@
    "to": "control/select"
   }
  ],
+ "21:text": [
+  {
+   "start": 12,
+   "end": 19,
+   "text": "[NOTCH]",
+   "to": "control/notch"
+  }
+ ],
  "22:text": [
   {
    "start": 145,
    "end": 153,
    "text": "[SELECT]",
    "to": "control/select"
+  }
+ ],
+ "23:text": [
+  {
+   "start": 12,
+   "end": 19,
+   "text": "[WIDTH]",
+   "to": "control/width"
   }
  ],
  "24:text": [
@@ -139,12 +227,44 @@
    "to": "control/select"
   }
  ],
+ "25:text": [
+  {
+   "start": 12,
+   "end": 19,
+   "text": "[RESET]",
+   "to": "control/reset"
+  }
+ ],
+ "27:text": [
+  {
+   "start": 12,
+   "end": 17,
+   "text": "[DNR]",
+   "to": "control/dnr"
+  }
+ ],
  "28:text": [
   {
    "start": 154,
    "end": 162,
    "text": "[SELECT]",
    "to": "control/select"
+  }
+ ],
+ "29:text": [
+  {
+   "start": 12,
+   "end": 20,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "31:text": [
+  {
+   "start": 12,
+   "end": 17,
+   "text": "[DNF]",
+   "to": "control/dnf"
   }
  ]
 }

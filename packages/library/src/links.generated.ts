@@ -57,4 +57,7 @@ export const LINK_LOADERS: Record<string, () => Promise<{ default: unknown }>> =
   'operating-manual/menu-groups-6': () => import('../links/operating-manual/menu-groups-6.json'),
   'operating-manual/specifications': () => import('../links/operating-manual/specifications.json'),
   'operating-manual/roofing-filter-installation': () => import('../links/operating-manual/roofing-filter-installation.json'),
+  'station-monitor/front-and-rear-panels': () => import('../links/station-monitor/front-and-rear-panels.json'),
+  'station-monitor/spectrum-scope': () => import('../links/station-monitor/spectrum-scope.json'),
+  'station-monitor/audio-and-display-settings': () => import('../links/station-monitor/audio-and-display-settings.json'),
 };

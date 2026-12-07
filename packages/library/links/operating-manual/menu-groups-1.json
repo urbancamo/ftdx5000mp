@@ -1,10 +1,74 @@
 {
+ "0:text": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "AGC",
+   "to": "feature/agc"
+  }
+ ],
+ "1:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "001 AGC FST DLY",
+   "to": "menu/001"
+  }
+ ],
  "2:text": [
   {
    "start": 38,
    "end": 41,
    "text": "AGC",
    "to": "feature/agc"
+  }
+ ],
+ "3:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "002 AGC FST HLD",
+   "to": "menu/002"
+  }
+ ],
+ "5:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "003 AGC MID DLY",
+   "to": "menu/003"
+  }
+ ],
+ "7:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "004 AGC MID HLD",
+   "to": "menu/004"
+  }
+ ],
+ "9:text": [
+  {
+   "start": 0,
+   "end": 14,
+   "text": "005 AG SLW DLY",
+   "to": "menu/005"
+  }
+ ],
+ "11:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "006 AGC SLW HLD",
+   "to": "menu/006"
+  }
+ ],
+ "14:text": [
+  {
+   "start": 0,
+   "end": 14,
+   "text": "007 DISP COLOR",
+   "to": "menu/007"
   }
  ],
  "15:text": [
@@ -23,12 +87,28 @@
    "to": "accessory/dmu-2000"
   }
  ],
+ "17:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "008 DISP DIM MTR",
+   "to": "menu/008"
+  }
+ ],
  "19:text": [
   {
    "start": 56,
    "end": 61,
    "text": "[DIM]",
    "to": "control/dim"
+  }
+ ],
+ "20:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "009 DISP DIM VFD",
+   "to": "menu/009"
   }
  ],
  "22:text": [
@@ -39,12 +119,28 @@
    "to": "control/dim"
   }
  ],
+ "23:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "010 DISP DIM OEL",
+   "to": "menu/010"
+  }
+ ],
  "25:text": [
   {
    "start": 56,
    "end": 61,
    "text": "[DIM]",
    "to": "control/dim"
+  }
+ ],
+ "26:text": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "011 DISP DIM ELCD",
+   "to": "menu/011"
   }
  ],
  "27:text": [
@@ -71,6 +167,14 @@
    "to": "accessory/sm-5000"
   }
  ],
+ "29:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "012 DISP BAR SEL",
+   "to": "menu/012"
+  }
+ ],
  "30:text": [
   {
    "start": 105,
@@ -87,12 +191,44 @@
    "to": "mode/cw"
   }
  ],
+ "32:text": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "013 DISP S PK HLD",
+   "to": "menu/013"
+  }
+ ],
+ "34:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "014 DISP RTR STU",
+   "to": "menu/014"
+  }
+ ],
+ "36:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "015 DISP RTR ADJ",
+   "to": "menu/015"
+  }
+ ],
  "37:text": [
   {
    "start": 89,
    "end": 105,
    "text": "014 DISP RTR STU",
    "to": "menu/014"
+  }
+ ],
+ "38:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "016 DISP QMB MKR",
+   "to": "menu/016"
   }
  ],
  "39:text": [
@@ -115,6 +251,14 @@
    "end": 24,
    "text": "DMU-2000",
    "to": "accessory/dmu-2000"
+  }
+ ],
+ "41:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "017 DISP LVL IND",
+   "to": "menu/017"
   }
  ],
  "42:text": [
@@ -145,6 +289,22 @@
    "to": "control/band"
   }
  ],
+ "44:text": [
+  {
+   "start": 0,
+   "end": 13,
+   "text": "018 DISP INDI",
+   "to": "menu/018"
+  }
+ ],
+ "48:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "019 DISP SELECT",
+   "to": "menu/019"
+  }
+ ],
  "50:items.0": [
   {
    "start": 106,
@@ -173,12 +333,52 @@
    "to": "control/select"
   }
  ],
+ "53:text": [
+  {
+   "start": 0,
+   "end": 14,
+   "text": "020 DVS RX LVL",
+   "to": "menu/020"
+  }
+ ],
  "54:text": [
   {
    "start": 47,
    "end": 59,
    "text": "voice memory",
    "to": "feature/voice-memory"
+  }
+ ],
+ "55:text": [
+  {
+   "start": 0,
+   "end": 14,
+   "text": "021 DVS TX LVL",
+   "to": "menu/021"
+  }
+ ],
+ "58:text": [
+  {
+   "start": 0,
+   "end": 14,
+   "text": "022 KEY BEACON",
+   "to": "menu/022"
+  }
+ ],
+ "60:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "023 KEY NUM STL",
+   "to": "menu/023"
+  }
+ ],
+ "63:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "024 KEY CONTEST",
+   "to": "menu/024"
   }
  ],
  "65:text": [
@@ -189,12 +389,28 @@
    "to": "control/clear"
   }
  ],
+ "66:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "025 KEY CW MEM1",
+   "to": "menu/025"
+  }
+ ],
  "68:items.0": [
   {
    "start": 44,
    "end": 48,
    "text": "FH-2",
    "to": "accessory/fh-2"
+  }
+ ],
+ "69:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "026 KEY CW MEM2",
+   "to": "menu/026"
   }
  ],
  "71:items.0": [
@@ -205,6 +421,14 @@
    "to": "accessory/fh-2"
   }
  ],
+ "72:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "027 KEY CW MEM3",
+   "to": "menu/027"
+  }
+ ],
  "74:items.0": [
   {
    "start": 44,
@@ -213,12 +437,28 @@
    "to": "accessory/fh-2"
   }
  ],
+ "75:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "028 KEY CW MEM4",
+   "to": "menu/028"
+  }
+ ],
  "77:items.0": [
   {
    "start": 44,
    "end": 48,
    "text": "FH-2",
    "to": "accessory/fh-2"
+  }
+ ],
+ "78:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "029 KEY CW MEM5",
+   "to": "menu/029"
   }
  ],
  "80:items.0": [

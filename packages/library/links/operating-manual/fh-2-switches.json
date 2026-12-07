@@ -65,6 +65,64 @@
    "href": "/library/operating-manual/playback-my-bands-band-stack#page-45"
   }
  ],
+ "3:text": [
+  {
+   "start": 2,
+   "end": 5,
+   "text": "[1]",
+   "to": "control/fh-2-1-5"
+  },
+  {
+   "start": 7,
+   "end": 10,
+   "text": "[2]",
+   "to": "control/fh-2-1-5"
+  },
+  {
+   "start": 12,
+   "end": 15,
+   "text": "[3]",
+   "to": "control/fh-2-1-5"
+  },
+  {
+   "start": 17,
+   "end": 20,
+   "text": "[4]",
+   "to": "control/fh-2-1-5"
+  },
+  {
+   "start": 22,
+   "end": 25,
+   "text": "[5]",
+   "to": "control/fh-2-1-5"
+  }
+ ],
+ "5:text": [
+  {
+   "start": 2,
+   "end": 5,
+   "text": "[◄]",
+   "to": "control/fh-2-arrows"
+  },
+  {
+   "start": 7,
+   "end": 10,
+   "text": "[►]",
+   "to": "control/fh-2-arrows"
+  },
+  {
+   "start": 12,
+   "end": 15,
+   "text": "[▲]",
+   "to": "control/fh-2-arrows"
+  },
+  {
+   "start": 17,
+   "end": 20,
+   "text": "[▼]",
+   "to": "control/fh-2-arrows"
+  }
+ ],
  "6:text": [
   {
    "start": 153,
@@ -83,6 +141,38 @@
    "end": 283,
    "text": "Contest Memory Keyer",
    "to": "feature/contest-keyer"
+  }
+ ],
+ "7:text": [
+  {
+   "start": 2,
+   "end": 7,
+   "text": "[P/B]",
+   "to": "control/fh-2-pb"
+  }
+ ],
+ "9:text": [
+  {
+   "start": 2,
+   "end": 8,
+   "text": "[LOCK]",
+   "to": "control/fh-2-lock"
+  }
+ ],
+ "11:text": [
+  {
+   "start": 2,
+   "end": 7,
+   "text": "[MEM]",
+   "to": "control/fh-2-mem"
+  }
+ ],
+ "13:text": [
+  {
+   "start": 2,
+   "end": 7,
+   "text": "[DEC]",
+   "to": "control/fh-2-dec"
   }
  ]
 }

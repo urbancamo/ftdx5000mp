@@ -1,6 +1,6 @@
 # Handover / working memory
 
-Last updated 2026-12-07, after the `v0.7.0` release. It records state that is not in the code, the commits or the
+Last updated 2026-12-07, with the `v0.8.0` release. It records state that is not in the code, the commits or the
 ignored `work/` folders. Update it or delete it once it is out of date.
 
 ## Where things stand
@@ -40,6 +40,9 @@ ignored `work/` folders. Update it or delete it once it is out of date.
   catalogue items would silently take the later one; packet's “LSB” links to the SSB mode.
 - Stage 9 (part references in the service manual) is not started. Schematics are parked as a future feature.
 
+- The SM-5000 manual has links, and names in headings link, including a thing's own heading (`v0.8.0`, 2026-12-07).
+  Neither had a separate review. The CAT reference has no links.
+
 ## Zooming drawings (`docs/requirements/zoom/`)
 
 - Parts layout drawings and Technical Supplement figures can be zoomed (`v0.7.0`, 2026-12-07). Pinch was tried only in
@@ -58,6 +61,10 @@ ignored `work/` folders. Update it or delete it once it is out of date.
 - Not agreed yet: finding parts on the schematics (parked), exact positions on boards, following connections.
 
 ## groups.io work (`packages/source-groupsio`, plan in `docs/requirements/groupsio/plan.md`)
+
+Phase 2 (kept threads to community `Document`s) is on the local branch `groupsio-adapter`, not pushed or merged:
+`node src/documents.ts` writes 673 documents to the ignored `work/full/documents.json`. Next is phase 4 (tables, sync,
+withdrawal). Moderators' agreement is still needed before anything goes live.
 
 - Phase 1 pilot done, and the full run finished on 2026-12-07 (results of both in plan.md). Its output is in the ignored
   `work/full/results.json` on the Mac.

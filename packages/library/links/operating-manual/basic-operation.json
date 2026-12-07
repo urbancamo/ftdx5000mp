@@ -388,6 +388,20 @@
    "href": "/library/operating-manual/rotator-frequency-navigation#page-49"
   }
  ],
+ "24:text": [
+  {
+   "start": 0,
+   "end": 4,
+   "text": "CLAR",
+   "to": "feature/clarifier"
+  },
+  {
+   "start": 6,
+   "end": 15,
+   "text": "Clarifier",
+   "to": "feature/clarifier"
+  }
+ ],
  "25:text": [
   {
    "start": 4,
@@ -509,6 +523,14 @@
    "text": "page 82",
    "to": "page/82",
    "href": "/library/operating-manual/split-operation#page-82"
+  }
+ ],
+ "34:text": [
+  {
+   "start": 71,
+   "end": 80,
+   "text": "Clarifier",
+   "to": "feature/clarifier"
   }
  ],
  "36:items.0": [

@@ -1,4 +1,20 @@
 {
+ "0:text": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "PSK",
+   "to": "mode/psk"
+  }
+ ],
+ "3:text": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "PSK",
+   "to": "mode/psk"
+  }
+ ],
  "5:rows.0.0": [
   {
    "start": 0,

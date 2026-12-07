@@ -1,10 +1,50 @@
 {
+ "1:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "030 GENE ANT SEL",
+   "to": "menu/030"
+  }
+ ],
  "3:items.1": [
   {
    "start": 54,
    "end": 64,
    "text": "band stack",
    "to": "feature/band-stack"
+  }
+ ],
+ "4:text": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "031 GENE BEEP LVL",
+   "to": "menu/031"
+  }
+ ],
+ "6:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "032 GENE CAT BPS",
+   "to": "menu/032"
+  }
+ ],
+ "8:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "033 GENE CAT TOT",
+   "to": "menu/033"
+  }
+ ],
+ "11:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "034 GENE CAT RTS",
+   "to": "menu/034"
   }
  ],
  "12:text": [
@@ -15,12 +55,44 @@
    "to": "connector/cat"
   }
  ],
+ "13:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "035 GENE CAT IND",
+   "to": "menu/035"
+  }
+ ],
+ "15:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "036 GENE MEM GRP",
+   "to": "menu/036"
+  }
+ ],
  "16:text": [
   {
    "start": 27,
    "end": 39,
    "text": "Memory Group",
    "to": "feature/memory-groups"
+  }
+ ],
+ "17:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "037 GENE Q SPLIT",
+   "to": "menu/037"
+  }
+ ],
+ "19:text": [
+  {
+   "start": 0,
+   "end": 14,
+   "text": "038 GENE TRACK",
+   "to": "menu/038"
   }
  ],
  "20:text": [
@@ -31,12 +103,52 @@
    "to": "feature/vfo-tracking"
   }
  ],
+ "22:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "039 GENE TX TOT",
+   "to": "menu/039"
+  }
+ ],
+ "25:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "040 GENE TRV 14M",
+   "to": "menu/040"
+  }
+ ],
  "26:text": [
   {
    "start": 79,
    "end": 90,
    "text": "transverter",
    "to": "feature/transverter"
+  }
+ ],
+ "28:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "041 GENE TRV 28M",
+   "to": "menu/041"
+  }
+ ],
+ "31:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "042 GENE TRV 50M",
+   "to": "menu/042"
+  }
+ ],
+ "34:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "043 GENE μT DIAL",
+   "to": "menu/043"
   }
  ],
  "36:items.0": [
@@ -69,6 +181,14 @@
    "to": "feature/vrf"
   }
  ],
+ "38:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "044 GENE MIC SCN",
+   "to": "menu/044"
+  }
+ ],
  "39:text": [
   {
    "start": 64,
@@ -83,12 +203,36 @@
    "to": "control/mic-up-dwn"
   }
  ],
+ "40:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "045 GENE SCN RSM",
+   "to": "menu/045"
+  }
+ ],
+ "43:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "046 GENE FRQ ADJ",
+   "to": "menu/046"
+  }
+ ],
  "45:text": [
   {
    "start": 89,
    "end": 97,
    "text": "[SELECT]",
    "to": "control/select"
+  }
+ ],
+ "48:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "047 A3E LCUT FRQ",
+   "to": "menu/047"
   }
  ],
  "49:text": [
@@ -99,12 +243,52 @@
    "to": "mode/am"
   }
  ],
+ "50:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "048 A3E LCUT SLP",
+   "to": "menu/048"
+  }
+ ],
+ "52:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "049 A3E HCUT FRQ",
+   "to": "menu/049"
+  }
+ ],
+ "54:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "050 A3E HCUT SLP",
+   "to": "menu/050"
+  }
+ ],
+ "56:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "051 A3E MIC GAIN",
+   "to": "menu/051"
+  }
+ ],
  "58:text": [
   {
    "start": 92,
    "end": 97,
    "text": "[MIC]",
    "to": "control/mic"
+  }
+ ],
+ "59:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "052 A3E MIC SEL",
+   "to": "menu/052"
   }
  ],
  "61:items.0": [
@@ -123,12 +307,52 @@
    "to": "connector/packet"
   }
  ],
+ "63:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "053 A1A LCUT FRQ",
+   "to": "menu/053"
+  }
+ ],
  "64:text": [
   {
    "start": 87,
    "end": 89,
    "text": "CW",
    "to": "mode/cw"
+  }
+ ],
+ "65:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "054 A1A LCUT SLP",
+   "to": "menu/054"
+  }
+ ],
+ "67:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "055 A1A HCUT FRQ",
+   "to": "menu/055"
+  }
+ ],
+ "69:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "056 A1A HCUT SLP",
+   "to": "menu/056"
+  }
+ ],
+ "71:text": [
+  {
+   "start": 0,
+   "end": 14,
+   "text": "057 A1A F-TYPE",
+   "to": "menu/057"
   }
  ],
  "72:text": [
@@ -139,12 +363,28 @@
    "to": "connector/key"
   }
  ],
+ "74:text": [
+  {
+   "start": 0,
+   "end": 13,
+   "text": "058 A1A F-REV",
+   "to": "menu/058"
+  }
+ ],
  "75:text": [
   {
    "start": 66,
    "end": 69,
    "text": "KEY",
    "to": "connector/key"
+  }
+ ],
+ "77:text": [
+  {
+   "start": 0,
+   "end": 14,
+   "text": "059 A1A R-TYPE",
+   "to": "menu/059"
   }
  ],
  "78:text": [
@@ -155,6 +395,14 @@
    "to": "connector/key"
   }
  ],
+ "80:text": [
+  {
+   "start": 0,
+   "end": 13,
+   "text": "060 A1A R-REV",
+   "to": "menu/060"
+  }
+ ],
  "81:text": [
   {
    "start": 64,
@@ -163,12 +411,28 @@
    "to": "connector/key"
   }
  ],
+ "83:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "061 A1A CW AUTO",
+   "to": "menu/061"
+  }
+ ],
  "84:text": [
   {
    "start": 56,
    "end": 59,
    "text": "SSB",
    "to": "mode/ssb"
+  }
+ ],
+ "87:text": [
+  {
+   "start": 0,
+   "end": 11,
+   "text": "062 A1A BFO",
+   "to": "menu/062"
   }
  ]
 }

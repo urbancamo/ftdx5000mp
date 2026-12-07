@@ -162,7 +162,7 @@ const CONTROLS: Control[] = [
 /** The band keys, however the manual writes them: [14], [14/5], [14(5)], [GEN/.]. */
 const BAND_KEY = /^(?:1\.8|3\.5|7(?:\.0)?|10|14|18|21|24|28|50|GEN)(?:[/(][\d.]\)?)?$/;
 // The word for the control may follow a run of names: "[MONI]/[PROC] knobs", "[UP] or [DWN] button".
-const KIND = /^(?:\s*(?:\/|,|~|and|or)?\s*(?:\([^)]*\))?\[[^\]\n]*\])*\s*(?:mode |MHz band |scanning )?(knob|control|switch|button|key)/i;
+const KIND = /^(?:\s*(?:\/|,|~|and|or)?\s*(?:\([^)]*\))?\[[^\]\n]*\])*(?:\s*\([^)\n]*\))?\s*(?:mode |MHz band |scanning )?(knob|control|switch|button|key)/i;
 
 /** Which control a bracketed name means here, or why that cannot be told. */
 function meaning(token: string, before: string, after: string, section: string): { id: string } | { reason: string } | undefined {

@@ -38,80 +38,133 @@ operating-manual/installation-connections p12 “KEY” -> connector/key
 operating-manual/installation-connections p12 “059 A1A R-TYPE” -> menu/059
 operating-manual/installation-connections p12 “KEY” -> connector/key
 operating-manual/installation-connections p12 “KEY” -> connector/key
+operating-manual/installation-connections p13 “VL-1000” -> accessory/vl-1000
 operating-manual/installation-connections p14 “173 TGEN ETX-GND” -> menu/173
+operating-manual/front-panel-controls-1 p16 “[POWER]” -> control/power
 operating-manual/front-panel-controls-1 p16 “[MAIN POWER]” -> control/main-power
 operating-manual/front-panel-controls-1 p16 “[MAIN POWER]” -> control/main-power
 operating-manual/front-panel-controls-1 p16 “[MAIN POWER]” -> control/main-power
 operating-manual/front-panel-controls-1 p16 “page 35” -> page/35
 operating-manual/front-panel-controls-1 p16 “035 GENE CAT IND” -> menu/035
 operating-manual/front-panel-controls-1 p16 “page 124” -> page/124
+operating-manual/front-panel-controls-1 p16 “PHONES” -> connector/phones
 operating-manual/front-panel-controls-1 p16 “YH-77STA” -> accessory/yh-77sta
 operating-manual/front-panel-controls-1 p16 “Dual Receive” -> feature/dual-receive
+operating-manual/front-panel-controls-1 p16 “KEY” -> connector/key
 operating-manual/front-panel-controls-1 p16 “CW” -> mode/cw
 operating-manual/front-panel-controls-1 p16 “electronic keyer” -> feature/keyer
 operating-manual/front-panel-controls-1 p16 “page 15” -> page/15
 operating-manual/front-panel-controls-1 p16 “057 A1A F-TYPE” -> menu/057
 operating-manual/front-panel-controls-1 p16 “page 126” -> page/126
+operating-manual/front-panel-controls-1 p16 “Microphone” -> connector/mic
+operating-manual/front-panel-controls-1 p17 “[DIM]” -> control/dim
 operating-manual/front-panel-controls-1 p17 “008 DISP DIM MTR” -> menu/008
 operating-manual/front-panel-controls-1 p17 “009 DISP DIM VFD” -> menu/009
 operating-manual/front-panel-controls-1 p17 “010 DISP DIM OEL” -> menu/010
 operating-manual/front-panel-controls-1 p17 “011 DISP DIM ELCD” -> menu/011
 operating-manual/front-panel-controls-1 p17 “SM-5000” -> accessory/sm-5000
+operating-manual/front-panel-controls-1 p17 “[MOX]” -> control/mox
+operating-manual/front-panel-controls-1 p17 “[VOX]” -> control/vox-switch
 operating-manual/front-panel-controls-1 p17 “SSB” -> mode/ssb
 operating-manual/front-panel-controls-1 p17 “AM” -> mode/am
 operating-manual/front-panel-controls-1 p17 “FM” -> mode/fm
 operating-manual/front-panel-controls-1 p17 “[VOX]” -> control/vox-knob
 operating-manual/front-panel-controls-1 p17 “[DELAY]” -> control/delay
+operating-manual/front-panel-controls-1 p17 “[TUNE]” -> control/tune
 operating-manual/front-panel-controls-1 p17 “Antenna Tuner” -> feature/antenna-tuner
 operating-manual/front-panel-controls-1 p17 “TUNER” -> indication/tuner
+operating-manual/front-panel-controls-1 p17 “[MONI]” -> control/moni-switch
 operating-manual/front-panel-controls-1 p17 “MONI” -> indication/moni
 operating-manual/front-panel-controls-1 p17 “[MONI]” -> control/moni-knob
 operating-manual/front-panel-controls-1 p17 “Parametric Equalizer” -> feature/mic-equalizer
+operating-manual/front-panel-controls-1 p17 “[PROC]” -> control/proc-switch
 operating-manual/front-panel-controls-1 p17 “Speech Processor” -> feature/speech-processor
 operating-manual/front-panel-controls-1 p17 “PROC” -> indication/proc
 operating-manual/front-panel-controls-1 p17 “[PROC]” -> control/proc-knob
 operating-manual/front-panel-controls-1 p17 “[PROC]” -> control/proc-knob
 operating-manual/front-panel-controls-1 p17 “DMU-2000” -> accessory/dmu-2000
+operating-manual/front-panel-controls-1 p17 “[RX ANT]” -> control/rx-ant
 operating-manual/front-panel-controls-1 p17 “RX ANT” -> connector/rx-ant-in
+operating-manual/front-panel-controls-1 p17 “[ANT 1-4]” -> control/ant-1-4
+operating-manual/front-panel-controls-2 p18 “[ATT]” -> control/att
 operating-manual/front-panel-controls-2 p18 “ATT” -> feature/att
 operating-manual/front-panel-controls-2 p18 “[IPO]” -> control/ipo
+operating-manual/front-panel-controls-2 p18 “[IPO]” -> control/ipo
+operating-manual/front-panel-controls-2 p18 “Intercept Point Optimization” -> feature/ipo
 operating-manual/front-panel-controls-2 p18 “IPO” -> feature/ipo
+operating-manual/front-panel-controls-2 p18 “[R.FLT]” -> control/r-flt
 operating-manual/front-panel-controls-2 p18 “Roofing Filter” -> feature/roofing-filters
 operating-manual/front-panel-controls-2 p18 “SSB” -> mode/ssb
 operating-manual/front-panel-controls-2 p18 “CW” -> mode/cw
 operating-manual/front-panel-controls-2 p18 “FM” -> mode/fm
 operating-manual/front-panel-controls-2 p18 “RTTY” -> mode/rtty
+operating-manual/front-panel-controls-2 p19 “[AGC]” -> control/agc
 operating-manual/front-panel-controls-2 p19 “AGC” -> feature/agc
+operating-manual/front-panel-controls-2 p19 “[METER]” -> control/meter
+operating-manual/front-panel-controls-2 p19 “[MONI]” -> control/moni-knob
+operating-manual/front-panel-controls-2 p19 “[PROC]” -> control/proc-knob
+operating-manual/front-panel-controls-2 p19 “[MONI]” -> control/moni-knob
 operating-manual/front-panel-controls-2 p19 “[MONI]” -> control/moni-switch
+operating-manual/front-panel-controls-2 p19 “[PROC]” -> control/proc-knob
 operating-manual/front-panel-controls-2 p19 “Speech Processor” -> feature/speech-processor
 operating-manual/front-panel-controls-2 p19 “AM” -> mode/am
 operating-manual/front-panel-controls-2 p19 “[PROC]” -> control/proc-switch
 operating-manual/front-panel-controls-2 p19 “018 DISP INDI” -> menu/018
 operating-manual/front-panel-controls-2 p19 “017 DISP LVL IND” -> menu/017
 operating-manual/front-panel-controls-2 p19 “page 122” -> page/122
+operating-manual/front-panel-controls-2 p19 “[NB]” -> control/nb-knob
+operating-manual/front-panel-controls-2 p19 “[SQL]” -> control/sql
+operating-manual/front-panel-controls-2 p19 “[NB]” -> control/nb-knob
 operating-manual/front-panel-controls-2 p19 “noise blanker” -> feature/noise-blanker
 operating-manual/front-panel-controls-2 p19 “[NB]” -> control/nb-switch
+operating-manual/front-panel-controls-2 p19 “[SQL]” -> control/sql
+operating-manual/front-panel-controls-2 p19 “[NB]” -> control/nb-knob
+operating-manual/front-panel-controls-2 p19 “[SQL]” -> control/sql
+operating-manual/front-panel-controls-2 p19 “[NB]” -> control/nb-knob
 operating-manual/front-panel-controls-2 p19 “[NB]” -> control/nb-switch
+operating-manual/front-panel-controls-2 p19 “[SQL]” -> control/sql
+operating-manual/front-panel-controls-3 p20 “[MIC]” -> control/mic
+operating-manual/front-panel-controls-3 p20 “[RF PWR]” -> control/rf-pwr
+operating-manual/front-panel-controls-3 p20 “[MIC]” -> control/mic
 operating-manual/front-panel-controls-3 p20 “SSB” -> mode/ssb
 operating-manual/front-panel-controls-3 p20 “018 DISP INDI” -> menu/018
 operating-manual/front-panel-controls-3 p20 “017 DISP LVL IND” -> menu/017
 operating-manual/front-panel-controls-3 p20 “page 122” -> page/122
+operating-manual/front-panel-controls-3 p20 “[RF PWR]” -> control/rf-pwr
 operating-manual/front-panel-controls-3 p20 “018 DISP INDI” -> menu/018
 operating-manual/front-panel-controls-3 p20 “017 DISP LVL IND” -> menu/017
 operating-manual/front-panel-controls-3 p20 “page 122” -> page/122
+operating-manual/front-panel-controls-3 p21 “[SPEED]” -> control/speed
+operating-manual/front-panel-controls-3 p21 “[PITCH]” -> control/pitch
+operating-manual/front-panel-controls-3 p21 “[SPEED]” -> control/speed
 operating-manual/front-panel-controls-3 p21 “CW” -> mode/cw
 operating-manual/front-panel-controls-3 p21 “[KEYER]” -> control/keyer
 operating-manual/front-panel-controls-3 p21 “018 DISP INDI” -> menu/018
 operating-manual/front-panel-controls-3 p21 “017 DISP LVL IND” -> menu/017
 operating-manual/front-panel-controls-3 p21 “page 122” -> page/122
+operating-manual/front-panel-controls-3 p21 “[PITCH]” -> control/pitch
 operating-manual/front-panel-controls-3 p21 “018 DISP INDI” -> menu/018
 operating-manual/front-panel-controls-3 p21 “017 DISP LVL IND” -> menu/017
 operating-manual/front-panel-controls-3 p21 “page 122” -> page/122
+operating-manual/front-panel-controls-3 p21 “[VOX]” -> control/vox-knob
+operating-manual/front-panel-controls-3 p21 “[DELAY]” -> control/delay
+operating-manual/front-panel-controls-3 p21 “[VOX]” -> control/vox-knob
 operating-manual/front-panel-controls-3 p21 “[VOX]” -> control/vox-switch
+operating-manual/front-panel-controls-3 p21 “[DELAY]” -> control/delay
 operating-manual/front-panel-controls-3 p21 “VOX” -> feature/vox
 operating-manual/front-panel-controls-3 p21 “018 DISP INDI” -> menu/018
 operating-manual/front-panel-controls-3 p21 “017 DISP LVL IND” -> menu/017
 operating-manual/front-panel-controls-3 p21 “page 122” -> page/122
+operating-manual/front-panel-controls-3 p21 “[AF GAIN]” -> control/af-gain
+operating-manual/front-panel-controls-3 p21 “[RF GAIN]” -> control/rf-gain
+operating-manual/front-panel-controls-3 p21 “[AF GAIN]” -> control/af-gain
+operating-manual/front-panel-controls-3 p21 “[RF GAIN]” -> control/rf-gain
+operating-manual/front-panel-controls-3 p21 “[AF GAIN]” -> control/af-gain
+operating-manual/front-panel-controls-3 p21 “[RF GAIN]” -> control/rf-gain
+operating-manual/front-panel-controls-3 p21 “[AF GAIN]” -> control/af-gain
+operating-manual/front-panel-controls-3 p21 “[RF GAIN]” -> control/rf-gain
+operating-manual/front-panel-controls-4 p22 “[A]” -> control/a-b-select
+operating-manual/front-panel-controls-4 p22 “[B]” -> control/a-b-select
 operating-manual/front-panel-controls-4 p22 “[RX ANT]” -> control/rx-ant
 operating-manual/front-panel-controls-4 p22 “[ANT 1-4]” -> control/ant-1-4
 operating-manual/front-panel-controls-4 p22 “[ATT]” -> control/att
@@ -124,14 +177,25 @@ operating-manual/front-panel-controls-4 p22 “[MODE]” -> control/mode
 operating-manual/front-panel-controls-4 p22 “[NB]” -> control/nb-switch
 operating-manual/front-panel-controls-4 p22 “[RX ANT]” -> control/rx-ant
 operating-manual/front-panel-controls-4 p22 “QMB” -> feature/qmb
+operating-manual/front-panel-controls-4 p22 “Quick Memory Bank” -> feature/qmb
+operating-manual/front-panel-controls-4 p22 “[STO]” -> control/sto
+operating-manual/front-panel-controls-4 p22 “QMB” -> feature/qmb
 operating-manual/front-panel-controls-4 p22 “FM” -> mode/fm
+operating-manual/front-panel-controls-4 p22 “[RCL]” -> control/rcl
+operating-manual/front-panel-controls-4 p22 “[NAR]” -> control/nar
 operating-manual/front-panel-controls-4 p22 “[WIDTH]” -> control/width
+operating-manual/front-panel-controls-4 p23 “[SPLIT]” -> control/split
+operating-manual/front-panel-controls-4 p23 “[TXW]” -> control/txw
+operating-manual/front-panel-controls-4 p23 “[CLASS-A]” -> control/class-a
 operating-manual/front-panel-controls-4 p23 “SSB” -> mode/ssb
 operating-manual/front-panel-controls-4 p23 “CLASS-A” -> indication/class-a
 operating-manual/front-panel-controls-4 p23 “CLASS-A” -> indication/class-a
 operating-manual/front-panel-controls-4 p23 “170 TGEN BAIS” -> menu/170
 operating-manual/front-panel-controls-4 p23 “page 136” -> page/136
+operating-manual/front-panel-controls-4 p23 “[C.S]” -> control/c-s
 operating-manual/front-panel-controls-4 p23 “[MENU]” -> control/menu
+operating-manual/front-panel-controls-4 p23 “[RX]” -> control/rx
+operating-manual/front-panel-controls-4 p23 “[TX]” -> control/tx
 operating-manual/front-panel-controls-4 p23 “Clarifier” -> feature/clarifier
 operating-manual/front-panel-controls-4 p23 “[FAST]” -> control/fast
 operating-manual/front-panel-controls-4 p23 “[FAST]” -> control/fast
@@ -140,50 +204,78 @@ operating-manual/front-panel-controls-4 p23 “[FAST]” -> control/fast
 operating-manual/front-panel-controls-4 p23 “AM” -> mode/am
 operating-manual/front-panel-controls-4 p23 “148 TUN AM D.LCK” -> menu/148
 operating-manual/front-panel-controls-4 p23 “149 TUN FM D.LCK” -> menu/149
+operating-manual/front-panel-controls-4 p23 “[FAST]” -> control/fast
+operating-manual/front-panel-controls-4 p23 “[LOCK]” -> control/lock
+operating-manual/front-panel-controls-4 p23 “[BAND]” -> control/band
+operating-manual/front-panel-controls-4 p23 “[MODE]” -> control/mode
+operating-manual/front-panel-controls-5 p24 “[A►B]” -> control/a-to-b
+operating-manual/front-panel-controls-5 p24 “[A⇆B]” -> control/a-b-swap
+operating-manual/front-panel-controls-5 p24 “[V/M]” -> control/v-m
 operating-manual/front-panel-controls-5 p24 “MR” -> indication/mr
 operating-manual/front-panel-controls-5 p24 “MT” -> indication/mt
+operating-manual/front-panel-controls-5 p24 “[M►A]” -> control/m-to-a
+operating-manual/front-panel-controls-5 p24 “[A►M]” -> control/a-to-m
 operating-manual/front-panel-controls-5 p24 “page 102” -> page/102
+operating-manual/front-panel-controls-5 p24 “[MENU]” -> control/menu
 operating-manual/front-panel-controls-5 p24 “page 116” -> page/116
+operating-manual/front-panel-controls-5 p25 “[NB]” -> control/nb-switch
 operating-manual/front-panel-controls-5 p25 “Noise Blanker” -> feature/noise-blanker
 operating-manual/front-panel-controls-5 p25 “NB” -> indication/nb-w
 operating-manual/front-panel-controls-5 p25 “NB” -> indication/nb-w
 operating-manual/front-panel-controls-5 p25 “NB” -> indication/nb-w
+operating-manual/front-panel-controls-5 p25 “[KEYER]” -> control/keyer
 operating-manual/front-panel-controls-5 p25 “CW” -> mode/cw
 operating-manual/front-panel-controls-5 p25 “KEYER” -> indication/keyer
 operating-manual/front-panel-controls-5 p25 “[SPEED]” -> control/speed
 operating-manual/front-panel-controls-5 p25 “[DELAY]” -> control/delay
 operating-manual/front-panel-controls-5 p25 “018 DISP INDI” -> menu/018
 operating-manual/front-panel-controls-5 p25 “page 122” -> page/122
+operating-manual/front-panel-controls-5 p25 “[SPOT]” -> control/spot
 operating-manual/front-panel-controls-5 p25 “018 DISP INDI” -> menu/018
 operating-manual/front-panel-controls-5 p25 “page 122” -> page/122
+operating-manual/front-panel-controls-5 p25 “[BK-IN]” -> control/bk-in
 operating-manual/front-panel-controls-5 p25 “break-in” -> feature/break-in
 operating-manual/front-panel-controls-5 p25 “BK-IN” -> indication/bk-in
+operating-manual/front-panel-controls-5 p25 “[▼(DOWN)]” -> control/down-up
+operating-manual/front-panel-controls-5 p25 “[▲(UP)]” -> control/down-up
+operating-manual/front-panel-controls-5 p25 “[RX CLAR(FAST)]” -> control/rx-clar
 operating-manual/front-panel-controls-5 p25 “[A/B]” -> control/a-b
 operating-manual/front-panel-controls-5 p25 “[A/B]” -> control/a-b
 operating-manual/front-panel-controls-5 p25 “Clarifier” -> feature/clarifier
 operating-manual/front-panel-controls-5 p25 “[CLEAR]” -> control/clear
 operating-manual/front-panel-controls-5 p25 “[A/B]” -> control/a-b
+operating-manual/front-panel-controls-5 p25 “[CLEAR]” -> control/clear
+operating-manual/front-panel-controls-5 p25 “[TX CLAR/LOCK]” -> control/tx-clar
 operating-manual/front-panel-controls-5 p25 “[A/B]” -> control/a-b
 operating-manual/front-panel-controls-5 p25 “[A/B]” -> control/a-b
 operating-manual/front-panel-controls-5 p25 “[CLEAR]” -> control/clear
 operating-manual/front-panel-controls-5 p25 “[A/B]” -> control/a-b
 operating-manual/front-panel-controls-5 p25 “[CLAR(VFO-B)]” -> control/clar-vfo-b
 operating-manual/front-panel-controls-5 p25 “[CLAR(VFO-B)]” -> control/clar-vfo-b
+operating-manual/front-panel-controls-6 p26 “[CLAR/GRP]” -> control/clar-grp
 operating-manual/front-panel-controls-6 p26 “[CLAR/VFO-B]” -> control/clar-vfo-b
 operating-manual/front-panel-controls-6 p26 “memory group” -> feature/memory-groups
 operating-manual/front-panel-controls-6 p26 “[CLAR(VFO-B)]” -> control/clar-vfo-b
+operating-manual/front-panel-controls-6 p26 “[BAND(MCH)]” -> control/band-mch
 operating-manual/front-panel-controls-6 p26 “[CLAR(VFO-B)]” -> control/clar-vfo-b
 operating-manual/front-panel-controls-6 p26 “[CLAR/GRP)]” -> control/clar-grp
 operating-manual/front-panel-controls-6 p26 “[CLAR(VFO-B)]” -> control/clar-vfo-b
 operating-manual/front-panel-controls-6 p26 “[CLAR/GRP]” -> control/clar-grp
+operating-manual/front-panel-controls-6 p26 “[A/B]” -> control/a-b
 operating-manual/front-panel-controls-6 p26 “[CLAR(VFO-B)]” -> control/clar-vfo-b
 operating-manual/front-panel-controls-6 p26 “[CLAR(VFO-B)]” -> control/clar-vfo-b
 operating-manual/front-panel-controls-6 p26 “[CLAR(VFO-B)]” -> control/clar-vfo-b
 operating-manual/front-panel-controls-6 p26 “Clarifier” -> feature/clarifier
+operating-manual/front-panel-controls-6 p26 “[RX]” -> control/rx
+operating-manual/front-panel-controls-6 p26 “[TX]” -> control/tx
+operating-manual/front-panel-controls-6 p26 “[CLAR(VFO-B)]” -> control/clar-vfo-b
 operating-manual/front-panel-controls-6 p26 “[SELECT]” -> control/select
+operating-manual/front-panel-controls-6 p27 “[VRF/μ-T]” -> control/vrf
 operating-manual/front-panel-controls-6 p27 “VRF” -> feature/vrf
 operating-manual/front-panel-controls-6 p27 “[SELECT]” -> control/select
+operating-manual/front-panel-controls-6 p27 “[SHIFT]” -> control/shift
 operating-manual/front-panel-controls-6 p27 “[SELECT]” -> control/select
+operating-manual/front-panel-controls-6 p27 “[CONT/APF]” -> control/cont-apf
 operating-manual/front-panel-controls-6 p27 “SSB” -> mode/ssb
 operating-manual/front-panel-controls-6 p27 “AM” -> mode/am
 operating-manual/front-panel-controls-6 p27 “FM” -> mode/fm
@@ -191,6 +283,9 @@ operating-manual/front-panel-controls-6 p27 “[SELECT]” -> control/select
 operating-manual/front-panel-controls-6 p27 “CW” -> mode/cw
 operating-manual/front-panel-controls-6 p27 “APF” -> feature/apf
 operating-manual/front-panel-controls-6 p27 “[SELECT]” -> control/select
+operating-manual/front-panel-controls-6 p27 “[CLAR(VFO-B)]” -> control/clar-vfo-b
+operating-manual/front-panel-controls-6 p27 “[A/B]” -> control/a-b
+operating-manual/front-panel-controls-6 p27 “Clarifier” -> feature/clarifier
 operating-manual/front-panel-controls-6 p27 “[CLAR/GRP]” -> control/clar-grp
 operating-manual/front-panel-controls-6 p27 “[RX CLAR/FAST]” -> control/rx-clar
 operating-manual/front-panel-controls-6 p27 “[TX CLAR/LOCK]” -> control/tx-clar
@@ -201,22 +296,33 @@ operating-manual/front-panel-controls-6 p27 “[TX CLAR/LOCK]” -> control/tx-c
 operating-manual/front-panel-controls-6 p27 “[CLEAR]” -> control/clear
 operating-manual/front-panel-controls-6 p27 “[BAND/MCH]” -> control/band-mch
 operating-manual/front-panel-controls-6 p27 “My Bands” -> feature/my-bands
+operating-manual/front-panel-controls-6 p27 “Memory Group” -> feature/memory-groups
 operating-manual/front-panel-controls-6 p27 “[BAND/MCH]” -> control/band-mch
 operating-manual/front-panel-controls-6 p27 “[CLAR/GRP]” -> control/clar-grp
+operating-manual/front-panel-controls-6 p27 “[A/B]” -> control/a-b
 operating-manual/front-panel-controls-6 p27 “[A/B]” -> control/a-b
 operating-manual/front-panel-controls-6 p27 “[RX CLAR/FAST]” -> control/rx-clar
 operating-manual/front-panel-controls-6 p27 “[RX CLAR/FAST]” -> control/rx-clar
 operating-manual/front-panel-controls-6 p27 “[TX CLAR/LOCK]” -> control/tx-clar
+operating-manual/front-panel-controls-7 p28 “[NOTCH]” -> control/notch
 operating-manual/front-panel-controls-7 p28 “notch filter” -> feature/if-notch
 operating-manual/front-panel-controls-7 p28 “[SELECT]” -> control/select
+operating-manual/front-panel-controls-7 p28 “[WIDTH]” -> control/width
 operating-manual/front-panel-controls-7 p28 “[SELECT]” -> control/select
+operating-manual/front-panel-controls-7 p28 “[RESET]” -> control/reset
+operating-manual/front-panel-controls-7 p28 “[DNR]” -> control/dnr
 operating-manual/front-panel-controls-7 p28 “Digital Noise Reduction” -> feature/dnr
 operating-manual/front-panel-controls-7 p28 “[SELECT]” -> control/select
+operating-manual/front-panel-controls-7 p28 “[SELECT]” -> control/select
+operating-manual/front-panel-controls-7 p28 “[DNF]” -> control/dnf
 operating-manual/front-panel-controls-7 p28 “Digital Notch Filter” -> feature/dnf
 operating-manual/front-panel-controls-7 p28 “[SELECT]” -> control/select
+operating-manual/front-panel-controls-7 p28 “[VRF]” -> control/vrf
 operating-manual/front-panel-controls-7 p28 “VRF” -> feature/vrf
 operating-manual/front-panel-controls-7 p28 “[SELECT]” -> control/select
+operating-manual/front-panel-controls-7 p28 “[SHIFT]” -> control/shift
 operating-manual/front-panel-controls-7 p28 “[SELECT]” -> control/select
+operating-manual/front-panel-controls-7 p29 “[CONT/APF]” -> control/cont-apf
 operating-manual/front-panel-controls-7 p29 “SSB” -> mode/ssb
 operating-manual/front-panel-controls-7 p29 “AM” -> mode/am
 operating-manual/front-panel-controls-7 p29 “FM” -> mode/fm
@@ -225,9 +331,15 @@ operating-manual/front-panel-controls-7 p29 “[SELECT]” -> control/select
 operating-manual/front-panel-controls-7 p29 “CW” -> mode/cw
 operating-manual/front-panel-controls-7 p29 “APF” -> feature/apf
 operating-manual/front-panel-controls-7 p29 “[SELECT]” -> control/select
+operating-manual/front-panel-controls-7 p29 “[NOTCH]” -> control/notch
+operating-manual/front-panel-controls-7 p29 “[SELECT]” -> control/select
+operating-manual/front-panel-controls-7 p29 “[WIDTH]” -> control/width
+operating-manual/front-panel-controls-7 p29 “[SELECT]” -> control/select
+operating-manual/front-panel-controls-7 p29 “[RESET]” -> control/reset
+operating-manual/front-panel-controls-7 p29 “[DNR]” -> control/dnr
 operating-manual/front-panel-controls-7 p29 “[SELECT]” -> control/select
 operating-manual/front-panel-controls-7 p29 “[SELECT]” -> control/select
-operating-manual/front-panel-controls-7 p29 “[SELECT]” -> control/select
+operating-manual/front-panel-controls-7 p29 “[DNF]” -> control/dnf
 operating-manual/display-indications p30 “[ANT 1-4]” -> control/ant-1-4
 operating-manual/display-indications p30 “[RX ANT]” -> control/rx-ant
 operating-manual/display-indications p30 “ATT” -> feature/att
@@ -241,6 +353,15 @@ operating-manual/display-indications p30 “[R.FLT]” -> control/r-flt
 operating-manual/display-indications p30 “AGC” -> feature/agc
 operating-manual/display-indications p30 “[AGC]” -> control/agc
 operating-manual/display-indications p30 “[SQL]” -> control/sql
+operating-manual/display-indications p30 “LSB” -> indication/mode
+operating-manual/display-indications p30 “USB” -> indication/mode
+operating-manual/display-indications p30 “CW” -> indication/mode
+operating-manual/display-indications p30 “AM” -> indication/mode
+operating-manual/display-indications p30 “FM” -> indication/mode
+operating-manual/display-indications p30 “RTTY” -> indication/mode
+operating-manual/display-indications p30 “PKT” -> indication/mode
+operating-manual/display-indications p30 “NAR” -> indication/nar
+operating-manual/display-indications p30 “NB” -> indication/nb-w
 operating-manual/display-indications p30 “Noise Blanker” -> feature/noise-blanker
 operating-manual/display-indications p31 “[ANT 1-4]” -> control/ant-1-4
 operating-manual/display-indications p31 “[RX ANT]” -> control/rx-ant
@@ -253,37 +374,82 @@ operating-manual/display-indications p31 “Digital Noise Reduction” -> featur
 operating-manual/display-indications p31 “[SQL]” -> control/sql
 operating-manual/display-indications p31 “[CLAR(VFO-B)]” -> control/clar-vfo-b
 operating-manual/display-indications p31 “[CLAR(VFO-B)]” -> control/clar-vfo-b
+operating-manual/display-indications p31 “LSB” -> indication/mode
+operating-manual/display-indications p31 “USB” -> indication/mode
+operating-manual/display-indications p31 “CW” -> indication/mode
+operating-manual/display-indications p31 “AM” -> indication/mode
+operating-manual/display-indications p31 “FM” -> indication/mode
+operating-manual/display-indications p31 “RTTY” -> indication/mode
+operating-manual/display-indications p31 “PKT” -> indication/mode
+operating-manual/display-indications p31 “NAR” -> indication/nar
+operating-manual/display-indications p31 “NB” -> indication/nb-w
+operating-manual/display-indications p32 “MONI” -> indication/moni
+operating-manual/display-indications p32 “KEYER” -> indication/keyer
 operating-manual/display-indications p32 “CW” -> mode/cw
+operating-manual/display-indications p32 “BK-IN” -> indication/bk-in
 operating-manual/display-indications p32 “break-in” -> feature/break-in
+operating-manual/display-indications p32 “PROC” -> indication/proc
 operating-manual/display-indications p32 “Speech Processor” -> feature/speech-processor
+operating-manual/display-indications p32 “TUNER” -> indication/tuner
 operating-manual/display-indications p32 “Antenna Tuner” -> feature/antenna-tuner
+operating-manual/display-indications p32 “HI-SWR” -> indication/hi-swr
+operating-manual/display-indications p32 “PLAY” -> indication/play
+operating-manual/display-indications p32 “REC” -> indication/rec
+operating-manual/display-indications p32 “MIC EQ” -> indication/mic-eq
 operating-manual/display-indications p32 “Parametric Microphone Equalizer” -> feature/mic-equalizer
+operating-manual/display-indications p32 “CLASS-A” -> indication/class-a
 operating-manual/display-indications p32 “clarifier” -> feature/clarifier
+operating-manual/display-indications p32 “CLAR” -> feature/clarifier
+operating-manual/display-indications p32 “M R” -> indication/mr
+operating-manual/display-indications p32 “M T” -> indication/mt
+operating-manual/rear-panel p33 “IF OUT” -> connector/if-out
 operating-manual/rear-panel p33 “109 RGEN IF OUT” -> menu/109
 operating-manual/rear-panel p33 “roofing filter” -> feature/roofing-filters
+operating-manual/rear-panel p33 “ANT 1, 2, 3, 4” -> connector/ant
 operating-manual/rear-panel p33 “RX ANT IN” -> connector/rx-ant-in
 operating-manual/rear-panel p33 “antenna tuner” -> feature/antenna-tuner
+operating-manual/rear-panel p33 “RX ANT IN” -> connector/rx-ant-in
 operating-manual/rear-panel p33 “[RX ANT]” -> control/rx-ant
 operating-manual/rear-panel p33 “page 9” -> page/9
+operating-manual/rear-panel p33 “μ-TUNE” -> connector/mu-tune
+operating-manual/rear-panel p33 “ROTATOR” -> connector/rotator
+operating-manual/rear-panel p33 “BAND DATA” -> connector/band-data
 operating-manual/rear-panel p33 “VL-1000” -> accessory/vl-1000
+operating-manual/rear-panel p33 “PACKET” -> connector/packet
 operating-manual/rear-panel p33 “Packet” -> mode/packet
 operating-manual/rear-panel p33 “page 15” -> page/15
+operating-manual/rear-panel p34 “RTTY” -> connector/rtty
 operating-manual/rear-panel p34 “page 15” -> page/15
+operating-manual/rear-panel p34 “AF OUT” -> connector/af-out
 operating-manual/rear-panel p34 “[AF GAIN]” -> control/af-gain
+operating-manual/rear-panel p34 “V-AF” -> connector/v-af
 operating-manual/rear-panel p34 “SM-5000” -> accessory/sm-5000
+operating-manual/rear-panel p34 “EXT SPKR” -> connector/ext-spkr
 operating-manual/rear-panel p34 “SP-2000” -> accessory/sp-2000
 operating-manual/rear-panel p34 “[MOX]” -> control/mox
 operating-manual/rear-panel p34 “RTTY” -> connector/rtty
+operating-manual/rear-panel p34 “TRV” -> connector/trv
 operating-manual/rear-panel p34 “transverter” -> feature/transverter
+operating-manual/rear-panel p34 “EXT ALC” -> connector/ext-alc
+operating-manual/rear-panel p34 “TX GND” -> connector/tx-gnd
 operating-manual/rear-panel p34 “173 TGEN ETX-GND” -> menu/173
+operating-manual/rear-panel p35 “MIC (PATCH)” -> connector/mic-patch
+operating-manual/rear-panel p35 “REC” -> connector/rec
 operating-manual/rear-panel p35 “[MONI]” -> control/moni-switch
+operating-manual/rear-panel p35 “TX REQ” -> connector/tx-req
 operating-manual/rear-panel p35 “CW” -> mode/cw
+operating-manual/rear-panel p35 “+13.8 V” -> connector/13-8-v
+operating-manual/rear-panel p35 “KEY” -> connector/key
 operating-manual/rear-panel p35 “page 15” -> page/15
 operating-manual/rear-panel p35 “059 A1A R-TYPE” -> menu/059
 operating-manual/rear-panel p35 “[POWER]” -> control/power
 operating-manual/rear-panel p35 “[POWER]” -> control/power
+operating-manual/rear-panel p35 “μ-TUNE” -> connector/mu-tune
+operating-manual/rear-panel p35 “DMU” -> connector/dmu
 operating-manual/rear-panel p35 “DMU-2000” -> accessory/dmu-2000
 operating-manual/rear-panel p35 “SM-5000” -> accessory/sm-5000
+operating-manual/rear-panel p35 “CAT” -> connector/cat
+operating-manual/rear-panel p35 “REMOTE” -> connector/remote
 operating-manual/rear-panel p35 “FH-2” -> accessory/fh-2
 operating-manual/fh-2-switches p36 “voice memory” -> feature/voice-memory
 operating-manual/fh-2-switches p36 “SSB” -> mode/ssb
@@ -294,9 +460,22 @@ operating-manual/fh-2-switches p36 “page 80” -> page/80
 operating-manual/fh-2-switches p36 “pages 94” -> page/94
 operating-manual/fh-2-switches p36 “96” -> page/96
 operating-manual/fh-2-switches p36 “page 45” -> page/45
+operating-manual/fh-2-switches p36 “[1]” -> control/fh-2-1-5
+operating-manual/fh-2-switches p36 “[2]” -> control/fh-2-1-5
+operating-manual/fh-2-switches p36 “[3]” -> control/fh-2-1-5
+operating-manual/fh-2-switches p36 “[4]” -> control/fh-2-1-5
+operating-manual/fh-2-switches p36 “[5]” -> control/fh-2-1-5
+operating-manual/fh-2-switches p36 “[◄]” -> control/fh-2-arrows
+operating-manual/fh-2-switches p36 “[►]” -> control/fh-2-arrows
+operating-manual/fh-2-switches p36 “[▲]” -> control/fh-2-arrows
+operating-manual/fh-2-switches p36 “[▼]” -> control/fh-2-arrows
 operating-manual/fh-2-switches p36 “[UP]” -> control/mic-up-dwn
 operating-manual/fh-2-switches p36 “[DWN]” -> control/mic-up-dwn
 operating-manual/fh-2-switches p36 “Contest Memory Keyer” -> feature/contest-keyer
+operating-manual/fh-2-switches p36 “[P/B]” -> control/fh-2-pb
+operating-manual/fh-2-switches p36 “[LOCK]” -> control/fh-2-lock
+operating-manual/fh-2-switches p36 “[MEM]” -> control/fh-2-mem
+operating-manual/fh-2-switches p36 “[DEC]” -> control/fh-2-dec
 operating-manual/basic-operation p37 “page 9” -> page/9
 operating-manual/basic-operation p37 “page 10” -> page/10
 operating-manual/basic-operation p37 “pages 11” -> page/11
@@ -350,6 +529,8 @@ operating-manual/basic-operation p39 “page 49” -> page/49
 operating-manual/basic-operation p39 “[UP]” -> control/mic-up-dwn
 operating-manual/basic-operation p39 “[DWN]” -> control/mic-up-dwn
 operating-manual/basic-operation p39 “page 49” -> page/49
+operating-manual/basic-operation p40 “CLAR” -> feature/clarifier
+operating-manual/basic-operation p40 “Clarifier” -> feature/clarifier
 operating-manual/basic-operation p40 “[RX CLAR/FAST]” -> control/rx-clar
 operating-manual/basic-operation p40 “[CLEAR]” -> control/clear
 operating-manual/basic-operation p40 “[TX CLAR/LOCK]” -> control/tx-clar
@@ -368,6 +549,7 @@ operating-manual/basic-operation p40 “[RX CLAR/FAST]” -> control/rx-clar
 operating-manual/basic-operation p40 “CLAR” -> indication/clar
 operating-manual/basic-operation p40 “[CLEAR]” -> control/clear
 operating-manual/basic-operation p40 “page 82” -> page/82
+operating-manual/basic-operation p40 “Clarifier” -> feature/clarifier
 operating-manual/basic-operation p40 “[MENU]” -> control/menu
 operating-manual/basic-operation p40 “[SELECT]” -> control/select
 operating-manual/basic-operation p40 “012 DISP BAR SEL” -> menu/012
@@ -389,6 +571,7 @@ operating-manual/basic-operation p41 “M R” -> indication/mr
 operating-manual/basic-operation p41 “[BAND/MCH]” -> control/band-mch
 operating-manual/basic-operation p41 “[CLAR(VFO-B)]” -> control/clar-vfo-b
 operating-manual/basic-operation p41 “[V/M]” -> control/v-m
+operating-manual/dual-receive p42 “Dual Receive” -> feature/dual-receive
 operating-manual/dual-receive p42 “[RX]” -> control/rx
 operating-manual/dual-receive p42 “[CLAR(VFO-B)]” -> control/clar-vfo-b
 operating-manual/dual-receive p42 “[AF GAIN]” -> control/af-gain
@@ -418,8 +601,10 @@ operating-manual/dual-receive p42 “FM” -> mode/fm
 operating-manual/dual-receive p42 “[SQL]” -> control/sql
 operating-manual/dual-receive p42 “[SQL]” -> control/sql
 operating-manual/dual-receive p42 “[SQL]” -> control/sql
+operating-manual/dual-receive p43 “Dual Receive” -> feature/dual-receive
 operating-manual/dual-receive p43 “PHONES” -> connector/phones
 operating-manual/dual-receive p43 “108 ROUT HEADPHN” -> menu/108
+operating-manual/dual-receive p43 “VFO Tracking” -> feature/vfo-tracking
 operating-manual/dual-receive p43 “page 84” -> page/84
 operating-manual/dual-receive p43 “038 GENE TRACK” -> menu/038
 operating-manual/dual-receive p43 “AM” -> mode/am
@@ -437,6 +622,8 @@ operating-manual/dual-receive p44 “108 ROUT HEADPHN” -> menu/108
 operating-manual/dual-receive p44 “[AF GAIN]” -> control/af-gain
 operating-manual/dual-receive p44 “[SHIFT]” -> control/shift
 operating-manual/dual-receive p44 “[WIDTH]” -> control/width
+operating-manual/playback-my-bands-band-stack p45 “P.BACK” -> feature/audio-playback
+operating-manual/playback-my-bands-band-stack p45 “Audio Playback” -> feature/audio-playback
 operating-manual/playback-my-bands-band-stack p45 “FH-2” -> accessory/fh-2
 operating-manual/playback-my-bands-band-stack p45 “REMOTE” -> connector/remote
 operating-manual/playback-my-bands-band-stack p45 “FH-2” -> accessory/fh-2
@@ -451,8 +638,10 @@ operating-manual/playback-my-bands-band-stack p45 “PLAY” -> indication/play
 operating-manual/playback-my-bands-band-stack p45 “[P/B]” -> control/fh-2-pb
 operating-manual/playback-my-bands-band-stack p45 “[P/B]” -> control/fh-2-pb
 operating-manual/playback-my-bands-band-stack p45 “[AF GAIN]” -> control/af-gain
+operating-manual/playback-my-bands-band-stack p46 “My Bands” -> feature/my-bands
 operating-manual/playback-my-bands-band-stack p46 “[CLAR(VFO-B)]” -> control/clar-vfo-b
 operating-manual/playback-my-bands-band-stack p46 “[CLAR(VFO-B)]” -> control/clar-vfo-b
+operating-manual/playback-my-bands-band-stack p46 “My Bands” -> feature/my-bands
 operating-manual/playback-my-bands-band-stack p46 “[MENU]” -> control/menu
 operating-manual/playback-my-bands-band-stack p46 “[SELECT]” -> control/select
 operating-manual/playback-my-bands-band-stack p46 “151 TUN MY BAND” -> menu/151
@@ -462,9 +651,11 @@ operating-manual/playback-my-bands-band-stack p46 “Transverter” -> feature/t
 operating-manual/playback-my-bands-band-stack p46 “[ENT]” -> control/band
 operating-manual/playback-my-bands-band-stack p46 “[BAND]” -> control/band
 operating-manual/playback-my-bands-band-stack p46 “[MENU]” -> control/menu
+operating-manual/playback-my-bands-band-stack p46 “My Band” -> feature/my-bands
 operating-manual/playback-my-bands-band-stack p46 “[V/M]” -> control/v-m
 operating-manual/playback-my-bands-band-stack p46 “[BAND/MCH]” -> control/band-mch
 operating-manual/playback-my-bands-band-stack p46 “[CLAR(VFO-B)]” -> control/clar-vfo-b
+operating-manual/playback-my-bands-band-stack p47 “Band Stack” -> feature/band-stack
 operating-manual/playback-my-bands-band-stack p47 “CW” -> mode/cw
 operating-manual/playback-my-bands-band-stack p47 “RTTY” -> mode/rtty
 operating-manual/playback-my-bands-band-stack p47 “USB” -> mode/ssb
@@ -473,12 +664,16 @@ operating-manual/playback-my-bands-band-stack p47 “[14]” -> control/band
 operating-manual/playback-my-bands-band-stack p47 “[14]” -> control/band
 operating-manual/playback-my-bands-band-stack p47 “[14]” -> control/band
 operating-manual/playback-my-bands-band-stack p47 “[14]” -> control/band
+operating-manual/playback-my-bands-band-stack p47 “C.S” -> feature/custom-switch
+operating-manual/playback-my-bands-band-stack p47 “Custom Switch” -> feature/custom-switch
 operating-manual/playback-my-bands-band-stack p47 “[C.S]” -> control/c-s
+operating-manual/playback-my-bands-band-stack p47 “C.S” -> feature/custom-switch
 operating-manual/playback-my-bands-band-stack p47 “[MENU]” -> control/menu
 operating-manual/playback-my-bands-band-stack p47 “[SELECT]” -> control/select
 operating-manual/playback-my-bands-band-stack p47 “[C.S]” -> control/c-s
 operating-manual/playback-my-bands-band-stack p47 “[C.S]” -> control/c-s
 operating-manual/playback-my-bands-band-stack p47 “[MENU]” -> control/menu
+operating-manual/playback-my-bands-band-stack p47 “[C.S]” -> control/c-s
 operating-manual/playback-my-bands-band-stack p47 “[C.S]” -> control/c-s
 operating-manual/playback-my-bands-band-stack p47 “[SELECT]” -> control/select
 operating-manual/playback-my-bands-band-stack p47 “[MENU]” -> control/menu
@@ -521,6 +716,8 @@ operating-manual/rotator-frequency-navigation p49 “[50/0]” -> control/band
 operating-manual/rotator-frequency-navigation p49 “[50/0]” -> control/band
 operating-manual/rotator-frequency-navigation p49 “[50/0]” -> control/band
 operating-manual/rotator-frequency-navigation p49 “[ENT]” -> control/band
+operating-manual/rotator-frequency-navigation p49 “[▼(DOWN)]” -> control/down-up
+operating-manual/rotator-frequency-navigation p49 “[▲(UP)]” -> control/down-up
 operating-manual/rotator-frequency-navigation p49 “[▲(UP)]” -> control/down-up
 operating-manual/rotator-frequency-navigation p49 “[▼(DOWN)]” -> control/down-up
 operating-manual/rotator-frequency-navigation p49 “[B]” -> control/a-b-select
@@ -531,11 +728,19 @@ operating-manual/rotator-frequency-navigation p49 “[▲(UP)]” -> control/dow
 operating-manual/rotator-frequency-navigation p49 “[▼(DOWN)]” -> control/down-up
 operating-manual/rotator-frequency-navigation p49 “145 TUN MHz SEL” -> menu/145
 operating-manual/rotator-frequency-navigation p49 “page 133” -> page/133
+operating-manual/rotator-frequency-navigation p49 “[UP]” -> control/mic-up-dwn
+operating-manual/rotator-frequency-navigation p49 “[DWN]” -> control/mic-up-dwn
+operating-manual/rotator-frequency-navigation p49 “MH-31B8” -> accessory/mh-31b8
 operating-manual/rotator-frequency-navigation p49 “[FAST]” -> control/fast
 operating-manual/rotator-frequency-navigation p49 “AM” -> mode/am
 operating-manual/rotator-frequency-navigation p49 “FM” -> mode/fm
 operating-manual/rotator-frequency-navigation p49 “146 TUN AM STEP” -> menu/146
 operating-manual/rotator-frequency-navigation p49 “147 TUN FM STEP” -> menu/147
+operating-manual/rotator-frequency-navigation p49 “[◄]” -> control/fh-2-arrows
+operating-manual/rotator-frequency-navigation p49 “[►]” -> control/fh-2-arrows
+operating-manual/rotator-frequency-navigation p49 “[▲]” -> control/fh-2-arrows
+operating-manual/rotator-frequency-navigation p49 “[▼]” -> control/fh-2-arrows
+operating-manual/rotator-frequency-navigation p49 “FH-2” -> accessory/fh-2
 operating-manual/rotator-frequency-navigation p49 “[◄]” -> control/fh-2-arrows
 operating-manual/rotator-frequency-navigation p49 “[►]” -> control/fh-2-arrows
 operating-manual/rotator-frequency-navigation p49 “[▲]” -> control/fh-2-arrows
@@ -548,25 +753,56 @@ operating-manual/rotator-frequency-navigation p49 “[DWN]” -> control/mic-up-
 operating-manual/rotator-frequency-navigation p49 “[◄]” -> control/fh-2-arrows
 operating-manual/rotator-frequency-navigation p49 “[►]” -> control/fh-2-arrows
 operating-manual/receiver-front-end p50 “VRF” -> feature/vrf
+operating-manual/receiver-front-end p50 “page 54” -> page/54
+operating-manual/receiver-front-end p50 “VRF” -> feature/vrf
+operating-manual/receiver-front-end p50 “Roofing Filters” -> feature/roofing-filters
+operating-manual/receiver-front-end p50 “page 56” -> page/56
+operating-manual/receiver-front-end p50 “CONTOUR” -> feature/contour
+operating-manual/receiver-front-end p50 “page 58” -> page/58
 operating-manual/receiver-front-end p50 “Contour” -> feature/contour
+operating-manual/receiver-front-end p50 “IF SHIFT” -> feature/if-shift
+operating-manual/receiver-front-end p50 “page 60” -> page/60
+operating-manual/receiver-front-end p50 “IF WIDTH” -> feature/width
+operating-manual/receiver-front-end p50 “page 61” -> page/61
+operating-manual/receiver-front-end p50 “IF NOTCH” -> feature/if-notch
+operating-manual/receiver-front-end p50 “page 63” -> page/63
 operating-manual/receiver-front-end p50 “IF Notch” -> feature/if-notch
+operating-manual/receiver-front-end p50 “DNR” -> feature/dnr
 operating-manual/receiver-front-end p50 “Digital Noise Reduction” -> feature/dnr
+operating-manual/receiver-front-end p50 “page 64” -> page/64
+operating-manual/receiver-front-end p50 “Digital Noise Reduction” -> feature/dnr
+operating-manual/receiver-front-end p50 “DNF” -> feature/dnf
+operating-manual/receiver-front-end p50 “Digital Notch filter” -> feature/dnf
+operating-manual/receiver-front-end p50 “page 64” -> page/64
 operating-manual/receiver-front-end p50 “Digital Notch Filter” -> feature/dnf
 operating-manual/receiver-front-end p50 “AGC” -> feature/agc
+operating-manual/receiver-front-end p50 “page 67” -> page/67
+operating-manual/receiver-front-end p50 “AGC” -> feature/agc
+operating-manual/receiver-front-end p50 “SLOPED AGC” -> feature/sloped-agc
+operating-manual/receiver-front-end p50 “page 68” -> page/68
+operating-manual/receiver-front-end p50 “page 131” -> page/131
+operating-manual/receiver-front-end p50 “page 131” -> page/131
+operating-manual/receiver-front-end p51 “IPO” -> feature/ipo
+operating-manual/receiver-front-end p51 “Intercept Point Optimization” -> feature/ipo
+operating-manual/receiver-front-end p51 “IPO” -> feature/ipo
 operating-manual/receiver-front-end p51 “[A]” -> control/a-b-select
 operating-manual/receiver-front-end p51 “[A]” -> control/a-b-select
 operating-manual/receiver-front-end p51 “[IPO]” -> control/ipo
 operating-manual/receiver-front-end p51 “[IPO]” -> control/ipo
+operating-manual/receiver-front-end p51 “IPO” -> feature/ipo
 operating-manual/receiver-front-end p51 “[B]” -> control/a-b-select
 operating-manual/receiver-front-end p51 “[B]” -> control/a-b-select
 operating-manual/receiver-front-end p51 “[IPO]” -> control/ipo
 operating-manual/receiver-front-end p51 “[IPO]” -> control/ipo
+operating-manual/receiver-front-end p52 “ATT” -> feature/att
 operating-manual/receiver-front-end p52 “IPO” -> feature/ipo
 operating-manual/receiver-front-end p52 “[ATT]” -> control/att
+operating-manual/receiver-front-end p52 “ATT” -> feature/att
 operating-manual/receiver-front-end p52 “[A]” -> control/a-b-select
 operating-manual/receiver-front-end p52 “[A]” -> control/a-b-select
 operating-manual/receiver-front-end p52 “[ATT]” -> control/att
 operating-manual/receiver-front-end p52 “[ATT]” -> control/att
+operating-manual/receiver-front-end p52 “ATT” -> feature/att
 operating-manual/receiver-front-end p52 “[B]” -> control/a-b-select
 operating-manual/receiver-front-end p52 “[B]” -> control/a-b-select
 operating-manual/receiver-front-end p52 “[ATT]” -> control/att
@@ -575,6 +811,9 @@ operating-manual/receiver-front-end p52 “[ATT]” -> control/att
 operating-manual/receiver-front-end p52 “[ATT]” -> control/att
 operating-manual/receiver-front-end p52 “[ATT]” -> control/att
 operating-manual/receiver-front-end p52 “[ATT]” -> control/att
+operating-manual/receiver-front-end p53 “SSB” -> mode/ssb
+operating-manual/receiver-front-end p53 “CW” -> mode/cw
+operating-manual/receiver-front-end p53 “AM” -> mode/am
 operating-manual/receiver-front-end p53 “[RF GAIN]” -> control/rf-gain
 operating-manual/receiver-front-end p53 “[RX]” -> control/rx
 operating-manual/receiver-front-end p53 “Dual Receive” -> feature/dual-receive
@@ -586,11 +825,14 @@ operating-manual/receiver-front-end p53 “[RF GAIN]” -> control/rf-gain
 operating-manual/receiver-front-end p53 “[RF GAIN]” -> control/rf-gain
 operating-manual/receiver-front-end p53 “[RF GAIN]” -> control/rf-gain
 operating-manual/receiver-front-end p53 “ATT” -> feature/att
+operating-manual/vrf-roofing-filters p54 “VRF” -> feature/vrf
+operating-manual/vrf-roofing-filters p54 “VRF” -> feature/vrf
 operating-manual/vrf-roofing-filters p54 “[VRF]” -> control/vrf
 operating-manual/vrf-roofing-filters p54 “[SELECT]” -> control/select
 operating-manual/vrf-roofing-filters p54 “[SELECT]” -> control/select
 operating-manual/vrf-roofing-filters p54 “[RESET]” -> control/reset
 operating-manual/vrf-roofing-filters p54 “[VRF]” -> control/vrf
+operating-manual/vrf-roofing-filters p54 “VRF” -> feature/vrf
 operating-manual/vrf-roofing-filters p54 “[RX]” -> control/rx
 operating-manual/vrf-roofing-filters p54 “Dual Receive” -> feature/dual-receive
 operating-manual/vrf-roofing-filters p54 “[VRF]” -> control/vrf
@@ -602,19 +844,26 @@ operating-manual/vrf-roofing-filters p54 “[VRF]” -> control/vrf
 operating-manual/vrf-roofing-filters p55 “[SELECT]” -> control/select
 operating-manual/vrf-roofing-filters p55 “019 DISP SELECT” -> menu/019
 operating-manual/vrf-roofing-filters p55 “page 122” -> page/122
+operating-manual/vrf-roofing-filters p56 “R.FLT” -> feature/roofing-filters
+operating-manual/vrf-roofing-filters p56 “Roofing Filters” -> feature/roofing-filters
 operating-manual/vrf-roofing-filters p56 “CW” -> mode/cw
 operating-manual/vrf-roofing-filters p56 “SSB” -> mode/ssb
+operating-manual/vrf-roofing-filters p56 “Roofing Filter” -> feature/roofing-filters
 operating-manual/vrf-roofing-filters p56 “[A]” -> control/a-b-select
 operating-manual/vrf-roofing-filters p56 “[R.FLT]” -> control/r-flt
 operating-manual/vrf-roofing-filters p56 “[R.FLT]” -> control/r-flt
+operating-manual/vrf-roofing-filters p56 “Roofing Filter” -> feature/roofing-filters
 operating-manual/vrf-roofing-filters p56 “[B]” -> control/a-b-select
 operating-manual/vrf-roofing-filters p56 “[R.FLT]” -> control/r-flt
 operating-manual/vrf-roofing-filters p56 “[R.FLT]” -> control/r-flt
+operating-manual/contour-shift-width p58 “CONTOUR” -> feature/contour
+operating-manual/contour-shift-width p58 “Contour” -> feature/contour
 operating-manual/contour-shift-width p58 “[CONT/APF]” -> control/cont-apf
 operating-manual/contour-shift-width p58 “[SELECT]” -> control/select
 operating-manual/contour-shift-width p58 “[SELECT]” -> control/select
 operating-manual/contour-shift-width p58 “[RESET]” -> control/reset
 operating-manual/contour-shift-width p58 “[CONT/APF]” -> control/cont-apf
+operating-manual/contour-shift-width p58 “Contour” -> feature/contour
 operating-manual/contour-shift-width p58 “[CONT/APF]” -> control/cont-apf
 operating-manual/contour-shift-width p58 “[SELECT]” -> control/select
 operating-manual/contour-shift-width p58 “[SELECT]” -> control/select
@@ -631,6 +880,12 @@ operating-manual/contour-shift-width p58 “113 RDSP CNTR LV” -> menu/113
 operating-manual/contour-shift-width p59 “[CONT]” -> control/cont-apf
 operating-manual/contour-shift-width p59 “113 RDSP CNTR LV” -> menu/113
 operating-manual/contour-shift-width p59 “[SELECT]” -> control/select
+operating-manual/contour-shift-width p60 “IF SHIFT” -> feature/if-shift
+operating-manual/contour-shift-width p60 “SSB” -> mode/ssb
+operating-manual/contour-shift-width p60 “CW” -> mode/cw
+operating-manual/contour-shift-width p60 “RTTY” -> mode/rtty
+operating-manual/contour-shift-width p60 “PKT” -> mode/packet
+operating-manual/contour-shift-width p60 “IF SHIFT” -> feature/if-shift
 operating-manual/contour-shift-width p60 “[SHIFT]” -> control/shift
 operating-manual/contour-shift-width p60 “[SHIFT]” -> control/shift
 operating-manual/contour-shift-width p60 “[SELECT]” -> control/select
@@ -638,6 +893,7 @@ operating-manual/contour-shift-width p60 “[SELECT]” -> control/select
 operating-manual/contour-shift-width p60 “[RESET]” -> control/reset
 operating-manual/contour-shift-width p60 “[SHIFT]” -> control/shift
 operating-manual/contour-shift-width p60 “[SHIFT]” -> control/shift
+operating-manual/contour-shift-width p60 “IF SHIFT” -> feature/if-shift
 operating-manual/contour-shift-width p60 “[SHIFT]” -> control/shift
 operating-manual/contour-shift-width p60 “[SHIFT]” -> control/shift
 operating-manual/contour-shift-width p60 “[SELECT]” -> control/select
@@ -649,6 +905,12 @@ operating-manual/contour-shift-width p60 “[SHIFT]” -> control/shift
 operating-manual/contour-shift-width p60 “[SELECT]” -> control/select
 operating-manual/contour-shift-width p60 “019 DISP SELECT” -> menu/019
 operating-manual/contour-shift-width p60 “page 122” -> page/122
+operating-manual/contour-shift-width p61 “WIDTH” -> feature/width
+operating-manual/contour-shift-width p61 “SSB” -> mode/ssb
+operating-manual/contour-shift-width p61 “CW” -> mode/cw
+operating-manual/contour-shift-width p61 “RTTY” -> mode/rtty
+operating-manual/contour-shift-width p61 “PKT” -> mode/packet
+operating-manual/contour-shift-width p61 “WIDTH” -> feature/width
 operating-manual/contour-shift-width p61 “[WIDTH]” -> control/width
 operating-manual/contour-shift-width p61 “[WIDTH]” -> control/width
 operating-manual/contour-shift-width p61 “[SELECT]” -> control/select
@@ -656,6 +918,7 @@ operating-manual/contour-shift-width p61 “[SELECT]” -> control/select
 operating-manual/contour-shift-width p61 “[RESET]” -> control/reset
 operating-manual/contour-shift-width p61 “[WIDTH]” -> control/width
 operating-manual/contour-shift-width p61 “[WIDTH]” -> control/width
+operating-manual/contour-shift-width p61 “WIDTH” -> feature/width
 operating-manual/contour-shift-width p61 “[WIDTH]” -> control/width
 operating-manual/contour-shift-width p61 “[WIDTH]” -> control/width
 operating-manual/contour-shift-width p61 “[SELECT]” -> control/select
@@ -672,6 +935,12 @@ operating-manual/contour-shift-width p61 “019 DISP SELECT” -> menu/019
 operating-manual/contour-shift-width p61 “page 122” -> page/122
 operating-manual/contour-shift-width p61 “[SELECT]” -> control/select
 operating-manual/contour-shift-width p62 “IF Shift” -> feature/if-shift
+operating-manual/contour-shift-width p62 “SSB” -> mode/ssb
+operating-manual/contour-shift-width p62 “CW” -> mode/cw
+operating-manual/contour-shift-width p62 “RTTY” -> mode/rtty
+operating-manual/contour-shift-width p62 “PKT” -> mode/packet
+operating-manual/contour-shift-width p62 “AM” -> mode/am
+operating-manual/contour-shift-width p62 “IF Shift” -> feature/if-shift
 operating-manual/contour-shift-width p62 “[WIDTH]” -> control/width
 operating-manual/contour-shift-width p62 “[SELECT]” -> control/select
 operating-manual/contour-shift-width p62 “[SHIFT]” -> control/shift
@@ -680,12 +949,20 @@ operating-manual/contour-shift-width p62 “[SHIFT]” -> control/shift
 operating-manual/contour-shift-width p62 “[SELECT]” -> control/select
 operating-manual/contour-shift-width p62 “Contour” -> feature/contour
 operating-manual/contour-shift-width p62 “IF Notch” -> feature/if-notch
+operating-manual/notch-dnr-dnf-nar-nb p63 “IF Notch” -> feature/if-notch
+operating-manual/notch-dnr-dnf-nar-nb p63 “SSB” -> mode/ssb
+operating-manual/notch-dnr-dnf-nar-nb p63 “CW” -> mode/cw
+operating-manual/notch-dnr-dnf-nar-nb p63 “RTTY” -> mode/rtty
+operating-manual/notch-dnr-dnf-nar-nb p63 “PKT” -> mode/packet
+operating-manual/notch-dnr-dnf-nar-nb p63 “AM” -> mode/am
+operating-manual/notch-dnr-dnf-nar-nb p63 “IF Notch” -> feature/if-notch
 operating-manual/notch-dnr-dnf-nar-nb p63 “[NOTCH]” -> control/notch
 operating-manual/notch-dnr-dnf-nar-nb p63 “[NOTCH]” -> control/notch
 operating-manual/notch-dnr-dnf-nar-nb p63 “[SELECT]” -> control/select
 operating-manual/notch-dnr-dnf-nar-nb p63 “[SELECT]” -> control/select
 operating-manual/notch-dnr-dnf-nar-nb p63 “[RESET]” -> control/reset
 operating-manual/notch-dnr-dnf-nar-nb p63 “[NOTCH]” -> control/notch
+operating-manual/notch-dnr-dnf-nar-nb p63 “IF Notch” -> feature/if-notch
 operating-manual/notch-dnr-dnf-nar-nb p63 “[NOTCH]” -> control/notch
 operating-manual/notch-dnr-dnf-nar-nb p63 “[NOTCH]” -> control/notch
 operating-manual/notch-dnr-dnf-nar-nb p63 “[SELECT]” -> control/select
@@ -699,12 +976,16 @@ operating-manual/notch-dnr-dnf-nar-nb p63 “DMU-2000” -> accessory/dmu-2000
 operating-manual/notch-dnr-dnf-nar-nb p63 “[SELECT]” -> control/select
 operating-manual/notch-dnr-dnf-nar-nb p63 “[SELECT]” -> control/select
 operating-manual/notch-dnr-dnf-nar-nb p63 “[SELECT]” -> control/select
+operating-manual/notch-dnr-dnf-nar-nb p64 “Digital Noise Reduction” -> feature/dnr
+operating-manual/notch-dnr-dnf-nar-nb p64 “DNR” -> feature/dnr
 operating-manual/notch-dnr-dnf-nar-nb p64 “SSB” -> mode/ssb
 operating-manual/notch-dnr-dnf-nar-nb p64 “[DNR]” -> control/dnr
+operating-manual/notch-dnr-dnf-nar-nb p64 “DNR” -> feature/dnr
 operating-manual/notch-dnr-dnf-nar-nb p64 “[DNR]” -> control/dnr
 operating-manual/notch-dnr-dnf-nar-nb p64 “[SELECT]” -> control/select
 operating-manual/notch-dnr-dnf-nar-nb p64 “[SELECT]” -> control/select
 operating-manual/notch-dnr-dnf-nar-nb p64 “[RESET]” -> control/reset
+operating-manual/notch-dnr-dnf-nar-nb p64 “DNR” -> feature/dnr
 operating-manual/notch-dnr-dnf-nar-nb p64 “[DNR]” -> control/dnr
 operating-manual/notch-dnr-dnf-nar-nb p64 “[DNR]” -> control/dnr
 operating-manual/notch-dnr-dnf-nar-nb p64 “[SELECT]” -> control/select
@@ -712,9 +993,13 @@ operating-manual/notch-dnr-dnf-nar-nb p64 “[SELECT]” -> control/select
 operating-manual/notch-dnr-dnf-nar-nb p64 “[RESET]” -> control/reset
 operating-manual/notch-dnr-dnf-nar-nb p64 “019 DISP SELECT” -> menu/019
 operating-manual/notch-dnr-dnf-nar-nb p64 “page 122” -> page/122
+operating-manual/notch-dnr-dnf-nar-nb p64 “Digital Notch Filter” -> feature/dnf
+operating-manual/notch-dnr-dnf-nar-nb p64 “DNF” -> feature/dnf
 operating-manual/notch-dnr-dnf-nar-nb p64 “notch filter” -> feature/if-notch
+operating-manual/notch-dnr-dnf-nar-nb p64 “DNF” -> feature/dnf
 operating-manual/notch-dnr-dnf-nar-nb p64 “[DNF]” -> control/dnf
 operating-manual/notch-dnr-dnf-nar-nb p64 “[DNF]” -> control/dnf
+operating-manual/notch-dnr-dnf-nar-nb p64 “DNF” -> feature/dnf
 operating-manual/notch-dnr-dnf-nar-nb p64 “[DNF]” -> control/dnf
 operating-manual/notch-dnr-dnf-nar-nb p64 “[DNF]” -> control/dnf
 operating-manual/notch-dnr-dnf-nar-nb p65 “[A]” -> control/a-b-select
@@ -727,6 +1012,7 @@ operating-manual/notch-dnr-dnf-nar-nb p65 “[NAR]” -> control/nar
 operating-manual/notch-dnr-dnf-nar-nb p65 “NAR” -> indication/nar
 operating-manual/notch-dnr-dnf-nar-nb p65 “019 DISP SELECT” -> menu/019
 operating-manual/notch-dnr-dnf-nar-nb p65 “page 122” -> page/122
+operating-manual/notch-dnr-dnf-nar-nb p66 “Noise Blanker” -> feature/noise-blanker
 operating-manual/notch-dnr-dnf-nar-nb p66 “[A]” -> control/a-b-select
 operating-manual/notch-dnr-dnf-nar-nb p66 “[NB]” -> control/nb-switch
 operating-manual/notch-dnr-dnf-nar-nb p66 “NB” -> indication/nb-w
@@ -746,12 +1032,16 @@ operating-manual/notch-dnr-dnf-nar-nb p66 “[NB]” -> control/nb-knob
 operating-manual/notch-dnr-dnf-nar-nb p66 “[NB]” -> control/nb-switch
 operating-manual/notch-dnr-dnf-nar-nb p66 “NB” -> indication/nb-w
 operating-manual/notch-dnr-dnf-nar-nb p66 “NB” -> indication/nb-w
+operating-manual/agc-mute-audio-filter p67 “AGC” -> feature/agc
+operating-manual/agc-mute-audio-filter p67 “Automatic Gain Control” -> feature/agc
+operating-manual/agc-mute-audio-filter p67 “AGC” -> feature/agc
 operating-manual/agc-mute-audio-filter p67 “[A]” -> control/a-b-select
 operating-manual/agc-mute-audio-filter p67 “[A]” -> control/a-b-select
 operating-manual/agc-mute-audio-filter p67 “[AGC]” -> control/agc
 operating-manual/agc-mute-audio-filter p67 “[AGC]” -> control/agc
 operating-manual/agc-mute-audio-filter p67 “[AGC]” -> control/agc
 operating-manual/agc-mute-audio-filter p67 “[AGC]” -> control/agc
+operating-manual/agc-mute-audio-filter p67 “AGC” -> feature/agc
 operating-manual/agc-mute-audio-filter p67 “[B]” -> control/a-b-select
 operating-manual/agc-mute-audio-filter p67 “[B]” -> control/a-b-select
 operating-manual/agc-mute-audio-filter p67 “[AGC]” -> control/agc
@@ -761,6 +1051,8 @@ operating-manual/agc-mute-audio-filter p67 “[AGC]” -> control/agc
 operating-manual/agc-mute-audio-filter p67 “002 AGC FST HLD” -> menu/002
 operating-manual/agc-mute-audio-filter p67 “004 AGC MID HLD” -> menu/004
 operating-manual/agc-mute-audio-filter p67 “006 AGC SLW HLD” -> menu/006
+operating-manual/agc-mute-audio-filter p68 “SLOPED AGC” -> feature/sloped-agc
+operating-manual/agc-mute-audio-filter p68 “Sloped AGC” -> feature/sloped-agc
 operating-manual/agc-mute-audio-filter p68 “[MENU]” -> control/menu
 operating-manual/agc-mute-audio-filter p68 “[SELECT]” -> control/select
 operating-manual/agc-mute-audio-filter p68 “107 ROUT AGC SLP” -> menu/107
@@ -844,6 +1136,7 @@ operating-manual/ssb-am-transmission p71 “[MOX]” -> control/mox
 operating-manual/ssb-am-transmission p71 “VOX” -> feature/vox
 operating-manual/ssb-am-transmission p71 “page 81” -> page/81
 operating-manual/antenna-tuner p72 “Antenna Tuner” -> feature/antenna-tuner
+operating-manual/antenna-tuner p72 “ATU” -> feature/antenna-tuner
 operating-manual/antenna-tuner p72 “[RF PWR]” -> control/rf-pwr
 operating-manual/antenna-tuner p72 “[TUNE]” -> control/tune
 operating-manual/antenna-tuner p72 “TUNER” -> indication/tuner
@@ -853,10 +1146,16 @@ operating-manual/antenna-tuner p72 “TUNER” -> indication/tuner
 operating-manual/antenna-tuner p72 “TUNER” -> indication/tuner
 operating-manual/antenna-tuner p72 “[TUNE]” -> control/tune
 operating-manual/antenna-tuner p72 “TUNER” -> indication/tuner
+operating-manual/antenna-tuner p73 “ATU” -> feature/antenna-tuner
 operating-manual/antenna-tuner p73 “HI-SWR” -> indication/hi-swr
 operating-manual/antenna-tuner p73 “[TUNE]” -> control/tune
 operating-manual/antenna-tuner p73 “HI-SWR” -> indication/hi-swr
+operating-manual/mic-equalizer-speech-processor p74 “Parametric Microphone Equalizer” -> feature/mic-equalizer
+operating-manual/mic-equalizer-speech-processor p74 “SSB” -> mode/ssb
+operating-manual/mic-equalizer-speech-processor p74 “AM” -> mode/am
+operating-manual/mic-equalizer-speech-processor p74 “FM” -> mode/fm
 operating-manual/mic-equalizer-speech-processor p74 “speech processor” -> feature/speech-processor
+operating-manual/mic-equalizer-speech-processor p74 “Parametric Microphone Equalizer” -> feature/mic-equalizer
 operating-manual/mic-equalizer-speech-processor p74 “MIC” -> connector/mic
 operating-manual/mic-equalizer-speech-processor p74 “[RF PWR]” -> control/rf-pwr
 operating-manual/mic-equalizer-speech-processor p74 “[PROC]” -> control/proc-switch
@@ -872,6 +1171,7 @@ operating-manual/mic-equalizer-speech-processor p74 “[SELECT]” -> control/se
 operating-manual/mic-equalizer-speech-processor p74 “[SELECT]” -> control/select
 operating-manual/mic-equalizer-speech-processor p74 “[MENU]” -> control/menu
 operating-manual/mic-equalizer-speech-processor p74 “[MENU]” -> control/menu
+operating-manual/mic-equalizer-speech-processor p75 “Parametric Microphone Equalizer” -> feature/mic-equalizer
 operating-manual/mic-equalizer-speech-processor p75 “[MIC]” -> control/mic
 operating-manual/mic-equalizer-speech-processor p75 “SSB” -> mode/ssb
 operating-manual/mic-equalizer-speech-processor p75 “page 70” -> page/70
@@ -901,6 +1201,8 @@ operating-manual/mic-equalizer-speech-processor p75 “168 TAUD PE3 LVL” -> me
 operating-manual/mic-equalizer-speech-processor p75 “163 TAUD PE1 BW” -> menu/163
 operating-manual/mic-equalizer-speech-processor p75 “166 TAUD PE2 BW” -> menu/166
 operating-manual/mic-equalizer-speech-processor p75 “169 TAUD PE3 BW” -> menu/169
+operating-manual/mic-equalizer-speech-processor p76 “Speech Processor” -> feature/speech-processor
+operating-manual/mic-equalizer-speech-processor p76 “SSB” -> mode/ssb
 operating-manual/mic-equalizer-speech-processor p76 “[MIC]” -> control/mic
 operating-manual/mic-equalizer-speech-processor p76 “page 70” -> page/70
 operating-manual/mic-equalizer-speech-processor p76 “[PROC]” -> control/proc-switch
@@ -927,6 +1229,8 @@ operating-manual/mic-equalizer-speech-processor p76 “[MONI]” -> control/moni
 operating-manual/mic-equalizer-speech-processor p76 “[RF PWR]” -> control/rf-pwr
 operating-manual/mic-equalizer-speech-processor p76 “DMU-2000” -> accessory/dmu-2000
 operating-manual/ssb-bandwidth-class-a p77 “SSB” -> mode/ssb
+operating-manual/ssb-bandwidth-class-a p77 “SSB” -> mode/ssb
+operating-manual/ssb-bandwidth-class-a p77 “SSB” -> mode/ssb
 operating-manual/ssb-bandwidth-class-a p77 “[MENU]” -> control/menu
 operating-manual/ssb-bandwidth-class-a p77 “[SELECT]” -> control/select
 operating-manual/ssb-bandwidth-class-a p77 “104 A3J TX BPF” -> menu/104
@@ -936,6 +1240,8 @@ operating-manual/ssb-bandwidth-class-a p77 “[MONI]” -> control/moni-switch
 operating-manual/ssb-bandwidth-class-a p77 “[MONI]” -> control/moni-knob
 operating-manual/ssb-bandwidth-class-a p77 “DMU-2000” -> accessory/dmu-2000
 operating-manual/ssb-bandwidth-class-a p77 “Parametric Microphone Equalizer” -> feature/mic-equalizer
+operating-manual/ssb-bandwidth-class-a p78 “CLASS-A” -> feature/class-a
+operating-manual/ssb-bandwidth-class-a p78 “SSB” -> mode/ssb
 operating-manual/ssb-bandwidth-class-a p78 “[CLASS-A]” -> control/class-a
 operating-manual/ssb-bandwidth-class-a p78 “CLASS-A” -> indication/class-a
 operating-manual/ssb-bandwidth-class-a p78 “[MENU]” -> control/menu
@@ -950,6 +1256,10 @@ operating-manual/ssb-bandwidth-class-a p79 “170 TGEN BIAS” -> menu/170
 operating-manual/ssb-bandwidth-class-a p79 “DMU-2000” -> accessory/dmu-2000
 operating-manual/ssb-bandwidth-class-a p79 “170 TGEN BIAS” -> menu/170
 operating-manual/ssb-bandwidth-class-a p79 “VL-1000” -> accessory/vl-1000
+operating-manual/voice-memory-vox-monitor p80 “Voice Memory” -> feature/voice-memory
+operating-manual/voice-memory-vox-monitor p80 “SSB” -> mode/ssb
+operating-manual/voice-memory-vox-monitor p80 “AM” -> mode/am
+operating-manual/voice-memory-vox-monitor p80 “FM” -> mode/fm
 operating-manual/voice-memory-vox-monitor p80 “FH-2” -> accessory/fh-2
 operating-manual/voice-memory-vox-monitor p80 “REMOTE” -> connector/remote
 operating-manual/voice-memory-vox-monitor p80 “LSB” -> mode/ssb
@@ -977,6 +1287,10 @@ operating-manual/voice-memory-vox-monitor p80 “FH-2” -> accessory/fh-2
 operating-manual/voice-memory-vox-monitor p80 “[1]” -> control/fh-2-1-5
 operating-manual/voice-memory-vox-monitor p80 “[5]” -> control/fh-2-1-5
 operating-manual/voice-memory-vox-monitor p80 “021 DVS TX LVL” -> menu/021
+operating-manual/voice-memory-vox-monitor p81 “VOX” -> feature/vox
+operating-manual/voice-memory-vox-monitor p81 “SSB” -> mode/ssb
+operating-manual/voice-memory-vox-monitor p81 “AM” -> mode/am
+operating-manual/voice-memory-vox-monitor p81 “FM” -> mode/fm
 operating-manual/voice-memory-vox-monitor p81 “[MOX]” -> control/mox
 operating-manual/voice-memory-vox-monitor p81 “[MIC]” -> control/mic
 operating-manual/voice-memory-vox-monitor p81 “page 70” -> page/70
@@ -995,6 +1309,9 @@ operating-manual/voice-memory-vox-monitor p81 “page 122” -> page/122
 operating-manual/voice-memory-vox-monitor p81 “[VOX]” -> control/vox-switch
 operating-manual/voice-memory-vox-monitor p81 “176 TGEN ANTI VOX” -> menu/176
 operating-manual/voice-memory-vox-monitor p81 “175 TGEN VOX SEL” -> menu/175
+operating-manual/voice-memory-vox-monitor p81 “SSB” -> mode/ssb
+operating-manual/voice-memory-vox-monitor p81 “AM” -> mode/am
+operating-manual/voice-memory-vox-monitor p81 “FM” -> mode/fm
 operating-manual/voice-memory-vox-monitor p81 “[MONI]” -> control/moni-switch
 operating-manual/voice-memory-vox-monitor p81 “MONI” -> indication/moni
 operating-manual/voice-memory-vox-monitor p81 “[MONI]” -> control/moni-knob
@@ -1005,6 +1322,8 @@ operating-manual/voice-memory-vox-monitor p81 “VOX” -> feature/vox
 operating-manual/voice-memory-vox-monitor p81 “[MONI]” -> control/moni-knob
 operating-manual/voice-memory-vox-monitor p81 “Speech Processor” -> feature/speech-processor
 operating-manual/voice-memory-vox-monitor p81 “Parametric Equalizer” -> feature/mic-equalizer
+operating-manual/split-operation p82 “Split Operation” -> feature/split
+operating-manual/split-operation p82 “Clarifier” -> feature/clarifier
 operating-manual/split-operation p82 “[TX CLAR/LOCK]” -> control/tx-clar
 operating-manual/split-operation p82 “CLAR” -> indication/clar
 operating-manual/split-operation p82 “CLAR” -> indication/clar
@@ -1018,11 +1337,13 @@ operating-manual/split-operation p82 “CW” -> mode/cw
 operating-manual/split-operation p82 “[RX CLAR/FAST]” -> control/rx-clar
 operating-manual/split-operation p82 “[RX CLAR/FAST]” -> control/rx-clar
 operating-manual/split-operation p82 “[CLEAR]” -> control/clear
+operating-manual/split-operation p82 “Clarifier” -> feature/clarifier
 operating-manual/split-operation p82 “[MENU]” -> control/menu
 operating-manual/split-operation p82 “[SELECT]” -> control/select
 operating-manual/split-operation p82 “012 DISP BAR SEL” -> menu/012
 operating-manual/split-operation p82 “[SELECT]” -> control/select
 operating-manual/split-operation p82 “[MENU]” -> control/menu
+operating-manual/split-operation p83 “Split-Frequency Operation” -> feature/split
 operating-manual/split-operation p83 “[SPLIT]” -> control/split
 operating-manual/split-operation p83 “[RX]” -> control/rx
 operating-manual/split-operation p83 “[TX]” -> control/tx
@@ -1050,11 +1371,13 @@ operating-manual/split-operation p83 “[SPLIT]” -> control/split
 operating-manual/split-operation p83 “[SPLIT]” -> control/split
 operating-manual/split-operation p83 “page 85” -> page/85
 operating-manual/split-operation p83 “[SPLIT]” -> control/split
+operating-manual/split-operation p84 “VFO Tracking” -> feature/vfo-tracking
 operating-manual/split-operation p84 “[CLAR(VFO-B)]” -> control/clar-vfo-b
 operating-manual/split-operation p84 “[RX]” -> control/rx
 operating-manual/split-operation p84 “038 GENE TRACK” -> menu/038
 operating-manual/split-operation p84 “[SELECT]” -> control/select
 operating-manual/split-operation p84 “[RX]” -> control/rx
+operating-manual/split-operation p85 “Split Operation” -> feature/split
 operating-manual/split-operation p85 “[RX]” -> control/rx
 operating-manual/split-operation p85 “[TX]” -> control/tx
 operating-manual/split-operation p85 “[RX]” -> control/rx
@@ -1101,6 +1424,7 @@ operating-manual/cw-straight-key p87 “MONI” -> indication/moni
 operating-manual/cw-straight-key p87 “[BK-IN]” -> control/bk-in
 operating-manual/cw-straight-key p87 “[RF PWR]” -> control/rf-pwr
 operating-manual/cw-straight-key p87 “VOX” -> feature/vox
+operating-manual/cw-electronic-keyer p88 “Electronic Keyer” -> feature/keyer
 operating-manual/cw-electronic-keyer p88 “KEY” -> connector/key
 operating-manual/cw-electronic-keyer p88 “[CW]” -> control/mode
 operating-manual/cw-electronic-keyer p88 “CW” -> indication/mode
@@ -1133,12 +1457,15 @@ operating-manual/cw-electronic-keyer p89 “[MONI]” -> control/moni-switch
 operating-manual/cw-electronic-keyer p89 “MONI” -> indication/moni
 operating-manual/cw-electronic-keyer p89 “page 93” -> page/93
 operating-manual/cw-electronic-keyer p89 “[RF PWR]” -> control/rf-pwr
+operating-manual/cw-electronic-keyer p89 “Break-in” -> feature/break-in
+operating-manual/cw-electronic-keyer p89 “QSK” -> feature/break-in
 operating-manual/cw-electronic-keyer p89 “063 A1A BK-IN” -> menu/063
 operating-manual/cw-electronic-keyer p89 “[MENU]” -> control/menu
 operating-manual/cw-electronic-keyer p89 “[SELECT]” -> control/select
 operating-manual/cw-electronic-keyer p89 “063 A1A BK-IN” -> menu/063
 operating-manual/cw-electronic-keyer p89 “[SELECT]” -> control/select
 operating-manual/cw-electronic-keyer p89 “[MENU]” -> control/menu
+operating-manual/cw-keyer-weight-mode p90 “Electronic Keyer” -> feature/keyer
 operating-manual/cw-keyer-weight-mode p90 “[MENU]” -> control/menu
 operating-manual/cw-keyer-weight-mode p90 “[SELECT]” -> control/select
 operating-manual/cw-keyer-weight-mode p90 “065 A1A WEIGHT” -> menu/065
@@ -1153,7 +1480,10 @@ operating-manual/cw-keyer-weight-mode p90 “059 A1A R-TYPE” -> menu/059
 operating-manual/cw-keyer-weight-mode p90 “KEY” -> connector/key
 operating-manual/cw-keyer-weight-mode p90 “[SELECT]” -> control/select
 operating-manual/cw-keyer-weight-mode p90 “[MENU]” -> control/menu
+operating-manual/cw-convenience p91 “CW Spotting” -> feature/cw-spot
+operating-manual/cw-convenience p91 “Zero-Beating” -> feature/cw-spot
 operating-manual/cw-convenience p91 “[PITCH]” -> control/pitch
+operating-manual/cw-convenience p91 “SPOT System” -> feature/cw-spot
 operating-manual/cw-convenience p91 “[SPOT]” -> control/spot
 operating-manual/cw-convenience p91 “[SPOT]” -> control/spot
 operating-manual/cw-convenience p91 “012 DISP BAR SEL” -> menu/012
@@ -1161,6 +1491,7 @@ operating-manual/cw-convenience p91 “[PITCH]” -> control/pitch
 operating-manual/cw-convenience p91 “[SPOT]” -> control/spot
 operating-manual/cw-convenience p91 “USB” -> mode/ssb
 operating-manual/cw-convenience p91 “066 A1A FRQ DISP” -> menu/066
+operating-manual/cw-convenience p92 “CW Reverse” -> feature/cw-reverse
 operating-manual/cw-convenience p92 “[CW]” -> control/mode
 operating-manual/cw-convenience p92 “CW” -> indication/mode
 operating-manual/cw-convenience p92 “LSB” -> indication/mode
@@ -1170,12 +1501,14 @@ operating-manual/cw-convenience p92 “[CW]” -> control/mode
 operating-manual/cw-convenience p92 “[CW]” -> control/mode
 operating-manual/cw-convenience p92 “CW” -> indication/mode
 operating-manual/cw-convenience p92 “USB” -> indication/mode
+operating-manual/cw-convenience p92 “Audio Peak Filter” -> feature/apf
 operating-manual/cw-convenience p92 “[CONT/APF]” -> control/cont-apf
 operating-manual/cw-convenience p92 “[SELECT]” -> control/select
 operating-manual/cw-convenience p92 “[SELECT]” -> control/select
 operating-manual/cw-convenience p92 “[CONT/APF]” -> control/cont-apf
 operating-manual/cw-convenience p92 “[CONT/APF]” -> control/cont-apf
 operating-manual/cw-convenience p92 “[SELECT]” -> control/select
+operating-manual/cw-convenience p93 “CW” -> mode/cw
 operating-manual/cw-convenience p93 “QSK” -> feature/break-in
 operating-manual/cw-convenience p93 “VOX” -> feature/vox
 operating-manual/cw-convenience p93 “[DELAY]” -> control/delay
@@ -1186,10 +1519,12 @@ operating-manual/cw-convenience p93 “[DELAY]” -> control/delay
 operating-manual/cw-convenience p93 “018 DISP INDI” -> menu/018
 operating-manual/cw-convenience p93 “017 DISP LVL IND” -> menu/017
 operating-manual/cw-convenience p93 “page 122” -> page/122
+operating-manual/cw-convenience p93 “CW” -> mode/cw
 operating-manual/cw-convenience p93 “[PITCH]” -> control/pitch
 operating-manual/cw-convenience p93 “018 DISP INDI” -> menu/018
 operating-manual/cw-convenience p93 “017 DISP LVL IND” -> menu/017
 operating-manual/cw-convenience p93 “page 122” -> page/122
+operating-manual/contest-memory-keyer p94 “Contest Memory Keyer” -> feature/contest-keyer
 operating-manual/contest-memory-keyer p94 “CW” -> mode/cw
 operating-manual/contest-memory-keyer p94 “FH-2” -> accessory/fh-2
 operating-manual/contest-memory-keyer p94 “REMOTE” -> connector/remote
@@ -1216,6 +1551,7 @@ operating-manual/contest-memory-keyer p94 “[MEM]” -> control/fh-2-mem
 operating-manual/contest-memory-keyer p94 “FH-2” -> accessory/fh-2
 operating-manual/contest-memory-keyer p94 “057 A1A F-TYPE” -> menu/057
 operating-manual/contest-memory-keyer p94 “059 A1A R-TYPE” -> menu/059
+operating-manual/contest-memory-keyer p95 “CW” -> mode/cw
 operating-manual/contest-memory-keyer p95 “Break-in” -> feature/break-in
 operating-manual/contest-memory-keyer p95 “[BK-IN]” -> control/bk-in
 operating-manual/contest-memory-keyer p95 “[MONI]” -> control/moni-switch
@@ -1223,6 +1559,7 @@ operating-manual/contest-memory-keyer p95 “FH-2” -> accessory/fh-2
 operating-manual/contest-memory-keyer p95 “[1]” -> control/fh-2-1-5
 operating-manual/contest-memory-keyer p95 “[5]” -> control/fh-2-1-5
 operating-manual/contest-memory-keyer p95 “[MONI]” -> control/moni-knob
+operating-manual/contest-memory-keyer p95 “CW” -> mode/cw
 operating-manual/contest-memory-keyer p95 “[BK-IN]” -> control/bk-in
 operating-manual/contest-memory-keyer p95 “063 A1A BK-IN” -> menu/063
 operating-manual/contest-memory-keyer p95 “FH-2” -> accessory/fh-2
@@ -1257,12 +1594,14 @@ operating-manual/contest-memory-keyer p96 “[SELECT]” -> control/select
 operating-manual/contest-memory-keyer p96 “[SELECT]” -> control/select
 operating-manual/contest-memory-keyer p97 “FH-2” -> accessory/fh-2
 operating-manual/contest-memory-keyer p97 “[MEM]” -> control/fh-2-mem
+operating-manual/contest-memory-keyer p97 “CW” -> mode/cw
 operating-manual/contest-memory-keyer p97 “[BK-IN]” -> control/bk-in
 operating-manual/contest-memory-keyer p97 “[MONI]” -> control/moni-switch
 operating-manual/contest-memory-keyer p97 “FH-2” -> accessory/fh-2
 operating-manual/contest-memory-keyer p97 “[1]” -> control/fh-2-1-5
 operating-manual/contest-memory-keyer p97 “[5]” -> control/fh-2-1-5
 operating-manual/contest-memory-keyer p97 “[MONI]” -> control/moni-knob
+operating-manual/contest-memory-keyer p97 “CW” -> mode/cw
 operating-manual/contest-memory-keyer p97 “[BK-IN]” -> control/bk-in
 operating-manual/contest-memory-keyer p97 “063 A1A BK-IN” -> menu/063
 operating-manual/contest-memory-keyer p97 “FH-2” -> accessory/fh-2
@@ -1315,9 +1654,13 @@ operating-manual/memory-qmb p100 “Noise Blanker” -> feature/noise-blanker
 operating-manual/memory-qmb p100 “CONTOUR” -> feature/contour
 operating-manual/memory-qmb p100 “DNR” -> feature/dnr
 operating-manual/memory-qmb p100 “DNF” -> feature/dnf
+operating-manual/memory-qmb p101 “QMB” -> feature/qmb
+operating-manual/memory-qmb p101 “Quick Memory Bank” -> feature/qmb
 operating-manual/memory-qmb p101 “PMS” -> feature/pms
+operating-manual/memory-qmb p101 “QMB” -> feature/qmb
 operating-manual/memory-qmb p101 “[STO]” -> control/sto
 operating-manual/memory-qmb p101 “[STO]” -> control/sto
+operating-manual/memory-qmb p101 “QMB” -> feature/qmb
 operating-manual/memory-qmb p101 “[RCL]” -> control/rcl
 operating-manual/memory-qmb p101 “[RCL]” -> control/rcl
 operating-manual/memory-qmb p101 “[V/M]” -> control/v-m
@@ -1360,12 +1703,15 @@ operating-manual/memory-regular p104 “M R” -> indication/mr
 operating-manual/memory-regular p104 “Clarifier” -> feature/clarifier
 operating-manual/memory-regular p104 “[V/M]” -> control/v-m
 operating-manual/memory-regular p104 “[V/M]” -> control/v-m
+operating-manual/memory-groups p105 “Memory Groups” -> feature/memory-groups
 operating-manual/memory-groups p105 “PMS” -> feature/pms
+operating-manual/memory-groups p105 “Memory Group” -> feature/memory-groups
 operating-manual/memory-groups p105 “[MENU]” -> control/menu
 operating-manual/memory-groups p105 “[SELECT]” -> control/select
 operating-manual/memory-groups p105 “036 GENE MEM GRP” -> menu/036
 operating-manual/memory-groups p105 “[SELECT]” -> control/select
 operating-manual/memory-groups p105 “[MENU]” -> control/menu
+operating-manual/memory-groups p105 “Memory Group” -> feature/memory-groups
 operating-manual/memory-groups p105 “[V/M]” -> control/v-m
 operating-manual/memory-groups p105 “[CLAR/GRP]” -> control/clar-grp
 operating-manual/memory-groups p105 “[CLAR/GRP]” -> control/clar-grp
@@ -1415,6 +1761,7 @@ operating-manual/scanning-pms p108 “page 125” -> page/125
 operating-manual/scanning-pms p108 “[UP]” -> control/mic-up-dwn
 operating-manual/scanning-pms p108 “[DWN]” -> control/mic-up-dwn
 operating-manual/scanning-pms p108 “044 GENE MIC SCN” -> menu/044
+operating-manual/scanning-pms p109 “PMS” -> feature/pms
 operating-manual/scanning-pms p109 “page 102” -> page/102
 operating-manual/scanning-pms p109 “[V/M]” -> control/v-m
 operating-manual/scanning-pms p109 “[BAND/MCH]” -> control/band-mch
@@ -1425,6 +1772,8 @@ operating-manual/scanning-pms p109 “[SQL]” -> control/sql
 operating-manual/scanning-pms p109 “[V/M]” -> control/v-m
 operating-manual/scanning-pms p109 “[UP]” -> control/mic-up-dwn
 operating-manual/scanning-pms p109 “[DWN]” -> control/mic-up-dwn
+operating-manual/packet-rtty p110 “Packet” -> mode/packet
+operating-manual/packet-rtty p110 “Packet” -> mode/packet
 operating-manual/packet-rtty p110 “069 DATA DATA IN” -> menu/069
 operating-manual/packet-rtty p110 “070 DATA DT GAIN” -> menu/070
 operating-manual/packet-rtty p110 “071 DATA DT OUT” -> menu/071
@@ -1457,6 +1806,8 @@ operating-manual/packet-rtty p110 “PACKET” -> connector/packet
 operating-manual/packet-rtty p110 “MIC” -> connector/mic
 operating-manual/packet-rtty p110 “[RF PWR]” -> control/rf-pwr
 operating-manual/packet-rtty p110 “PACKET” -> connector/packet
+operating-manual/packet-rtty p111 “RTTY” -> mode/rtty
+operating-manual/packet-rtty p111 “RTTY” -> mode/rtty
 operating-manual/packet-rtty p111 “089 RTTY LCUT FRQ” -> menu/089
 operating-manual/packet-rtty p111 “090 RTTY LCUT SLP” -> menu/090
 operating-manual/packet-rtty p111 “091 RTTY HCUT FRQ” -> menu/091
@@ -1481,6 +1832,8 @@ operating-manual/packet-rtty p111 “098 RTTY TONE” -> menu/098
 operating-manual/packet-rtty p111 “093 RTTY R PLRTY” -> menu/093
 operating-manual/packet-rtty p111 “094 RTTY T PLRTY” -> menu/094
 operating-manual/packet-rtty p111 “[RF PWR]” -> control/rf-pwr
+operating-manual/psk-afsk-data p112 “PSK” -> mode/psk
+operating-manual/psk-afsk-data p112 “PSK” -> mode/psk
 operating-manual/psk-afsk-data p112 “069 DATA DATA IN” -> menu/069
 operating-manual/psk-afsk-data p112 “070 DATA DT GAIN” -> menu/070
 operating-manual/psk-afsk-data p112 “071 DATA DT OUT” -> menu/071
@@ -1521,6 +1874,7 @@ operating-manual/transverter p114 “173 TGEN ETX-GND” -> menu/173
 operating-manual/transverter p114 “[SELECT]” -> control/select
 operating-manual/transverter p114 “TX GND” -> connector/tx-gnd
 operating-manual/transverter p114 “[MENU]” -> control/menu
+operating-manual/transverter p114 “Transverter” -> feature/transverter
 operating-manual/transverter p114 “[MENU]” -> control/menu
 operating-manual/transverter p114 “[SELECT]” -> control/select
 operating-manual/transverter p114 “040 GENE TRV 14M” -> menu/040
@@ -1722,124 +2076,356 @@ operating-manual/menu-items-052-177 p120 “175” -> menu/175
 operating-manual/menu-items-052-177 p120 “176” -> menu/176
 operating-manual/menu-items-052-177 p120 “177” -> menu/177
 operating-manual/menu-groups-1 p121 “AGC” -> feature/agc
+operating-manual/menu-groups-1 p121 “001 AGC FST DLY” -> menu/001
+operating-manual/menu-groups-1 p121 “AGC” -> feature/agc
+operating-manual/menu-groups-1 p121 “002 AGC FST HLD” -> menu/002
+operating-manual/menu-groups-1 p121 “003 AGC MID DLY” -> menu/003
+operating-manual/menu-groups-1 p121 “004 AGC MID HLD” -> menu/004
+operating-manual/menu-groups-1 p121 “005 AG SLW DLY” -> menu/005
+operating-manual/menu-groups-1 p121 “006 AGC SLW HLD” -> menu/006
+operating-manual/menu-groups-1 p121 “007 DISP COLOR” -> menu/007
 operating-manual/menu-groups-1 p121 “DMU-2000” -> accessory/dmu-2000
 operating-manual/menu-groups-1 p121 “DMU-2000” -> accessory/dmu-2000
+operating-manual/menu-groups-1 p121 “008 DISP DIM MTR” -> menu/008
 operating-manual/menu-groups-1 p121 “[DIM]” -> control/dim
+operating-manual/menu-groups-1 p121 “009 DISP DIM VFD” -> menu/009
 operating-manual/menu-groups-1 p121 “[DIM]” -> control/dim
+operating-manual/menu-groups-1 p121 “010 DISP DIM OEL” -> menu/010
 operating-manual/menu-groups-1 p121 “[DIM]” -> control/dim
+operating-manual/menu-groups-1 p121 “011 DISP DIM ELCD” -> menu/011
 operating-manual/menu-groups-1 p121 “SM-5000” -> accessory/sm-5000
 operating-manual/menu-groups-1 p121 “[DIM]” -> control/dim
 operating-manual/menu-groups-1 p121 “SM-5000” -> accessory/sm-5000
+operating-manual/menu-groups-1 p121 “012 DISP BAR SEL” -> menu/012
 operating-manual/menu-groups-1 p121 “CLAR” -> feature/clarifier
 operating-manual/menu-groups-1 p121 “CW” -> mode/cw
+operating-manual/menu-groups-1 p122 “013 DISP S PK HLD” -> menu/013
 operating-manual/menu-groups-1 p122 “014 DISP RTR STU” -> menu/014
+operating-manual/menu-groups-1 p122 “015 DISP RTR ADJ” -> menu/015
+operating-manual/menu-groups-1 p122 “014 DISP RTR STU” -> menu/014
+operating-manual/menu-groups-1 p122 “016 DISP QMB MKR” -> menu/016
 operating-manual/menu-groups-1 p122 “QMB” -> feature/qmb
 operating-manual/menu-groups-1 p122 “DMU-2000” -> accessory/dmu-2000
 operating-manual/menu-groups-1 p122 “DMU-2000” -> accessory/dmu-2000
+operating-manual/menu-groups-1 p122 “017 DISP LVL IND” -> menu/017
 operating-manual/menu-groups-1 p122 “VOX” -> feature/vox
 operating-manual/menu-groups-1 p122 “[SELECT]” -> control/select
 operating-manual/menu-groups-1 p122 “[ENT]” -> control/band
 operating-manual/menu-groups-1 p122 “[BAND]” -> control/band
+operating-manual/menu-groups-1 p122 “018 DISP INDI” -> menu/018
+operating-manual/menu-groups-1 p122 “019 DISP SELECT” -> menu/019
 operating-manual/menu-groups-1 p122 “[SELECT]” -> control/select
 operating-manual/menu-groups-1 p122 “[SELECT]” -> control/select
 operating-manual/menu-groups-1 p122 “[SELECT]” -> control/select
 operating-manual/menu-groups-1 p122 “[SELECT]” -> control/select
+operating-manual/menu-groups-1 p122 “020 DVS RX LVL” -> menu/020
 operating-manual/menu-groups-1 p122 “voice memory” -> feature/voice-memory
+operating-manual/menu-groups-1 p122 “021 DVS TX LVL” -> menu/021
+operating-manual/menu-groups-1 p123 “022 KEY BEACON” -> menu/022
+operating-manual/menu-groups-1 p123 “023 KEY NUM STL” -> menu/023
+operating-manual/menu-groups-1 p123 “024 KEY CONTEST” -> menu/024
 operating-manual/menu-groups-1 p123 “[CLEAR]” -> control/clear
+operating-manual/menu-groups-1 p123 “025 KEY CW MEM1” -> menu/025
 operating-manual/menu-groups-1 p123 “FH-2” -> accessory/fh-2
+operating-manual/menu-groups-1 p123 “026 KEY CW MEM2” -> menu/026
 operating-manual/menu-groups-1 p123 “FH-2” -> accessory/fh-2
+operating-manual/menu-groups-1 p123 “027 KEY CW MEM3” -> menu/027
 operating-manual/menu-groups-1 p123 “FH-2” -> accessory/fh-2
+operating-manual/menu-groups-1 p123 “028 KEY CW MEM4” -> menu/028
 operating-manual/menu-groups-1 p123 “FH-2” -> accessory/fh-2
+operating-manual/menu-groups-1 p123 “029 KEY CW MEM5” -> menu/029
 operating-manual/menu-groups-1 p123 “FH-2” -> accessory/fh-2
+operating-manual/menu-groups-2 p124 “030 GENE ANT SEL” -> menu/030
 operating-manual/menu-groups-2 p124 “band stack” -> feature/band-stack
+operating-manual/menu-groups-2 p124 “031 GENE BEEP LVL” -> menu/031
+operating-manual/menu-groups-2 p124 “032 GENE CAT BPS” -> menu/032
+operating-manual/menu-groups-2 p124 “033 GENE CAT TOT” -> menu/033
+operating-manual/menu-groups-2 p124 “034 GENE CAT RTS” -> menu/034
 operating-manual/menu-groups-2 p124 “CAT” -> connector/cat
+operating-manual/menu-groups-2 p124 “035 GENE CAT IND” -> menu/035
+operating-manual/menu-groups-2 p124 “036 GENE MEM GRP” -> menu/036
 operating-manual/menu-groups-2 p124 “Memory Group” -> feature/memory-groups
+operating-manual/menu-groups-2 p124 “037 GENE Q SPLIT” -> menu/037
+operating-manual/menu-groups-2 p124 “038 GENE TRACK” -> menu/038
 operating-manual/menu-groups-2 p124 “VFO Tracking” -> feature/vfo-tracking
+operating-manual/menu-groups-2 p124 “039 GENE TX TOT” -> menu/039
+operating-manual/menu-groups-2 p124 “040 GENE TRV 14M” -> menu/040
 operating-manual/menu-groups-2 p124 “transverter” -> feature/transverter
+operating-manual/menu-groups-2 p124 “041 GENE TRV 28M” -> menu/041
+operating-manual/menu-groups-2 p124 “042 GENE TRV 50M” -> menu/042
+operating-manual/menu-groups-2 p125 “043 GENE μT DIAL” -> menu/043
 operating-manual/menu-groups-2 p125 “[SELECT]” -> control/select
 operating-manual/menu-groups-2 p125 “[SELECT]” -> control/select
 operating-manual/menu-groups-2 p125 “[SELECT]” -> control/select
 operating-manual/menu-groups-2 p125 “VRF” -> feature/vrf
+operating-manual/menu-groups-2 p125 “044 GENE MIC SCN” -> menu/044
 operating-manual/menu-groups-2 p125 “[UP]” -> control/mic-up-dwn
 operating-manual/menu-groups-2 p125 “[DWN]” -> control/mic-up-dwn
+operating-manual/menu-groups-2 p125 “045 GENE SCN RSM” -> menu/045
+operating-manual/menu-groups-2 p125 “046 GENE FRQ ADJ” -> menu/046
 operating-manual/menu-groups-2 p125 “[SELECT]” -> control/select
+operating-manual/menu-groups-2 p125 “047 A3E LCUT FRQ” -> menu/047
 operating-manual/menu-groups-2 p125 “AM” -> mode/am
+operating-manual/menu-groups-2 p125 “048 A3E LCUT SLP” -> menu/048
+operating-manual/menu-groups-2 p125 “049 A3E HCUT FRQ” -> menu/049
+operating-manual/menu-groups-2 p125 “050 A3E HCUT SLP” -> menu/050
+operating-manual/menu-groups-2 p125 “051 A3E MIC GAIN” -> menu/051
 operating-manual/menu-groups-2 p125 “[MIC]” -> control/mic
+operating-manual/menu-groups-2 p125 “052 A3E MIC SEL” -> menu/052
 operating-manual/menu-groups-2 p125 “MIC” -> connector/mic
 operating-manual/menu-groups-2 p125 “PACKET” -> connector/packet
+operating-manual/menu-groups-2 p126 “053 A1A LCUT FRQ” -> menu/053
 operating-manual/menu-groups-2 p126 “CW” -> mode/cw
+operating-manual/menu-groups-2 p126 “054 A1A LCUT SLP” -> menu/054
+operating-manual/menu-groups-2 p126 “055 A1A HCUT FRQ” -> menu/055
+operating-manual/menu-groups-2 p126 “056 A1A HCUT SLP” -> menu/056
+operating-manual/menu-groups-2 p126 “057 A1A F-TYPE” -> menu/057
 operating-manual/menu-groups-2 p126 “KEY” -> connector/key
+operating-manual/menu-groups-2 p126 “058 A1A F-REV” -> menu/058
 operating-manual/menu-groups-2 p126 “KEY” -> connector/key
+operating-manual/menu-groups-2 p126 “059 A1A R-TYPE” -> menu/059
 operating-manual/menu-groups-2 p126 “KEY” -> connector/key
+operating-manual/menu-groups-2 p126 “060 A1A R-REV” -> menu/060
 operating-manual/menu-groups-2 p126 “KEY” -> connector/key
+operating-manual/menu-groups-2 p126 “061 A1A CW AUTO” -> menu/061
 operating-manual/menu-groups-2 p126 “SSB” -> mode/ssb
+operating-manual/menu-groups-2 p126 “062 A1A BFO” -> menu/062
+operating-manual/menu-groups-3 p127 “063 A1A BK-IN” -> menu/063
 operating-manual/menu-groups-3 p127 “CW” -> mode/cw
 operating-manual/menu-groups-3 p127 “break-in” -> feature/break-in
 operating-manual/menu-groups-3 p127 “[DELAY]” -> control/delay
+operating-manual/menu-groups-3 p127 “064 A1A SHAPE” -> menu/064
+operating-manual/menu-groups-3 p127 “065 A1A WEIGHT” -> menu/065
 operating-manual/menu-groups-3 p127 “electronic keyer” -> feature/keyer
+operating-manual/menu-groups-3 p127 “066 A1A FRQ DISP” -> menu/066
 operating-manual/menu-groups-3 p127 “SSB” -> mode/ssb
+operating-manual/menu-groups-3 p127 “067 A1A PC KYNG” -> menu/067
 operating-manual/menu-groups-3 p127 “PACKET” -> connector/packet
+operating-manual/menu-groups-3 p127 “068 A1A QSK TIME” -> menu/068
+operating-manual/menu-groups-3 p127 “069 DATA DATA IN” -> menu/069
 operating-manual/menu-groups-3 p127 “PKT” -> mode/packet
 operating-manual/menu-groups-3 p127 “PACKET” -> connector/packet
+operating-manual/menu-groups-3 p127 “070 DATA DT GAIN” -> menu/070
+operating-manual/menu-groups-3 p127 “071 DATA DT OUT” -> menu/071
 operating-manual/menu-groups-3 p127 “PACKET” -> connector/packet
+operating-manual/menu-groups-3 p127 “072 DATA OUT LVL” -> menu/072
 operating-manual/menu-groups-3 p127 “PACKET” -> connector/packet
+operating-manual/menu-groups-3 p127 “073 DATA VOX DLY” -> menu/073
 operating-manual/menu-groups-3 p127 “VOX” -> feature/vox
+operating-manual/menu-groups-3 p127 “074 DATA VOX GAIN” -> menu/074
+operating-manual/menu-groups-3 p128 “075 F3E LCUT FRQ” -> menu/075
 operating-manual/menu-groups-3 p128 “FM” -> mode/fm
+operating-manual/menu-groups-3 p128 “076 F3E LCUT SLP” -> menu/076
+operating-manual/menu-groups-3 p128 “077 F3E HCUT FRQ” -> menu/077
+operating-manual/menu-groups-3 p128 “078 F3E HCUT SLP” -> menu/078
+operating-manual/menu-groups-3 p128 “079 F3E MIC GAIN” -> menu/079
 operating-manual/menu-groups-3 p128 “[MIC]” -> control/mic
+operating-manual/menu-groups-3 p128 “080 F3E MIC SEL” -> menu/080
 operating-manual/menu-groups-3 p128 “MIC” -> connector/mic
 operating-manual/menu-groups-3 p128 “PACKET” -> connector/packet
+operating-manual/menu-groups-3 p128 “081 F3E 28 RPT” -> menu/081
+operating-manual/menu-groups-3 p128 “082 F3E 50 RPT” -> menu/082
+operating-manual/menu-groups-3 p128 “083 PKT LCUT FRQ” -> menu/083
+operating-manual/menu-groups-3 p128 “084 PKT LCUT SLP” -> menu/084
+operating-manual/menu-groups-3 p128 “085 PKT HCUT FRQ” -> menu/085
+operating-manual/menu-groups-3 p128 “086 PKT HCUT SLP” -> menu/086
+operating-manual/menu-groups-3 p128 “087 PKT PKT DISP” -> menu/087
+operating-manual/menu-groups-3 p128 “088 DATA PKT SFT” -> menu/088
+operating-manual/menu-groups-3 p129 “089 RTTY LCUT FRQ” -> menu/089
 operating-manual/menu-groups-3 p129 “RTTY” -> mode/rtty
+operating-manual/menu-groups-3 p129 “090 RTTY LCUT SLP” -> menu/090
+operating-manual/menu-groups-3 p129 “091 RTTY HCUT FRQ” -> menu/091
+operating-manual/menu-groups-3 p129 “092 RTTY HCUT SLP” -> menu/092
+operating-manual/menu-groups-3 p129 “093 RTTY R PLRTY” -> menu/093
+operating-manual/menu-groups-3 p129 “094 RTTY T PLRTY” -> menu/094
+operating-manual/menu-groups-3 p129 “095 RTTY RTTY OUT” -> menu/095
 operating-manual/menu-groups-3 p129 “RTTY” -> connector/rtty
+operating-manual/menu-groups-3 p129 “096 RTTY OUT LVL” -> menu/096
 operating-manual/menu-groups-3 p129 “RTTY” -> connector/rtty
+operating-manual/menu-groups-3 p129 “097 RTTY SHIFT” -> menu/097
+operating-manual/menu-groups-3 p129 “098 RTTY TONE” -> menu/098
+operating-manual/menu-groups-3 p129 “099 A3J LCUT FRQ” -> menu/099
+operating-manual/menu-groups-3 p129 “100 A3J LCUT SLP” -> menu/100
+operating-manual/menu-groups-3 p129 “101 A3J HCUT FRQ” -> menu/101
+operating-manual/menu-groups-3 p129 “102 A3J HCUT SLP” -> menu/102
+operating-manual/menu-groups-3 p129 “103 A3J MIC SEL” -> menu/103
 operating-manual/menu-groups-3 p129 “MIC” -> connector/mic
 operating-manual/menu-groups-3 p129 “PACKET” -> connector/packet
+operating-manual/menu-groups-3 p129 “104 A3J TX BPF” -> menu/104
+operating-manual/menu-groups-4 p130 “105 A3J LSB CAR” -> menu/105
 operating-manual/menu-groups-4 p130 “LSB” -> mode/ssb
+operating-manual/menu-groups-4 p130 “106 A3J USB CAR” -> menu/106
+operating-manual/menu-groups-4 p130 “107 ROUT AGC SLP” -> menu/107
 operating-manual/menu-groups-4 p130 “AGC” -> feature/agc
+operating-manual/menu-groups-4 p130 “108 ROUT HEADPHN” -> menu/108
 operating-manual/menu-groups-4 p130 “Dual Receive” -> feature/dual-receive
+operating-manual/menu-groups-4 p130 “109 RGEN IF OUT” -> menu/109
 operating-manual/menu-groups-4 p130 “IF OUT” -> connector/if-out
+operating-manual/menu-groups-4 p130 “110 RGEN MNB LVL” -> menu/110
+operating-manual/menu-groups-4 p130 “111 RGEN MNB WDTH” -> menu/111
+operating-manual/menu-groups-4 p131 “112 RDSP APF WDTH” -> menu/112
 operating-manual/menu-groups-4 p131 “Audio Peak Filter” -> feature/apf
+operating-manual/menu-groups-4 p131 “113 RDSP CNTR LV” -> menu/113
 operating-manual/menu-groups-4 p131 “Contour” -> feature/contour
+operating-manual/menu-groups-4 p131 “114 RDSP CNTR WI” -> menu/114
+operating-manual/menu-groups-4 p131 “115 RDSP NOTCH WI” -> menu/115
+operating-manual/menu-groups-4 p131 “116 RDSP HCW SHP” -> menu/116
 operating-manual/menu-groups-4 p131 “CW” -> mode/cw
+operating-manual/menu-groups-4 p131 “117 RDSP HCW SLP” -> menu/117
+operating-manual/menu-groups-4 p131 “118 RDSP HPKT SHP” -> menu/118
 operating-manual/menu-groups-4 p131 “PKT” -> mode/packet
+operating-manual/menu-groups-4 p131 “119 RDSP HPKT SLP” -> menu/119
+operating-manual/menu-groups-4 p131 “120 RDSP HRTY SHP” -> menu/120
 operating-manual/menu-groups-4 p131 “RTTY” -> mode/rtty
+operating-manual/menu-groups-4 p131 “121 RDSP HRTY SLP” -> menu/121
+operating-manual/menu-groups-4 p131 “122 RDSP HSSB SHP” -> menu/122
+operating-manual/menu-groups-4 p131 “123 RDSP HSSB SLP” -> menu/123
+operating-manual/menu-groups-4 p131 “124 RDSP VCW SHP” -> menu/124
+operating-manual/menu-groups-4 p131 “125 RDSP VCW SLP” -> menu/125
+operating-manual/menu-groups-4 p132 “126 RDSP VPKT SHP” -> menu/126
+operating-manual/menu-groups-4 p132 “127 RDSP VPKT SLP” -> menu/127
+operating-manual/menu-groups-4 p132 “128 RDSP VRTY SHP” -> menu/128
+operating-manual/menu-groups-4 p132 “129 RDSP VRTY SLP” -> menu/129
+operating-manual/menu-groups-4 p132 “130 RDSP VSSB SHP” -> menu/130
+operating-manual/menu-groups-4 p132 “131 RDSP VSSB SLP” -> menu/131
 operating-manual/menu-groups-4 p132 “DMU-2000” -> accessory/dmu-2000
+operating-manual/menu-groups-4 p132 “132 SCP 1.8 FIX” -> menu/132
+operating-manual/menu-groups-4 p132 “133 SCP 3.5 FIX” -> menu/133
+operating-manual/menu-groups-4 p132 “134 SCP 5.0 FIX” -> menu/134
+operating-manual/menu-groups-4 p132 “135 SCP 7.0 FIX” -> menu/135
+operating-manual/menu-groups-4 p132 “136 SCP 10.1 FIX” -> menu/136
+operating-manual/menu-groups-5 p133 “137 SCP 14.0 FIX” -> menu/137
+operating-manual/menu-groups-5 p133 “138 SCP 18.0 FIX” -> menu/138
+operating-manual/menu-groups-5 p133 “139 SCP 21.0 FIX” -> menu/139
+operating-manual/menu-groups-5 p133 “140 SCP 24.8 FIX” -> menu/140
+operating-manual/menu-groups-5 p133 “141 SCP 28.0 FIX” -> menu/141
+operating-manual/menu-groups-5 p133 “142 SCP 50.0 FIX” -> menu/142
+operating-manual/menu-groups-5 p133 “143 TUN DIAL STP” -> menu/143
 operating-manual/menu-groups-5 p133 “FM” -> mode/fm
+operating-manual/menu-groups-5 p133 “144 TUN CW FINE” -> menu/144
 operating-manual/menu-groups-5 p133 “CW” -> mode/cw
 operating-manual/menu-groups-5 p133 “RTTY” -> mode/rtty
 operating-manual/menu-groups-5 p133 “142 TUN DIAL STP” -> menu/143 (The manual prints 142; the item with this name is 143 (site note).)
+operating-manual/menu-groups-5 p133 “145 TUN MHz SEL” -> menu/145
 operating-manual/menu-groups-5 p133 “[▼(DOWN)]” -> control/down-up
 operating-manual/menu-groups-5 p133 “[▲(UP)]” -> control/down-up
+operating-manual/menu-groups-5 p133 “146 TUN AM STEP” -> menu/146
 operating-manual/menu-groups-5 p133 “[UP]” -> control/mic-up-dwn
 operating-manual/menu-groups-5 p133 “[DWN]” -> control/mic-up-dwn
 operating-manual/menu-groups-5 p133 “AM” -> mode/am
+operating-manual/menu-groups-5 p133 “147 TUN FM STEP” -> menu/147
 operating-manual/menu-groups-5 p133 “[UP]” -> control/mic-up-dwn
 operating-manual/menu-groups-5 p133 “[DWN]” -> control/mic-up-dwn
+operating-manual/menu-groups-5 p133 “148 TUN AM D.LCK” -> menu/148
 operating-manual/menu-groups-5 p133 “[CLAR(VFO-B)]” -> control/clar-vfo-b
+operating-manual/menu-groups-5 p133 “149 TUN FM D.LCK” -> menu/149
 operating-manual/menu-groups-5 p133 “[CLAR(VFO-B)]” -> control/clar-vfo-b
+operating-manual/menu-groups-5 p133 “150 TUN FM DIAL” -> menu/150
+operating-manual/menu-groups-5 p134 “151 TUN MY BAND” -> menu/151
 operating-manual/menu-groups-5 p134 “[CLAR(VFO-B)]” -> control/clar-vfo-b
 operating-manual/menu-groups-5 p134 “[SELECT]” -> control/select
 operating-manual/menu-groups-5 p134 “[CLAR(VFO-B)]” -> control/clar-vfo-b
 operating-manual/menu-groups-5 p134 “[ENT]” -> control/band
 operating-manual/menu-groups-5 p134 “[BAND]” -> control/band
+operating-manual/menu-groups-5 p134 “152 TAUD EQ1 FRQ” -> menu/152
 operating-manual/menu-groups-5 p134 “152 TAUD EQ1 LVL” -> menu/153 (The manual prints 152; the item with this name is 153 (site note).)
 operating-manual/menu-groups-5 p134 “153 TAUD EQ1 BW” -> menu/154 (The manual prints 153; the item with this name is 154 (site note).)
+operating-manual/menu-groups-5 p134 “153 TAUD EQ1 LVL” -> menu/153
+operating-manual/menu-groups-5 p134 “154 TAUD EQ1 BW” -> menu/154
+operating-manual/menu-groups-5 p134 “155 TAUD EQ2 FRQ” -> menu/155
 operating-manual/menu-groups-5 p134 “155 TAUD EQ2 LVL” -> menu/156 (The manual prints 155; the item with this name is 156 (site note).)
 operating-manual/menu-groups-5 p134 “156 TAUD EQ2 BW” -> menu/157 (The manual prints 156; the item with this name is 157 (site note).)
+operating-manual/menu-groups-5 p134 “156 TAUD EQ2 LVL” -> menu/156
+operating-manual/menu-groups-5 p134 “157 TAUD EQ2 BW” -> menu/157
+operating-manual/menu-groups-5 p135 “158 TAUD EQ3 FRQ” -> menu/158
 operating-manual/menu-groups-5 p135 “158 TAUD EQ3 LVL” -> menu/159 (The manual prints 158; the item with this name is 159 (site note).)
 operating-manual/menu-groups-5 p135 “159 TAUD EQ3 BW” -> menu/160 (The manual prints 159; the item with this name is 160 (site note).)
+operating-manual/menu-groups-5 p135 “159 TAUD EQ3 LVL” -> menu/159
+operating-manual/menu-groups-5 p135 “160 TAUD EQ3 BW” -> menu/160
+operating-manual/menu-groups-5 p135 “161 TAUD PE1 FRQ” -> menu/161
 operating-manual/menu-groups-5 p135 “speech processor” -> feature/speech-processor
 operating-manual/menu-groups-5 p135 “161 TAUD PE1 LVL” -> menu/162 (The manual prints 161; the item with this name is 162 (site note).)
 operating-manual/menu-groups-5 p135 “162 TAUD PE1 BW” -> menu/163 (The manual prints 162; the item with this name is 163 (site note).)
+operating-manual/menu-groups-5 p135 “162 TAUD PE1 LVL” -> menu/162
+operating-manual/menu-groups-5 p135 “163 TAUD PE1 BW” -> menu/163
+operating-manual/menu-groups-5 p135 “164 TAUD PE2 FRQ” -> menu/164
 operating-manual/menu-groups-5 p135 “164 TAUD PE2 LVL” -> menu/165 (The manual prints 164; the item with this name is 165 (site note).)
 operating-manual/menu-groups-5 p135 “165 TAUD PE2 BW” -> menu/166 (The manual prints 165; the item with this name is 166 (site note).)
+operating-manual/menu-groups-5 p135 “165 TAUD PE2 LVL” -> menu/165
+operating-manual/menu-groups-5 p135 “166 TAUD PE2 BW” -> menu/166
+operating-manual/menu-groups-5 p135 “167 TAUD PE3 FRQ” -> menu/167
 operating-manual/menu-groups-5 p135 “167 TAUD PE3 LVL” -> menu/168 (The manual prints 167; the item with this name is 168 (site note).)
 operating-manual/menu-groups-5 p135 “168 TAUD PE3 BW” -> menu/169 (The manual prints 168; the item with this name is 169 (site note).)
+operating-manual/menu-groups-5 p135 “168 TAUD PE3 LVL” -> menu/168
+operating-manual/menu-groups-5 p135 “169 TAUD PE3 BW” -> menu/169
+operating-manual/menu-groups-6 p136 “170 TGEN BIAS” -> menu/170
+operating-manual/menu-groups-6 p136 “171 TGEN MAX PWR” -> menu/171
+operating-manual/menu-groups-6 p136 “172 TGEN PWR CTRL” -> menu/172
 operating-manual/menu-groups-6 p136 “[RF PWR]” -> control/rf-pwr
 operating-manual/menu-groups-6 p136 “[RF PWR]” -> control/rf-pwr
 operating-manual/menu-groups-6 p136 “[RF PWR]” -> control/rf-pwr
 operating-manual/menu-groups-6 p136 “SSB” -> mode/ssb
 operating-manual/menu-groups-6 p136 “[RF PWR]” -> control/rf-pwr
+operating-manual/menu-groups-6 p136 “173 TGEN ETX-GND” -> menu/173
 operating-manual/menu-groups-6 p136 “TX GND” -> connector/tx-gnd
+operating-manual/menu-groups-6 p136 “174 TGEN TUN PWR” -> menu/174
+operating-manual/menu-groups-6 p136 “175 TGEN VOX SEL” -> menu/175
 operating-manual/menu-groups-6 p136 “VOX” -> feature/vox
+operating-manual/menu-groups-6 p136 “176 TGEN ANTI VOX” -> menu/176
+operating-manual/menu-groups-6 p136 “177 TGEN EMRGNCY” -> menu/177
 operating-manual/specifications p138 “TRV” -> connector/trv
 operating-manual/roofing-filter-installation p140 “[POWER]” -> control/power
+station-monitor/front-and-rear-panels p2 “page 6” -> page/6
+station-monitor/front-and-rear-panels p2 “page 7” -> page/7
+station-monitor/front-and-rear-panels p2 “Dual Receive” -> feature/dual-receive
+station-monitor/front-and-rear-panels p2 “108 ROUT HEADPHN” -> menu/108
+station-monitor/front-and-rear-panels p2 “+13.8V” -> connector/13-8-v
+station-monitor/front-and-rear-panels p2 “V-AF” -> connector/v-af
+station-monitor/front-and-rear-panels p2 “DMU-2000” -> accessory/dmu-2000
+station-monitor/front-and-rear-panels p2 “DMU-2000” -> accessory/dmu-2000
+station-monitor/front-and-rear-panels p2 “DMU-2000” -> accessory/dmu-2000
+station-monitor/front-and-rear-panels p2 “DMU” -> connector/dmu
+station-monitor/spectrum-scope p3 “page 4” -> page/4
+station-monitor/spectrum-scope p3 “[C.S]” -> control/c-s
+station-monitor/spectrum-scope p3 “[SELECT]” -> control/select
+station-monitor/spectrum-scope p3 “[SELECT]” -> control/select
+station-monitor/spectrum-scope p3 “[SELECT]” -> control/select
+station-monitor/spectrum-scope p3 “[SELECT]” -> control/select
+station-monitor/spectrum-scope p3 “[SELECT]” -> control/select
+station-monitor/spectrum-scope p3 “[SELECT]” -> control/select
+station-monitor/spectrum-scope p3 “[C.S]” -> control/c-s
+station-monitor/spectrum-scope p3 “[C.S]” -> control/c-s
+station-monitor/spectrum-scope p3 “[SELECT]” -> control/select
+station-monitor/spectrum-scope p3 “[SELECT]” -> control/select
+station-monitor/spectrum-scope p3 “[C.S]” -> control/c-s
+station-monitor/spectrum-scope p4 “[C.S]” -> control/c-s
+station-monitor/spectrum-scope p4 “[SELECT]” -> control/select
+station-monitor/spectrum-scope p4 “[SELECT]” -> control/select
+station-monitor/spectrum-scope p4 “[SELECT]” -> control/select
+station-monitor/spectrum-scope p4 “[SELECT]” -> control/select
+station-monitor/spectrum-scope p4 “[SELECT]” -> control/select
+station-monitor/spectrum-scope p4 “[SELECT]” -> control/select
+station-monitor/spectrum-scope p4 “[C.S]” -> control/c-s
+station-monitor/spectrum-scope p4 “[C.S]” -> control/c-s
+station-monitor/spectrum-scope p4 “[SELECT]” -> control/select
+station-monitor/spectrum-scope p4 “[SELECT]” -> control/select
+station-monitor/spectrum-scope p4 “[C.S]” -> control/c-s
+station-monitor/spectrum-scope p5 “131 SCP 1.8 FIX” -> menu/132 (The manual prints 131; the item with this name is 132 (site note).)
+station-monitor/spectrum-scope p5 “141 SCP 50.0 FIX” -> menu/142 (The manual prints 141; the item with this name is 142 (site note).)
+station-monitor/spectrum-scope p5 “[C.S]” -> control/c-s
+station-monitor/spectrum-scope p5 “[SELECT]” -> control/select
+station-monitor/spectrum-scope p5 “[SELECT]” -> control/select
+station-monitor/spectrum-scope p5 “[SELECT]” -> control/select
+station-monitor/spectrum-scope p5 “[SELECT]” -> control/select
+station-monitor/spectrum-scope p5 “[SELECT]” -> control/select
+station-monitor/spectrum-scope p5 “[SELECT]” -> control/select
+station-monitor/spectrum-scope p5 “[C.S]” -> control/c-s
+station-monitor/audio-and-display-settings p6 “Dual Receive” -> feature/dual-receive
+station-monitor/audio-and-display-settings p7 “page 3” -> page/3
+station-monitor/audio-and-display-settings p7 “[C.S]” -> control/c-s
+station-monitor/audio-and-display-settings p7 “[SELECT]” -> control/select
+station-monitor/audio-and-display-settings p7 “[SELECT]” -> control/select
+station-monitor/audio-and-display-settings p7 “[C.S]” -> control/c-s
+station-monitor/audio-and-display-settings p7 “[SELECT]” -> control/select
+station-monitor/audio-and-display-settings p7 “[DIM]” -> control/dim
+station-monitor/audio-and-display-settings p7 “011 DISP DIM ELCD” -> menu/011

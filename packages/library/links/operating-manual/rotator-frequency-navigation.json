@@ -259,6 +259,20 @@
    "to": "control/band"
   }
  ],
+ "16:text": [
+  {
+   "start": 10,
+   "end": 19,
+   "text": "[▼(DOWN)]",
+   "to": "control/down-up"
+  },
+  {
+   "start": 20,
+   "end": 27,
+   "text": "[▲(UP)]",
+   "to": "control/down-up"
+  }
+ ],
  "17:items.0": [
   {
    "start": 55,
@@ -326,6 +340,26 @@
    "href": "/library/operating-manual/menu-groups-5#page-133"
   }
  ],
+ "19:text": [
+  {
+   "start": 10,
+   "end": 14,
+   "text": "[UP]",
+   "to": "control/mic-up-dwn"
+  },
+  {
+   "start": 15,
+   "end": 20,
+   "text": "[DWN]",
+   "to": "control/mic-up-dwn"
+  },
+  {
+   "start": 46,
+   "end": 53,
+   "text": "MH-31B8",
+   "to": "accessory/mh-31b8"
+  }
+ ],
  "21:text": [
   {
    "start": 235,
@@ -358,6 +392,38 @@
    "end": 181,
    "text": "147 TUN FM STEP",
    "to": "menu/147"
+  }
+ ],
+ "24:text": [
+  {
+   "start": 10,
+   "end": 13,
+   "text": "[◄]",
+   "to": "control/fh-2-arrows"
+  },
+  {
+   "start": 14,
+   "end": 17,
+   "text": "[►]",
+   "to": "control/fh-2-arrows"
+  },
+  {
+   "start": 18,
+   "end": 21,
+   "text": "[▲]",
+   "to": "control/fh-2-arrows"
+  },
+  {
+   "start": 22,
+   "end": 25,
+   "text": "[▼]",
+   "to": "control/fh-2-arrows"
+  },
+  {
+   "start": 51,
+   "end": 55,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
   }
  ],
  "25:text": [

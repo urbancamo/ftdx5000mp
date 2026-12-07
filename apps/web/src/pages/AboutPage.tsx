@@ -19,21 +19,6 @@ export function AboutPage() {
           </li>
         ))}
       </ul>
-      <p>
-        The wording is kept exactly as printed, including the originals’ spelling; suspected errors are recorded separately
-        rather than corrected in the text. The front-panel photograph on the home page is believed to be a Yaesu product
-        photograph; its source has not yet been confirmed.
-      </p>
-      <p>
-        Community sources (such as user groups) may be added later. They will always be shown separately from Yaesu’s text
-        and credited to their authors with a link to where they were posted.
-      </p>
-      <h2>How the conversion is checked</h2>
-      <p>
-        Each section is compared with the PDF’s own text, word for word and in order; tables are checked row by row. Content
-        read from drawings (such as connector pin labels) is marked and checked by hand. Sections marked “not yet reviewed”
-        have passed the automatic checks but have not yet been read through by a person.
-      </p>
       <h2>Ask</h2>
       <p>
         Questions are answered by Claude, an AI model from Anthropic, using only passages retrieved from these sources. Each

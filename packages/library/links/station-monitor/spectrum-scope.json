@@ -1,0 +1,265 @@
+{
+ "5:text": [
+  {
+   "start": 392,
+   "end": 398,
+   "text": "page 4",
+   "to": "page/4",
+   "href": "/library/station-monitor/spectrum-scope#page-4"
+  }
+ ],
+ "6:items.0": [
+  {
+   "start": 28,
+   "end": 33,
+   "text": "[C.S]",
+   "to": "control/c-s"
+  }
+ ],
+ "6:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "6:items.2": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "6:items.3": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 87,
+   "end": 95,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "6:items.4": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 86,
+   "end": 94,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "6:items.5": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[C.S]",
+   "to": "control/c-s"
+  }
+ ],
+ "9:items.0": [
+  {
+   "start": 28,
+   "end": 33,
+   "text": "[C.S]",
+   "to": "control/c-s"
+  }
+ ],
+ "9:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 88,
+   "end": 96,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "9:items.2": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[C.S]",
+   "to": "control/c-s"
+  }
+ ],
+ "19:items.0": [
+  {
+   "start": 28,
+   "end": 33,
+   "text": "[C.S]",
+   "to": "control/c-s"
+  }
+ ],
+ "19:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 87,
+   "end": 95,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "20:items.0": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 87,
+   "end": 95,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "20:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 86,
+   "end": 94,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "20:items.2": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[C.S]",
+   "to": "control/c-s"
+  }
+ ],
+ "24:items.0": [
+  {
+   "start": 28,
+   "end": 33,
+   "text": "[C.S]",
+   "to": "control/c-s"
+  }
+ ],
+ "24:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 87,
+   "end": 95,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "24:items.2": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[C.S]",
+   "to": "control/c-s"
+  }
+ ],
+ "34:text": [
+  {
+   "start": 119,
+   "end": 134,
+   "text": "131 SCP 1.8 FIX",
+   "to": "menu/132",
+   "note": "The manual prints 131; the item with this name is 132 (site note)."
+  },
+  {
+   "start": 138,
+   "end": 154,
+   "text": "141 SCP 50.0 FIX",
+   "to": "menu/142",
+   "note": "The manual prints 141; the item with this name is 142 (site note)."
+  }
+ ],
+ "35:items.0": [
+  {
+   "start": 28,
+   "end": 33,
+   "text": "[C.S]",
+   "to": "control/c-s"
+  }
+ ],
+ "35:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "35:items.2": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "35:items.3": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 87,
+   "end": 95,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "35:items.4": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 86,
+   "end": 94,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "35:items.5": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[C.S]",
+   "to": "control/c-s"
+  }
+ ]
+}

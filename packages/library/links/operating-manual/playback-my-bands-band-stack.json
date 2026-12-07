@@ -1,4 +1,18 @@
 {
+ "0:text": [
+  {
+   "start": 0,
+   "end": 6,
+   "text": "P.BACK",
+   "to": "feature/audio-playback"
+  },
+  {
+   "start": 8,
+   "end": 22,
+   "text": "Audio Playback",
+   "to": "feature/audio-playback"
+  }
+ ],
  "1:text": [
   {
    "start": 191,
@@ -95,6 +109,14 @@
    "to": "control/af-gain"
   }
  ],
+ "9:text": [
+  {
+   "start": 1,
+   "end": 9,
+   "text": "My Bands",
+   "to": "feature/my-bands"
+  }
+ ],
  "10:text": [
   {
    "start": 61,
@@ -107,6 +129,14 @@
    "end": 261,
    "text": "[CLAR(VFO-B)]",
    "to": "control/clar-vfo-b"
+  }
+ ],
+ "12:text": [
+  {
+   "start": 1,
+   "end": 9,
+   "text": "My Bands",
+   "to": "feature/my-bands"
   }
  ],
  "13:items.0": [
@@ -173,6 +203,14 @@
    "to": "control/menu"
   }
  ],
+ "16:text": [
+  {
+   "start": 1,
+   "end": 8,
+   "text": "My Band",
+   "to": "feature/my-bands"
+  }
+ ],
  "17:items.0": [
   {
    "start": 10,
@@ -195,6 +233,14 @@
    "end": 24,
    "text": "[CLAR(VFO-B)]",
    "to": "control/clar-vfo-b"
+  }
+ ],
+ "20:text": [
+  {
+   "start": 0,
+   "end": 10,
+   "text": "Band Stack",
+   "to": "feature/band-stack"
   }
  ],
  "21:text": [
@@ -255,12 +301,34 @@
    "to": "control/band"
   }
  ],
+ "27:text": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "C.S",
+   "to": "feature/custom-switch"
+  },
+  {
+   "start": 5,
+   "end": 18,
+   "text": "Custom Switch",
+   "to": "feature/custom-switch"
+  }
+ ],
  "28:text": [
   {
    "start": 71,
    "end": 76,
    "text": "[C.S]",
    "to": "control/c-s"
+  }
+ ],
+ "29:text": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "C.S",
+   "to": "feature/custom-switch"
   }
  ],
  "30:items.0": [
@@ -299,6 +367,14 @@
    "end": 28,
    "text": "[MENU]",
    "to": "control/menu"
+  }
+ ],
+ "32:text": [
+  {
+   "start": 26,
+   "end": 31,
+   "text": "[C.S]",
+   "to": "control/c-s"
   }
  ],
  "33:items.0": [

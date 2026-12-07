@@ -9,16 +9,20 @@ const NAMED_AFTER = /^\s+(?:of|in)\s+the\s+[^.;]*?\bmanual\b/i;
 const NAMED_BEFORE = /(?<!\bthis )\bmanual(?:,| on)\s+$/i;
 
 export function pageReferences(sections: ManualSection[]): Category {
-  // The first section, in reading order, with anything printed on each page.
-  const home = new Map<number, string>();
-  for (const s of sections.filter((s) => s.collection === 'operating-manual')) {
-    for (const b of s.blocks) if (b.page !== undefined && !home.has(b.page)) home.set(b.page, s.id);
+  // The first section of each publication, in reading order, with anything printed on each of its pages.
+  const home = new Map<string, string>();
+  for (const s of sections) {
+    for (const b of s.blocks) {
+      const page = `${s.collection} ${b.page}`;
+      if (b.page !== undefined && !home.has(page)) home.set(page, s.id);
+    }
   }
 
   return {
     id: 'page',
     entries: () => [],
-    find(plain) {
+    find(plain, _entries, context) {
+      const publication = context.section.split('/')[0]!;
       const found: Found[] = [];
       const skipped: Skipped[] = [];
       for (const m of plain.matchAll(REFERENCE)) {
@@ -34,7 +38,7 @@ export function pageReferences(sections: ManualSection[]): Category {
           : [{ start: m.index, end: end - ' and '.length - second.length, page: Number(first) },
             { start: end - second.length, end, page: Number(second) }];
         for (const { start, end, page } of refs) {
-          const section = home.get(page);
+          const section = home.get(`${publication} ${page}`);
           if (!section) { skipped.push({ text: plain.slice(start, end), reason: 'no section has this page' }); continue; }
           found.push({ start, end, to: `page/${page}`, href: `/library/${section}#page-${page}` });
         }

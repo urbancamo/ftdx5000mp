@@ -1,10 +1,55 @@
 {
+ "3:text": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "VRF",
+   "to": "feature/vrf"
+  },
+  {
+   "start": 9,
+   "end": 16,
+   "text": "page 54",
+   "to": "page/54",
+   "href": "/library/operating-manual/vrf-roofing-filters#page-54"
+  }
+ ],
  "4:text": [
   {
    "start": 52,
    "end": 55,
    "text": "VRF",
    "to": "feature/vrf"
+  }
+ ],
+ "5:text": [
+  {
+   "start": 11,
+   "end": 26,
+   "text": "Roofing Filters",
+   "to": "feature/roofing-filters"
+  },
+  {
+   "start": 33,
+   "end": 40,
+   "text": "page 56",
+   "to": "page/56",
+   "href": "/library/operating-manual/vrf-roofing-filters#page-56"
+  }
+ ],
+ "7:text": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "CONTOUR",
+   "to": "feature/contour"
+  },
+  {
+   "start": 20,
+   "end": 27,
+   "text": "page 58",
+   "to": "page/58",
+   "href": "/library/operating-manual/contour-shift-width#page-58"
   }
  ],
  "8:text": [
@@ -15,12 +60,78 @@
    "to": "feature/contour"
   }
  ],
+ "9:text": [
+  {
+   "start": 0,
+   "end": 8,
+   "text": "IF SHIFT",
+   "to": "feature/if-shift"
+  },
+  {
+   "start": 14,
+   "end": 21,
+   "text": "page 60",
+   "to": "page/60",
+   "href": "/library/operating-manual/contour-shift-width#page-60"
+  }
+ ],
+ "11:text": [
+  {
+   "start": 0,
+   "end": 8,
+   "text": "IF WIDTH",
+   "to": "feature/width"
+  },
+  {
+   "start": 14,
+   "end": 21,
+   "text": "page 61",
+   "to": "page/61",
+   "href": "/library/operating-manual/contour-shift-width#page-61"
+  }
+ ],
+ "13:text": [
+  {
+   "start": 0,
+   "end": 8,
+   "text": "IF NOTCH",
+   "to": "feature/if-notch"
+  },
+  {
+   "start": 14,
+   "end": 21,
+   "text": "page 63",
+   "to": "page/63",
+   "href": "/library/operating-manual/notch-dnr-dnf-nar-nb#page-63"
+  }
+ ],
  "14:text": [
   {
    "start": 4,
    "end": 12,
    "text": "IF Notch",
    "to": "feature/if-notch"
+  }
+ ],
+ "15:text": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "DNR",
+   "to": "feature/dnr"
+  },
+  {
+   "start": 5,
+   "end": 28,
+   "text": "Digital Noise Reduction",
+   "to": "feature/dnr"
+  },
+  {
+   "start": 35,
+   "end": 42,
+   "text": "page 64",
+   "to": "page/64",
+   "href": "/library/operating-manual/notch-dnr-dnf-nar-nb#page-64"
   }
  ],
  "16:text": [
@@ -31,6 +142,27 @@
    "to": "feature/dnr"
   }
  ],
+ "17:text": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "DNF",
+   "to": "feature/dnf"
+  },
+  {
+   "start": 5,
+   "end": 25,
+   "text": "Digital Notch filter",
+   "to": "feature/dnf"
+  },
+  {
+   "start": 32,
+   "end": 39,
+   "text": "page 64",
+   "to": "page/64",
+   "href": "/library/operating-manual/notch-dnr-dnf-nar-nb#page-64"
+  }
+ ],
  "18:text": [
   {
    "start": 73,
@@ -39,12 +171,82 @@
    "to": "feature/dnf"
   }
  ],
+ "19:text": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "AGC",
+   "to": "feature/agc"
+  },
+  {
+   "start": 9,
+   "end": 16,
+   "text": "page 67",
+   "to": "page/67",
+   "href": "/library/operating-manual/agc-mute-audio-filter#page-67"
+  }
+ ],
  "20:text": [
   {
    "start": 4,
    "end": 7,
    "text": "AGC",
    "to": "feature/agc"
+  }
+ ],
+ "21:text": [
+  {
+   "start": 0,
+   "end": 10,
+   "text": "SLOPED AGC",
+   "to": "feature/sloped-agc"
+  },
+  {
+   "start": 16,
+   "end": 23,
+   "text": "page 68",
+   "to": "page/68",
+   "href": "/library/operating-manual/agc-mute-audio-filter#page-68"
+  }
+ ],
+ "23:text": [
+  {
+   "start": 34,
+   "end": 42,
+   "text": "page 131",
+   "to": "page/131",
+   "href": "/library/operating-manual/menu-groups-4#page-131"
+  }
+ ],
+ "25:text": [
+  {
+   "start": 37,
+   "end": 45,
+   "text": "page 131",
+   "to": "page/131",
+   "href": "/library/operating-manual/menu-groups-4#page-131"
+  }
+ ],
+ "28:text": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "IPO",
+   "to": "feature/ipo"
+  },
+  {
+   "start": 5,
+   "end": 33,
+   "text": "Intercept Point Optimization",
+   "to": "feature/ipo"
+  }
+ ],
+ "30:text": [
+  {
+   "start": 6,
+   "end": 9,
+   "text": "IPO",
+   "to": "feature/ipo"
   }
  ],
  "31:items.0": [
@@ -77,6 +279,14 @@
    "to": "control/ipo"
   }
  ],
+ "37:text": [
+  {
+   "start": 6,
+   "end": 9,
+   "text": "IPO",
+   "to": "feature/ipo"
+  }
+ ],
  "38:items.0": [
   {
    "start": 10,
@@ -107,6 +317,14 @@
    "to": "control/ipo"
   }
  ],
+ "45:text": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "ATT",
+   "to": "feature/att"
+  }
+ ],
  "46:text": [
   {
    "start": 14,
@@ -119,6 +337,14 @@
    "end": 146,
    "text": "[ATT]",
    "to": "control/att"
+  }
+ ],
+ "47:text": [
+  {
+   "start": 6,
+   "end": 9,
+   "text": "ATT",
+   "to": "feature/att"
   }
  ],
  "48:items.0": [
@@ -149,6 +375,14 @@
    "end": 87,
    "text": "[ATT]",
    "to": "control/att"
+  }
+ ],
+ "53:text": [
+  {
+   "start": 6,
+   "end": 9,
+   "text": "ATT",
+   "to": "feature/att"
   }
  ],
  "54:items.0": [
@@ -205,6 +439,26 @@
    "end": 706,
    "text": "[ATT]",
    "to": "control/att"
+  }
+ ],
+ "60:text": [
+  {
+   "start": 9,
+   "end": 12,
+   "text": "SSB",
+   "to": "mode/ssb"
+  },
+  {
+   "start": 13,
+   "end": 15,
+   "text": "CW",
+   "to": "mode/cw"
+  },
+  {
+   "start": 16,
+   "end": 18,
+   "text": "AM",
+   "to": "mode/am"
   }
  ],
  "63:text": [

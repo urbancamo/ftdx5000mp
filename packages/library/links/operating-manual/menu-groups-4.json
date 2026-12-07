@@ -1,10 +1,34 @@
 {
+ "0:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "105 A3J LSB CAR",
+   "to": "menu/105"
+  }
+ ],
  "1:text": [
   {
    "start": 53,
    "end": 56,
    "text": "LSB",
    "to": "mode/ssb"
+  }
+ ],
+ "2:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "106 A3J USB CAR",
+   "to": "menu/106"
+  }
+ ],
+ "5:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "107 ROUT AGC SLP",
+   "to": "menu/107"
   }
  ],
  "6:text": [
@@ -15,12 +39,28 @@
    "to": "feature/agc"
   }
  ],
+ "9:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "108 ROUT HEADPHN",
+   "to": "menu/108"
+  }
+ ],
  "10:text": [
   {
    "start": 79,
    "end": 91,
    "text": "Dual Receive",
    "to": "feature/dual-receive"
+  }
+ ],
+ "13:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "109 RGEN IF OUT",
+   "to": "menu/109"
   }
  ],
  "14:text": [
@@ -31,12 +71,44 @@
    "to": "connector/if-out"
   }
  ],
+ "15:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "110 RGEN MNB LVL",
+   "to": "menu/110"
+  }
+ ],
+ "17:text": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "111 RGEN MNB WDTH",
+   "to": "menu/111"
+  }
+ ],
+ "20:text": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "112 RDSP APF WDTH",
+   "to": "menu/112"
+  }
+ ],
  "21:text": [
   {
    "start": 39,
    "end": 56,
    "text": "Audio Peak Filter",
    "to": "feature/apf"
+  }
+ ],
+ "22:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "113 RDSP CNTR LV",
+   "to": "menu/113"
   }
  ],
  "23:text": [
@@ -47,12 +119,52 @@
    "to": "feature/contour"
   }
  ],
+ "24:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "114 RDSP CNTR WI",
+   "to": "menu/114"
+  }
+ ],
+ "26:text": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "115 RDSP NOTCH WI",
+   "to": "menu/115"
+  }
+ ],
+ "28:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "116 RDSP HCW SHP",
+   "to": "menu/116"
+  }
+ ],
  "29:text": [
   {
    "start": 73,
    "end": 75,
    "text": "CW",
    "to": "mode/cw"
+  }
+ ],
+ "31:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "117 RDSP HCW SLP",
+   "to": "menu/117"
+  }
+ ],
+ "33:text": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "118 RDSP HPKT SHP",
+   "to": "menu/118"
   }
  ],
  "34:text": [
@@ -63,6 +175,22 @@
    "to": "mode/packet"
   }
  ],
+ "36:text": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "119 RDSP HPKT SLP",
+   "to": "menu/119"
+  }
+ ],
+ "38:text": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "120 RDSP HRTY SHP",
+   "to": "menu/120"
+  }
+ ],
  "39:text": [
   {
    "start": 73,
@@ -71,12 +199,140 @@
    "to": "mode/rtty"
   }
  ],
+ "41:text": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "121 RDSP HRTY SLP",
+   "to": "menu/121"
+  }
+ ],
+ "43:text": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "122 RDSP HSSB SHP",
+   "to": "menu/122"
+  }
+ ],
+ "46:text": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "123 RDSP HSSB SLP",
+   "to": "menu/123"
+  }
+ ],
+ "48:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "124 RDSP VCW SHP",
+   "to": "menu/124"
+  }
+ ],
+ "51:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "125 RDSP VCW SLP",
+   "to": "menu/125"
+  }
+ ],
+ "55:text": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "126 RDSP VPKT SHP",
+   "to": "menu/126"
+  }
+ ],
+ "58:text": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "127 RDSP VPKT SLP",
+   "to": "menu/127"
+  }
+ ],
+ "60:text": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "128 RDSP VRTY SHP",
+   "to": "menu/128"
+  }
+ ],
+ "63:text": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "129 RDSP VRTY SLP",
+   "to": "menu/129"
+  }
+ ],
+ "65:text": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "130 RDSP VSSB SHP",
+   "to": "menu/130"
+  }
+ ],
+ "68:text": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "131 RDSP VSSB SLP",
+   "to": "menu/131"
+  }
+ ],
  "71:text": [
   {
    "start": 55,
    "end": 63,
    "text": "DMU-2000",
    "to": "accessory/dmu-2000"
+  }
+ ],
+ "72:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "132 SCP 1.8 FIX",
+   "to": "menu/132"
+  }
+ ],
+ "74:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "133 SCP 3.5 FIX",
+   "to": "menu/133"
+  }
+ ],
+ "76:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "134 SCP 5.0 FIX",
+   "to": "menu/134"
+  }
+ ],
+ "78:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "135 SCP 7.0 FIX",
+   "to": "menu/135"
+  }
+ ],
+ "80:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "136 SCP 10.1 FIX",
+   "to": "menu/136"
   }
  ]
 }

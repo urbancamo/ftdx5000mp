@@ -1,4 +1,18 @@
 {
+ "1:text": [
+  {
+   "start": 2,
+   "end": 5,
+   "text": "[A]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 7,
+   "end": 10,
+   "text": "[B]",
+   "to": "control/a-b-select"
+  }
+ ],
  "3:items.0": [
   {
    "start": 0,
@@ -87,6 +101,28 @@
    "to": "control/rx-ant"
   }
  ],
+ "4:text": [
+  {
+   "start": 2,
+   "end": 5,
+   "text": "QMB",
+   "to": "feature/qmb"
+  },
+  {
+   "start": 7,
+   "end": 24,
+   "text": "Quick Memory Bank",
+   "to": "feature/qmb"
+  }
+ ],
+ "5:text": [
+  {
+   "start": 0,
+   "end": 5,
+   "text": "[STO]",
+   "to": "control/sto"
+  }
+ ],
  "6:text": [
   {
    "start": 108,
@@ -101,12 +137,52 @@
    "to": "mode/fm"
   }
  ],
+ "7:text": [
+  {
+   "start": 0,
+   "end": 5,
+   "text": "[RCL]",
+   "to": "control/rcl"
+  }
+ ],
+ "9:text": [
+  {
+   "start": 2,
+   "end": 7,
+   "text": "[NAR]",
+   "to": "control/nar"
+  }
+ ],
  "11:footnotes.0": [
   {
    "start": 22,
    "end": 29,
    "text": "[WIDTH]",
    "to": "control/width"
+  }
+ ],
+ "12:text": [
+  {
+   "start": 2,
+   "end": 9,
+   "text": "[SPLIT]",
+   "to": "control/split"
+  }
+ ],
+ "14:text": [
+  {
+   "start": 2,
+   "end": 7,
+   "text": "[TXW]",
+   "to": "control/txw"
+  }
+ ],
+ "16:text": [
+  {
+   "start": 2,
+   "end": 11,
+   "text": "[CLASS-A]",
+   "to": "control/class-a"
   }
  ],
  "17:text": [
@@ -144,12 +220,36 @@
    "href": "/library/operating-manual/menu-groups-6#page-136"
   }
  ],
+ "19:text": [
+  {
+   "start": 2,
+   "end": 7,
+   "text": "[C.S]",
+   "to": "control/c-s"
+  }
+ ],
  "20:text": [
   {
    "start": 127,
    "end": 133,
    "text": "[MENU]",
    "to": "control/menu"
+  }
+ ],
+ "21:text": [
+  {
+   "start": 9,
+   "end": 13,
+   "text": "[RX]",
+   "to": "control/rx"
+  }
+ ],
+ "23:text": [
+  {
+   "start": 9,
+   "end": 13,
+   "text": "[TX]",
+   "to": "control/tx"
   }
  ],
  "24:text": [
@@ -208,6 +308,38 @@
    "end": 116,
    "text": "149 TUN FM D.LCK",
    "to": "menu/149"
+  }
+ ],
+ "30:text": [
+  {
+   "start": 2,
+   "end": 8,
+   "text": "[FAST]",
+   "to": "control/fast"
+  }
+ ],
+ "32:text": [
+  {
+   "start": 2,
+   "end": 8,
+   "text": "[LOCK]",
+   "to": "control/lock"
+  }
+ ],
+ "34:text": [
+  {
+   "start": 2,
+   "end": 8,
+   "text": "[BAND]",
+   "to": "control/band"
+  }
+ ],
+ "36:text": [
+  {
+   "start": 2,
+   "end": 8,
+   "text": "[MODE]",
+   "to": "control/mode"
   }
  ]
 }

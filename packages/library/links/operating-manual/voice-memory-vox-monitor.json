@@ -1,4 +1,30 @@
 {
+ "0:text": [
+  {
+   "start": 0,
+   "end": 12,
+   "text": "Voice Memory",
+   "to": "feature/voice-memory"
+  },
+  {
+   "start": 14,
+   "end": 17,
+   "text": "SSB",
+   "to": "mode/ssb"
+  },
+  {
+   "start": 18,
+   "end": 20,
+   "text": "AM",
+   "to": "mode/am"
+  },
+  {
+   "start": 21,
+   "end": 23,
+   "text": "FM",
+   "to": "mode/fm"
+  }
+ ],
  "1:text": [
   {
    "start": 88,
@@ -187,6 +213,32 @@
    "to": "menu/021"
   }
  ],
+ "17:text": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "VOX",
+   "to": "feature/vox"
+  },
+  {
+   "start": 52,
+   "end": 55,
+   "text": "SSB",
+   "to": "mode/ssb"
+  },
+  {
+   "start": 56,
+   "end": 58,
+   "text": "AM",
+   "to": "mode/am"
+  },
+  {
+   "start": 59,
+   "end": 61,
+   "text": "FM",
+   "to": "mode/fm"
+  }
+ ],
  "18:text": [
   {
    "start": 64,
@@ -317,6 +369,26 @@
    "end": 117,
    "text": "175 TGEN VOX SEL",
    "to": "menu/175"
+  }
+ ],
+ "26:text": [
+  {
+   "start": 9,
+   "end": 12,
+   "text": "SSB",
+   "to": "mode/ssb"
+  },
+  {
+   "start": 13,
+   "end": 15,
+   "text": "AM",
+   "to": "mode/am"
+  },
+  {
+   "start": 16,
+   "end": 18,
+   "text": "FM",
+   "to": "mode/fm"
   }
  ],
  "28:items.0": [

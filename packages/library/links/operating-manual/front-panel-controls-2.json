@@ -1,4 +1,12 @@
 {
+ "1:text": [
+  {
+   "start": 2,
+   "end": 7,
+   "text": "[ATT]",
+   "to": "control/att"
+  }
+ ],
  "2:text": [
   {
    "start": 209,
@@ -15,12 +23,34 @@
    "to": "control/ipo"
   }
  ],
+ "4:text": [
+  {
+   "start": 2,
+   "end": 7,
+   "text": "[IPO]",
+   "to": "control/ipo"
+  },
+  {
+   "start": 9,
+   "end": 37,
+   "text": "Intercept Point Optimization",
+   "to": "feature/ipo"
+  }
+ ],
  "5:text": [
   {
    "start": 143,
    "end": 146,
    "text": "IPO",
    "to": "feature/ipo"
+  }
+ ],
+ "8:text": [
+  {
+   "start": 2,
+   "end": 9,
+   "text": "[R.FLT]",
+   "to": "control/r-flt"
   }
  ],
  "9:text": [
@@ -57,6 +87,14 @@
    "to": "mode/rtty"
   }
  ],
+ "11:text": [
+  {
+   "start": 2,
+   "end": 7,
+   "text": "[AGC]",
+   "to": "control/agc"
+  }
+ ],
  "12:text": [
   {
    "start": 50,
@@ -65,12 +103,50 @@
    "to": "feature/agc"
   }
  ],
+ "15:text": [
+  {
+   "start": 2,
+   "end": 9,
+   "text": "[METER]",
+   "to": "control/meter"
+  }
+ ],
+ "18:text": [
+  {
+   "start": 2,
+   "end": 8,
+   "text": "[MONI]",
+   "to": "control/moni-knob"
+  },
+  {
+   "start": 9,
+   "end": 15,
+   "text": "[PROC]",
+   "to": "control/proc-knob"
+  }
+ ],
+ "19:text": [
+  {
+   "start": 0,
+   "end": 6,
+   "text": "[MONI]",
+   "to": "control/moni-knob"
+  }
+ ],
  "20:text": [
   {
    "start": 150,
    "end": 156,
    "text": "[MONI]",
    "to": "control/moni-switch"
+  }
+ ],
+ "21:text": [
+  {
+   "start": 0,
+   "end": 6,
+   "text": "[PROC]",
+   "to": "control/proc-knob"
   }
  ],
  "22:text": [
@@ -114,6 +190,28 @@
    "href": "/library/operating-manual/menu-groups-1#page-122"
   }
  ],
+ "24:text": [
+  {
+   "start": 10,
+   "end": 14,
+   "text": "[NB]",
+   "to": "control/nb-knob"
+  },
+  {
+   "start": 15,
+   "end": 20,
+   "text": "[SQL]",
+   "to": "control/sql"
+  }
+ ],
+ "25:text": [
+  {
+   "start": 0,
+   "end": 4,
+   "text": "[NB]",
+   "to": "control/nb-knob"
+  }
+ ],
  "26:text": [
   {
    "start": 80,
@@ -128,12 +226,50 @@
    "to": "control/nb-switch"
   }
  ],
+ "27:text": [
+  {
+   "start": 0,
+   "end": 5,
+   "text": "[SQL]",
+   "to": "control/sql"
+  }
+ ],
+ "29:text": [
+  {
+   "start": 10,
+   "end": 14,
+   "text": "[NB]",
+   "to": "control/nb-knob"
+  },
+  {
+   "start": 15,
+   "end": 20,
+   "text": "[SQL]",
+   "to": "control/sql"
+  }
+ ],
+ "30:text": [
+  {
+   "start": 0,
+   "end": 4,
+   "text": "[NB]",
+   "to": "control/nb-knob"
+  }
+ ],
  "31:text": [
   {
    "start": 123,
    "end": 127,
    "text": "[NB]",
    "to": "control/nb-switch"
+  }
+ ],
+ "32:text": [
+  {
+   "start": 0,
+   "end": 5,
+   "text": "[SQL]",
+   "to": "control/sql"
   }
  ]
 }

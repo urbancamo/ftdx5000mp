@@ -1,4 +1,12 @@
 {
+ "1:text": [
+  {
+   "start": 5,
+   "end": 15,
+   "text": "[CLAR/GRP]",
+   "to": "control/clar-grp"
+  }
+ ],
  "2:text": [
   {
    "start": 62,
@@ -17,6 +25,14 @@
    "end": 324,
    "text": "[CLAR(VFO-B)]",
    "to": "control/clar-vfo-b"
+  }
+ ],
+ "3:text": [
+  {
+   "start": 5,
+   "end": 16,
+   "text": "[BAND(MCH)]",
+   "to": "control/band-mch"
   }
  ],
  "4:text": [
@@ -45,6 +61,14 @@
    "to": "control/clar-grp"
   }
  ],
+ "5:text": [
+  {
+   "start": 5,
+   "end": 10,
+   "text": "[A/B]",
+   "to": "control/a-b"
+  }
+ ],
  "6:text": [
   {
    "start": 40,
@@ -71,12 +95,44 @@
    "to": "feature/clarifier"
   }
  ],
+ "7:text": [
+  {
+   "start": 12,
+   "end": 16,
+   "text": "[RX]",
+   "to": "control/rx"
+  }
+ ],
+ "9:text": [
+  {
+   "start": 12,
+   "end": 16,
+   "text": "[TX]",
+   "to": "control/tx"
+  }
+ ],
+ "11:text": [
+  {
+   "start": 5,
+   "end": 18,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
  "14:text": [
   {
    "start": 185,
    "end": 193,
    "text": "[SELECT]",
    "to": "control/select"
+  }
+ ],
+ "15:text": [
+  {
+   "start": 12,
+   "end": 21,
+   "text": "[VRF/μ-T]",
+   "to": "control/vrf"
   }
  ],
  "16:text": [
@@ -93,12 +149,28 @@
    "to": "control/select"
   }
  ],
+ "18:text": [
+  {
+   "start": 12,
+   "end": 19,
+   "text": "[SHIFT]",
+   "to": "control/shift"
+  }
+ ],
  "19:text": [
   {
    "start": 106,
    "end": 114,
    "text": "[SELECT]",
    "to": "control/select"
+  }
+ ],
+ "20:text": [
+  {
+   "start": 13,
+   "end": 23,
+   "text": "[CONT/APF]",
+   "to": "control/cont-apf"
   }
  ],
  "21:text": [
@@ -143,6 +215,30 @@
    "end": 451,
    "text": "[SELECT]",
    "to": "control/select"
+  }
+ ],
+ "22:text": [
+  {
+   "start": 0,
+   "end": 13,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
+ "23:text": [
+  {
+   "start": 20,
+   "end": 25,
+   "text": "[A/B]",
+   "to": "control/a-b"
+  }
+ ],
+ "25:text": [
+  {
+   "start": 0,
+   "end": 9,
+   "text": "Clarifier",
+   "to": "feature/clarifier"
   }
  ],
  "26:text": [
@@ -209,6 +305,14 @@
    "to": "feature/my-bands"
   }
  ],
+ "29:text": [
+  {
+   "start": 17,
+   "end": 29,
+   "text": "Memory Group",
+   "to": "feature/memory-groups"
+  }
+ ],
  "30:text": [
   {
    "start": 22,
@@ -221,6 +325,14 @@
    "end": 206,
    "text": "[CLAR/GRP]",
    "to": "control/clar-grp"
+  }
+ ],
+ "31:text": [
+  {
+   "start": 20,
+   "end": 25,
+   "text": "[A/B]",
+   "to": "control/a-b"
   }
  ],
  "32:text": [

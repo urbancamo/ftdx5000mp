@@ -1,4 +1,28 @@
 {
+ "1:text": [
+  {
+   "start": 0,
+   "end": 13,
+   "text": "170 TGEN BIAS",
+   "to": "menu/170"
+  }
+ ],
+ "3:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "171 TGEN MAX PWR",
+   "to": "menu/171"
+  }
+ ],
+ "5:text": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "172 TGEN PWR CTRL",
+   "to": "menu/172"
+  }
+ ],
  "6:text": [
   {
    "start": 25,
@@ -35,6 +59,14 @@
    "to": "control/rf-pwr"
   }
  ],
+ "8:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "173 TGEN ETX-GND",
+   "to": "menu/173"
+  }
+ ],
  "9:text": [
   {
    "start": 31,
@@ -43,12 +75,44 @@
    "to": "connector/tx-gnd"
   }
  ],
+ "10:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "174 TGEN TUN PWR",
+   "to": "menu/174"
+  }
+ ],
+ "12:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "175 TGEN VOX SEL",
+   "to": "menu/175"
+  }
+ ],
  "13:text": [
   {
    "start": 66,
    "end": 69,
    "text": "VOX",
    "to": "feature/vox"
+  }
+ ],
+ "15:text": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "176 TGEN ANTI VOX",
+   "to": "menu/176"
+  }
+ ],
+ "17:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "177 TGEN EMRGNCY",
+   "to": "menu/177"
   }
  ]
 }

@@ -5,7 +5,7 @@ import { EXCEPTIONS } from './exceptions.ts';
 import { categoriesFor } from './categories.ts';
 import { menu } from './menu.ts';
 import { pageReferences } from './pages.ts';
-import { buildLinks, generatedFiles } from './record.ts';
+import { LINKED, buildLinks, generatedFiles } from './record.ts';
 import type { Category } from './types.ts';
 
 const heading = (id: string, text: string): Block => ({ type: 'heading', level: 3, id, text, page: 1 });
@@ -32,22 +32,29 @@ describe('the link record', () => {
     ]);
   });
 
-  it('does not link an item inside its own description', () => {
+  it('links an item’s own heading, but not the words under it, and counts neither as a mention', () => {
     const b = buildLinks([items], [menu], []);
-    expect(b.sections).toEqual({});
+    expect(Object.keys(b.sections['operating-manual/items']!)).toEqual(['0:text']);
     expect(b.entries[0]!.mentions).toEqual([]);
+  });
+
+  it('links a name in someone else’s heading, and records it as a mention there', () => {
+    const text = section('text', [heading('a', 'Using “143 TUN DIAL STP”')]);
+    const b = buildLinks([items, text], [menu], []);
+    expect(spans(b, text.id).map((s) => s.text)).toEqual(['143 TUN DIAL STP']);
+    expect(b.entries[0]!.mentions.map((m) => [m.section, m.anchor])).toEqual([[text.id, 'a']]);
   });
 
   it('skips a name that formatting splits in two', () => {
     const b = buildLinks([items, section('split', [p('**143** TUN DIAL STP')])], [menu], []);
-    expect(b.sections).toEqual({});
+    expect(b.sections['operating-manual/split']).toBeUndefined();
     expect(b.skipped).toEqual(['operating-manual/split p1 “143 TUN DIAL STP”: split by formatting']);
   });
 
   it('suppresses and redirects by exception', () => {
     const text = section('text', [p('“143 TUN DIAL STP”')]);
     const quiet = buildLinks([items, text], [menu], [{ section: text.id, text: '143 TUN DIAL STP', action: 'suppress', reason: 'x' }]);
-    expect(quiet.sections).toEqual({});
+    expect(quiet.sections[text.id]).toBeUndefined();
     const other = section('other', [heading('menu-144', '**144 TUN CW FINE**')]);
     const moved = buildLinks([items, other, text], [menu], [{ section: text.id, text: '143 TUN DIAL STP', action: { to: 'menu/144' }, reason: 'x' }]);
     expect(spans(moved, text.id).map((s) => s.to)).toEqual(['menu/144']);
@@ -65,7 +72,7 @@ describe('the link record', () => {
     const keys = new Set(build.entries.map((e) => e.key));
     for (const [id, links] of Object.entries(build.sections)) {
       const s = LIBRARY.find((x) => x.id === id)!;
-      expect(s.collection).toBe('operating-manual');
+      expect(Object.keys(LINKED)).toContain(s.collection);
       for (const [at, list] of Object.entries(links)) {
         const [index, slot] = [Number(at.split(':')[0]), at.split(':')[1]];
         const text = slotsOf(s.blocks[index]!).find((x) => x.slot === slot)!.text;
@@ -85,8 +92,10 @@ describe('the link record', () => {
   });
 
   it('links every page reference, repeats included', () => {
-    expect(all.filter((s) => s.to.startsWith('page/'))).toHaveLength(69);
-    expect(all.filter((s) => s.to.startsWith('menu/'))).toHaveLength(416);
+    const manual = Object.entries(build.sections).filter(([id]) => id.startsWith('operating-manual/'))
+      .flatMap(([, s]) => Object.values(s).flat());
+    expect(manual.filter((s) => s.to.startsWith('page/'))).toHaveLength(81);
+    expect(manual.filter((s) => s.to.startsWith('menu/'))).toHaveLength(593);
   });
 
   it('suppresses a page reference by exception, but will not redirect one', () => {
@@ -134,6 +143,9 @@ describe('the link record', () => {
     const b = buildLinks([home, other], [thing()], []);
     expect(Object.keys(b.sections)).toEqual(['operating-manual/home']);
     expect(Object.keys(b.sections['operating-manual/home']!)).toEqual(['5:text']);
+    // A heading that names it leads to its page, wherever the heading is.
+    const named = section('home', [{ type: 'heading', level: 2, id: 'own', text: 'X', page: 1 }, p('X')]);
+    expect(Object.keys(buildLinks([named], [thing()], []).sections[named.id]!)).toEqual(['0:text']);
   });
 
   it('can link once per section, and keep out of tables', () => {
@@ -142,6 +154,23 @@ describe('the link record', () => {
     ]);
     expect(Object.keys(buildLinks([text], [thing('section', false)], []).sections['operating-manual/text']!)).toEqual(['2:text']);
     expect(Object.keys(buildLinks([text], [thing()], []).sections['operating-manual/text']!)).toEqual(['0:header.0', '0:rows.0.0', '2:text', '4:text']);
+  });
+
+  it('does not let a heading use up a section’s one link', () => {
+    const text = section('text', [{ type: 'heading', level: 2, id: 'a', text: 'X', page: 1 }, p('X'), p('X')]);
+    expect(Object.keys(buildLinks([text], [thing('section')], []).sections[text.id]!)).toEqual(['0:text', '1:text']);
+  });
+
+  it('links the control a heading is about', () => {
+    const controls = Object.values(build.sections['operating-manual/front-panel-controls-5']!).flat();
+    const s = LIBRARY.find((x) => x.id === 'operating-manual/front-panel-controls-5')!;
+    const at = s.blocks.findIndex((b) => b.type === 'heading' && b.id === 'clear-switch');
+    expect(build.sections[s.id]![`${at}:text`]).toEqual([expect.objectContaining({ text: '[CLEAR]', to: 'control/clear' })]);
+    expect(controls.length).toBeGreaterThan(10);
+  });
+
+  it('does not take a pinout’s heading for the mode of the same name', () => {
+    expect(Object.values(build.sections['operating-manual/connector-pinouts'] ?? {}).flat().filter((s) => s.to.startsWith('mode/'))).toEqual([]);
   });
 
   it('links a display icon only as a whole', () => {
@@ -189,7 +218,42 @@ describe('the link record', () => {
       expect(existsSync(at(path)), path).toBe(true);
       expect(readFileSync(at(path), 'utf8') === text, path).toBe(true);
     }
-    const committed = readdirSync(at('links/operating-manual/')).map((f) => `links/operating-manual/${f}`).sort();
-    expect(committed).toEqual(Object.keys(files).filter((f) => f.startsWith('links/operating-manual/')).sort());
+    for (const publication of Object.keys(LINKED)) {
+      const committed = readdirSync(at(`links/${publication}/`)).map((f) => `links/${publication}/${f}`).sort();
+      expect(committed).toEqual(Object.keys(files).filter((f) => f.startsWith(`links/${publication}/`)).sort());
+    }
+  });
+});
+
+describe('links in the SM-5000 manual', () => {
+  const own = Object.entries(build.sections).filter(([id]) => id.startsWith('station-monitor/'))
+    .flatMap(([id, s]) => Object.values(s).flat().map((span) => ({ ...span, section: id })));
+  const to = (target: string) => own.filter((s) => s.to === target);
+
+  it('links the transceiver’s controls and menu items it names', () => {
+    expect(own.filter((s) => s.section === 'station-monitor/spectrum-scope' && s.text === '[SELECT]').length).toBeGreaterThan(10);
+    for (const target of ['control/c-s', 'control/dim', 'menu/011', 'menu/108']) expect(to(target).length, target).toBeGreaterThan(0);
+  });
+
+  it('sends its page references to its own pages', () => {
+    const pages = own.filter((s) => s.href);
+    expect(pages.map((s) => s.text)).toEqual(['page 6', 'page 7', 'page 4', 'page 3']);
+    for (const s of pages) expect(s.href).toMatch(/^\/library\/station-monitor\/[a-z-]+#page-\d$/);
+  });
+
+  it('does not link the monitor to itself, its own switches or its own jacks', () => {
+    expect(to('accessory/sm-5000')).toEqual([]);
+    expect(own.filter((s) => /MUTE|CONTRAST|A\+B|PGM/.test(s.text))).toEqual([]);
+    // Only a jack said to be the transceiver's: the monitor has V-AF and +13.8V jacks of its own.
+    expect(own.filter((s) => s.to.startsWith('connector/')).map((s) => s.text).sort()).toEqual(['+13.8V', 'DMU', 'V-AF']);
+  });
+
+  it('leaves the scope’s own “ATT” setting alone', () => {
+    expect(to('feature/att')).toEqual([]);
+  });
+
+  it('records the places so a reference page can list them', () => {
+    const cs = build.entries.find((e) => e.key === 'control/c-s')!;
+    expect(cs.mentions.some((m) => m.section === 'station-monitor/spectrum-scope')).toBe(true);
   });
 });

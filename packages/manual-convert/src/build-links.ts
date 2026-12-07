@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { LIBRARY } from '@ftdx5000/library';
 import { EXCEPTIONS } from './links/exceptions.ts';
 import { categoriesFor } from './links/categories.ts';
-import { buildLinks, generatedFiles } from './links/record.ts';
+import { LINKED, buildLinks, generatedFiles } from './links/record.ts';
 
 const root = fileURLToPath(new URL('../../library/', import.meta.url));
 const read = (path: string) => (existsSync(join(root, path)) ? readFileSync(join(root, path), 'utf8') : '');
@@ -15,9 +15,10 @@ const build = buildLinks(LIBRARY, categoriesFor(LIBRARY), EXCEPTIONS);
 const files = generatedFiles(build);
 const before = read('links/report.txt').split('\n').filter(Boolean);
 
-const records = join(root, 'links/operating-manual');
-if (existsSync(records)) {
-  for (const f of readdirSync(records)) if (!(`links/operating-manual/${f}` in files)) rmSync(join(records, f));
+for (const publication of Object.keys(LINKED)) {
+  const records = join(root, 'links', publication);
+  if (!existsSync(records)) continue;
+  for (const f of readdirSync(records)) if (!(`links/${publication}/${f}` in files)) rmSync(join(records, f));
 }
 for (const [path, text] of Object.entries(files)) {
   mkdirSync(dirname(join(root, path)), { recursive: true });

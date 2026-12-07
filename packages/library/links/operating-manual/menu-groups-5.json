@@ -1,10 +1,74 @@
 {
+ "0:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "137 SCP 14.0 FIX",
+   "to": "menu/137"
+  }
+ ],
+ "2:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "138 SCP 18.0 FIX",
+   "to": "menu/138"
+  }
+ ],
+ "4:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "139 SCP 21.0 FIX",
+   "to": "menu/139"
+  }
+ ],
+ "6:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "140 SCP 24.8 FIX",
+   "to": "menu/140"
+  }
+ ],
+ "8:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "141 SCP 28.0 FIX",
+   "to": "menu/141"
+  }
+ ],
+ "10:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "142 SCP 50.0 FIX",
+   "to": "menu/142"
+  }
+ ],
+ "13:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "143 TUN DIAL STP",
+   "to": "menu/143"
+  }
+ ],
  "14:text": [
   {
    "start": 68,
    "end": 70,
    "text": "FM",
    "to": "mode/fm"
+  }
+ ],
+ "15:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "144 TUN CW FINE",
+   "to": "menu/144"
   }
  ],
  "16:text": [
@@ -30,6 +94,14 @@
    "note": "The manual prints 142; the item with this name is 143 (site note)."
   }
  ],
+ "18:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "145 TUN MHz SEL",
+   "to": "menu/145"
+  }
+ ],
  "19:text": [
   {
    "start": 42,
@@ -42,6 +114,14 @@
    "end": 61,
    "text": "[▲(UP)]",
    "to": "control/down-up"
+  }
+ ],
+ "20:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "146 TUN AM STEP",
+   "to": "menu/146"
   }
  ],
  "21:text": [
@@ -64,6 +144,14 @@
    "to": "mode/am"
   }
  ],
+ "22:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "147 TUN FM STEP",
+   "to": "menu/147"
+  }
+ ],
  "23:text": [
   {
    "start": 56,
@@ -78,6 +166,14 @@
    "to": "control/mic-up-dwn"
   }
  ],
+ "24:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "148 TUN AM D.LCK",
+   "to": "menu/148"
+  }
+ ],
  "25:text": [
   {
    "start": 55,
@@ -86,12 +182,36 @@
    "to": "control/clar-vfo-b"
   }
  ],
+ "26:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "149 TUN FM D.LCK",
+   "to": "menu/149"
+  }
+ ],
  "27:text": [
   {
    "start": 55,
    "end": 68,
    "text": "[CLAR(VFO-B)]",
    "to": "control/clar-vfo-b"
+  }
+ ],
+ "28:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "150 TUN FM DIAL",
+   "to": "menu/150"
+  }
+ ],
+ "30:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "151 TUN MY BAND",
+   "to": "menu/151"
   }
  ],
  "31:text": [
@@ -128,6 +248,14 @@
    "to": "control/band"
   }
  ],
+ "34:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "152 TAUD EQ1 FRQ",
+   "to": "menu/152"
+  }
+ ],
  "36:items.1": [
   {
    "start": 150,
@@ -142,6 +270,30 @@
    "text": "153 TAUD EQ1 BW",
    "to": "menu/154",
    "note": "The manual prints 153; the item with this name is 154 (site note)."
+  }
+ ],
+ "37:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "153 TAUD EQ1 LVL",
+   "to": "menu/153"
+  }
+ ],
+ "39:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "154 TAUD EQ1 BW",
+   "to": "menu/154"
+  }
+ ],
+ "41:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "155 TAUD EQ2 FRQ",
+   "to": "menu/155"
   }
  ],
  "43:items.1": [
@@ -160,6 +312,30 @@
    "note": "The manual prints 156; the item with this name is 157 (site note)."
   }
  ],
+ "44:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "156 TAUD EQ2 LVL",
+   "to": "menu/156"
+  }
+ ],
+ "46:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "157 TAUD EQ2 BW",
+   "to": "menu/157"
+  }
+ ],
+ "48:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "158 TAUD EQ3 FRQ",
+   "to": "menu/158"
+  }
+ ],
  "50:items.1": [
   {
    "start": 154,
@@ -174,6 +350,30 @@
    "text": "159 TAUD EQ3 BW",
    "to": "menu/160",
    "note": "The manual prints 159; the item with this name is 160 (site note)."
+  }
+ ],
+ "51:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "159 TAUD EQ3 LVL",
+   "to": "menu/159"
+  }
+ ],
+ "53:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "160 TAUD EQ3 BW",
+   "to": "menu/160"
+  }
+ ],
+ "55:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "161 TAUD PE1 FRQ",
+   "to": "menu/161"
   }
  ],
  "56:text": [
@@ -200,6 +400,30 @@
    "note": "The manual prints 162; the item with this name is 163 (site note)."
   }
  ],
+ "58:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "162 TAUD PE1 LVL",
+   "to": "menu/162"
+  }
+ ],
+ "60:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "163 TAUD PE1 BW",
+   "to": "menu/163"
+  }
+ ],
+ "62:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "164 TAUD PE2 FRQ",
+   "to": "menu/164"
+  }
+ ],
  "64:items.1": [
   {
    "start": 152,
@@ -216,6 +440,30 @@
    "note": "The manual prints 165; the item with this name is 166 (site note)."
   }
  ],
+ "65:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "165 TAUD PE2 LVL",
+   "to": "menu/165"
+  }
+ ],
+ "67:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "166 TAUD PE2 BW",
+   "to": "menu/166"
+  }
+ ],
+ "69:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "167 TAUD PE3 FRQ",
+   "to": "menu/167"
+  }
+ ],
  "71:items.1": [
   {
    "start": 154,
@@ -230,6 +478,22 @@
    "text": "168 TAUD PE3 BW",
    "to": "menu/169",
    "note": "The manual prints 168; the item with this name is 169 (site note)."
+  }
+ ],
+ "72:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "168 TAUD PE3 LVL",
+   "to": "menu/168"
+  }
+ ],
+ "74:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "169 TAUD PE3 BW",
+   "to": "menu/169"
   }
  ]
 }

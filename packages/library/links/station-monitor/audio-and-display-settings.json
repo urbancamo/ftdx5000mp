@@ -1,0 +1,73 @@
+{
+ "2:text": [
+  {
+   "start": 53,
+   "end": 65,
+   "text": "Dual Receive",
+   "to": "feature/dual-receive"
+  }
+ ],
+ "22:text": [
+  {
+   "start": 106,
+   "end": 112,
+   "text": "page 3",
+   "to": "page/3",
+   "href": "/library/station-monitor/spectrum-scope#page-3"
+  }
+ ],
+ "25:items.0": [
+  {
+   "start": 28,
+   "end": 33,
+   "text": "[C.S]",
+   "to": "control/c-s"
+  }
+ ],
+ "25:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 90,
+   "end": 98,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "25:items.2": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[C.S]",
+   "to": "control/c-s"
+  }
+ ],
+ "26:text": [
+  {
+   "start": 87,
+   "end": 95,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "29:text": [
+  {
+   "start": 18,
+   "end": 23,
+   "text": "[DIM]",
+   "to": "control/dim"
+  }
+ ],
+ "30:text": [
+  {
+   "start": 60,
+   "end": 77,
+   "text": "011 DISP DIM ELCD",
+   "to": "menu/011"
+  }
+ ]
+}

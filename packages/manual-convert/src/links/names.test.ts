@@ -26,6 +26,11 @@ describe('controls', () => {
     expect([select.home.anchor, ...select.also!.map((p) => p.anchor)]).toEqual(['vfo-a-select-knob', 'vfo-b-select-knob']);
   });
 
+  it('reads the switch or knob past a bracketed expansion of the name', () => {
+    expect(find('control', '⑩ [MONI] (Monitor) Switch')).toEqual([['[MONI]', 'control/moni-switch']]);
+    expect(find('control', '⑪ [PROC] (Processor) Switch')).toEqual([['[PROC]', 'control/proc-switch']]);
+  });
+
   it('knows the keypad’s and the microphone’s keys', () => {
     // The two ends are often emboldened separately, so each is a link of its own.
     expect(find('control', 'Press the [1] ~ [5] key on the FH-2')).toEqual([['[1]', 'control/fh-2-1-5'], ['[5]', 'control/fh-2-1-5']]);

@@ -1,4 +1,26 @@
 {
+ "1:text": [
+  {
+   "start": 2,
+   "end": 7,
+   "text": "[MIC]",
+   "to": "control/mic"
+  },
+  {
+   "start": 8,
+   "end": 16,
+   "text": "[RF PWR]",
+   "to": "control/rf-pwr"
+  }
+ ],
+ "2:text": [
+  {
+   "start": 0,
+   "end": 5,
+   "text": "[MIC]",
+   "to": "control/mic"
+  }
+ ],
  "3:text": [
   {
    "start": 76,
@@ -28,6 +50,14 @@
    "href": "/library/operating-manual/menu-groups-1#page-122"
   }
  ],
+ "5:text": [
+  {
+   "start": 0,
+   "end": 8,
+   "text": "[RF PWR]",
+   "to": "control/rf-pwr"
+  }
+ ],
  "7:text": [
   {
    "start": 244,
@@ -47,6 +77,28 @@
    "text": "page 122",
    "to": "page/122",
    "href": "/library/operating-manual/menu-groups-1#page-122"
+  }
+ ],
+ "8:text": [
+  {
+   "start": 2,
+   "end": 9,
+   "text": "[SPEED]",
+   "to": "control/speed"
+  },
+  {
+   "start": 10,
+   "end": 17,
+   "text": "[PITCH]",
+   "to": "control/pitch"
+  }
+ ],
+ "9:text": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "[SPEED]",
+   "to": "control/speed"
   }
  ],
  "10:text": [
@@ -84,6 +136,14 @@
    "href": "/library/operating-manual/menu-groups-1#page-122"
   }
  ],
+ "12:text": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "[PITCH]",
+   "to": "control/pitch"
+  }
+ ],
  "14:text": [
   {
    "start": 251,
@@ -105,12 +165,42 @@
    "href": "/library/operating-manual/menu-groups-1#page-122"
   }
  ],
+ "15:text": [
+  {
+   "start": 2,
+   "end": 7,
+   "text": "[VOX]",
+   "to": "control/vox-knob"
+  },
+  {
+   "start": 8,
+   "end": 15,
+   "text": "[DELAY]",
+   "to": "control/delay"
+  }
+ ],
+ "16:text": [
+  {
+   "start": 0,
+   "end": 5,
+   "text": "[VOX]",
+   "to": "control/vox-knob"
+  }
+ ],
  "17:text": [
   {
    "start": 123,
    "end": 128,
    "text": "[VOX]",
    "to": "control/vox-switch"
+  }
+ ],
+ "18:text": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "[DELAY]",
+   "to": "control/delay"
   }
  ],
  "19:text": [
@@ -140,6 +230,66 @@
    "text": "page 122",
    "to": "page/122",
    "href": "/library/operating-manual/menu-groups-1#page-122"
+  }
+ ],
+ "21:text": [
+  {
+   "start": 9,
+   "end": 18,
+   "text": "[AF GAIN]",
+   "to": "control/af-gain"
+  },
+  {
+   "start": 19,
+   "end": 28,
+   "text": "[RF GAIN]",
+   "to": "control/rf-gain"
+  }
+ ],
+ "22:text": [
+  {
+   "start": 0,
+   "end": 9,
+   "text": "[AF GAIN]",
+   "to": "control/af-gain"
+  }
+ ],
+ "24:text": [
+  {
+   "start": 0,
+   "end": 9,
+   "text": "[RF GAIN]",
+   "to": "control/rf-gain"
+  }
+ ],
+ "26:text": [
+  {
+   "start": 9,
+   "end": 18,
+   "text": "[AF GAIN]",
+   "to": "control/af-gain"
+  },
+  {
+   "start": 19,
+   "end": 28,
+   "text": "[RF GAIN]",
+   "to": "control/rf-gain"
+  }
+ ],
+ "27:text": [
+  {
+   "start": 0,
+   "end": 9,
+   "text": "[AF GAIN]",
+   "to": "control/af-gain"
+  }
+ ],
+ "29:text": [
+  {
+   "start": 0,
+   "end": 9,
+   "text": "[RF GAIN]",
+   "to": "control/rf-gain"
   }
  ]
 }

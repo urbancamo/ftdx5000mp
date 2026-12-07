@@ -91,6 +91,66 @@
    "to": "control/sql"
   }
  ],
+ "10:text": [
+  {
+   "start": 2,
+   "end": 5,
+   "text": "LSB",
+   "to": "indication/mode"
+  },
+  {
+   "start": 7,
+   "end": 10,
+   "text": "USB",
+   "to": "indication/mode"
+  },
+  {
+   "start": 12,
+   "end": 14,
+   "text": "CW",
+   "to": "indication/mode"
+  },
+  {
+   "start": 16,
+   "end": 18,
+   "text": "AM",
+   "to": "indication/mode"
+  },
+  {
+   "start": 20,
+   "end": 22,
+   "text": "FM",
+   "to": "indication/mode"
+  },
+  {
+   "start": 24,
+   "end": 28,
+   "text": "RTTY",
+   "to": "indication/mode"
+  },
+  {
+   "start": 30,
+   "end": 33,
+   "text": "PKT",
+   "to": "indication/mode"
+  }
+ ],
+ "12:text": [
+  {
+   "start": 2,
+   "end": 5,
+   "text": "NAR",
+   "to": "indication/nar"
+  }
+ ],
+ "14:text": [
+  {
+   "start": 2,
+   "end": 4,
+   "text": "NB",
+   "to": "indication/nb-w"
+  }
+ ],
  "15:text": [
   {
    "start": 65,
@@ -183,12 +243,96 @@
    "to": "control/clar-vfo-b"
   }
  ],
+ "23:text": [
+  {
+   "start": 2,
+   "end": 5,
+   "text": "LSB",
+   "to": "indication/mode"
+  },
+  {
+   "start": 7,
+   "end": 10,
+   "text": "USB",
+   "to": "indication/mode"
+  },
+  {
+   "start": 12,
+   "end": 14,
+   "text": "CW",
+   "to": "indication/mode"
+  },
+  {
+   "start": 16,
+   "end": 18,
+   "text": "AM",
+   "to": "indication/mode"
+  },
+  {
+   "start": 20,
+   "end": 22,
+   "text": "FM",
+   "to": "indication/mode"
+  },
+  {
+   "start": 24,
+   "end": 28,
+   "text": "RTTY",
+   "to": "indication/mode"
+  },
+  {
+   "start": 30,
+   "end": 33,
+   "text": "PKT",
+   "to": "indication/mode"
+  }
+ ],
+ "25:text": [
+  {
+   "start": 2,
+   "end": 5,
+   "text": "NAR",
+   "to": "indication/nar"
+  }
+ ],
+ "27:text": [
+  {
+   "start": 2,
+   "end": 4,
+   "text": "NB",
+   "to": "indication/nb-w"
+  }
+ ],
+ "30:text": [
+  {
+   "start": 2,
+   "end": 6,
+   "text": "MONI",
+   "to": "indication/moni"
+  }
+ ],
+ "32:text": [
+  {
+   "start": 2,
+   "end": 7,
+   "text": "KEYER",
+   "to": "indication/keyer"
+  }
+ ],
  "33:text": [
   {
    "start": 41,
    "end": 43,
    "text": "CW",
    "to": "mode/cw"
+  }
+ ],
+ "34:text": [
+  {
+   "start": 2,
+   "end": 7,
+   "text": "BK-IN",
+   "to": "indication/bk-in"
   }
  ],
  "35:text": [
@@ -199,12 +343,28 @@
    "to": "feature/break-in"
   }
  ],
+ "36:text": [
+  {
+   "start": 2,
+   "end": 6,
+   "text": "PROC",
+   "to": "indication/proc"
+  }
+ ],
  "37:text": [
   {
    "start": 36,
    "end": 52,
    "text": "Speech Processor",
    "to": "feature/speech-processor"
+  }
+ ],
+ "38:text": [
+  {
+   "start": 2,
+   "end": 7,
+   "text": "TUNER",
+   "to": "indication/tuner"
   }
  ],
  "39:text": [
@@ -215,6 +375,38 @@
    "to": "feature/antenna-tuner"
   }
  ],
+ "40:text": [
+  {
+   "start": 2,
+   "end": 8,
+   "text": "HI-SWR",
+   "to": "indication/hi-swr"
+  }
+ ],
+ "45:text": [
+  {
+   "start": 2,
+   "end": 6,
+   "text": "PLAY",
+   "to": "indication/play"
+  }
+ ],
+ "47:text": [
+  {
+   "start": 2,
+   "end": 5,
+   "text": "REC",
+   "to": "indication/rec"
+  }
+ ],
+ "49:text": [
+  {
+   "start": 2,
+   "end": 8,
+   "text": "MIC EQ",
+   "to": "indication/mic-eq"
+  }
+ ],
  "50:text": [
   {
    "start": 43,
@@ -223,12 +415,44 @@
    "to": "feature/mic-equalizer"
   }
  ],
+ "51:text": [
+  {
+   "start": 2,
+   "end": 9,
+   "text": "CLASS-A",
+   "to": "indication/class-a"
+  }
+ ],
  "54:text": [
   {
    "start": 208,
    "end": 217,
    "text": "clarifier",
    "to": "feature/clarifier"
+  }
+ ],
+ "55:text": [
+  {
+   "start": 2,
+   "end": 6,
+   "text": "CLAR",
+   "to": "feature/clarifier"
+  }
+ ],
+ "58:text": [
+  {
+   "start": 2,
+   "end": 5,
+   "text": "M R",
+   "to": "indication/mr"
+  }
+ ],
+ "60:text": [
+  {
+   "start": 2,
+   "end": 5,
+   "text": "M T",
+   "to": "indication/mt"
   }
  ]
 }

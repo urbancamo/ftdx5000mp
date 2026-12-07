@@ -1,4 +1,12 @@
 {
+ "1:text": [
+  {
+   "start": 2,
+   "end": 9,
+   "text": "[POWER]",
+   "to": "control/power"
+  }
+ ],
  "2:text": [
   {
    "start": 159,
@@ -43,6 +51,14 @@
    "href": "/library/operating-manual/menu-groups-2#page-124"
   }
  ],
+ "7:text": [
+  {
+   "start": 2,
+   "end": 8,
+   "text": "PHONES",
+   "to": "connector/phones"
+  }
+ ],
  "8:text": [
   {
    "start": 198,
@@ -55,6 +71,14 @@
    "end": 299,
    "text": "Dual Receive",
    "to": "feature/dual-receive"
+  }
+ ],
+ "10:text": [
+  {
+   "start": 2,
+   "end": 5,
+   "text": "KEY",
+   "to": "connector/key"
   }
  ],
  "11:text": [
@@ -89,6 +113,22 @@
    "text": "page 126",
    "to": "page/126",
    "href": "/library/operating-manual/menu-groups-2#page-126"
+  }
+ ],
+ "13:text": [
+  {
+   "start": 2,
+   "end": 12,
+   "text": "Microphone",
+   "to": "connector/mic"
+  }
+ ],
+ "15:text": [
+  {
+   "start": 2,
+   "end": 7,
+   "text": "[DIM]",
+   "to": "control/dim"
   }
  ],
  "17:items.0": [
@@ -129,6 +169,22 @@
    "to": "accessory/sm-5000"
   }
  ],
+ "18:text": [
+  {
+   "start": 2,
+   "end": 7,
+   "text": "[MOX]",
+   "to": "control/mox"
+  }
+ ],
+ "20:text": [
+  {
+   "start": 2,
+   "end": 7,
+   "text": "[VOX]",
+   "to": "control/vox-switch"
+  }
+ ],
  "21:text": [
   {
    "start": 74,
@@ -161,6 +217,14 @@
    "to": "control/delay"
   }
  ],
+ "22:text": [
+  {
+   "start": 2,
+   "end": 8,
+   "text": "[TUNE]",
+   "to": "control/tune"
+  }
+ ],
  "23:text": [
   {
    "start": 55,
@@ -175,6 +239,14 @@
    "end": 135,
    "text": "TUNER",
    "to": "indication/tuner"
+  }
+ ],
+ "28:text": [
+  {
+   "start": 2,
+   "end": 8,
+   "text": "[MONI]",
+   "to": "control/moni-switch"
   }
  ],
  "29:text": [
@@ -197,6 +269,14 @@
    "end": 79,
    "text": "Parametric Equalizer",
    "to": "feature/mic-equalizer"
+  }
+ ],
+ "31:text": [
+  {
+   "start": 2,
+   "end": 8,
+   "text": "[PROC]",
+   "to": "control/proc-switch"
   }
  ],
  "32:text": [
@@ -235,12 +315,28 @@
    "to": "accessory/dmu-2000"
   }
  ],
+ "34:text": [
+  {
+   "start": 2,
+   "end": 10,
+   "text": "[RX ANT]",
+   "to": "control/rx-ant"
+  }
+ ],
  "35:text": [
   {
    "start": 53,
    "end": 59,
    "text": "RX ANT",
    "to": "connector/rx-ant-in"
+  }
+ ],
+ "37:text": [
+  {
+   "start": 2,
+   "end": 11,
+   "text": "[ANT 1-4]",
+   "to": "control/ant-1-4"
   }
  ]
 }

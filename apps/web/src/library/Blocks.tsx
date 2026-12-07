@@ -26,7 +26,7 @@ export function BlockView({ block: b, base, links, id, box }: {
       const H = (`h${b.level}` as "h2" | "h3" | "h4");
       return (
         <H id={b.id} className="heading">
-          <Inline text={b.text} />
+          {text("text", b.text)}
           <Link to={`#${b.id}`} className="anchor" aria-label="Link to this heading">#</Link>
         </H>
       );

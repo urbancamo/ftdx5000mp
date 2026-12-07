@@ -43,7 +43,7 @@ A pnpm + Turborepo monorepo, the same framework as `~/code/sorcerers-cave`:
 - The service manual's parts lists and board layouts are not sections: `content/technical-supplement/parts` and
   `layouts` (from `manual-convert/src/parts.ts` and `layouts.ts`), types in `@ftdx5000/library/parts`, pages under
   `/parts`. See `docs/requirements/convert-manual/service-manual-plan.md` (published with its PDF by the owner's decision, 2026-12-07).
-- Links from names in the operating manual's text (menu items, page references, controls, connectors, indications, accessories, features, modes;
+- Links from names in the operating manual's and SM-5000 manual's text (the publications in `LINKED`, `links/record.ts`) (menu items, page references, controls, connectors, indications, accessories, features, modes;
   `docs/requirements/hyperlink/`) are a record
   beside the content, never markup inside it: `manual-convert/src/links/` finds them (one `Category` per kind of thing,
   names, home headings, CAT pairings, spellings and exceptions by hand; a home heading that goes missing stops the build) and `build-links` writes `packages/library/links/` (read `report.txt` and its diff).
@@ -67,7 +67,7 @@ pnpm --filter @ftdx5000/manual-convert extract [pub] [slug…]   # page text + r
 pnpm --filter @ftdx5000/manual-convert crop [pub] [slug…]      # cut figures from the PDF
 pnpm --filter @ftdx5000/manual-convert verify [pub] [slug…]    # check sections against the PDF text layer
 pnpm --filter @ftdx5000/manual-convert build-index             # regenerate the library index and outline
-pnpm --filter @ftdx5000/manual-convert build-links             # regenerate the links in the operating manual
+pnpm --filter @ftdx5000/manual-convert build-links             # regenerate the links in the manuals
 node packages/manual-convert/src/preview.ts              # local side-by-side review page
 # once apps/web exists:
 pnpm --filter web convex   # Convex dev deployment, keeps functions in sync

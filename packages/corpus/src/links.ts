@@ -26,12 +26,13 @@ export type SectionLinks = Record<string, LinkSpan[]>;
 
 export interface Slot { slot: string; text: Inline }
 
-/** The pieces of a block's text that may carry links. Headings, figures and notes the site added have none. */
+/** The pieces of a block's text that may carry links. Figures and notes the site added have none. */
 export function slotsOf(block: Block): Slot[] {
   const slots: Slot[] = [];
   const add = (slot: string, text: Inline | undefined) => { if (text) slots.push({ slot, text }); };
   const each = (name: string, texts: Inline[] | undefined) => texts?.forEach((t, i) => add(`${name}.${i}`, t));
   switch (block.type) {
+    case 'heading':
     case 'p':
     case 'quote':
       add('text', block.text);

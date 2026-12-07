@@ -1,10 +1,32 @@
 {
+ "0:text": [
+  {
+   "start": 0,
+   "end": 11,
+   "text": "CW Spotting",
+   "to": "feature/cw-spot"
+  },
+  {
+   "start": 13,
+   "end": 25,
+   "text": "Zero-Beating",
+   "to": "feature/cw-spot"
+  }
+ ],
  "2:text": [
   {
    "start": 33,
    "end": 40,
    "text": "[PITCH]",
    "to": "control/pitch"
+  }
+ ],
+ "4:text": [
+  {
+   "start": 10,
+   "end": 21,
+   "text": "SPOT System",
+   "to": "feature/cw-spot"
   }
  ],
  "5:text": [
@@ -57,6 +79,14 @@
    "end": 438,
    "text": "066 A1A FRQ DISP",
    "to": "menu/066"
+  }
+ ],
+ "12:text": [
+  {
+   "start": 6,
+   "end": 16,
+   "text": "CW Reverse",
+   "to": "feature/cw-reverse"
   }
  ],
  "14:items.1": [
@@ -119,6 +149,14 @@
    "to": "indication/mode"
   }
  ],
+ "21:text": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "Audio Peak Filter",
+   "to": "feature/apf"
+  }
+ ],
  "22:items.0": [
   {
    "start": 71,
@@ -161,6 +199,14 @@
    "end": 124,
    "text": "[SELECT]",
    "to": "control/select"
+  }
+ ],
+ "24:text": [
+  {
+   "start": 0,
+   "end": 2,
+   "text": "CW",
+   "to": "mode/cw"
   }
  ],
  "25:text": [
@@ -230,6 +276,14 @@
    "text": "page 122",
    "to": "page/122",
    "href": "/library/operating-manual/menu-groups-1#page-122"
+  }
+ ],
+ "29:text": [
+  {
+   "start": 0,
+   "end": 2,
+   "text": "CW",
+   "to": "mode/cw"
   }
  ],
  "30:text": [

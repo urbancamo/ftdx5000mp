@@ -47,7 +47,7 @@ const CONNECTORS: (Item & { words: string[] })[] = [
     at: ['rear-panel#rec-jack'] },
   { id: 'tx-req', name: 'TX REQ jack', words: ['TX REQ'],
     at: ['rear-panel#tx-req-jack'] },
-  { id: '13-8-v', name: '+13.8 V jack', words: ['+13.8 V'],
+  { id: '13-8-v', name: '+13.8 V jack', words: ['+13.8 V', '+13.8V'],
     at: ['rear-panel#13-8-v-jack'] },
   { id: 'mu-tune', name: 'μ-TUNE jacks', words: ['μ-TUNE'],
     at: ['rear-panel#tune-jacks', 'rear-panel#mu-tune-control-jack'] },

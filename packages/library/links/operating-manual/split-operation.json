@@ -1,4 +1,18 @@
 {
+ "0:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "Split Operation",
+   "to": "feature/split"
+  },
+  {
+   "start": 29,
+   "end": 38,
+   "text": "Clarifier",
+   "to": "feature/clarifier"
+  }
+ ],
  "2:items.0": [
   {
    "start": 10,
@@ -91,6 +105,14 @@
    "to": "control/clear"
   }
  ],
+ "8:text": [
+  {
+   "start": 0,
+   "end": 9,
+   "text": "Clarifier",
+   "to": "feature/clarifier"
+  }
+ ],
  "10:items.0": [
   {
    "start": 10,
@@ -127,6 +149,14 @@
    "end": 28,
    "text": "[MENU]",
    "to": "control/menu"
+  }
+ ],
+ "13:text": [
+  {
+   "start": 0,
+   "end": 25,
+   "text": "Split-Frequency Operation",
+   "to": "feature/split"
   }
  ],
  "15:items.2": [
@@ -314,6 +344,14 @@
    "to": "control/split"
   }
  ],
+ "19:text": [
+  {
+   "start": 0,
+   "end": 12,
+   "text": "VFO Tracking",
+   "to": "feature/vfo-tracking"
+  }
+ ],
  "20:text": [
   {
    "start": 129,
@@ -350,6 +388,14 @@
    "end": 33,
    "text": "[RX]",
    "to": "control/rx"
+  }
+ ],
+ "25:text": [
+  {
+   "start": 6,
+   "end": 21,
+   "text": "Split Operation",
+   "to": "feature/split"
   }
  ],
  "27:items.0": [

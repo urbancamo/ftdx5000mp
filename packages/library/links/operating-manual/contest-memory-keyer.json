@@ -1,4 +1,12 @@
 {
+ "0:text": [
+  {
+   "start": 0,
+   "end": 20,
+   "text": "Contest Memory Keyer",
+   "to": "feature/contest-keyer"
+  }
+ ],
  "1:text": [
   {
    "start": 52,
@@ -177,6 +185,14 @@
    "to": "menu/059"
   }
  ],
+ "18:text": [
+  {
+   "start": 13,
+   "end": 15,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ],
  "19:items.0": [
   {
    "start": 13,
@@ -225,6 +241,14 @@
    "end": 41,
    "text": "[MONI]",
    "to": "control/moni-knob"
+  }
+ ],
+ "22:text": [
+  {
+   "start": 11,
+   "end": 13,
+   "text": "CW",
+   "to": "mode/cw"
   }
  ],
  "23:items.0": [
@@ -459,6 +483,14 @@
    "to": "control/fh-2-mem"
   }
  ],
+ "45:text": [
+  {
+   "start": 13,
+   "end": 15,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ],
  "46:items.0": [
   {
    "start": 51,
@@ -501,6 +533,14 @@
    "end": 41,
    "text": "[MONI]",
    "to": "control/moni-knob"
+  }
+ ],
+ "49:text": [
+  {
+   "start": 11,
+   "end": 13,
+   "text": "CW",
+   "to": "mode/cw"
   }
  ],
  "50:items.0": [

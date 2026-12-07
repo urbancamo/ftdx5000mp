@@ -1,4 +1,4 @@
-// The link record: for every section of the operating manual, which characters of which text point at which entry.
+// The link record: for every section of the publications listed in LINKED, which characters of which text point at which entry.
 // The content is only read. The rules here are the same for every category: a missing link is better than a wrong one.
 import { linkText, parseInline, slotsOf, type Inline, type InlineNode, type LinkSpan, type Place, type RefEntry, type SectionLinks } from '@ftdx5000/corpus';
 import type { ManualSection } from '@ftdx5000/library';
@@ -13,6 +13,17 @@ export interface LinkBuild {
   /** What looked like a reference and was left alone, and why. */
   skipped: string[];
 }
+
+/**
+ * The publications that get links. The names are always the transceiver's. A publication about something else names
+ * it as `itself`: that is not linked to, and as it has jacks of its own, a jack is only linked where the text says it
+ * is the transceiver's.
+ */
+export const LINKED: Record<string, { itself?: string }> = {
+  'operating-manual': {},
+  'station-monitor': { itself: 'accessory/sm-5000' },
+};
+const TRANSCEIVERS_JACK = /^ jacks? on the FTDX5000/;
 
 /** The character ranges of the text's unbroken runs, and of its display icons, which can only be linked whole. */
 function leaves(src: Inline): { text: [number, number][]; code: [number, number][] } {
@@ -36,7 +47,8 @@ export function buildLinks(sections: ManualSection[], categories: Category[], ex
   const used = new Set<Exception>();
   const build: LinkBuild = { entries: [...entries.values()], sections: {}, report: [], skipped: [] };
 
-  for (const section of sections.filter((s) => s.collection === 'operating-manual')) {
+  for (const section of sections.filter((s) => s.collection in LINKED)) {
+    const { itself } = LINKED[section.collection]!;
     const links: SectionLinks = {};
     let anchor: string | null = null;
     let heading: string | null = null;
@@ -49,7 +61,6 @@ export function buildLinks(sections: ManualSection[], categories: Category[], ex
         while (chain.length && chain.at(-1)!.level >= block.level) chain.pop();
         chain.push({ id: block.id, level: block.level });
         heading = linkText(block.text);
-        return;
       }
       const where = `${section.id} p${block.page ?? '?'}`;
       const place: Place = { section: section.id, anchor, heading, page: block.page };
@@ -96,19 +107,24 @@ export function buildLinks(sections: ManualSection[], categories: Category[], ex
           }
           const to = exception ? exception.action.to : f.to;
           const note = exception ? undefined : f.note;
+          if (itself && (to === itself || (to.startsWith('connector/') && !TRANSCEIVERS_JACK.test(plain.slice(f.end))))) continue;
 
           const entry = entries.get(to);
           if (!entry) { build.skipped.push(`${where} “${words}”: no entry ${to}`); continue; }
           // Its own description: that heading and everything under it (the whole section, if it has no heading).
           const own = [entry.home, ...(entry.also ?? [])]
             .some((d) => d.section === section.id && (d.anchor === null || chain.some((h) => h.id === d.anchor)));
-          if (own) continue;
+          // The words under it are already about the thing; the heading itself leads on to everything else about it.
+          const title = block.type === 'heading';
+          if (own && !title) continue;
           if (!whole) { build.skipped.push(`${where} “${words}”: split by formatting`); continue; }
 
-          if (!entry.mentions.some((m) => m.section === section.id && m.anchor === anchor)) entry.mentions.push(place);
-          // Every mention is a link; only ordinary words (features, modes) are linked once a section.
-          if (f.once === 'section' && inSection.has(to)) continue;
-          inSection.add(to);
+          if (!own && !entry.mentions.some((m) => m.section === section.id && m.anchor === anchor)) entry.mentions.push(place);
+          // Every mention is a link; only ordinary words (features, modes) are linked once a section, headings aside.
+          if (!title) {
+            if (f.once === 'section' && inSection.has(to)) continue;
+            inSection.add(to);
+          }
           add(slot, { start: f.start, end: f.end, text: words, to, ...(note ? { note } : {}) });
         }
       }

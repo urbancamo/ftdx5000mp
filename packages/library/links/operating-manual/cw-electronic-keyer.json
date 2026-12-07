@@ -1,4 +1,12 @@
 {
+ "0:text": [
+  {
+   "start": 19,
+   "end": 35,
+   "text": "Electronic Keyer",
+   "to": "feature/keyer"
+  }
+ ],
  "1:text": [
   {
    "start": 68,
@@ -216,6 +224,20 @@
    "end": 38,
    "text": "[RF PWR]",
    "to": "control/rf-pwr"
+  }
+ ],
+ "10:text": [
+  {
+   "start": 5,
+   "end": 13,
+   "text": "Break-in",
+   "to": "feature/break-in"
+  },
+  {
+   "start": 15,
+   "end": 18,
+   "text": "QSK",
+   "to": "feature/break-in"
   }
  ],
  "11:text": [

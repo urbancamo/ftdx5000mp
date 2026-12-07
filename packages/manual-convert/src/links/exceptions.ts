@@ -44,6 +44,14 @@ export const EXCEPTIONS: Exception[] = [
     reason: 'Printed in the AGC steps, where the display meant is AGC’s.',
   },
   {
+    section: 'operating-manual/connector-pinouts', under: 'rtty', text: 'RTTY', action: 'suppress',
+    reason: 'The heading of the RTTY jack’s pinout, not the mode.',
+  },
+  {
+    section: 'station-monitor/spectrum-scope', text: 'ATT', action: 'suppress',
+    reason: 'A setting in the scope’s own menu, not the transceiver’s attenuator.',
+  },
+  {
     section: 'operating-manual/installation-connections', text: 'FM', action: 'suppress',
     reason: '“TV/FM antennas” means broadcast FM, not the transceiver’s mode.',
   },

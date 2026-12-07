@@ -1,4 +1,50 @@
 {
+ "0:text": [
+  {
+   "start": 0,
+   "end": 8,
+   "text": "IF Notch",
+   "to": "feature/if-notch"
+  },
+  {
+   "start": 27,
+   "end": 30,
+   "text": "SSB",
+   "to": "mode/ssb"
+  },
+  {
+   "start": 31,
+   "end": 33,
+   "text": "CW",
+   "to": "mode/cw"
+  },
+  {
+   "start": 34,
+   "end": 38,
+   "text": "RTTY",
+   "to": "mode/rtty"
+  },
+  {
+   "start": 39,
+   "end": 42,
+   "text": "PKT",
+   "to": "mode/packet"
+  },
+  {
+   "start": 43,
+   "end": 45,
+   "text": "AM",
+   "to": "mode/am"
+  }
+ ],
+ "2:text": [
+  {
+   "start": 6,
+   "end": 14,
+   "text": "IF Notch",
+   "to": "feature/if-notch"
+  }
+ ],
  "3:items.0": [
   {
    "start": 17,
@@ -41,6 +87,14 @@
    "end": 59,
    "text": "[NOTCH]",
    "to": "control/notch"
+  }
+ ],
+ "5:text": [
+  {
+   "start": 6,
+   "end": 14,
+   "text": "IF Notch",
+   "to": "feature/if-notch"
   }
  ],
  "6:items.0": [
@@ -138,6 +192,20 @@
    "to": "control/select"
   }
  ],
+ "11:text": [
+  {
+   "start": 0,
+   "end": 23,
+   "text": "Digital Noise Reduction",
+   "to": "feature/dnr"
+  },
+  {
+   "start": 25,
+   "end": 28,
+   "text": "DNR",
+   "to": "feature/dnr"
+  }
+ ],
  "12:text": [
   {
    "start": 157,
@@ -150,6 +218,14 @@
    "end": 193,
    "text": "[DNR]",
    "to": "control/dnr"
+  }
+ ],
+ "13:text": [
+  {
+   "start": 6,
+   "end": 9,
+   "text": "DNR",
+   "to": "feature/dnr"
   }
  ],
  "14:items.0": [
@@ -180,6 +256,14 @@
    "end": 24,
    "text": "[RESET]",
    "to": "control/reset"
+  }
+ ],
+ "16:text": [
+  {
+   "start": 6,
+   "end": 9,
+   "text": "DNR",
+   "to": "feature/dnr"
   }
  ],
  "17:items.0": [
@@ -233,12 +317,34 @@
    "href": "/library/operating-manual/menu-groups-1#page-122"
   }
  ],
+ "20:text": [
+  {
+   "start": 0,
+   "end": 20,
+   "text": "Digital Notch Filter",
+   "to": "feature/dnf"
+  },
+  {
+   "start": 22,
+   "end": 25,
+   "text": "DNF",
+   "to": "feature/dnf"
+  }
+ ],
  "22:text": [
   {
    "start": 87,
    "end": 99,
    "text": "notch filter",
    "to": "feature/if-notch"
+  }
+ ],
+ "23:text": [
+  {
+   "start": 6,
+   "end": 9,
+   "text": "DNF",
+   "to": "feature/dnf"
   }
  ],
  "24:items.0": [
@@ -255,6 +361,14 @@
    "end": 52,
    "text": "[DNF]",
    "to": "control/dnf"
+  }
+ ],
+ "26:text": [
+  {
+   "start": 6,
+   "end": 9,
+   "text": "DNF",
+   "to": "feature/dnf"
   }
  ],
  "27:items.0": [
@@ -350,6 +464,14 @@
    "text": "page 122",
    "to": "page/122",
    "href": "/library/operating-manual/menu-groups-1#page-122"
+  }
+ ],
+ "40:text": [
+  {
+   "start": 3,
+   "end": 16,
+   "text": "Noise Blanker",
+   "to": "feature/noise-blanker"
   }
  ],
  "43:items.0": [

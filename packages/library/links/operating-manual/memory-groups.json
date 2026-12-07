@@ -1,10 +1,26 @@
 {
+ "0:text": [
+  {
+   "start": 0,
+   "end": 13,
+   "text": "Memory Groups",
+   "to": "feature/memory-groups"
+  }
+ ],
  "1:text": [
   {
    "start": 262,
    "end": 265,
    "text": "PMS",
    "to": "feature/pms"
+  }
+ ],
+ "4:text": [
+  {
+   "start": 0,
+   "end": 12,
+   "text": "Memory Group",
+   "to": "feature/memory-groups"
   }
  ],
  "5:items.0": [
@@ -43,6 +59,14 @@
    "end": 28,
    "text": "[MENU]",
    "to": "control/menu"
+  }
+ ],
+ "9:text": [
+  {
+   "start": 21,
+   "end": 33,
+   "text": "Memory Group",
+   "to": "feature/memory-groups"
   }
  ],
  "11:items.0": [

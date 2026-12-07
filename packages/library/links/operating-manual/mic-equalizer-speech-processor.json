@@ -1,10 +1,44 @@
 {
+ "0:text": [
+  {
+   "start": 0,
+   "end": 31,
+   "text": "Parametric Microphone Equalizer",
+   "to": "feature/mic-equalizer"
+  },
+  {
+   "start": 33,
+   "end": 36,
+   "text": "SSB",
+   "to": "mode/ssb"
+  },
+  {
+   "start": 37,
+   "end": 39,
+   "text": "AM",
+   "to": "mode/am"
+  },
+  {
+   "start": 40,
+   "end": 42,
+   "text": "FM",
+   "to": "mode/fm"
+  }
+ ],
  "1:text": [
   {
    "start": 228,
    "end": 244,
    "text": "speech processor",
    "to": "feature/speech-processor"
+  }
+ ],
+ "2:text": [
+  {
+   "start": 13,
+   "end": 44,
+   "text": "Parametric Microphone Equalizer",
+   "to": "feature/mic-equalizer"
   }
  ],
  "3:items.0": [
@@ -113,6 +147,14 @@
    "end": 176,
    "text": "[MENU]",
    "to": "control/menu"
+  }
+ ],
+ "11:text": [
+  {
+   "start": 15,
+   "end": 46,
+   "text": "Parametric Microphone Equalizer",
+   "to": "feature/mic-equalizer"
   }
  ],
  "12:items.0": [
@@ -332,6 +374,20 @@
    "end": 16,
    "text": "169 TAUD PE3 BW",
    "to": "menu/169"
+  }
+ ],
+ "19:text": [
+  {
+   "start": 10,
+   "end": 26,
+   "text": "Speech Processor",
+   "to": "feature/speech-processor"
+  },
+  {
+   "start": 28,
+   "end": 31,
+   "text": "SSB",
+   "to": "mode/ssb"
   }
  ],
  "21:items.0": [

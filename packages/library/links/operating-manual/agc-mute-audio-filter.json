@@ -1,4 +1,26 @@
 {
+ "0:text": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "AGC",
+   "to": "feature/agc"
+  },
+  {
+   "start": 5,
+   "end": 27,
+   "text": "Automatic Gain Control",
+   "to": "feature/agc"
+  }
+ ],
+ "2:text": [
+  {
+   "start": 6,
+   "end": 9,
+   "text": "AGC",
+   "to": "feature/agc"
+  }
+ ],
  "3:items.0": [
   {
    "start": 10,
@@ -41,6 +63,14 @@
    "end": 114,
    "text": "[AGC]",
    "to": "control/agc"
+  }
+ ],
+ "5:text": [
+  {
+   "start": 6,
+   "end": 9,
+   "text": "AGC",
+   "to": "feature/agc"
   }
  ],
  "6:items.0": [
@@ -105,6 +135,22 @@
    "end": 180,
    "text": "006 AGC SLW HLD",
    "to": "menu/006"
+  }
+ ],
+ "13:text": [
+  {
+   "start": 0,
+   "end": 10,
+   "text": "SLOPED AGC",
+   "to": "feature/sloped-agc"
+  }
+ ],
+ "16:text": [
+  {
+   "start": 6,
+   "end": 16,
+   "text": "Sloped AGC",
+   "to": "feature/sloped-agc"
   }
  ],
  "17:items.0": [

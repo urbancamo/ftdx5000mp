@@ -71,12 +71,34 @@
    "to": "feature/dnf"
   }
  ],
+ "4:text": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "QMB",
+   "to": "feature/qmb"
+  },
+  {
+   "start": 5,
+   "end": 22,
+   "text": "Quick Memory Bank",
+   "to": "feature/qmb"
+  }
+ ],
  "5:text": [
   {
    "start": 112,
    "end": 115,
    "text": "PMS",
    "to": "feature/pms"
+  }
+ ],
+ "6:text": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "QMB",
+   "to": "feature/qmb"
   }
  ],
  "7:items.1": [
@@ -93,6 +115,14 @@
    "end": 33,
    "text": "[STO]",
    "to": "control/sto"
+  }
+ ],
+ "10:text": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "QMB",
+   "to": "feature/qmb"
   }
  ],
  "11:items.0": [

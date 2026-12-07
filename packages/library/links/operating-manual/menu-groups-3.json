@@ -1,4 +1,12 @@
 {
+ "0:text": [
+  {
+   "start": 0,
+   "end": 13,
+   "text": "063 A1A BK-IN",
+   "to": "menu/063"
+  }
+ ],
  "1:text": [
   {
    "start": 19,
@@ -21,12 +29,36 @@
    "to": "control/delay"
   }
  ],
+ "3:text": [
+  {
+   "start": 0,
+   "end": 13,
+   "text": "064 A1A SHAPE",
+   "to": "menu/064"
+  }
+ ],
+ "5:text": [
+  {
+   "start": 0,
+   "end": 14,
+   "text": "065 A1A WEIGHT",
+   "to": "menu/065"
+  }
+ ],
  "6:text": [
   {
    "start": 51,
    "end": 67,
    "text": "electronic keyer",
    "to": "feature/keyer"
+  }
+ ],
+ "7:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "066 A1A FRQ DISP",
+   "to": "menu/066"
   }
  ],
  "9:items.0": [
@@ -37,12 +69,36 @@
    "to": "mode/ssb"
   }
  ],
+ "10:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "067 A1A PC KYNG",
+   "to": "menu/067"
+  }
+ ],
  "11:text": [
   {
    "start": 96,
    "end": 102,
    "text": "PACKET",
    "to": "connector/packet"
+  }
+ ],
+ "12:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "068 A1A QSK TIME",
+   "to": "menu/068"
+  }
+ ],
+ "15:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "069 DATA DATA IN",
+   "to": "menu/069"
   }
  ],
  "16:text": [
@@ -61,12 +117,36 @@
    "to": "connector/packet"
   }
  ],
+ "18:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "070 DATA DT GAIN",
+   "to": "menu/070"
+  }
+ ],
+ "20:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "071 DATA DT OUT",
+   "to": "menu/071"
+  }
+ ],
  "21:text": [
   {
    "start": 86,
    "end": 92,
    "text": "PACKET",
    "to": "connector/packet"
+  }
+ ],
+ "22:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "072 DATA OUT LVL",
+   "to": "menu/072"
   }
  ],
  "23:text": [
@@ -77,12 +157,36 @@
    "to": "connector/packet"
   }
  ],
+ "24:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "073 DATA VOX DLY",
+   "to": "menu/073"
+  }
+ ],
  "25:text": [
   {
    "start": 23,
    "end": 26,
    "text": "VOX",
    "to": "feature/vox"
+  }
+ ],
+ "26:text": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "074 DATA VOX GAIN",
+   "to": "menu/074"
+  }
+ ],
+ "29:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "075 F3E LCUT FRQ",
+   "to": "menu/075"
   }
  ],
  "30:text": [
@@ -93,12 +197,52 @@
    "to": "mode/fm"
   }
  ],
+ "31:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "076 F3E LCUT SLP",
+   "to": "menu/076"
+  }
+ ],
+ "33:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "077 F3E HCUT FRQ",
+   "to": "menu/077"
+  }
+ ],
+ "35:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "078 F3E HCUT SLP",
+   "to": "menu/078"
+  }
+ ],
+ "37:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "079 F3E MIC GAIN",
+   "to": "menu/079"
+  }
+ ],
  "39:text": [
   {
    "start": 90,
    "end": 95,
    "text": "[MIC]",
    "to": "control/mic"
+  }
+ ],
+ "40:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "080 F3E MIC SEL",
+   "to": "menu/080"
   }
  ],
  "42:items.0": [
@@ -117,12 +261,132 @@
    "to": "connector/packet"
   }
  ],
+ "43:text": [
+  {
+   "start": 0,
+   "end": 14,
+   "text": "081 F3E 28 RPT",
+   "to": "menu/081"
+  }
+ ],
+ "45:text": [
+  {
+   "start": 0,
+   "end": 14,
+   "text": "082 F3E 50 RPT",
+   "to": "menu/082"
+  }
+ ],
+ "48:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "083 PKT LCUT FRQ",
+   "to": "menu/083"
+  }
+ ],
+ "50:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "084 PKT LCUT SLP",
+   "to": "menu/084"
+  }
+ ],
+ "52:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "085 PKT HCUT FRQ",
+   "to": "menu/085"
+  }
+ ],
+ "54:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "086 PKT HCUT SLP",
+   "to": "menu/086"
+  }
+ ],
+ "56:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "087 PKT PKT DISP",
+   "to": "menu/087"
+  }
+ ],
+ "58:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "088 DATA PKT SFT",
+   "to": "menu/088"
+  }
+ ],
+ "61:text": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "089 RTTY LCUT FRQ",
+   "to": "menu/089"
+  }
+ ],
  "62:text": [
   {
    "start": 87,
    "end": 91,
    "text": "RTTY",
    "to": "mode/rtty"
+  }
+ ],
+ "63:text": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "090 RTTY LCUT SLP",
+   "to": "menu/090"
+  }
+ ],
+ "65:text": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "091 RTTY HCUT FRQ",
+   "to": "menu/091"
+  }
+ ],
+ "67:text": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "092 RTTY HCUT SLP",
+   "to": "menu/092"
+  }
+ ],
+ "69:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "093 RTTY R PLRTY",
+   "to": "menu/093"
+  }
+ ],
+ "71:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "094 RTTY T PLRTY",
+   "to": "menu/094"
+  }
+ ],
+ "73:text": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "095 RTTY RTTY OUT",
+   "to": "menu/095"
   }
  ],
  "74:text": [
@@ -133,12 +397,76 @@
    "to": "connector/rtty"
   }
  ],
+ "75:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "096 RTTY OUT LVL",
+   "to": "menu/096"
+  }
+ ],
  "76:text": [
   {
    "start": 80,
    "end": 84,
    "text": "RTTY",
    "to": "connector/rtty"
+  }
+ ],
+ "77:text": [
+  {
+   "start": 0,
+   "end": 14,
+   "text": "097 RTTY SHIFT",
+   "to": "menu/097"
+  }
+ ],
+ "79:text": [
+  {
+   "start": 0,
+   "end": 13,
+   "text": "098 RTTY TONE",
+   "to": "menu/098"
+  }
+ ],
+ "82:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "099 A3J LCUT FRQ",
+   "to": "menu/099"
+  }
+ ],
+ "84:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "100 A3J LCUT SLP",
+   "to": "menu/100"
+  }
+ ],
+ "86:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "101 A3J HCUT FRQ",
+   "to": "menu/101"
+  }
+ ],
+ "88:text": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "102 A3J HCUT SLP",
+   "to": "menu/102"
+  }
+ ],
+ "90:text": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "103 A3J MIC SEL",
+   "to": "menu/103"
   }
  ],
  "92:items.0": [
@@ -155,6 +483,14 @@
    "end": 61,
    "text": "PACKET",
    "to": "connector/packet"
+  }
+ ],
+ "93:text": [
+  {
+   "start": 0,
+   "end": 14,
+   "text": "104 A3J TX BPF",
+   "to": "menu/104"
   }
  ]
 }

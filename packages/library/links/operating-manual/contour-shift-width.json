@@ -1,4 +1,20 @@
 {
+ "0:text": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "CONTOUR",
+   "to": "feature/contour"
+  }
+ ],
+ "2:text": [
+  {
+   "start": 6,
+   "end": 13,
+   "text": "Contour",
+   "to": "feature/contour"
+  }
+ ],
  "3:items.0": [
   {
    "start": 17,
@@ -35,6 +51,14 @@
    "end": 53,
    "text": "[CONT/APF]",
    "to": "control/cont-apf"
+  }
+ ],
+ "5:text": [
+  {
+   "start": 6,
+   "end": 13,
+   "text": "Contour",
+   "to": "feature/contour"
   }
  ],
  "6:items.0": [
@@ -154,6 +178,46 @@
    "to": "control/select"
   }
  ],
+ "13:text": [
+  {
+   "start": 0,
+   "end": 8,
+   "text": "IF SHIFT",
+   "to": "feature/if-shift"
+  },
+  {
+   "start": 20,
+   "end": 23,
+   "text": "SSB",
+   "to": "mode/ssb"
+  },
+  {
+   "start": 24,
+   "end": 26,
+   "text": "CW",
+   "to": "mode/cw"
+  },
+  {
+   "start": 27,
+   "end": 31,
+   "text": "RTTY",
+   "to": "mode/rtty"
+  },
+  {
+   "start": 32,
+   "end": 35,
+   "text": "PKT",
+   "to": "mode/packet"
+  }
+ ],
+ "15:text": [
+  {
+   "start": 6,
+   "end": 14,
+   "text": "IF SHIFT",
+   "to": "feature/if-shift"
+  }
+ ],
  "16:items.0": [
   {
    "start": 17,
@@ -202,6 +266,14 @@
    "end": 110,
    "text": "[SHIFT]",
    "to": "control/shift"
+  }
+ ],
+ "18:text": [
+  {
+   "start": 6,
+   "end": 14,
+   "text": "IF SHIFT",
+   "to": "feature/if-shift"
   }
  ],
  "19:items.0": [
@@ -283,6 +355,46 @@
    "href": "/library/operating-manual/menu-groups-1#page-122"
   }
  ],
+ "24:text": [
+  {
+   "start": 0,
+   "end": 5,
+   "text": "WIDTH",
+   "to": "feature/width"
+  },
+  {
+   "start": 33,
+   "end": 36,
+   "text": "SSB",
+   "to": "mode/ssb"
+  },
+  {
+   "start": 37,
+   "end": 39,
+   "text": "CW",
+   "to": "mode/cw"
+  },
+  {
+   "start": 40,
+   "end": 44,
+   "text": "RTTY",
+   "to": "mode/rtty"
+  },
+  {
+   "start": 45,
+   "end": 48,
+   "text": "PKT",
+   "to": "mode/packet"
+  }
+ ],
+ "26:text": [
+  {
+   "start": 6,
+   "end": 11,
+   "text": "WIDTH",
+   "to": "feature/width"
+  }
+ ],
  "27:items.0": [
   {
    "start": 17,
@@ -331,6 +443,14 @@
    "end": 110,
    "text": "[WIDTH]",
    "to": "control/width"
+  }
+ ],
+ "29:text": [
+  {
+   "start": 6,
+   "end": 11,
+   "text": "WIDTH",
+   "to": "feature/width"
   }
  ],
  "30:items.0": [
@@ -442,6 +562,44 @@
    "end": 26,
    "text": "[SELECT]",
    "to": "control/select"
+  }
+ ],
+ "39:text": [
+  {
+   "start": 6,
+   "end": 14,
+   "text": "IF Shift",
+   "to": "feature/if-shift"
+  },
+  {
+   "start": 35,
+   "end": 38,
+   "text": "SSB",
+   "to": "mode/ssb"
+  },
+  {
+   "start": 39,
+   "end": 41,
+   "text": "CW",
+   "to": "mode/cw"
+  },
+  {
+   "start": 42,
+   "end": 46,
+   "text": "RTTY",
+   "to": "mode/rtty"
+  },
+  {
+   "start": 47,
+   "end": 50,
+   "text": "PKT",
+   "to": "mode/packet"
+  },
+  {
+   "start": 51,
+   "end": 53,
+   "text": "AM",
+   "to": "mode/am"
   }
  ],
  "40:text": [

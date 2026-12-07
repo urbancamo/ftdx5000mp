@@ -59,6 +59,14 @@
    "to": "connector/key"
   }
  ],
+ "13:text": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "VL-1000",
+   "to": "accessory/vl-1000"
+  }
+ ],
  "21:items.0": [
   {
    "start": 340,

@@ -1,4 +1,28 @@
 {
+ "1:text": [
+  {
+   "start": 2,
+   "end": 7,
+   "text": "[A►B]",
+   "to": "control/a-to-b"
+  }
+ ],
+ "3:text": [
+  {
+   "start": 2,
+   "end": 7,
+   "text": "[A⇆B]",
+   "to": "control/a-b-swap"
+  }
+ ],
+ "5:text": [
+  {
+   "start": 2,
+   "end": 7,
+   "text": "[V/M]",
+   "to": "control/v-m"
+  }
+ ],
  "6:text": [
   {
    "start": 92,
@@ -13,6 +37,22 @@
    "to": "indication/mt"
   }
  ],
+ "7:text": [
+  {
+   "start": 2,
+   "end": 7,
+   "text": "[M►A]",
+   "to": "control/m-to-a"
+  }
+ ],
+ "9:text": [
+  {
+   "start": 2,
+   "end": 7,
+   "text": "[A►M]",
+   "to": "control/a-to-m"
+  }
+ ],
  "10:text": [
   {
    "start": 213,
@@ -22,6 +62,14 @@
    "href": "/library/operating-manual/memory-regular#page-102"
   }
  ],
+ "11:text": [
+  {
+   "start": 2,
+   "end": 8,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
  "12:text": [
   {
    "start": 168,
@@ -29,6 +77,14 @@
    "text": "page 116",
    "to": "page/116",
    "href": "/library/operating-manual/menu-mode-using#page-116"
+  }
+ ],
+ "14:text": [
+  {
+   "start": 2,
+   "end": 6,
+   "text": "[NB]",
+   "to": "control/nb-switch"
   }
  ],
  "15:text": [
@@ -55,6 +111,14 @@
    "end": 354,
    "text": "NB",
    "to": "indication/nb-w"
+  }
+ ],
+ "16:text": [
+  {
+   "start": 2,
+   "end": 9,
+   "text": "[KEYER]",
+   "to": "control/keyer"
   }
  ],
  "17:text": [
@@ -98,6 +162,14 @@
    "href": "/library/operating-manual/menu-groups-1#page-122"
   }
  ],
+ "19:text": [
+  {
+   "start": 2,
+   "end": 8,
+   "text": "[SPOT]",
+   "to": "control/spot"
+  }
+ ],
  "21:text": [
   {
    "start": 229,
@@ -113,6 +185,14 @@
    "href": "/library/operating-manual/menu-groups-1#page-122"
   }
  ],
+ "22:text": [
+  {
+   "start": 2,
+   "end": 9,
+   "text": "[BK-IN]",
+   "to": "control/bk-in"
+  }
+ ],
  "23:text": [
   {
    "start": 25,
@@ -125,6 +205,28 @@
    "end": 103,
    "text": "BK-IN",
    "to": "indication/bk-in"
+  }
+ ],
+ "24:text": [
+  {
+   "start": 5,
+   "end": 14,
+   "text": "[▼(DOWN)]",
+   "to": "control/down-up"
+  },
+  {
+   "start": 15,
+   "end": 22,
+   "text": "[▲(UP)]",
+   "to": "control/down-up"
+  }
+ ],
+ "28:text": [
+  {
+   "start": 5,
+   "end": 20,
+   "text": "[RX CLAR(FAST)]",
+   "to": "control/rx-clar"
   }
  ],
  "29:text": [
@@ -161,6 +263,22 @@
    "end": 10,
    "text": "[A/B]",
    "to": "control/a-b"
+  }
+ ],
+ "32:text": [
+  {
+   "start": 5,
+   "end": 12,
+   "text": "[CLEAR]",
+   "to": "control/clear"
+  }
+ ],
+ "34:text": [
+  {
+   "start": 5,
+   "end": 19,
+   "text": "[TX CLAR/LOCK]",
+   "to": "control/tx-clar"
   }
  ],
  "35:text": [

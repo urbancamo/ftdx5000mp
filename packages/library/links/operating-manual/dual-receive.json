@@ -1,4 +1,12 @@
 {
+ "0:text": [
+  {
+   "start": 0,
+   "end": 12,
+   "text": "Dual Receive",
+   "to": "feature/dual-receive"
+  }
+ ],
  "3:items.0": [
   {
    "start": 75,
@@ -201,6 +209,14 @@
    "to": "control/sql"
   }
  ],
+ "9:text": [
+  {
+   "start": 21,
+   "end": 33,
+   "text": "Dual Receive",
+   "to": "feature/dual-receive"
+  }
+ ],
  "10:text": [
   {
    "start": 87,
@@ -213,6 +229,14 @@
    "end": 226,
    "text": "108 ROUT HEADPHN",
    "to": "menu/108"
+  }
+ ],
+ "12:text": [
+  {
+   "start": 0,
+   "end": 12,
+   "text": "VFO Tracking",
+   "to": "feature/vfo-tracking"
   }
  ],
  "13:text": [

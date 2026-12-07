@@ -1,0 +1,78 @@
+{
+ "7:text": [
+  {
+   "start": 217,
+   "end": 223,
+   "text": "page 6",
+   "to": "page/6",
+   "href": "/library/station-monitor/audio-and-display-settings#page-6"
+  },
+  {
+   "start": 277,
+   "end": 283,
+   "text": "page 7",
+   "to": "page/7",
+   "href": "/library/station-monitor/audio-and-display-settings#page-7"
+  }
+ ],
+ "9:text": [
+  {
+   "start": 39,
+   "end": 51,
+   "text": "Dual Receive",
+   "to": "feature/dual-receive"
+  }
+ ],
+ "10:items.0": [
+  {
+   "start": 32,
+   "end": 48,
+   "text": "108 ROUT HEADPHN",
+   "to": "menu/108"
+  }
+ ],
+ "16:text": [
+  {
+   "start": 52,
+   "end": 58,
+   "text": "+13.8V",
+   "to": "connector/13-8-v"
+  }
+ ],
+ "18:text": [
+  {
+   "start": 60,
+   "end": 64,
+   "text": "V-AF",
+   "to": "connector/v-af"
+  }
+ ],
+ "24:text": [
+  {
+   "start": 20,
+   "end": 28,
+   "text": "DMU-2000",
+   "to": "accessory/dmu-2000"
+  },
+  {
+   "start": 104,
+   "end": 112,
+   "text": "DMU-2000",
+   "to": "accessory/dmu-2000"
+  },
+  {
+   "start": 155,
+   "end": 163,
+   "text": "DMU-2000",
+   "to": "accessory/dmu-2000"
+  }
+ ],
+ "26:text": [
+  {
+   "start": 61,
+   "end": 64,
+   "text": "DMU",
+   "to": "connector/dmu"
+  }
+ ]
+}
