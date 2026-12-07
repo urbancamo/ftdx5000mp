@@ -7,7 +7,7 @@ const NOTE_TONE: Record<string, string> = { tip: "note-tip", note: "note-note", 
  * One block of a library section. Figure paths are relative to the publication's folder: `base` is `/library/<id>/`
  * (figures are synced there from packages/library/content/<id>/figures). `links` are this block's, by slot.
  */
-export function BlockView({ block: b, base, links }: { block: Block; base: string; links?: SectionLinks }) {
+export function BlockView({ block: b, base, links, id }: { block: Block; base: string; links?: SectionLinks; id?: string }) {
   const text = (slot: string, value: string) => <Inline text={value} links={links?.[slot]} />;
   switch (b.type) {
     case "heading": {
@@ -36,7 +36,7 @@ export function BlockView({ block: b, base, links }: { block: Block; base: strin
       );
     case "table":
       return (
-        <div className="table-wrap">
+        <div className="table-wrap" id={id}>
           <table>
             {b.caption && <caption>{text("caption", b.caption)}</caption>}
             {b.header.length > 0 && (

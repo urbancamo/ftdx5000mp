@@ -30,11 +30,22 @@ function entries(sections: ManualSection[]): CatalogueEntry[] {
   const rows = new Map<string, RefFact[]>();
   for (const s of manual.filter((s) => MENU_LIST_SECTIONS.includes(s.id))) {
     let heading: { id: string; text: string } | undefined;
+    const pages = new Set<number>(); // pages whose first table has been passed
     for (const b of s.blocks) {
       if (b.type === 'heading') heading = b;
-      if (b.type !== 'table' || plain(b.header[0] ?? '') !== 'No.') continue;
-      const at: Place = { section: s.id, anchor: heading?.id ?? null, heading: heading ? plain(heading.text) : null, page: b.page };
-      for (const row of b.rows) rows.set(plain(row[0]!), FACT_LABELS.map((label, i) => ({ label, value: linkText(row[i + 1]!), at })));
+      if (b.type !== 'table') continue;
+      // The site gives the first table on each page the id `table-p<page>`: closer than the heading before it.
+      const anchor = b.page !== undefined && !pages.has(b.page) ? `table-p${b.page}` : heading?.id ?? null;
+      if (b.page !== undefined) pages.add(b.page);
+      if (plain(b.header[0] ?? '') !== 'No.') continue;
+      const at: Place = { section: s.id, anchor, heading: heading ? plain(heading.text) : null, page: b.page };
+      for (const row of b.rows) {
+        const facts = FACT_LABELS.map((label, i) => ({ label, value: linkText(row[i + 1]!), at }));
+        // A marker in the row means its footnote is part of what the list says about the item.
+        const markers = new Set(row.join('').match(/[¹²³⁴]/g));
+        const notes = (b.footnotes ?? []).map(linkText).filter((f) => markers.has(f[0]!));
+        rows.set(plain(row[0]!), [...facts, ...notes.map((value) => ({ label: 'Note', value, at }))]);
+      }
     }
   }
   const found: CatalogueEntry[] = [];

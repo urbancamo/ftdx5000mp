@@ -15,12 +15,21 @@ const href = (p: Place) => `/library/${p.section}${p.anchor ? `#${p.anchor}` : "
 /** Everything the library holds about one linked thing. The headings are the site's; every word under them is cited. */
 export function RefPage() {
   const { category = "", id = "" } = useParams();
-  const entry = useRefEntry(`${category}/${id}`);
+  const found = useRefEntry(`${category}/${id}`);
+  const entry = found === "failed" ? undefined : found;
   const title = entry ? `${labelsOf(entry.category).noun} ${entry.id}: ${bareName(entry)}` : "";
 
   useEffect(() => { if (title) document.title = title; }, [title]);
   useEffect(() => { window.scrollTo(0, 0); }, [category, id]);
 
+  if (found === "failed") {
+    return (
+      <article className="prose">
+        <h1>Couldn’t load this page</h1>
+        <p>The details could not be fetched. Check your connection and <a href="">reload the page</a>.</p>
+      </article>
+    );
+  }
   if (entry === null) return <NotFoundPage />;
   if (!entry) return <article className="prose"><p className="muted" aria-busy="true">Loading…</p></article>;
   return (
@@ -32,7 +41,7 @@ export function RefPage() {
         <section>
           <h2>{labelsOf(entry.category).factsHeading}</h2>
           <dl className="facts">
-            {entry.facts.map((f) => <div key={f.label}><dt>{f.label}</dt><dd>{f.value}</dd></div>)}
+            {entry.facts.map((f) => <div key={`${f.label} ${f.value}`}><dt>{f.label}</dt><dd>{f.value}</dd></div>)}
           </dl>
           <Citation at={entry.facts[0]!.at} />
         </section>

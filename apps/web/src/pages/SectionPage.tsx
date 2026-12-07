@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { Link, Navigate, useLocation, useParams } from "react-router";
+import type { Block } from "@ftdx5000/corpus";
 import { citationTitle, infoById, outlineOf, publicationById, shortTitle } from "@ftdx5000/library/outline";
 import { BlockView } from "../library/Blocks";
 import { pageRange } from "../library/citation";
@@ -47,7 +48,7 @@ export function SectionPage() {
           Where this differs from <Link to={info.defersTo.url}>{info.defersTo.title}</Link>, go by that: it takes precedence over this section.
         </p>
       )}
-      {section ? section.blocks.map((b, j) => <BlockView key={j} block={b} base={base} links={linksOfBlock(links, j)} />) : <p className="muted" aria-busy="true">Loading…</p>}
+      {section ? section.blocks.map((b, j) => <BlockView key={j} block={b} base={base} links={linksOfBlock(links, j)} id={tableId(section.blocks, j)} />) : <p className="muted" aria-busy="true">Loading…</p>}
       <footer className="attribution">
         <p>
           Source: <a href={info.attribution.author.url} rel="noopener">{info.attribution.author.name}</a>, {citationTitle(pub)}, {pageRange(info.pages)}.
@@ -59,6 +60,13 @@ export function SectionPage() {
       </nav>
     </article>
   );
+}
+
+/** The first table on each printed page can be linked to as `#table-p<page>`. */
+function tableId(blocks: Block[], j: number): string | undefined {
+  const b = blocks[j]!;
+  if (b.type !== "table" || b.page === undefined) return undefined;
+  return blocks.findIndex((x) => x.type === "table" && x.page === b.page) === j ? `table-p${b.page}` : undefined;
 }
 
 /** Old links (`/manual/<slug>`, before the library) go to the operating manual's section, keeping the anchor. */

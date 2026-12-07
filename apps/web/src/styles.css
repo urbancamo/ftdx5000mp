@@ -101,6 +101,7 @@ a { color: var(--link); }
 .prose li { margin: 0.3rem 0; }
 .prose strong { font-weight: 650; }
 .heading { scroll-margin-top: calc(var(--topbar) + 1rem); position: relative; }
+.table-wrap[id] { scroll-margin-top: calc(var(--topbar) + 1rem); }
 .heading .anchor { margin-left: 0.4rem; color: var(--muted); text-decoration: none; opacity: 0; font-weight: 400; }
 .heading:hover .anchor, .heading .anchor:focus { opacity: 1; }
 

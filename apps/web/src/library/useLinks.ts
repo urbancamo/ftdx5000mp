@@ -22,16 +22,16 @@ export function linksOfBlock(links: SectionLinks | undefined, block: number): Se
 
 /**
  * One linked thing, from the catalogue, fetched only once `wanted`: undefined while loading, null when there is no
- * such entry or the catalogue cannot be had.
+ * such entry, "failed" when the catalogue cannot be had.
  */
-export function useRefEntry(key: string, wanted = true): RefEntry | null | undefined {
-  const [loaded, setLoaded] = useState<{ key: string; entry: RefEntry | null }>();
+export function useRefEntry(key: string, wanted = true): RefEntry | null | "failed" | undefined {
+  const [loaded, setLoaded] = useState<{ key: string; entry: RefEntry | null | "failed" }>();
   useEffect(() => {
     if (!wanted) return;
     let live = true;
     loadRefEntries().then(
       (all) => { if (live) setLoaded({ key, entry: all.find((e) => e.key === key) ?? null }); },
-      () => { if (live) setLoaded({ key, entry: null }); },
+      () => { if (live) setLoaded({ key, entry: "failed" }); },
     );
     return () => { live = false; };
   }, [key, wanted]);

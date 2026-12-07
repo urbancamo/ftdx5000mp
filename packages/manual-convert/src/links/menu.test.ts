@@ -7,8 +7,22 @@ const to = (s: string) => menu.find(s, E).found.map((f) => [s.slice(f.start, f.e
 describe('menu items in the operating manual', () => {
   it('has all 177 items, each with its menu-list facts', () => {
     expect(E).toHaveLength(177);
-    expect(E.every((e) => e.facts.length === 4)).toBe(true);
+    expect(E.every((e) => e.facts.filter((f) => f.label !== 'Note').length === 4)).toBe(true);
     expect(E.find((e) => e.key === 'menu/143')).toMatchObject({ name: '143 TUN DIAL STP', home: { section: 'operating-manual/menu-groups-5', anchor: 'menu-143', page: 133 } });
+  });
+
+  it('keeps the menu list’s footnotes with the rows that carry their markers', () => {
+    const notes = (id: string) => E.find((e) => e.id === id)!.facts.filter((f) => f.label === 'Note').map((f) => f.value);
+    expect(notes('007')).toEqual(['¹ Requires optional DMU-2000 Data Management Unit.']);
+    expect(notes('043')).toEqual(['² Requires optional RF μTuning Kit.']);
+    expect(notes('132')).toEqual(['¹ Requires optional DMU-2000 Data Management Unit.']);
+    expect(notes('143')).toEqual([]);
+    expect(E.filter((e) => e.facts.some((f) => f.label === 'Note'))).toHaveLength(14);
+  });
+
+  it('cites each menu-list row at its table, not at the heading before it', () => {
+    expect(E.find((e) => e.id === '001')!.facts[0]!.at).toMatchObject({ section: 'operating-manual/menu-mode-using', anchor: 'table-p117', page: 117 });
+    expect(E.find((e) => e.id === '143')!.facts[0]!.at).toMatchObject({ section: 'operating-manual/menu-items-052-177', anchor: 'table-p119', page: 119 });
   });
 
   it('gives no name to two items', () => {
