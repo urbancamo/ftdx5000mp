@@ -1,7 +1,8 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router";
 import { drawingsFor, partType, squareOf, unitOf, type Layout, type Part } from "@ftdx5000/library/parts";
 import { useParts } from "../library/useParts";
+import { ZoomView } from "../library/ZoomView";
 import { PartsAttribution } from "./PartsPage";
 import { NotFoundPage } from "./NotFoundPage";
 
@@ -51,47 +52,36 @@ const lotsLabel = ([from, to]: Layout["lots"]) => (to === null ? (from === 1 ? "
 
 function Drawings({ views }: { views: { layout: Layout; row: Part }[] }) {
   const [at, setAt] = useState(0);
-  const [zoom, setZoom] = useState(true);
-  const frame = useRef<HTMLDivElement>(null);
   const view = views[at] ?? views[0];
   const square = view && squareOf(view.layout, view.row);
-
-  // Bring the square into the middle of the frame, once the image has its size.
-  const centre = () => {
-    const box = frame.current, mark = box?.querySelector<HTMLElement>(".part-square");
-    if (!box || !mark) return;
-    box.scrollLeft = mark.offsetLeft + mark.offsetWidth / 2 - box.clientWidth / 2;
-    box.scrollTop = mark.offsetTop + mark.offsetHeight / 2 - box.clientHeight / 2;
-  };
-  useEffect(centre, [at, zoom]);
 
   if (!view) return <p>The service manual has no layout drawing for this part.</p>;
   const { layout, row } = view;
   return (
     <>
-      <div className="chips" role="group" aria-label="Drawing">
-        {views.length > 1 && views.map((v, i) => (
-          <button key={v.layout.page} type="button" className={`chip${i === at ? " active" : ""}`} aria-pressed={i === at} onClick={() => setAt(i)}>
-            Side {v.layout.sides.join(" and ")}{lotsLabel(v.layout.lots)}
-          </button>
-        ))}
-        <button type="button" className="chip" aria-pressed={zoom} onClick={() => setZoom((z) => !z)}>{zoom ? "Show whole board" : "Zoom in"}</button>
-      </div>
+      {views.length > 1 && (
+        <div className="chips" role="group" aria-label="Drawing">
+          {views.map((v, i) => (
+            <button key={v.layout.page} type="button" className={`chip${i === at ? " active" : ""}`} aria-pressed={i === at} onClick={() => setAt(i)}>
+              Side {v.layout.sides.join(" and ")}{lotsLabel(v.layout.lots)}
+            </button>
+          ))}
+        </div>
+      )}
       <p className="part-where">
         {square
           ? <>The shaded square is <strong>{row.grid}</strong>, side {row.side}. Look in it for the label <strong>{row.ref}</strong>.
               {layout.grid?.inferred && " The parts list's squares are not the ones printed on this drawing, so this square was worked out from where the parts are."}</>
           : <>No square is marked: {row.grid ? <>the list's square {row.grid} cannot be placed on this drawing's grid</> : "the list gives no square"}. Look for the label <strong>{row.ref}</strong>{row.side ? ` on side ${row.side}` : ""}.</>}
       </p>
-      <div className={`drawing${zoom ? " zoomed" : ""}`} ref={frame}>
-        <div className="drawing-sheet">
-          <img src={`/library/technical-supplement/${layout.image}`} alt={`Parts layout drawing, p. ${layout.page}`} onLoad={centre} />
-          {square && (
-            <span className="part-square" aria-hidden="true"
-              style={{ left: `${square.left * 100}%`, top: `${square.top * 100}%`, width: `${square.width * 100}%`, height: `${square.height * 100}%` }} />
-          )}
-        </div>
-      </div>
+      <ZoomView key={layout.page} src={`/library/technical-supplement/${layout.image}`} alt={`Parts layout drawing, p. ${layout.page}`}
+        // Close up on the square; with none to go to, the whole board.
+        start={square ? 3 : undefined} whole="Whole board" centreOn={square ? ".part-square" : undefined} centreLabel="Centre on square">
+        {square && (
+          <span className="part-square" aria-hidden="true"
+            style={{ left: `${square.left * 100}%`, top: `${square.top * 100}%`, width: `${square.width * 100}%`, height: `${square.height * 100}%` }} />
+        )}
+      </ZoomView>
       <p className="meta">Parts layout drawing, p. {layout.page}</p>
     </>
   );

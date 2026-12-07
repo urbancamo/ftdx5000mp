@@ -1,9 +1,13 @@
 import type { Block, SectionLinks } from "@ftdx5000/corpus";
 import { Link } from "react-router";
 import { Inline } from "./Inline";
+import { ZoomFigure } from "./ZoomFigure";
 
 /** Figures are cut from the PDF at 200 dpi (manual-convert's crop step; a library test checks every file). */
 const px = (points: number) => Math.round((points * 200) / 72);
+
+/** Publications whose figures have detail worth zooming into: the service manual's. */
+const ZOOMABLE = /\/technical-supplement\/$/;
 
 const NOTE_TONE: Record<string, string> = { tip: "note-tip", note: "note-note", caution: "note-caution", warning: "note-warning" };
 
@@ -57,15 +61,22 @@ export function BlockView({ block: b, base, links, id, box }: {
           {b.footnotes && <div className="footnotes">{b.footnotes.map((f, i) => <p key={i}>{text(`footnotes.${i}`, f)}</p>)}</div>}
         </div>
       );
-    case "figure":
+    case "figure": {
+      const src = `${base}${b.src}`;
+      const size = { width: box && px(box[2] - box[0]), height: box && px(box[3] - box[1]) };
       return (
         <figure>
-          <a href={`${base}${b.src}`} target="_blank" rel="noopener">
-            <img src={`${base}${b.src}`} alt={b.alt} loading="lazy" width={box && px(box[2] - box[0])} height={box && px(box[3] - box[1])} />
-          </a>
+          {ZOOMABLE.test(base)
+            ? <ZoomFigure src={src} alt={b.alt} {...size} />
+            : (
+              <a href={src} target="_blank" rel="noopener">
+                <img src={src} alt={b.alt} loading="lazy" {...size} />
+              </a>
+            )}
           {b.caption && <figcaption><Inline text={b.caption} /></figcaption>}
         </figure>
       );
+    }
     case "quote":
       return <blockquote>{text("text", b.text)}</blockquote>;
   }

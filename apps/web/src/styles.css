@@ -257,8 +257,16 @@ figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 0.3rem; }
 .part-facts dt { font-size: 0.75rem; color: var(--muted); }
 .part-facts dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
 button.chip { cursor: pointer; }
-.drawing { position: relative; overflow: auto; max-height: 75vh; border: 1px solid var(--border); border-radius: 0.4rem; background: #fff; }
-.drawing-sheet { position: relative; width: 100%; line-height: 0; }
-.drawing.zoomed .drawing-sheet { width: 300%; }
+/* Dragging moves the picture; one finger scrolls it, and two are the viewer's to zoom with. */
+.drawing { position: relative; overflow: auto; max-height: 75vh; border: 1px solid var(--border); border-radius: 0.4rem; background: #fff; cursor: grab; touch-action: pan-x pan-y; overscroll-behavior: contain; user-select: none; }
+.drawing:active { cursor: grabbing; }
+.drawing-sheet { position: relative; margin: 0 auto; line-height: 0; }
 .drawing-sheet img { width: 100%; height: auto; }
 .part-square { position: absolute; border: 3px solid #1d4ed8; background: rgb(37 99 235 / 0.16); pointer-events: none; }
+.zoom-controls { margin-bottom: 0.4rem; }
+a.zoomable { cursor: zoom-in; }
+.figure-viewer { width: calc(100vw - 1.5rem); height: calc(100dvh - 1.5rem); max-width: none; max-height: none; margin: auto; padding: 0.75rem; border: 1px solid var(--border); border-radius: 0.5rem; background: var(--bg); color: var(--text); }
+.figure-viewer::backdrop { background: rgb(0 0 0 / 0.7); }
+.figure-viewer .figure-close { float: right; }
+.figure-viewer .drawing { clear: both; max-height: calc(100dvh - 6rem); }
+.figure-viewer .drawing-sheet img { border: 0; border-radius: 0; }

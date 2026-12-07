@@ -40,6 +40,13 @@ ignored `work/` folders. Update it or delete it once it is out of date.
   catalogue items would silently take the later one; packet's “LSB” links to the SSB mode.
 - Stage 9 (part references in the service manual) is not started. Schematics are parked as a future feature.
 
+## Zooming drawings (`docs/requirements/zoom/`)
+
+- Parts layout drawings and Technical Supplement figures can be zoomed (`v0.7.0`, 2026-12-07). Pinch was tried only in
+  a desktop browser pretending to be a phone, not on a real phone or in Safari; no separate review.
+- Some parts, such as VRF C2005, have no shaded square because the list's square cannot be placed on that drawing's
+  grid; their pages now open on the whole board.
+
 ## Technical Supplement (plan in `docs/requirements/convert-manual/service-manual-plan.md`)
 
 - Awaiting human review, the alignment procedures first: a wrong setting there could affect a radio. Five places where
