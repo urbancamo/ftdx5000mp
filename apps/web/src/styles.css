@@ -133,6 +133,7 @@ a.ref:hover, a.ref:focus-visible { color: var(--link); text-decoration-style: so
 /* In an excerpt a heading is not a place to link to: the citation under it is. */
 .ref-page a.anchor { display: none; }
 .ref-description + .ref-description { margin-top: 1.4rem; }
+.ref-description :is(h2, h3, h4) { font-size: 1rem; margin: 1rem 0 0.4rem; padding: 0; border: 0; }
 .ref-page .facts { margin: 0.6rem 0; }
 .ref-page .facts > div { display: grid; grid-template-columns: 11rem 1fr; gap: 0.75rem; padding: 0.3rem 0; border-bottom: 1px solid var(--border); }
 .ref-page .facts dt { font-weight: 650; }
@@ -145,6 +146,8 @@ kbd.icon {
   display: inline-block; padding: 0 0.3rem; border-radius: 0.2rem; background: var(--icon-bg); color: var(--icon-fg);
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.8em; line-height: 1.4;
 }
+/* A linked icon keeps its look and gains the links' underline, below it. */
+a.ref kbd.icon { border-bottom: 2px dotted var(--accent); }
 
 .note { margin: 1rem 0; padding: 0.6rem 0.9rem; border-left: 4px solid var(--note); background: var(--surface); border-radius: 0 0.4rem 0.4rem 0; }
 .note-label { font-weight: 700; font-size: 0.8rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--note); }

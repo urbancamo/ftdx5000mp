@@ -283,3 +283,12 @@ describe("other kinds of thing", () => {
     expect(container.querySelector("h1")).toHaveTextContent("Menu item 143: TUN DIAL STP");
   });
 });
+
+describe("a description that is a whole section", () => {
+  it("quotes only its opening, with the citation leading to the rest", async () => {
+    const { container } = at("/ref/mode/cw", <RefPage />, "ref/:category/:id");
+    await waitFor(() => expect(container.querySelectorAll(".ref-description .citation")).toHaveLength(4), { timeout: 5000 });
+    await waitFor(() => expect(container.querySelector('[aria-busy="true"]')).toBeNull(), { timeout: 5000 });
+    for (const d of container.querySelectorAll(".ref-description")) expect(d.children.length).toBeLessThanOrEqual(7);
+  });
+});

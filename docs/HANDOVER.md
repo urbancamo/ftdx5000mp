@@ -24,13 +24,13 @@ ignored `work/` folders. Update it or delete it once it is out of date.
   `stage-1-sample.md` has been read is not recorded. Not tried on a real phone or with a real screen reader.
 - Left for later from the review: on a narrow screen the summary can cover its own word; an item page can show
   "Loading…" indefinitely if its section fails to download; no automated test of the narrow layout.
-- Stage 2, page references (69 links), the Back fix and held figure space are built on branch `hyperlinks-pages`: not
-  merged, pushed or released. `stage-2-sample.md` lists every link. Then `pnpm release minor` (no index sync).
+- Stages 2–8 are built together (owner: "do stages 3-8 together, then release"). Link counts are in the design.
+  Samples for stages 3–8 were not read by the owner before release; `stage-3-8-sample.md` lists some of each kind to
+  read, and corrections go in `exceptions.ts` or the catalogues, then a patch release.
 - Left for later from the stage 2 review (none new with stage 2): reloading a section opens it at the top; a mangled
   address such as `#%E0` breaks the section page; item pages (`/ref/…`) open at the top even on Back; a page reached by
   a link from far down a section can open part-way down instead of at the top (seen on the home page).
-- Stages 3–9 (controls, connectors, accessories, features, display indications, modes, parts) get a
-  plan each, after the one before is accepted. Schematics are parked as a future feature.
+- Stage 9 (part references in the service manual) is not started. Schematics are parked as a future feature.
 
 ## Technical Supplement (plan in `docs/requirements/convert-manual/service-manual-plan.md`)
 

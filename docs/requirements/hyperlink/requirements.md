@@ -3,7 +3,8 @@
 Status: **approved by the owner on 2026-12-07**, including linking by name where the manual's numbers are wrong. The owner's brief is
 [`../convert-manual/hyperlink.md`](../convert-manual/hyperlink.md). The plan for stage 1 is [`plan.md`](plan.md).
 Stage 1 (menu items) was released in `v0.5.0` on 2026-12-07.
-Stage 2 (page references) is built on branch `hyperlinks-pages`, not released ([plan](plan-stage-2.md)).
+Stages 2–8 are built, by the owner's instruction to do 3–8 together and release ([stage 2](plan-stage-2.md),
+[stages 3–8](plan-stages-3-8.md)).
 
 ## Intent
 
@@ -43,6 +44,10 @@ jack, an accessory, later a part) can see what the library holds about it, and g
 | 8 | Modes (CW, FM, RTTY, …) | 750 | An overview of the mode |
 | 9 | Part references (service manual) | 150 | The part's details, board square and the procedures naming it |
 
+As built, links number: menu 402, page 69, controls 474, connectors 42, indications 43, accessories 46, features 136,
+modes 97 (about 2.4 per 100 words of running text). A control or other thing described twice (VFO-A and VFO-B, a
+pinout) has one page showing each description.
+
 CAT commands are not links in the text. From stage 3, a gathered page for a control or menu item also lists the
 matching command from the CAT reference. Each pairing is entered and checked by hand.
 
@@ -51,7 +56,8 @@ Counts are rough pattern matches. Each stage is released on its own, and is usef
 ## What the reader gets
 
 - **In the text:** a quiet underline, distinct from ordinary links. Only the **first mention under each heading** is
-  linked (page references excepted: each is an instruction to go somewhere, so all are linked). No links in headings, in a thing's own description, or inside another link. In a list of menu items, each
+  linked (page references excepted: each is an instruction to go somewhere, so all are linked; features and modes are
+  linked once per section, and never in tables, to keep pages readable). No links in headings, in a thing's own description, or inside another link. In a list of menu items, each
   row's own item is linked.
 - **Summary:** the thing's name, which kinds of information exist, and how many sections mention it. It opens on hover
   and on keyboard focus, and closes with Escape. On touch screens, where there is no hover, the first tap opens the

@@ -38,7 +38,10 @@ export function RefPage() {
       <h1>{title}</h1>
       <section>
         <h2>From the manual</h2>
-        {[entry.home, ...(entry.also ?? [])].map((at, i) => <Description key={`${at.section}#${at.anchor}`} at={at} max={i ? 10 : 20} />)}
+        {/* A description with no heading of its own is a whole section: quote its opening only. */}
+        {[entry.home, ...(entry.also ?? [])].map((at, i) => (
+          <Description key={`${at.section}#${at.anchor}`} at={at} max={at.anchor === null ? 6 : i ? 10 : 20} />
+        ))}
       </section>
       {factGroups(entry).map((group) => (
         <section key={group.heading}>
