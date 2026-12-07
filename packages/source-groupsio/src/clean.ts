@@ -61,8 +61,16 @@ export function cleanMessage(body: string, isPlainText: boolean, authorName: str
     kept.push(line);
   }
   const out = kept.join('\n').replace(/\n{3,}/g, '\n\n').trim();
-  return { text: out, callsign: findCallsign(authorName, signature, out.slice(-300)) };
+  // The call sign is looked for before anything is taken out; personal details never leave this function.
+  return { text: scrub(out), callsign: findCallsign(authorName, signature, out.slice(-300)) };
 }
+
+const EMAIL = /[\w.+-]+@[\w-]+(?:\.[\w-]+)+/g;
+/** Telephone numbers as members write them: "(555) 010-2030", "555-010-2030", "+44 7700 900123". */
+const PHONE = /(?<![\w.+-])(?:\(\d{3}\)\s?\d{3}\s?-\s?\d{4}|\d{3}[- ]\d{3}-\d{4}|\+\d{1,3}[ -]?\d[\d -]{7,}\d)(?![\w-])/g;
+
+/** Removes contact details, which are not needed to credit anyone, and says that it has. */
+export const scrub = (s: string): string => s.replace(EMAIL, '[email address removed]').replace(PHONE, '[phone number removed]');
 
 export function decodeEntities(s: string): string {
   return s

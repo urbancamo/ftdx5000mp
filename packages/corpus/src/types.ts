@@ -45,7 +45,8 @@ export type Block = (
   | { type: 'note'; tone: 'note' | 'caution' | 'warning' | 'tip'; label?: string; text?: Inline; items?: Inline[]; by?: Attribution }
   | { type: 'table'; caption?: Inline; header: Inline[]; rows: Inline[][]; footnotes?: Inline[] }
   | { type: 'figure'; src: string; alt: string; caption?: Inline }
-  | { type: 'quote'; text: Inline; cite?: Attribution }
+  /** `literal`: the text is someone's own words to be shown as typed, with no inline markup read into it. */
+  | { type: 'quote'; text: Inline; cite?: Attribution; literal?: true }
 ) & {
   page?: number;
   /** Read from a drawing rather than the source's text layer (e.g. connector pin labels): needs a human check. */
@@ -70,6 +71,8 @@ export interface Document {
   defersTo?: { title: string; url: string };
   /** Manual sections a community document is about, so the viewer can link "community notes" to them. */
   relatesTo?: string[];
+  /** How far a community document can be relied on, for ranking and for the reader to see. */
+  reliability?: { kind: string; outcome: string; agreeing: number; caveats: string[] };
 }
 
 /** What the index stores and the search returns: a slice of one document, small enough to quote. */
@@ -84,4 +87,6 @@ export interface Chunk {
   anchor?: string;
   /** Printed pages the chunk spans, for paged sources. */
   pages?: number[];
+  /** Whose words these are, when the whole chunk quotes one thing other than the document itself (a forum post). */
+  cite?: Attribution;
 }

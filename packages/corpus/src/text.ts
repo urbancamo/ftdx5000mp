@@ -20,7 +20,7 @@ export function blockText(b: Block, { includeAlt = false, dropCode = false } = {
       parts.push(...[b.label, b.text].filter((x): x is string => !!x), ...(b.items ?? [])); break;
     case 'table': parts.push(...(b.caption ? [b.caption] : []), ...b.header, ...b.rows.flat(), ...(b.footnotes ?? [])); break;
     case 'figure': parts.push(...(b.caption ? [b.caption] : []), ...(includeAlt ? [b.alt] : [])); break;
-    case 'quote': parts.push(b.text); break;
+    case 'quote': if (b.literal) return b.text; parts.push(b.text); break;
   }
   return parts.map((t) => plainInline(t, { dropCode })).join('\n');
 }

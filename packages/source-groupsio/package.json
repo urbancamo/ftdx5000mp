@@ -8,7 +8,8 @@
     "typecheck": "tsc --noEmit",
     "fetch": "node src/fetch.ts",
     "pilot": "node src/pilot.ts",
-    "review": "node src/review.ts"
+    "review": "node src/review.ts",
+    "documents": "node src/documents.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.17.0",
