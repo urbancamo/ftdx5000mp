@@ -57,6 +57,14 @@ labelling page, `work/review.html`), `score.ts` (triage against the owner's labe
   price) and manual passages cut to the relevant part, about $5–8. Daily updates afterwards: cents.
 - Awaiting: the owner's labels on about 100 threads, then `score.ts`.
 
+### Full run results (2026-12-07)
+
+`full.ts` over the whole archive through the Message Batches API.
+
+- 962 threads with posts; triage kept 673 (70%), and all 673 were summarised. No errors.
+- Cost $8.42 (triage $0.38, summaries $8.05), a little above the $5–8 projected.
+- Results are in `work/full/results.json` (ignored, so only on the machine that ran it).
+
 ## The adapter: `packages/source-groupsio`
 
 - **API client** (`fetch`, Bearer key, cursor paging, exponential back-off on 429) and an mbox reader for the backfill

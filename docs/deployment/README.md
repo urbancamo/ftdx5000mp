@@ -1,8 +1,9 @@
 # Deployment
 
-The site is a static SPA on **Vercel** with its backend on **Convex**, set up as in sorcerers-cave. **Status: prepared, not
-deployed.** Before the site goes public, settle the copyright question (the manual says "No portion of this manual may be
-reproduced without the permission of YAESU MUSEN CO., LTD."; see [`../CATALOG.md`](../CATALOG.md)).
+The site is a static SPA on **Vercel** with its backend on **Convex**, set up as in sorcerers-cave. **Status: live** at
+https://ftdx5000mp.vercel.app (`v0.3.0`, 2026-12-07). Copyright: the operating manual says "No
+portion of this manual may be reproduced without the permission of YAESU MUSEN CO., LTD."; see
+[`../CATALOG.md`](../CATALOG.md).
 
 ## How it works
 
