@@ -1,6 +1,6 @@
 # Stage 1 (menu items): sample for the owner to read
 
-Needed before release. Run `VITE_CONVEX_URL=http://127.0.0.1:1 pnpm --filter web dev -- --port 5198` for the links
+Needed before release. In `apps/web`, run `VITE_CONVEX_URL=http://127.0.0.1:1 pnpm exec vite --port 5198` for the links
 below (search and Ask will not work that way). The full list of 402 links is `packages/library/links/report.txt`.
 
 ## Where the manual's number is wrong: the name is followed, with a site note (13, all of them)
