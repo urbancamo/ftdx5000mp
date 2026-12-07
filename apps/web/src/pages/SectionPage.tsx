@@ -5,12 +5,12 @@ import { citationTitle, infoById, outlineOf, publicationById, shortTitle } from 
 import { BlockView } from "../library/Blocks";
 import { pageRange } from "../library/citation";
 import { linksOfBlock, useSectionLinks } from "../library/useLinks";
+import { useReadingPosition } from "../library/useReadingPosition";
 import { useSection } from "../library/useSection";
 import { NotFoundPage } from "./NotFoundPage";
 
 export function SectionPage() {
   const { pub: pubId = "", slug = "" } = useParams();
-  const { hash } = useLocation();
   const pub = publicationById(pubId);
   const info = infoById(`${pubId}/${slug}`);
   const section = useSection(`${pubId}/${slug}`);
@@ -19,11 +19,7 @@ export function SectionPage() {
   useEffect(() => {
     if (info && pub) document.title = `${shortTitle(info)} · ${pub.shortTitle}`;
   }, [info, pub]);
-  useEffect(() => {
-    if (!section) return;
-    if (hash) document.getElementById(decodeURIComponent(hash.slice(1)))?.scrollIntoView();
-    else window.scrollTo(0, 0);
-  }, [section, hash]);
+  useReadingPosition(section !== undefined);
 
   if (!info || !pub) return <NotFoundPage />;
   const outline = outlineOf(pub.id);
