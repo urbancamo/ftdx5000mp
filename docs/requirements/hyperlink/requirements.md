@@ -54,7 +54,9 @@ Counts are rough pattern matches. Each stage is released on its own, and is usef
   row's own item is linked.
 - **Summary:** the thing's name, which kinds of information exist, and how many sections mention it. It opens on hover
   and on keyboard focus, and closes with Escape. On touch screens, where there is no hover, the first tap opens the
-  summary and the summary holds the way on.
+  summary and the summary holds the way on. Screen readers hear a site note with the link itself; a summary shown by
+  hover or focus is hidden from them and out of the Tab order (following the link gives the same), one opened by a tap
+  is not.
 - **Gathered page** (`/ref/<category>/<id>`): the manual's own description (excerpted, cited and linked), other facts
   from any publication (menu values and default, pinouts, CAT command, each cited), and every section that mentions it.
   The site adds headings that organise the page, and no claims of its own.

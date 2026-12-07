@@ -66,29 +66,57 @@ describe("links in the text", () => {
 const NOTE = "The manual prints 142; the item with this name is 143 (site note).";
 const word = () => inRouter(<p>See <RefLink span={{ ...SPAN, note: NOTE }}>143 TUN DIAL STP</RefLink>.</p>);
 
+const popup = () => document.querySelector<HTMLElement>(".ref-summary");
+const onward = () => popup()!.querySelector<HTMLAnchorElement>("a")!;
 describe("the summary of a linked item", () => {
+  it("reads the site note with the link, whether or not the summary is showing", () => {
+    const { container } = word();
+    expect(container.querySelector("a.ref")).toHaveAccessibleDescription(NOTE);
+    const plain = inRouter(<RefLink span={SPAN}>143 TUN DIAL STP</RefLink>);
+    expect(plain.container.querySelector("a.ref")).not.toHaveAttribute("aria-describedby");
+  });
+
+  it("keeps a summary opened by focus or hover out of the sentence and the Tab order", () => {
+    const { container } = word();
+    fireEvent.focus(container.querySelector("a.ref")!);
+    expect(popup()).toHaveAttribute("aria-hidden", "true");
+    expect(onward()).toHaveAttribute("tabindex", "-1");
+    expect(screen.queryByRole("group")).toBeNull();
+  });
+
+  it("offers a summary opened by a tap to screen readers, as the only way on", () => {
+    const { container } = word();
+    const link = container.querySelector<HTMLAnchorElement>("a.ref")!;
+    fireEvent.pointerDown(link, { pointerType: "touch" });
+    act(() => link.focus());
+    fireEvent.click(link);
+    expect(screen.getByRole("group", { name: /Menu item/ })).toBe(popup());
+    expect(onward()).not.toHaveAttribute("tabindex");
+  });
+
   it("opens on focus with the item, its note and what there is, and closes on Escape", async () => {
     const { container } = word();
     const link = container.querySelector("a.ref")!;
-    expect(screen.queryByRole("dialog")).toBeNull();
+    expect(popup()).toBeNull();
     fireEvent.focus(link);
-    const dialog = await screen.findByRole("dialog", { name: "Menu item 143 · TUN DIAL STP" }, { timeout: 5000 });
+    await waitFor(() => expect(popup()).toHaveTextContent("Menu item 143 · TUN DIAL STP"), { timeout: 5000 });
+    const dialog = popup()!;
     expect(dialog).toHaveTextContent(NOTE);
     expect(dialog).toHaveTextContent("Description · Menu list entry");
     expect(dialog).toHaveTextContent(/Mentioned in \d+ sections?/);
-    expect(screen.getByRole("link", { name: "Everything about this item" })).toHaveAttribute("href", "/ref/menu/143");
+    expect(onward()).toHaveAttribute("href", "/ref/menu/143");
     fireEvent.keyDown(link, { key: "Escape" });
-    expect(screen.queryByRole("dialog")).toBeNull();
+    expect(popup()).toBeNull();
   });
 
   it("returns focus to the word when Escape is pressed inside the summary", () => {
     const { container } = word();
     const link = container.querySelector<HTMLAnchorElement>("a.ref")!;
     act(() => link.focus());
-    const onward = screen.getByRole("link", { name: "Everything about this item" });
-    act(() => onward.focus());
-    fireEvent.keyDown(onward, { key: "Escape" });
-    expect(screen.queryByRole("dialog")).toBeNull();
+    const further = onward();
+    act(() => further.focus());
+    fireEvent.keyDown(further, { key: "Escape" });
+    expect(popup()).toBeNull();
     expect(document.activeElement).toBe(link);
   });
 
@@ -101,17 +129,17 @@ describe("the summary of a linked item", () => {
       const out = () => fireEvent.pointerOut(wrap, { pointerType: "mouse" });
       const wait = (ms: number) => act(() => { vi.advanceTimersByTime(ms); });
       over(); wait(100);
-      expect(screen.queryByRole("dialog")).toBeNull();
+      expect(popup()).toBeNull();
       out(); wait(1000);
-      expect(screen.queryByRole("dialog")).toBeNull(); // passing over it is not asking
+      expect(popup()).toBeNull(); // passing over it is not asking
       over(); wait(400);
-      expect(screen.getByRole("dialog")).toBeInTheDocument();
+      expect(popup()).toBeInTheDocument();
       out(); wait(50);
-      expect(screen.getByRole("dialog")).toBeInTheDocument();
+      expect(popup()).toBeInTheDocument();
       over(); wait(1000);
-      expect(screen.getByRole("dialog")).toBeInTheDocument();
+      expect(popup()).toBeInTheDocument();
       out(); wait(400);
-      expect(screen.queryByRole("dialog")).toBeNull();
+      expect(popup()).toBeNull();
     } finally {
       vi.useRealTimers();
     }
@@ -127,7 +155,7 @@ describe("the summary of a linked item", () => {
     try {
       const { container } = inRouter(<table><tbody><tr><td><RefLink span={SPAN}>143</RefLink></td></tr></tbody></table>);
       fireEvent.focus(container.querySelector("a.ref")!);
-      const style = screen.getByRole("dialog").getAttribute("style");
+      const style = popup()!.getAttribute("style");
       expect(style).toContain("--ref-left: 140px");
       expect(style).toContain("--ref-top: 50px");
     } finally {
@@ -141,10 +169,10 @@ describe("the summary of a linked item", () => {
     const link = container.querySelector("a.ref")!;
     fireEvent.pointerDown(link, { pointerType: "touch" });
     fireEvent.click(link);
-    expect(screen.getByRole("dialog")).toBeInTheDocument();
+    expect(popup()).toBeInTheDocument();
     expect(router.state.location.pathname).toBe("/");
     fireEvent.pointerDown(document.body, { pointerType: "touch" });
-    expect(screen.queryByRole("dialog")).toBeNull();
+    expect(popup()).toBeNull();
   });
 
   it.each(["mouse", "keyboard"])("follows the link on %s activation", async (how) => {

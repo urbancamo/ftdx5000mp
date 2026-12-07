@@ -10,16 +10,21 @@ const OPEN_AFTER = 300, CLOSE_AFTER = 150;
 /**
  * A name in the text that leads to what the library holds about it. Pointing at it (or focusing it) shows a summary;
  * where there is no hover, the first tap shows the summary and the summary holds the way on.
+ *
+ * For screen readers: a site note is the link's description, so it is heard with the words. A summary shown by hover or
+ * focus is only a glimpse of the page the link leads to, and is kept out of the sentence and the Tab order; one shown
+ * by a tap is the way on, and is not.
  */
 export function RefLink({ span, children }: { span: LinkSpan; children: ReactNode }) {
-  const [open, setOpen] = useState(false);
+  const [open, setOpen] = useState<false | "peek" | "tap">(false);
+  const noteId = useId();
   const wrap = useRef<HTMLSpanElement>(null);
   const pointer = useRef<string>(""); // what pressed the link: "" for the keyboard
   const timer = useRef<number | undefined>(undefined);
   const href = `/ref/${span.to}`;
   const inside = (node: EventTarget | null) => node instanceof Node && !!wrap.current?.contains(node);
   /** Opens or closes now, or after a wait; either way, whatever was pending is dropped. */
-  const show = (value: boolean, after = 0) => {
+  const show = (value: false | "peek" | "tap", after = 0) => {
     window.clearTimeout(timer.current);
     if (after) timer.current = window.setTimeout(() => setOpen(value), after);
     else setOpen(value);
@@ -48,29 +53,33 @@ export function RefLink({ span, children }: { span: LinkSpan; children: ReactNod
     <span
       ref={wrap}
       className="ref-wrap"
-      onPointerEnter={(e) => { if (e.pointerType === "mouse") show(true, OPEN_AFTER); }}
+      onPointerEnter={(e) => { if (e.pointerType === "mouse") show("peek", OPEN_AFTER); }}
       onPointerLeave={(e) => { if (e.pointerType === "mouse") show(false, CLOSE_AFTER); }}
       // Only focus arriving from outside opens it, so that Escape followed by focus staying put leaves it closed.
-      onFocus={(e) => { if (!inside(e.relatedTarget)) show(true); }}
+      onFocus={(e) => { if (!inside(e.relatedTarget)) show("peek"); }}
       onBlur={(e) => { if (!inside(e.relatedTarget)) show(false); }}
     >
       <Link
         className="ref"
         to={href}
+        aria-describedby={span.note ? noteId : undefined}
         onPointerDown={(e) => { pointer.current = e.pointerType; }}
         onClick={(e) => {
-          if (pointer.current === "touch") { e.preventDefault(); show(true); }
+          if (pointer.current === "touch") { e.preventDefault(); show("tap"); }
           pointer.current = "";
         }}
       >
         {children}
       </Link>
-      {open && <Summary span={span} href={href} anchor={wrap} />}
+      {span.note && <span id={noteId} hidden>{span.note}</span>}
+      {open && <Summary span={span} href={href} anchor={wrap} tapped={open === "tap"} />}
     </span>
   );
 }
 
-function Summary({ span, href, anchor }: { span: LinkSpan; href: string; anchor: React.RefObject<HTMLSpanElement | null> }) {
+function Summary({ span, href, anchor, tapped }: {
+  span: LinkSpan; href: string; anchor: React.RefObject<HTMLSpanElement | null>; tapped: boolean;
+}) {
   const found = useRefEntry(span.to);
   const entry = found === "failed" ? null : found;
   const box = useRef<HTMLSpanElement>(null);
@@ -108,8 +117,9 @@ function Summary({ span, href, anchor }: { span: LinkSpan; href: string; anchor:
     <span
       ref={box}
       className="ref-summary"
-      role="dialog"
+      role="group"
       aria-labelledby={title}
+      aria-hidden={tapped ? undefined : true}
       style={{ "--ref-top": `${at.top}px`, "--ref-left": `${at.left}px` } as CSSProperties}
       // Keeps focus on the word while the summary is pressed: otherwise it closes before the click lands.
       onMouseDown={(e) => e.preventDefault()}
@@ -121,7 +131,7 @@ function Summary({ span, href, anchor }: { span: LinkSpan; href: string; anchor:
       {entry === undefined && <span aria-busy="true">Loading…</span>}
       {entry && <span>{["Description", ...(entry.facts.length ? [labels.facts] : [])].join(" · ")}</span>}
       {entry && sections > 0 && <span>Mentioned in {sections} {sections === 1 ? "section" : "sections"}</span>}
-      <Link to={href}>{labels.more}</Link>
+      <Link to={href} tabIndex={tapped ? undefined : -1}>{labels.more}</Link>
     </span>
   );
 }
