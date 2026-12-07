@@ -67,9 +67,11 @@ ignored `work/` folders. Update it or delete it once it is out of date.
 
 ## groups.io work (`packages/source-groupsio`, plan in `docs/requirements/groupsio/plan.md`)
 
-Phase 2 (kept threads to community `Document`s) is on the local branch `groupsio-adapter`, not pushed or merged:
-`node src/documents.ts` writes 673 documents to the ignored `work/full/documents.json`. Next is phase 4 (tables, sync,
-withdrawal). Moderators' agreement is still needed before anything goes live.
+Phases 2 and 4 (except the daily sync) are on the local branch `groupsio-adapter`, not pushed or merged:
+`node src/documents.ts` writes 673 documents (6,176 chunks) to the ignored `work/full/documents.json`;
+`node src/upload.ts` would load them (`--send`) and has not been run. Next: the daily sync, then phases 5 (ranking and the
+Ask prompt) and 6 (web pages). Do not load production before 5 and 6. The owner reported permission granted
+(2026-12-07); who, how and conditions still to be recorded in `docs/CATALOG.md`.
 
 - Phase 1 pilot done, and the full run finished on 2026-12-07 (results of both in plan.md). Its output is in the ignored
   `work/full/results.json` on the Mac.

@@ -15,6 +15,7 @@ export type Authority = 'official' | 'community';
 export interface Author {
   name: string;          // as the source credits it: "Yaesu Musen Co., Ltd.", a member's display name, a callsign
   url?: string;          // profile or homepage, when the source has one
+  id?: string;           // the source's own id for them ("groupsio:123"), by which their words can be withdrawn
 }
 
 /** A citation target: always a link a reader can follow. */

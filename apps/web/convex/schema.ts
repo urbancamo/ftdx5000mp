@@ -9,6 +9,11 @@ import { EMBED_DIMENSIONS } from "./askConfig";
 
 export const sourceKind = v.union(v.literal("manual"), v.literal("groupsio"), v.literal("web"));
 export const authority = v.union(v.literal("official"), v.literal("community"));
+/** How far a community document can be relied on (corpus Document.reliability). */
+export const reliability = v.object({ kind: v.string(), outcome: v.string(), agreeing: v.number(), caveats: v.array(v.string()) });
+/** Who wrote a chunk and where, when that is not the document's own author and link (a forum post). */
+export const chunkCite = v.object({ authorName: v.string(), url: v.string() });
+export const withdrawalKind = v.union(v.literal("document"), v.literal("author"));
 /** The document to prefer where two differ (corpus Document.defersTo). */
 export const defersTo = v.object({ title: v.string(), url: v.string() });
 
@@ -25,6 +30,11 @@ export default defineSchema({
     containerUrl: v.optional(v.string()),
     authorName: v.string(),
     authorUrl: v.optional(v.string()),
+    /** The author's id in their source, by which they can be withdrawn. */
+    authorId: v.optional(v.string()),
+    reliability: v.optional(reliability),
+    /** Manual sections a community document is about. */
+    relatesTo: v.optional(v.array(v.string())),
     path: v.array(v.string()),
     pages: v.array(v.number()),
     defersTo: v.optional(defersTo),
@@ -42,8 +52,11 @@ export default defineSchema({
     anchor: v.optional(v.string()),
     pages: v.array(v.number()),
     order: v.number(),
+    cite: v.optional(chunkCite),
+    authorId: v.optional(v.string()),
   })
     .index("by_documentId_and_order", ["documentId", "order"])
+    .index("by_authorId", ["authorId"])
     .searchIndex("search_text", { searchField: "text", filterFields: ["source", "authority", "collection"] }),
 
   // One vector per chunk, kept apart from `chunks` so keyword search does not read them.
@@ -57,6 +70,10 @@ export default defineSchema({
   })
     .index("by_chunk", ["chunk"])
     .vectorIndex("by_embedding", { vectorField: "embedding", dimensions: EMBED_DIMENSIONS, filterFields: ["source", "authority", "collection"] }),
+
+  // Threads and authors withdrawn on request: never shown, and never loaded again.
+  withdrawals: defineTable({ source: sourceKind, kind: withdrawalKind, key: v.string() })
+    .index("by_source_and_kind_and_key", ["source", "kind", "key"]),
 
   // Spend outside Ask questions (indexing runs), so every paid call is recorded.
   usageLog: defineTable({ kind: v.literal("index_embeddings"), model: v.string(), items: v.number(), tokens: v.number(), costUsd: v.number() }),

@@ -3,7 +3,7 @@ import type { ApiMessage, ApiTopic } from './client.ts';
 import { GROUP_URL } from './config.ts';
 import { cleanMessage, displayName } from './clean.ts';
 
-export interface Post { msgNum: number; author: string; callsign: string | null; created: string; likes: number; url: string; text: string }
+export interface Post { msgNum: number; userId?: number; author: string; callsign: string | null; created: string; likes: number; url: string; text: string }
 export interface Thread { topicId: number; subject: string; url: string; created: string; updated: string; hashtags: string[]; posts: Post[] }
 
 /** "Ken, WA2LBI" if the call sign is already in the name, else "Ken (WA2LBI)", else the name alone. */
@@ -21,7 +21,7 @@ export function toThread(topic: ApiTopic, messages: ApiMessage[]): Thread {
     posts: messages.flatMap((m) => {
       const c = cleanMessage(m.body, m.is_plain_text, m.name);
       if (!c.text) return [];
-      return [{ msgNum: m.msg_num, author: displayName(m.name), callsign: c.callsign, created: m.created, likes: m.num_likes, url: `${GROUP_URL}/message/${m.msg_num}`, text: c.text }];
+      return [{ msgNum: m.msg_num, userId: m.user_id, author: displayName(m.name), callsign: c.callsign, created: m.created, likes: m.num_likes, url: `${GROUP_URL}/message/${m.msg_num}`, text: c.text }];
     }),
   };
 }

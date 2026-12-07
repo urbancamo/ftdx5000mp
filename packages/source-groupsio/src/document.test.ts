@@ -3,7 +3,7 @@ import { chunkDocument } from '@ftdx5000/corpus';
 import { scrub } from './clean.ts';
 import { toDocument } from './document.ts';
 import type { Summary } from './summarise.ts';
-import type { Thread } from './thread.ts';
+import { toThread, type Thread } from './thread.ts';
 import type { Triage } from './triage.ts';
 
 // Invented members and addresses throughout: nothing here is from the group.
@@ -75,7 +75,22 @@ describe('a thread as a document', () => {
     expect(chunks[1]!.text).toContain('*160*');
   });
 
+  it('carries the member’s groups.io id with their words, so they can be withdrawn without relying on a name', () => {
+    const withIds = toDocument({ ...thread, posts: [{ ...thread.posts[0]!, userId: 501 }, thread.posts[1]!] }, triage);
+    expect(withIds.attribution.author.id).toBe('groupsio:501');
+    const cites = withIds.blocks.flatMap((b) => (b.type === 'quote' ? [b.cite!.author.id] : []));
+    expect(cites).toEqual(['groupsio:501', 'groupsio:501', undefined]);
+  });
+
   it('can do without a summary', () => {
     expect(toDocument(thread, triage).blocks[0]).toMatchObject({ type: 'heading', id: 'msg-7' });
+  });
+});
+
+describe('a message in its thread', () => {
+  it('keeps who wrote it, by id', () => {
+    const topic = { id: 1, subject: 's', created: '2026-01-01T00:00:00Z', updated: '2026-01-01T00:00:00Z', num_messages: 1, hashtags: null };
+    const message = { id: 9, msg_num: 3, topic_id: 1, subject: 's', name: 'Ann', user_id: 501, created: '2026-01-01T00:00:00Z', updated: '2026-01-01T00:00:00Z', body: 'Hello there', is_plain_text: true, num_likes: 0, is_reply: false };
+    expect(toThread(topic, [message]).posts[0]!.userId).toBe(501);
   });
 });

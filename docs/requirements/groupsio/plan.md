@@ -106,15 +106,19 @@ labelling page, `work/review.html`), `score.ts` (triage against the owner's labe
 
 ## Backend (Convex)
 
-- Tables gain what the corpus already allows: community documents in `documents`/`chunks`/`embeddings` with
-  `collection: 'groupsio-ftdx-5000'`. New fields on `documents` (optional, source-agnostic): `kind`, `outcome`,
-  `agreeing`, `withdrawn`.
+- Built (2026-12-07), tested locally, nothing yet sent to any deployment: community documents in
+  `documents`/`chunks`/`embeddings` with `collection: 'groupsio-ftdx-5000'`. New optional, source-agnostic fields:
+  `documents.reliability`, `relatesTo`, `authorId`; `chunks.cite` and `authorId`, so a search hit or citation names the
+  post's writer and links to the message. `community:load` takes community documents only;
+  `node src/upload.ts --send` (in `source-groupsio`) sends the backfill and embeds it.
 - `sourceState` table: per source, the last `msg_num`/`updated` seen, so the cron fetches only new messages and
   re-processes only topics that changed.
 - **Cron** (daily, `crons.ts`): `groupsio.sync` fetches new messages, re-cleans, re-triages and re-summarises changed
   topics, upserts, then `embedMissing`. Under its own daily budget (`INGEST_BUDGET_CENTS`) in the rate limiter.
-- **Withdrawal**: `withdrawn` on a document or an author list in `withdrawnAuthors`; search, vector hydration and Ask
-  skip them; sync never re-adds them. An internal mutation to withdraw by topic or author.
+- **Withdrawal** (built): `community:withdraw` by thread or by author deletes the words and their vectors at once and
+  records it in `withdrawals`, which every later load obeys. An author is known by their groups.io member id, not their
+  name (5 of 5,503 posts have none: those go only with their thread). A thread that lost a post also loses its summary,
+  which may repeat it.
 
 ## Retrieval and Ask
 
