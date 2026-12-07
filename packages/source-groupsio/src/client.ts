@@ -37,7 +37,8 @@ export function groupsio(key: string, opts: { pauseMs?: number } = {}) {
   }
   return {
     /** Every topic in the group. */
-    topics: () => all<ApiTopic>('gettopics', {}),
+    // Paging can return a topic twice (sticky topics, or topics updated while paging): keep each id once.
+    topics: async () => [...new Map((await all<ApiTopic>('gettopics', {})).map((t) => [t.id, t])).values()],
     /** Every message in one topic, oldest first. */
     topicMessages: async (topicId: number) =>
       (await all<ApiMessage>('gettopic', { topic_id: topicId })).sort((a, b) => a.msg_num - b.msg_num),

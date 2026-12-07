@@ -21,6 +21,7 @@ export interface Publication {
 }
 
 const YAESU: Author = { name: 'Yaesu Musen Co., Ltd.', url: 'https://www.yaesu.com' };
+const VERTEX_STANDARD: Author = { name: 'Vertex Standard Co., Ltd.', url: 'https://www.yaesu.com' };
 
 export const PUBLICATIONS: Publication[] = [
   {
@@ -50,9 +51,9 @@ export const PUBLICATIONS: Publication[] = [
     shortTitle: 'SM-5000 Station Monitor Manual',
     edition: 'EAG02X104',
     year: 2011,
-    // Its copyright line reads "Copyright 2011 VERTEX STANDARD CO., LTD." (Yaesu's trading company then); credited to
-    // Yaesu like the other manuals.
-    publisher: YAESU,
+    // Credited as its copyright line reads ("Copyright 2011 VERTEX STANDARD CO., LTD."): Vertex Standard was Yaesu's
+    // company name then, so the link goes to Yaesu.
+    publisher: VERTEX_STANDARD,
     description: 'The optional SM-5000 Station Monitor: installation, front and rear panels, the spectrum scope display modes, audio and display settings, and specifications.',
   },
 ];

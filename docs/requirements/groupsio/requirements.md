@@ -7,6 +7,9 @@ modifications, CAT and software notes) without letting it pass for Yaesu's text.
 
 ## Preconditions (blocking)
 
+Status 2026-12-06: API access confirmed. The owner is seeking the moderators' agreement and has told us to proceed on
+the assumption it will be given (recorded in `docs/CATALOG.md`); record the agreement there when it arrives.
+
 1. The group's owner or moderators agree to the archive being indexed and short excerpts quoted, with links back.
    Their agreement (who, when, any conditions) is recorded in `docs/CATALOG.md`.
 2. Access through the documented groups.io API with a member account's API key, confirmed to have

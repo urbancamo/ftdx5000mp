@@ -14,7 +14,7 @@ All PDFs and images in `docs/assets/` are stored with Git LFS.
 |---|---|---|---|---|---|---|
 | `om` | FTDX5000 Series Operating Manual (HF/50 MHz Transceiver) | Yaesu Musen Co., Ltd. | EH036H207 | © 2013 | 148 | [`FTDX5000_OM_ENG_EH036H207.pdf`](assets/FTDX5000_OM_ENG_EH036H207.pdf) |
 | `cat` | FTDX5000 Series CAT Operation Reference Book | Yaesu Musen Co., Ltd. | 1907-D | © 2019 | 20 | [`FTDX5000_CAT_OM_ENG_1907-D.pdf`](assets/FTDX5000_CAT_OM_ENG_1907-D.pdf) |
-| `sm5000` | SM-5000 Station Monitor Operating Manual | Yaesu Musen Co., Ltd. | EAG02X104 (V2-1) | © 2011 | 8 | [`SM-5000_OM_ENG_EAG02X104_V2-1.pdf`](assets/SM-5000_OM_ENG_EAG02X104_V2-1.pdf) |
+| `sm5000` | SM-5000 Station Monitor Operating Manual | Vertex Standard Co., Ltd. (Yaesu) | EAG02X104 (V2-1) | © 2011 | 8 | [`SM-5000_OM_ENG_EAG02X104_V2-1.pdf`](assets/SM-5000_OM_ENG_EAG02X104_V2-1.pdf) |
 | `scu17` | SCU-17 USB Interface Unit Instruction Manual | Yaesu Musen Co., Ltd. | EAK21X704, 1801R-ES | 2018 | 36 | [`SCU-17_EAK21X704_1801R-ES.pdf`](assets/SCU-17_EAK21X704_1801R-ES.pdf) |
 | `brochure` | FTDX5000 Series brochure (“The Answer …”) | Yaesu / Vertex Standard Co., Ltd. | — | 2010 (file date) | 16 | [`FTDX5000 Brochure.pdf`](assets/FTDX5000%20Brochure.pdf) |
 | `photo-front` | FTDX5000 with SM-5000, front view (photograph) | Unknown, probably a Yaesu press image | — | 2009-12-03 (EXIF) | — | [`FTDX5000Front_Detail2.JPG`](assets/FTDX5000Front_Detail2.JPG) |
@@ -41,9 +41,9 @@ PDF page = printed page (footer `-N-`, no running header, so `runningHeader: fal
 are figures with their labels in the alt text (panel callouts `transcribed`). Printed quirks kept: the LBWS procedure
 numbers its steps 1, 2, 4, 5, 6; “The Audio Mute feature be particularly useful”; “low base sound quality”. The
 letter-spaced “FTDX5000” in one note and the spaced edition code under the barcode (“E A G 0 2 X 1 0 4”) are accepted
-`verify` findings. The copyright line reads “Copyright 2011 VERTEX STANDARD CO., LTD.” (Yaesu's trading name then);
-like the other manuals it is credited to Yaesu Musen Co., Ltd.
-Attribution: *Yaesu Musen Co., Ltd., SM-5000 Station Monitor Operating Manual (EAG02X104), p. N.*
+`verify` findings. The copyright line reads “Copyright 2011 VERTEX STANDARD CO., LTD.”; credited as printed, to Vertex
+Standard (Yaesu's company name then; owner's decision 2026-12-06), linking to Yaesu.
+Attribution: *Vertex Standard Co., Ltd., SM-5000 Station Monitor Operating Manual (EAG02X104), p. N.*
 
 **`scu17` — SCU-17 USB Interface Unit manual.** *Status: planned.* USB interface used for CAT control and
 digital-mode audio with the FTDX5000; covers driver installation and connection. Text layer present. It covers several
@@ -70,7 +70,7 @@ moves from **candidate** to **planned**.
 | ID | Source | What it adds | Status | Notes |
 |---|---|---|---|---|
 | `yaesu-web` | Yaesu's website, FTDX5000 product and support pages | Firmware updates, errata, manual revisions, FAQ | candidate | Find the current product/support URLs; record each downloaded file here as an asset. |
-| `groupsio` | groups.io FTdx-5000 group, <https://groups.io/g/FTdx-5000> | Operating experience, CAT and software set-up, accessories, faults and fixes | candidate | Access via the documented API, <https://groups.io/api> (ALPHA), with a member account’s API key; details in [`plan.md`](requirements/convert-manual/plan.md) §4.3. Requirements and plan: [`requirements/groupsio/`](requirements/groupsio/requirements.md). API access checked 2026-12-06: 965 topics, 6,497 messages; the member account can read the archive (`archives_visible`) but not download it, so the backfill pages through the API. Still to confirm: the moderators’ agreement and the group’s guidelines (not visible to the account). Each post is attributed to its author (display name and call sign) and linked to the message. |
+| `groupsio` | groups.io FTdx-5000 group, <https://groups.io/g/FTdx-5000> | Operating experience, CAT and software set-up, accessories, faults and fixes | candidate | Access via the documented API, <https://groups.io/api> (ALPHA), with a member account’s API key; details in [`plan.md`](requirements/convert-manual/plan.md) §4.3. Requirements and plan: [`requirements/groupsio/`](requirements/groupsio/requirements.md). API access checked 2026-12-06: 965 topics, 6,497 messages; the member account can read the archive (`archives_visible`) but not download it, so the backfill pages through the API. Consent: the owner is seeking the moderators’ agreement and has instructed (2026-12-06) that work proceed on the assumption it will be given; record who agreed and any conditions here when it is. The group’s guidelines are not visible to the account: ask for them. Each post is attributed to its author (display name and call sign) and linked to the message. |
 | `other-web` | Other web pages (reviews, mods, interfacing notes) | Supplementary material | candidate | Added one at a time, each with its own entry here. |
 
 ## Adding a source

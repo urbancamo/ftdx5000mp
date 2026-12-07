@@ -24,7 +24,7 @@ describe("section pages", () => {
       await waitFor(() => expect(container.querySelector("[aria-busy]")).toBeNull(), { timeout: 5000 });
       expect(container.querySelectorAll(".prose > :not(nav, h1, .meta, footer)").length).toBeGreaterThan(0);
       expect(container.querySelector("h1")?.textContent).toBe(shortTitle(s));
-      expect(container.querySelector(".attribution")?.textContent).toContain(`Yaesu Musen Co., Ltd., ${citationTitle(pub)}`);
+      expect(container.querySelector(".attribution")?.textContent).toContain(`${pub.publisher.name}, ${citationTitle(pub)}`);
       expect(container.querySelector(".meta")?.textContent).toContain(pageRange(s.pages));
       unmount();
     }
