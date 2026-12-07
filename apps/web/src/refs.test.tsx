@@ -245,3 +245,41 @@ describe("a page reference", () => {
     expect(container.textContent).toBe("See page 122.");
   });
 });
+
+describe("other kinds of thing", () => {
+  const page = (path: string) => at(path, <RefPage />, "ref/:category/:id");
+
+  it("titles a summary with the thing’s name and what kind it is", async () => {
+    const { container } = inRouter(<RefLink span={{ start: 0, end: 8, text: "[RF PWR]", to: "control/rf-pwr" }}>[RF PWR]</RefLink>);
+    fireEvent.focus(container.querySelector("a.ref")!);
+    await waitFor(() => expect(popup()).toHaveTextContent("Control · [RF PWR] knob"), { timeout: 5000 });
+    expect(popup()).toHaveTextContent("Description · CAT command");
+  });
+
+  it("links a display icon", () => {
+    const { container } = inRouter(<Inline text="The `MONI` icon" links={[{ start: 4, end: 8, text: "MONI", to: "indication/moni" }]} />);
+    expect(container.querySelector("a.ref kbd")).toHaveTextContent("MONI");
+    expect(container.textContent).toBe("The MONI icon");
+  });
+
+  it("gathers a control: both descriptions, and the CAT command cited to the CAT reference", async () => {
+    const { container } = page("/ref/control/select");
+    await waitFor(() => expect(container.querySelectorAll(".citation")).toHaveLength(2), { timeout: 5000 });
+    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("[SELECT] knob");
+    expect(document.title).toBe("[SELECT] knob");
+    expect([...container.querySelectorAll(".citation a")].map((a) => a.getAttribute("href"))).toEqual([
+      "/library/operating-manual/front-panel-controls-7#vfo-a-select-knob",
+      "/library/operating-manual/front-panel-controls-7#vfo-b-select-knob",
+    ]);
+  });
+
+  it("keeps each source’s facts under their own citation", async () => {
+    const { container } = page("/ref/menu/143");
+    await waitFor(() => expect(screen.getByRole("heading", { name: "CAT command" })).toBeInTheDocument(), { timeout: 5000 });
+    const cat = screen.getByRole("heading", { name: "CAT command" }).closest("section")!;
+    expect(cat).toHaveTextContent("EX MENU, P1 = 143 (DIAL STEP)");
+    expect(cat.querySelector(".citation a")).toHaveAttribute("href", "/library/cat-reference/command-tables-eu-ex#ex");
+    expect(screen.getByRole("heading", { name: "In the menu list" }).closest("section")).not.toHaveTextContent("EX MENU");
+    expect(container.querySelector("h1")).toHaveTextContent("Menu item 143: TUN DIAL STP");
+  });
+});

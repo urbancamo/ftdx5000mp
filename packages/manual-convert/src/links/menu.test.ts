@@ -51,11 +51,11 @@ describe('menu items in the operating manual', () => {
 
   it('leaves other numbers alone', () => {
     for (const s of ['set this menu to 100 MHz', 'a 144 MHz transverter', 'the 1290 / AUNO choice', 'step 100 Hz']) expect(to(s)).toEqual([]);
-    expect(menu.find('Menu items (#025 ~ 029)', E).skipped).toEqual([{ text: '#025', reason: 'number without a name' }]);
+    expect(menu.find('Menu items (#025 ~ 029)', E, { section: '', code: [] }).skipped).toEqual([{ text: '#025', reason: 'number without a name' }]);
   });
 
   it('wants the whole name, and reports what looks like an item but matches none', () => {
     expect(to('143 TUN DIAL STPX')).toEqual([]);
-    expect(menu.find('“143 TUN DIAL XYZ”', E).skipped).toEqual([{ text: '143 TUN DIAL XYZ', reason: 'no item has this name' }]);
+    expect(menu.find('“143 TUN DIAL XYZ”', E, { section: '', code: [] }).skipped).toEqual([{ text: '143 TUN DIAL XYZ', reason: 'no item has this name' }]);
   });
 });

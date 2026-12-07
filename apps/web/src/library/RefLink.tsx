@@ -1,7 +1,7 @@
 import { useEffect, useId, useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { Link } from "react-router";
 import type { LinkSpan } from "@ftdx5000/corpus";
-import { bareName, labelsOf } from "./refLabels";
+import { factGroups, labelsOf, summaryTitle } from "./refLabels";
 import { useRefEntry } from "./useLinks";
 
 /** A mouse has to rest on a word to ask about it, and may slip off on the way to the summary. */
@@ -132,11 +132,11 @@ function Summary({ span, href, anchor, tapped }: {
       onMouseDown={(e) => e.preventDefault()}
     >
       <span id={title} className="ref-title">
-        {entry ? `${labels.noun} ${entry.id} · ${bareName(entry)}` : labels.noun}
+        {entry ? summaryTitle(entry) : labels.noun}
       </span>
       {span.note && <span className="ref-note">{span.note}</span>}
       {entry === undefined && <span aria-busy="true">Loading…</span>}
-      {entry && <span>{["Description", ...(entry.facts.length ? [labels.facts] : [])].join(" · ")}</span>}
+      {entry && <span>{["Description", ...factGroups(entry).map((g) => g.kind)].join(" · ")}</span>}
       {entry && sections > 0 && <span>Mentioned in {sections} {sections === 1 ? "section" : "sections"}</span>}
       <Link to={href} tabIndex={tapped ? undefined : -1}>{labels.more}</Link>
     </span>

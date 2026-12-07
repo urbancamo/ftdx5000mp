@@ -1,11 +1,11 @@
 import { useEffect } from "react";
 import { Link, useParams } from "react-router";
-import type { Place, RefEntry } from "@ftdx5000/corpus";
+import type { Place } from "@ftdx5000/corpus";
 import { citationTitle, infoById, publicationById, shortTitle } from "@ftdx5000/library/outline";
 import { BlockView } from "../library/Blocks";
 import { pageRange } from "../library/citation";
 import { excerpt } from "../library/excerpt";
-import { bareName, labelsOf } from "../library/refLabels";
+import { factGroups, labelsOf, pageTitle } from "../library/refLabels";
 import { useRefEntry } from "../library/useLinks";
 import { useSection } from "../library/useSection";
 import { NotFoundPage } from "./NotFoundPage";
@@ -17,7 +17,7 @@ export function RefPage() {
   const { category = "", id = "" } = useParams();
   const found = useRefEntry(`${category}/${id}`);
   const entry = found === "failed" ? undefined : found;
-  const title = entry ? `${labelsOf(entry.category).noun} ${entry.id}: ${bareName(entry)}` : "";
+  const title = entry ? pageTitle(entry) : "";
 
   useEffect(() => { if (title) document.title = title; }, [title]);
   useEffect(() => { window.scrollTo(0, 0); }, [category, id]);
@@ -36,16 +36,20 @@ export function RefPage() {
     <article className="prose ref-page">
       <nav className="breadcrumb" aria-label="Breadcrumb"><Link to="/library">Library</Link> › {labelsOf(entry.category).noun}</nav>
       <h1>{title}</h1>
-      <FromTheManual entry={entry} />
-      {entry.facts.length > 0 && (
-        <section>
-          <h2>{labelsOf(entry.category).factsHeading}</h2>
+      <section>
+        <h2>From the manual</h2>
+        {[entry.home, ...(entry.also ?? [])].map((at, i) => <Description key={`${at.section}#${at.anchor}`} at={at} max={i ? 10 : 20} />)}
+      </section>
+      {factGroups(entry).map((group) => (
+        <section key={group.heading}>
+          <h2>{group.heading}</h2>
           <dl className="facts">
-            {entry.facts.map((f) => <div key={`${f.label} ${f.value}`}><dt>{f.label}</dt><dd>{f.value}</dd></div>)}
+            {group.facts.map((f) => <div key={`${f.label} ${f.value}`}><dt>{f.label}</dt><dd>{f.value}</dd></div>)}
           </dl>
-          <Citation at={entry.facts[0]!.at} />
+          {[...new Map(group.facts.map((f) => [`${f.at.section}#${f.at.anchor}`, f.at])).values()]
+            .map((at) => <Citation key={`${at.section}#${at.anchor}`} at={at} />)}
         </section>
-      )}
+      ))}
       {entry.mentions.length > 0 && (
         <section className="mentions">
           <h2>Mentioned in</h2>
@@ -66,17 +70,17 @@ export function RefPage() {
   );
 }
 
-function FromTheManual({ entry }: { entry: RefEntry }) {
-  const section = useSection(entry.home.section);
-  const base = `/library/${entry.home.section.split("/")[0]}/`;
+/** One place the manual describes the thing: the words, then where they are. */
+function Description({ at, max }: { at: Place; max: number }) {
+  const section = useSection(at.section);
+  const base = `/library/${at.section.split("/")[0]}/`;
   return (
-    <section>
-      <h2>From the manual</h2>
+    <div className="ref-description">
       {section
-        ? excerpt(section.blocks, entry.home.anchor, 20).map((b, i) => <BlockView key={i} block={b} base={base} />)
+        ? excerpt(section.blocks, at.anchor, max).map((b, i) => <BlockView key={i} block={b} base={base} />)
         : <p className="muted" aria-busy="true">Loading…</p>}
-      <Citation at={entry.home} />
-    </section>
+      <Citation at={at} />
+    </div>
   );
 }
 

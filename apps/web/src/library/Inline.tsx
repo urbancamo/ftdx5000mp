@@ -20,7 +20,14 @@ function render(nodes: InlineNode[], spans: LinkSpan[], position: { at: number }
         return <TextRun key={i} text={n.text} from={from} spans={spans} />;
       }
       case "br": position.at += 1; return <br key={i} />;
-      case "code": position.at += n.text.length; return <kbd key={i} className="icon" title="Display indication">{n.text}</kbd>;
+      case "code": {
+        const from = position.at;
+        position.at += n.text.length;
+        const icon = <kbd key={i} className="icon" title="Display indication">{n.text}</kbd>;
+        // A display icon is linked whole or not at all.
+        const span = spans.find((s) => s.start === from && s.end === position.at);
+        return span ? <RefLink key={i} span={span}>{icon}</RefLink> : icon;
+      }
       case "strong": return <strong key={i}>{render(n.children, spans, position)}</strong>;
       case "em": return <em key={i}>{render(n.children, spans, position)}</em>;
     }
