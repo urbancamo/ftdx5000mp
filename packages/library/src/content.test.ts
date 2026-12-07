@@ -64,3 +64,9 @@ describe.each(sections)('%s', (file, s) => {
     expect(JSON.stringify(s.blocks)).not.toMatch(/<[a-z/][^>]*>/i);
   });
 });
+
+describe('page anchors', () => {
+  it('uses no heading id that a page anchor would take', () => {
+    expect(sections.flatMap(([, s]) => s.blocks).filter((b) => b.type === 'heading' && /^page-\d+$/.test(b.id))).toEqual([]);
+  });
+});

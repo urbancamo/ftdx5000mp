@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { Fragment, useEffect } from "react";
 import { Link, Navigate, useLocation, useParams } from "react-router";
 import type { Block } from "@ftdx5000/corpus";
 import { citationTitle, infoById, outlineOf, publicationById, shortTitle } from "@ftdx5000/library/outline";
@@ -44,7 +44,12 @@ export function SectionPage() {
           Where this differs from <Link to={info.defersTo.url}>{info.defersTo.title}</Link>, go by that: it takes precedence over this section.
         </p>
       )}
-      {section ? section.blocks.map((b, j) => <BlockView key={j} block={b} base={base} links={linksOfBlock(links, j)} id={tableId(section.blocks, j)} />) : <p className="muted" aria-busy="true">Loading…</p>}
+      {section ? section.blocks.map((b, j) => (
+        <Fragment key={j}>
+          {b.page !== undefined && b.page !== section.blocks[j - 1]?.page && <span id={`page-${b.page}`} className="page-start" />}
+          <BlockView block={b} base={base} links={linksOfBlock(links, j)} id={tableId(section.blocks, j)} />
+        </Fragment>
+      )) : <p className="muted" aria-busy="true">Loading…</p>}
       <footer className="attribution">
         <p>
           Source: <a href={info.attribution.author.url} rel="noopener">{info.attribution.author.name}</a>, {citationTitle(pub)}, {pageRange(info.pages)}.

@@ -1,4 +1,5 @@
 import type { Block, SectionLinks } from "@ftdx5000/corpus";
+import { Link } from "react-router";
 import { Inline } from "./Inline";
 
 const NOTE_TONE: Record<string, string> = { tip: "note-tip", note: "note-note", caution: "note-caution", warning: "note-warning" };
@@ -15,7 +16,7 @@ export function BlockView({ block: b, base, links, id }: { block: Block; base: s
       return (
         <H id={b.id} className="heading">
           <Inline text={b.text} />
-          <a href={`#${b.id}`} className="anchor" aria-label="Link to this heading">#</a>
+          <Link to={`#${b.id}`} className="anchor" aria-label="Link to this heading">#</Link>
         </H>
       );
     }

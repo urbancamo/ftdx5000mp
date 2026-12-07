@@ -1,5 +1,7 @@
 import { act, fireEvent, render, waitFor } from "@testing-library/react";
 import { createMemoryRouter, RouterProvider } from "react-router";
+import { linkText } from "@ftdx5000/corpus";
+import { LIBRARY } from "@ftdx5000/library";
 import { SectionPage } from "./pages/SectionPage";
 
 const SECTION = "/library/operating-manual/front-panel-controls-1";
@@ -15,6 +17,10 @@ describe("the reading position", () => {
     Element.prototype.scrollIntoView = function (this: Element) { scrolledTo.push(this.id); };
     scrollY(0);
   });
+
+  const openAt = async (path: string) => render(<RouterProvider router={createMemoryRouter(
+    [{ path: "library/:pub/:slug", element: <SectionPage /> }], { initialEntries: [path] },
+  )} />);
 
   const scrollY = (y: number) => Object.defineProperty(window, "scrollY", { configurable: true, value: y });
 
@@ -58,6 +64,33 @@ describe("the reading position", () => {
     const { go } = await open(SECTION);
     await go(`${SECTION}#phones-jack`);
     await go(`${SECTION}#phones-jack`);
+    expect(scrolledTo.filter((id) => id === "phones-jack")).toHaveLength(2);
+  });
+
+  it("marks where each printed page begins", async () => {
+    const { container } = await openAt("/library/operating-manual/basic-operation");
+    const section = LIBRARY.find((x) => x.id === "operating-manual/basic-operation")!;
+    const pages = [...new Set(section.blocks.map((b) => b.page))];
+    await waitFor(() => expect(container.querySelectorAll(".page-start").length).toBeGreaterThan(0), { timeout: 5000 });
+    expect([...container.querySelectorAll(".page-start")].map((e) => e.id)).toEqual(pages.map((n) => `page-${n}`));
+    // The anchor sits just before the first block of its page.
+    const first = section.blocks.find((b) => b.page === 39)!;
+    expect(container.querySelector("#page-39")!.nextElementSibling!.textContent).toContain(
+      linkText(first.type === "heading" || first.type === "p" ? first.text : first.type === "list" ? first.items[0]! : ""));
+  });
+
+  it("opens at the top when the section has no such page", async () => {
+    const { container } = await openAt(`${SECTION}#page-999`);
+    await waitFor(() => expect(container.querySelector("#cat-indicator")).not.toBeNull(), { timeout: 5000 });
+    expect(scrollTo).toHaveBeenLastCalledWith(0, 0);
+    expect(scrolledTo).toEqual([]);
+  });
+
+  it("jumps to a heading from its own # link every time", async () => {
+    const { container } = await open(SECTION);
+    const hashLink = container.querySelector<HTMLAnchorElement>("#phones-jack a.anchor")!;
+    await act(async () => { fireEvent.click(hashLink); });
+    await act(async () => { fireEvent.click(hashLink); });
     expect(scrolledTo.filter((id) => id === "phones-jack")).toHaveLength(2);
   });
 });

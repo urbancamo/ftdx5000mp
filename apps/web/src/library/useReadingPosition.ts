@@ -10,21 +10,23 @@ const positions = new Map<string, number>();
  * arrives after the navigation.
  */
 export function useReadingPosition(ready: boolean): void {
-  const { key, hash } = useLocation();
+  const { key, pathname, hash } = useLocation();
+  // Entries the router did not make all share the key "default", so the address is part of the name.
+  const entry = `${key} ${pathname}${hash}`;
   const type = useNavigationType();
 
   // A layout effect, so the listener is gone before a shorter next page can move the window and overwrite the place.
   useLayoutEffect(() => {
     if (!ready) return;
     window.history.scrollRestoration = "manual";
-    const held = type === "POP" ? positions.get(key) : undefined;
+    const held = type === "POP" ? positions.get(entry) : undefined;
     const target = hash ? document.getElementById(decodeURIComponent(hash.slice(1))) : null;
     if (held !== undefined) window.scrollTo(0, held);
     else if (target) target.scrollIntoView();
     else window.scrollTo(0, 0);
 
-    const keep = () => { positions.set(key, window.scrollY); };
+    const keep = () => { positions.set(entry, window.scrollY); };
     window.addEventListener("scroll", keep);
     return () => window.removeEventListener("scroll", keep);
-  }, [ready, key, hash, type]);
+  }, [ready, entry, hash, type]);
 }
