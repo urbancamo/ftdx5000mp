@@ -60,7 +60,9 @@ ignored `work/` folders. Update it or delete it once it is out of date.
   "matters less"). Holding Ask more strictly to the text for procedures is an open question.
 - "All assets should be available as a separate downloadable item" (the requirements): only the service manual's PDF
   is offered so far.
-- The exploded views and all diagrams are converted (2026-12-07, not yet released): see "Stage 2" in the plan.
+- The exploded views, all diagrams and a parts layout page per board are live (`v0.11.0`, 2026-12-07): see "Stage 2" in
+  the plan. Not separately reviewed. Left open: parts layout images keep the printed title and footer; the DVS layout is
+  shown in grey; some contents page ranges span pages shown elsewhere; parts lists are not in the contents.
 - Not agreed yet: finding parts on the schematics (parked), exact positions on boards, following connections.
 
 ## groups.io work (`packages/source-groupsio`, plan in `docs/requirements/groupsio/plan.md`)
