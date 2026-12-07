@@ -127,7 +127,12 @@ a.ref:hover, a.ref:focus-visible { color: var(--link); text-decoration-style: so
 .ref-summary > * { display: block; margin-top: 0.3rem; }
 .ref-summary .ref-title { margin-top: 0; font-weight: 700; }
 .ref-summary .ref-note { color: var(--muted); border-left: 3px solid var(--accent); padding-left: 0.5rem; }
+.ref-page .facts { margin: 0.6rem 0; }
+.ref-page .facts > div { display: grid; grid-template-columns: 11rem 1fr; gap: 0.75rem; padding: 0.3rem 0; border-bottom: 1px solid var(--border); }
+.ref-page .facts dt { font-weight: 650; }
+.ref-page .citation { color: var(--muted); font-size: 0.875rem; }
 @media (max-width: 600px) {
+  .ref-page .facts > div { grid-template-columns: 1fr; gap: 0; }
   .ref-summary { top: auto; left: 8px; right: 8px; bottom: 8px; width: auto; }
 }
 kbd.icon {

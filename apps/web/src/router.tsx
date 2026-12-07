@@ -6,6 +6,7 @@ import { LibraryPage } from "./pages/LibraryPage";
 import { PublicationPage } from "./pages/PublicationPage";
 import { PartsPage, PartsUnitPage } from "./pages/PartsPage";
 import { PartPage } from "./pages/PartPage";
+import { RefPage } from "./pages/RefPage";
 import { SearchPage } from "./pages/SearchPage";
 import { AskPage } from "./pages/AskPage";
 import { AboutPage } from "./pages/AboutPage";
@@ -23,6 +24,7 @@ export const routes: RouteObject[] = [
       { path: "parts", element: <PartsPage /> },
       { path: "parts/:unit", element: <PartsUnitPage /> },
       { path: "parts/:unit/:ref", element: <PartPage /> },
+      { path: "ref/:category/:id", element: <RefPage /> },
       { path: "search", element: <SearchPage /> },
       { path: "ask", element: <AskPage /> },
       { path: "about", element: <AboutPage /> },

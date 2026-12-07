@@ -3,6 +3,8 @@ import { RefLink } from "./library/RefLink";
 import { createMemoryRouter, RouterProvider } from "react-router";
 import { Inline } from "./library/Inline";
 import { SectionPage } from "./pages/SectionPage";
+import { RefPage } from "./pages/RefPage";
+import { routes } from "./router";
 
 // The record loads normally unless a test says it cannot.
 const record = vi.hoisted(() => ({ fails: false }));
@@ -100,5 +102,31 @@ describe("the summary of a linked item", () => {
     if (how === "mouse") fireEvent.pointerDown(link, { pointerType: "mouse" });
     fireEvent.click(link);
     await waitFor(() => expect(router.state.location.pathname).toBe("/ref/menu/143"));
+  });
+});
+
+describe("the page that gathers an item", () => {
+  const page = (path: string) => at(path, <RefPage />, "ref/:category/:id");
+
+  it("gathers the description, menu list entry and mentions, each cited", async () => {
+    const { container } = page("/ref/menu/143");
+    await waitFor(() => expect(container.textContent).toContain("Setting of the Tuning Dial knob"), { timeout: 5000 });
+    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Menu item 143: TUN DIAL STP");
+    expect(document.title).toBe("Menu item 143: TUN DIAL STP");
+    expect(screen.getByRole("heading", { name: "In the menu list" })).toBeInTheDocument();
+    expect(container.querySelector("dl")).toHaveTextContent("1Hz / 5Hz / 10Hz");
+    expect(container.querySelector('a[href="/library/operating-manual/menu-groups-5#menu-143"]')).not.toBeNull();
+    expect(container.textContent!.match(/Yaesu Musen Co\., Ltd\./g)!.length).toBeGreaterThanOrEqual(2);
+    expect(container.querySelector('.mentions a[href^="/library/operating-manual/front-panel-controls-4"]')).not.toBeNull();
+    expect(container.querySelector("a.ref")).toBeNull();
+  });
+
+  it("has its route", () => {
+    expect(routes[0]!.children!.map((r) => r.path)).toContain("ref/:category/:id");
+  });
+
+  it.each(["/ref/menu/999", "/ref/nothing/1"])("says Not found for %s", async (path) => {
+    page(path);
+    expect(await screen.findByRole("heading", { name: "Page not found" }, { timeout: 5000 })).toBeInTheDocument();
   });
 });
