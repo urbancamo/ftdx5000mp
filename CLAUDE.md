@@ -43,11 +43,12 @@ A pnpm + Turborepo monorepo, the same framework as `~/code/sorcerers-cave`:
 - The service manual's parts lists and board layouts are not sections: `content/technical-supplement/parts` and
   `layouts` (from `manual-convert/src/parts.ts` and `layouts.ts`), types in `@ftdx5000/library/parts`, pages under
   `/parts`. See `docs/requirements/convert-manual/service-manual-plan.md` (published with its PDF by the owner's decision, 2026-12-07).
-- Links from names in the operating manual's text (so far menu items; `docs/requirements/hyperlink/`) are a record
+- Links from names in the operating manual's text (so far menu items and page references; `docs/requirements/hyperlink/`) are a record
   beside the content, never markup inside it: `manual-convert/src/links/` finds them (one `Category` per kind of thing,
   spellings and exceptions by hand) and `build-links` writes `packages/library/links/` (read `report.txt` and its diff).
   Run it after changing library content; a test fails if the committed record is stale. The site draws links and the
-  `/ref/<category>/<id>` pages from it. A missing link is better than a wrong one.
+  `/ref/<category>/<id>` pages from it; a span with an `href` (a page reference) is a plain link to `#page-<N>`, an anchor
+  every section has where each printed page begins. A missing link is better than a wrong one.
 - Future source adapters go in their own packages (e.g. `packages/source-groupsio`), each producing corpus `Document`s.
 - `docs/` — `requirements/<topic>/` (requirements + plan per piece of work), `specs/`, `assets/`, `deployment/`
   (Vercel + Convex, `pnpm release`; see `docs/deployment/README.md`).

@@ -3,6 +3,7 @@
 Status: **approved by the owner on 2026-12-07**, including linking by name where the manual's numbers are wrong. The owner's brief is
 [`../convert-manual/hyperlink.md`](../convert-manual/hyperlink.md). The plan for stage 1 is [`plan.md`](plan.md).
 Stage 1 (menu items) was released in `v0.5.0` on 2026-12-07.
+Stage 2 (page references) is built on branch `hyperlinks-pages`, not released ([plan](plan-stage-2.md)).
 
 ## Intent
 
@@ -33,7 +34,7 @@ jack, an accessory, later a part) can see what the library holds about it, and g
 | Stage | Category | About how many mentions | The link leads to |
 |---|---|---|---|
 | 1 | Menu items (`143 TUN DIAL STP`) | 260 | The item's own description (all 177 have a heading) and its row in the menu list |
-| 2 | Page references (“See page 122”) | 66 | The section holding that printed page; no summary or gathered page |
+| 2 | Page references (“See page 122”) | 66 | Where that printed page begins; no summary or gathered page. Every reference is linked |
 | 3 | Controls and switches | 950 | The control's description in the front-panel or other sections |
 | 4 | Connectors and jacks | 65 | Rear-panel and front-panel descriptions and pinouts |
 | 5 | Accessories (FH-2, DMU-2000, …) | 80 | What the publications say about the accessory |
@@ -50,13 +51,15 @@ Counts are rough pattern matches. Each stage is released on its own, and is usef
 ## What the reader gets
 
 - **In the text:** a quiet underline, distinct from ordinary links. Only the **first mention under each heading** is
-  linked. No links in headings, in a thing's own description, or inside another link. In a list of menu items, each
+  linked (page references excepted: each is an instruction to go somewhere, so all are linked). No links in headings, in a thing's own description, or inside another link. In a list of menu items, each
   row's own item is linked.
 - **Summary:** the thing's name, which kinds of information exist, and how many sections mention it. It opens on hover
   and on keyboard focus, and closes with Escape. On touch screens, where there is no hover, the first tap opens the
   summary and the summary holds the way on. Screen readers hear a site note with the link itself; a summary shown by
   hover or focus is hidden from them and out of the Tab order (following the link gives the same), one opened by a tap
   is not.
+- **Coming back:** Back returns to the place the reader left, and figures hold their space while loading so that a jump
+  to a page or heading stays put.
 - **Gathered page** (`/ref/<category>/<id>`): the manual's own description (excerpted, cited and linked), other facts
   from any publication (menu values and default, pinouts, CAT command, each cited), and every section that mentions it.
   The site adds headings that organise the page, and no claims of its own.
