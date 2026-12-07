@@ -1,0 +1,146 @@
+{
+ "4:items.2": [
+  {
+   "start": 22,
+   "end": 30,
+   "text": "[1(1.8)]",
+   "to": "control/band"
+  },
+  {
+   "start": 32,
+   "end": 40,
+   "text": "[2(3.5)]",
+   "to": "control/band"
+  },
+  {
+   "start": 46,
+   "end": 52,
+   "text": "[3(7)]",
+   "to": "control/band"
+  }
+ ],
+ "4:items.3": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "6:items.2": [
+  {
+   "start": 22,
+   "end": 30,
+   "text": "[1(1.8)]",
+   "to": "control/band"
+  },
+  {
+   "start": 32,
+   "end": 40,
+   "text": "[2(3.5)]",
+   "to": "control/band"
+  },
+  {
+   "start": 46,
+   "end": 52,
+   "text": "[3(7)]",
+   "to": "control/band"
+  }
+ ],
+ "6:items.3": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "9:items.0": [
+  {
+   "start": 52,
+   "end": 57,
+   "text": "ANT 1",
+   "to": "connector/ant"
+  }
+ ],
+ "9:items.1": [
+  {
+   "start": 57,
+   "end": 59,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ],
+ "9:items.2": [
+  {
+   "start": 11,
+   "end": 19,
+   "text": "[RF PWR]",
+   "to": "control/rf-pwr"
+  }
+ ],
+ "9:items.4": [
+  {
+   "start": 22,
+   "end": 30,
+   "text": "[1(1.8)]",
+   "to": "control/band"
+  },
+  {
+   "start": 32,
+   "end": 40,
+   "text": "[2(3.5)]",
+   "to": "control/band"
+  },
+  {
+   "start": 46,
+   "end": 52,
+   "text": "[3(7)]",
+   "to": "control/band"
+  }
+ ],
+ "9:items.5": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "11:items.0": [
+  {
+   "start": 12,
+   "end": 20,
+   "text": "DMU-2000",
+   "to": "accessory/dmu-2000"
+  }
+ ],
+ "11:items.3": [
+  {
+   "start": 22,
+   "end": 30,
+   "text": "[1(1.8)]",
+   "to": "control/band"
+  },
+  {
+   "start": 32,
+   "end": 40,
+   "text": "[2(3.5)]",
+   "to": "control/band"
+  },
+  {
+   "start": 46,
+   "end": 52,
+   "text": "[3(7)]",
+   "to": "control/band"
+  }
+ ],
+ "11:items.4": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ]
+}

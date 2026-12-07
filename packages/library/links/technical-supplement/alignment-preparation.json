@@ -1,0 +1,18 @@
+{
+ "8:items.10": [
+  {
+   "start": 0,
+   "end": 8,
+   "text": "DMU-2000",
+   "to": "accessory/dmu-2000"
+  }
+ ],
+ "10:text": [
+  {
+   "start": 71,
+   "end": 76,
+   "text": "ANT 1",
+   "to": "connector/ant"
+  }
+ ]
+}

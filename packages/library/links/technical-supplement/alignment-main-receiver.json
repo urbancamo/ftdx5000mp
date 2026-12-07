@@ -1,0 +1,994 @@
+{
+ "2:items.0": [
+  {
+   "start": 41,
+   "end": 46,
+   "text": "[IPO]",
+   "to": "control/ipo"
+  },
+  {
+   "start": 60,
+   "end": 65,
+   "text": "[ATT]",
+   "to": "control/att"
+  },
+  {
+   "start": 97,
+   "end": 104,
+   "text": "[R.FLT]",
+   "to": "control/r-flt"
+  },
+  {
+   "start": 118,
+   "end": 123,
+   "text": "[AGC]",
+   "to": "control/agc"
+  },
+  {
+   "start": 137,
+   "end": 146,
+   "text": "[RF GAIN]",
+   "to": "control/rf-gain"
+  },
+  {
+   "start": 169,
+   "end": 175,
+   "text": "[MODE]",
+   "to": "control/mode"
+  },
+  {
+   "start": 184,
+   "end": 186,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ],
+ "2:items.2": [
+  {
+   "start": 22,
+   "end": 30,
+   "text": "[1(1.8)]",
+   "to": "control/band"
+  },
+  {
+   "start": 32,
+   "end": 40,
+   "text": "[2(3.5)]",
+   "to": "control/band"
+  },
+  {
+   "start": 46,
+   "end": 52,
+   "text": "[3(7)]",
+   "to": "control/band"
+  }
+ ],
+ "2:items.3": [
+  {
+   "start": 62,
+   "end": 70,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 119,
+   "end": 127,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "4:items.0": [
+  {
+   "start": 22,
+   "end": 28,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
+ "6:items.0": [
+  {
+   "start": 41,
+   "end": 46,
+   "text": "[IPO]",
+   "to": "control/ipo"
+  },
+  {
+   "start": 60,
+   "end": 65,
+   "text": "[ATT]",
+   "to": "control/att"
+  },
+  {
+   "start": 97,
+   "end": 104,
+   "text": "[R.FLT]",
+   "to": "control/r-flt"
+  },
+  {
+   "start": 118,
+   "end": 123,
+   "text": "[AGC]",
+   "to": "control/agc"
+  },
+  {
+   "start": 137,
+   "end": 146,
+   "text": "[RF GAIN]",
+   "to": "control/rf-gain"
+  }
+ ],
+ "8:items.0": [
+  {
+   "start": 41,
+   "end": 46,
+   "text": "[IPO]",
+   "to": "control/ipo"
+  },
+  {
+   "start": 60,
+   "end": 65,
+   "text": "[ATT]",
+   "to": "control/att"
+  },
+  {
+   "start": 97,
+   "end": 102,
+   "text": "[AGC]",
+   "to": "control/agc"
+  },
+  {
+   "start": 116,
+   "end": 125,
+   "text": "[RF GAIN]",
+   "to": "control/rf-gain"
+  },
+  {
+   "start": 148,
+   "end": 154,
+   "text": "[MODE]",
+   "to": "control/mode"
+  }
+ ],
+ "8:items.2": [
+  {
+   "start": 58,
+   "end": 64,
+   "text": "EXT SP",
+   "to": "connector/ext-spkr"
+  }
+ ],
+ "8:items.3": [
+  {
+   "start": 40,
+   "end": 45,
+   "text": "ANT 1",
+   "to": "connector/ant"
+  }
+ ],
+ "8:items.4": [
+  {
+   "start": 60,
+   "end": 67,
+   "text": "[R.FLT]",
+   "to": "control/r-flt"
+  }
+ ],
+ "8:items.6": [
+  {
+   "start": 60,
+   "end": 67,
+   "text": "[R.FLT]",
+   "to": "control/r-flt"
+  }
+ ],
+ "8:items.8": [
+  {
+   "start": 61,
+   "end": 68,
+   "text": "[R.FLT]",
+   "to": "control/r-flt"
+  }
+ ],
+ "10:items.0": [
+  {
+   "start": 41,
+   "end": 46,
+   "text": "[IPO]",
+   "to": "control/ipo"
+  },
+  {
+   "start": 60,
+   "end": 65,
+   "text": "[ATT]",
+   "to": "control/att"
+  },
+  {
+   "start": 97,
+   "end": 104,
+   "text": "[R.FLT]",
+   "to": "control/r-flt"
+  },
+  {
+   "start": 118,
+   "end": 123,
+   "text": "[AGC]",
+   "to": "control/agc"
+  },
+  {
+   "start": 137,
+   "end": 146,
+   "text": "[RF GAIN]",
+   "to": "control/rf-gain"
+  }
+ ],
+ "10:items.2": [
+  {
+   "start": 72,
+   "end": 78,
+   "text": "EXT SP",
+   "to": "connector/ext-spkr"
+  }
+ ],
+ "10:items.3": [
+  {
+   "start": 40,
+   "end": 45,
+   "text": "ANT 1",
+   "to": "connector/ant"
+  }
+ ],
+ "10:items.4": [
+  {
+   "start": 61,
+   "end": 68,
+   "text": "[R.FLT]",
+   "to": "control/r-flt"
+  }
+ ],
+ "11:items.1": [
+  {
+   "start": 57,
+   "end": 59,
+   "text": "AM",
+   "to": "mode/am"
+  },
+  {
+   "start": 78,
+   "end": 81,
+   "text": "IPO",
+   "to": "feature/ipo"
+  },
+  {
+   "start": 108,
+   "end": 113,
+   "text": "[IPO]",
+   "to": "control/ipo"
+  }
+ ],
+ "11:items.2": [
+  {
+   "start": 60,
+   "end": 67,
+   "text": "[R.FLT]",
+   "to": "control/r-flt"
+  },
+  {
+   "start": 118,
+   "end": 123,
+   "text": "[IPO]",
+   "to": "control/ipo"
+  }
+ ],
+ "13:text": [
+  {
+   "start": 0,
+   "end": 13,
+   "text": "Noise Blanker",
+   "to": "feature/noise-blanker"
+  }
+ ],
+ "14:items.0": [
+  {
+   "start": 41,
+   "end": 46,
+   "text": "[IPO]",
+   "to": "control/ipo"
+  },
+  {
+   "start": 60,
+   "end": 65,
+   "text": "[ATT]",
+   "to": "control/att"
+  },
+  {
+   "start": 78,
+   "end": 85,
+   "text": "[R.FLT]",
+   "to": "control/r-flt"
+  },
+  {
+   "start": 99,
+   "end": 104,
+   "text": "[AGC]",
+   "to": "control/agc"
+  },
+  {
+   "start": 118,
+   "end": 122,
+   "text": "[NB]",
+   "to": "control/nb-switch"
+  },
+  {
+   "start": 167,
+   "end": 171,
+   "text": "[NB]",
+   "to": "control/nb-knob"
+  },
+  {
+   "start": 190,
+   "end": 199,
+   "text": "[RF GAIN]",
+   "to": "control/rf-gain"
+  },
+  {
+   "start": 222,
+   "end": 227,
+   "text": "[VRF]",
+   "to": "control/vrf"
+  }
+ ],
+ "14:items.3": [
+  {
+   "start": 40,
+   "end": 45,
+   "text": "ANT 1",
+   "to": "connector/ant"
+  }
+ ],
+ "14:items.5": [
+  {
+   "start": 37,
+   "end": 41,
+   "text": "[NB]",
+   "to": "control/nb-switch"
+  }
+ ],
+ "16:items.0": [
+  {
+   "start": 41,
+   "end": 46,
+   "text": "[IPO]",
+   "to": "control/ipo"
+  },
+  {
+   "start": 60,
+   "end": 65,
+   "text": "[ATT]",
+   "to": "control/att"
+  },
+  {
+   "start": 78,
+   "end": 85,
+   "text": "[R.FLT]",
+   "to": "control/r-flt"
+  },
+  {
+   "start": 99,
+   "end": 104,
+   "text": "[AGC]",
+   "to": "control/agc"
+  },
+  {
+   "start": 118,
+   "end": 127,
+   "text": "[RF GAIN]",
+   "to": "control/rf-gain"
+  },
+  {
+   "start": 150,
+   "end": 155,
+   "text": "[VRF]",
+   "to": "control/vrf"
+  }
+ ],
+ "16:items.2": [
+  {
+   "start": 58,
+   "end": 64,
+   "text": "EXT SP",
+   "to": "connector/ext-spkr"
+  }
+ ],
+ "16:items.3": [
+  {
+   "start": 40,
+   "end": 45,
+   "text": "ANT 1",
+   "to": "connector/ant"
+  }
+ ],
+ "18:items.0": [
+  {
+   "start": 52,
+   "end": 67,
+   "text": "109 RGEN IF OUT",
+   "to": "menu/109"
+  },
+  {
+   "start": 77,
+   "end": 82,
+   "text": "[IPO]",
+   "to": "control/ipo"
+  },
+  {
+   "start": 96,
+   "end": 101,
+   "text": "[ATT]",
+   "to": "control/att"
+  },
+  {
+   "start": 114,
+   "end": 121,
+   "text": "[R.FLT]",
+   "to": "control/r-flt"
+  },
+  {
+   "start": 135,
+   "end": 140,
+   "text": "[AGC]",
+   "to": "control/agc"
+  },
+  {
+   "start": 154,
+   "end": 163,
+   "text": "[RF GAIN]",
+   "to": "control/rf-gain"
+  },
+  {
+   "start": 186,
+   "end": 191,
+   "text": "[VRF]",
+   "to": "control/vrf"
+  }
+ ],
+ "20:items.0": [
+  {
+   "start": 41,
+   "end": 46,
+   "text": "[IPO]",
+   "to": "control/ipo"
+  },
+  {
+   "start": 60,
+   "end": 65,
+   "text": "[ATT]",
+   "to": "control/att"
+  },
+  {
+   "start": 78,
+   "end": 85,
+   "text": "[R.FLT]",
+   "to": "control/r-flt"
+  },
+  {
+   "start": 99,
+   "end": 104,
+   "text": "[AGC]",
+   "to": "control/agc"
+  },
+  {
+   "start": 118,
+   "end": 127,
+   "text": "[RF GAIN]",
+   "to": "control/rf-gain"
+  },
+  {
+   "start": 150,
+   "end": 155,
+   "text": "[VRF]",
+   "to": "control/vrf"
+  }
+ ],
+ "20:items.3": [
+  {
+   "start": 40,
+   "end": 45,
+   "text": "ANT 1",
+   "to": "connector/ant"
+  }
+ ],
+ "22:items.0": [
+  {
+   "start": 65,
+   "end": 70,
+   "text": "[IPO]",
+   "to": "control/ipo"
+  },
+  {
+   "start": 84,
+   "end": 89,
+   "text": "[ATT]",
+   "to": "control/att"
+  },
+  {
+   "start": 102,
+   "end": 109,
+   "text": "[R.FLT]",
+   "to": "control/r-flt"
+  },
+  {
+   "start": 123,
+   "end": 128,
+   "text": "[AGC]",
+   "to": "control/agc"
+  },
+  {
+   "start": 142,
+   "end": 151,
+   "text": "[RF GAIN]",
+   "to": "control/rf-gain"
+  },
+  {
+   "start": 193,
+   "end": 199,
+   "text": "[MODE]",
+   "to": "control/mode"
+  }
+ ],
+ "22:items.1": [
+  {
+   "start": 40,
+   "end": 45,
+   "text": "ANT 1",
+   "to": "connector/ant"
+  }
+ ],
+ "22:items.2": [
+  {
+   "start": 22,
+   "end": 30,
+   "text": "[1(1.8)]",
+   "to": "control/band"
+  },
+  {
+   "start": 32,
+   "end": 40,
+   "text": "[2(3.5)]",
+   "to": "control/band"
+  },
+  {
+   "start": 46,
+   "end": 52,
+   "text": "[3(7)]",
+   "to": "control/band"
+  }
+ ],
+ "22:items.3": [
+  {
+   "start": 62,
+   "end": 70,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 186,
+   "end": 194,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "24:items.0": [
+  {
+   "start": 22,
+   "end": 28,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
+ "26:items.0": [
+  {
+   "start": 41,
+   "end": 46,
+   "text": "[IPO]",
+   "to": "control/ipo"
+  },
+  {
+   "start": 60,
+   "end": 65,
+   "text": "[ATT]",
+   "to": "control/att"
+  },
+  {
+   "start": 78,
+   "end": 85,
+   "text": "[R.FLT]",
+   "to": "control/r-flt"
+  },
+  {
+   "start": 100,
+   "end": 105,
+   "text": "[AGC]",
+   "to": "control/agc"
+  },
+  {
+   "start": 119,
+   "end": 126,
+   "text": "[PITCH]",
+   "to": "control/pitch"
+  },
+  {
+   "start": 140,
+   "end": 149,
+   "text": "[RF GAIN]",
+   "to": "control/rf-gain"
+  },
+  {
+   "start": 191,
+   "end": 197,
+   "text": "[MODE]",
+   "to": "control/mode"
+  }
+ ],
+ "26:items.1": [
+  {
+   "start": 58,
+   "end": 64,
+   "text": "EXT SP",
+   "to": "connector/ext-spkr"
+  }
+ ],
+ "26:items.2": [
+  {
+   "start": 40,
+   "end": 45,
+   "text": "ANT 1",
+   "to": "connector/ant"
+  }
+ ],
+ "26:items.4": [
+  {
+   "start": 22,
+   "end": 30,
+   "text": "[1(1.8)]",
+   "to": "control/band"
+  },
+  {
+   "start": 32,
+   "end": 40,
+   "text": "[2(3.5)]",
+   "to": "control/band"
+  },
+  {
+   "start": 46,
+   "end": 52,
+   "text": "[3(7)]",
+   "to": "control/band"
+  }
+ ],
+ "26:items.5": [
+  {
+   "start": 16,
+   "end": 25,
+   "text": "[AF GAIN]",
+   "to": "control/af-gain"
+  }
+ ],
+ "26:items.6": [
+  {
+   "start": 62,
+   "end": 70,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 186,
+   "end": 194,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "28:items.0": [
+  {
+   "start": 22,
+   "end": 28,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
+ "30:items.0": [
+  {
+   "start": 41,
+   "end": 46,
+   "text": "[IPO]",
+   "to": "control/ipo"
+  },
+  {
+   "start": 60,
+   "end": 65,
+   "text": "[ATT]",
+   "to": "control/att"
+  },
+  {
+   "start": 78,
+   "end": 85,
+   "text": "[R.FLT]",
+   "to": "control/r-flt"
+  },
+  {
+   "start": 100,
+   "end": 105,
+   "text": "[AGC]",
+   "to": "control/agc"
+  },
+  {
+   "start": 119,
+   "end": 128,
+   "text": "[RF GAIN]",
+   "to": "control/rf-gain"
+  }
+ ],
+ "30:items.1": [
+  {
+   "start": 40,
+   "end": 45,
+   "text": "ANT 1",
+   "to": "connector/ant"
+  }
+ ],
+ "30:items.3": [
+  {
+   "start": 22,
+   "end": 30,
+   "text": "[1(1.8)]",
+   "to": "control/band"
+  },
+  {
+   "start": 32,
+   "end": 40,
+   "text": "[2(3.5)]",
+   "to": "control/band"
+  },
+  {
+   "start": 46,
+   "end": 52,
+   "text": "[3(7)]",
+   "to": "control/band"
+  }
+ ],
+ "30:items.4": [
+  {
+   "start": 62,
+   "end": 70,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 174,
+   "end": 182,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 250,
+   "end": 255,
+   "text": "[ENT]",
+   "to": "control/band"
+  }
+ ],
+ "32:items.0": [
+  {
+   "start": 22,
+   "end": 28,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
+ "34:items.0": [
+  {
+   "start": 41,
+   "end": 46,
+   "text": "[IPO]",
+   "to": "control/ipo"
+  },
+  {
+   "start": 60,
+   "end": 65,
+   "text": "[ATT]",
+   "to": "control/att"
+  },
+  {
+   "start": 78,
+   "end": 85,
+   "text": "[R.FLT]",
+   "to": "control/r-flt"
+  },
+  {
+   "start": 100,
+   "end": 105,
+   "text": "[AGC]",
+   "to": "control/agc"
+  },
+  {
+   "start": 119,
+   "end": 128,
+   "text": "[RF GAIN]",
+   "to": "control/rf-gain"
+  }
+ ],
+ "34:items.1": [
+  {
+   "start": 38,
+   "end": 43,
+   "text": "ANT 1",
+   "to": "connector/ant"
+  }
+ ],
+ "34:items.3": [
+  {
+   "start": 22,
+   "end": 30,
+   "text": "[1(1.8)]",
+   "to": "control/band"
+  },
+  {
+   "start": 32,
+   "end": 40,
+   "text": "[2(3.5)]",
+   "to": "control/band"
+  },
+  {
+   "start": 46,
+   "end": 52,
+   "text": "[3(7)]",
+   "to": "control/band"
+  }
+ ],
+ "34:items.4": [
+  {
+   "start": 62,
+   "end": 70,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 174,
+   "end": 182,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 250,
+   "end": 255,
+   "text": "[ENT]",
+   "to": "control/band"
+  }
+ ],
+ "37:items.0": [
+  {
+   "start": 22,
+   "end": 28,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
+ "38:text": [
+  {
+   "start": 0,
+   "end": 2,
+   "text": "FM",
+   "to": "mode/fm"
+  }
+ ],
+ "39:items.0": [
+  {
+   "start": 41,
+   "end": 46,
+   "text": "[IPO]",
+   "to": "control/ipo"
+  },
+  {
+   "start": 60,
+   "end": 65,
+   "text": "[ATT]",
+   "to": "control/att"
+  },
+  {
+   "start": 78,
+   "end": 85,
+   "text": "[R.FLT]",
+   "to": "control/r-flt"
+  },
+  {
+   "start": 101,
+   "end": 106,
+   "text": "[AGC]",
+   "to": "control/agc"
+  },
+  {
+   "start": 120,
+   "end": 129,
+   "text": "[RF GAIN]",
+   "to": "control/rf-gain"
+  }
+ ],
+ "39:items.1": [
+  {
+   "start": 77,
+   "end": 79,
+   "text": "FM",
+   "to": "mode/fm"
+  }
+ ],
+ "39:items.3": [
+  {
+   "start": 22,
+   "end": 30,
+   "text": "[1(1.8)]",
+   "to": "control/band"
+  },
+  {
+   "start": 32,
+   "end": 40,
+   "text": "[2(3.5)]",
+   "to": "control/band"
+  },
+  {
+   "start": 46,
+   "end": 52,
+   "text": "[3(7)]",
+   "to": "control/band"
+  }
+ ],
+ "39:items.4": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "39:items.5": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "39:items.6": [
+  {
+   "start": 22,
+   "end": 28,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
+ "39:items.9": [
+  {
+   "start": 22,
+   "end": 30,
+   "text": "[1(1.8)]",
+   "to": "control/band"
+  },
+  {
+   "start": 32,
+   "end": 40,
+   "text": "[2(3.5)]",
+   "to": "control/band"
+  },
+  {
+   "start": 46,
+   "end": 52,
+   "text": "[3(7)]",
+   "to": "control/band"
+  }
+ ],
+ "39:items.12": [
+  {
+   "start": 22,
+   "end": 28,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "2:items.1": [
+  {
+   "start": 22,
+   "end": 30,
+   "text": "[1(1.8)]",
+   "to": "control/band"
+  },
+  {
+   "start": 32,
+   "end": 40,
+   "text": "[2(3.5)]",
+   "to": "control/band"
+  },
+  {
+   "start": 46,
+   "end": 52,
+   "text": "[3(7)]",
+   "to": "control/band"
+  }
+ ],
+ "2:items.2": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "2:items.3": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "2:items.4": [
+  {
+   "start": 22,
+   "end": 28,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
+ "14:items.0": [
+  {
+   "start": 57,
+   "end": 60,
+   "text": "SSB",
+   "to": "mode/ssb"
+  }
+ ]
+}

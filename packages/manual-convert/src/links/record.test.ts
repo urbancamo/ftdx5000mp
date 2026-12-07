@@ -257,3 +257,28 @@ describe('links in the SM-5000 manual', () => {
     expect(cs.mentions.some((m) => m.section === 'station-monitor/spectrum-scope')).toBe(true);
   });
 });
+
+describe('links in the Technical Supplement', () => {
+  const own = Object.entries(build.sections).filter(([id]) => id.startsWith('technical-supplement/'))
+    .flatMap(([, s]) => Object.values(s).flat());
+  const count = (text: string, to: string) => own.filter((s) => s.text === text && s.to === to).length;
+
+  it('links the controls the alignment procedures name', () => {
+    expect(count('[SELECT]', 'control/select')).toBeGreaterThan(100);
+    for (const key of ['[1(1.8)]', '[2(3.5)]', '[3(7)]']) expect(count(key, 'control/band'), key).toBeGreaterThan(30);
+    expect(count('109 RGEN IF OUT', 'menu/109')).toBe(1);
+  });
+
+  it('links its spellings of two jacks', () => {
+    expect(count('ANT 1', 'connector/ant')).toBeGreaterThan(20);
+    expect(count('EXT SP', 'connector/ext-spkr')).toBe(8);
+  });
+
+  it('does not take the RF AGC circuit for the AGC setting', () => {
+    expect(own.filter((s) => s.to === 'feature/agc')).toEqual([]);
+  });
+
+  it('leaves names the transceiver has no control for', () => {
+    expect(own.filter((s) => /^\[(FLT|SUB\(VFO-B\)|ANT 1\/2|MNU)\]$/.test(s.text))).toEqual([]);
+  });
+});

@@ -86,6 +86,7 @@ operating-manual/front-panel-controls-1 p17 “DMU-2000” -> accessory/dmu-2000
 operating-manual/front-panel-controls-1 p17 “[RX ANT]” -> control/rx-ant
 operating-manual/front-panel-controls-1 p17 “RX ANT” -> connector/rx-ant-in
 operating-manual/front-panel-controls-1 p17 “[ANT 1-4]” -> control/ant-1-4
+operating-manual/front-panel-controls-1 p17 “ANT 1” -> connector/ant
 operating-manual/front-panel-controls-2 p18 “[ATT]” -> control/att
 operating-manual/front-panel-controls-2 p18 “ATT” -> feature/att
 operating-manual/front-panel-controls-2 p18 “[IPO]” -> control/ipo
@@ -2429,3 +2430,563 @@ station-monitor/audio-and-display-settings p7 “[C.S]” -> control/c-s
 station-monitor/audio-and-display-settings p7 “[SELECT]” -> control/select
 station-monitor/audio-and-display-settings p7 “[DIM]” -> control/dim
 station-monitor/audio-and-display-settings p7 “011 DISP DIM ELCD” -> menu/011
+technical-supplement/alignment-preparation p17 “DMU-2000” -> accessory/dmu-2000
+technical-supplement/alignment-preparation p17 “ANT 1” -> connector/ant
+technical-supplement/alignment-meters p18 “[1(1.8)]” -> control/band
+technical-supplement/alignment-meters p18 “[2(3.5)]” -> control/band
+technical-supplement/alignment-meters p18 “[3(7)]” -> control/band
+technical-supplement/alignment-meters p18 “[SELECT]” -> control/select
+technical-supplement/alignment-meters p18 “[SELECT]” -> control/select
+technical-supplement/alignment-meters p18 “[MENU]” -> control/menu
+technical-supplement/alignment-meters p18 “[1(1.8)]” -> control/band
+technical-supplement/alignment-meters p18 “[2(3.5)]” -> control/band
+technical-supplement/alignment-meters p18 “[3(7)]” -> control/band
+technical-supplement/alignment-meters p18 “[SELECT]” -> control/select
+technical-supplement/alignment-meters p18 “[ENT]” -> control/band
+technical-supplement/alignment-meters p18 “[SELECT]” -> control/select
+technical-supplement/alignment-meters p18 “[SELECT]” -> control/select
+technical-supplement/alignment-meters p18 “[SELECT]” -> control/select
+technical-supplement/alignment-meters p18 “[MENU]” -> control/menu
+technical-supplement/alignment-meters p19 “DMU-2000” -> accessory/dmu-2000
+technical-supplement/alignment-meters p19 “[1(1.8)]” -> control/band
+technical-supplement/alignment-meters p19 “[2(3.5)]” -> control/band
+technical-supplement/alignment-meters p19 “[3(7)]” -> control/band
+technical-supplement/alignment-meters p19 “[SELECT]” -> control/select
+technical-supplement/alignment-meters p19 “[SELECT]” -> control/select
+technical-supplement/alignment-meters p19 “[SELECT]” -> control/select
+technical-supplement/alignment-meters p19 “[MENU]” -> control/menu
+technical-supplement/alignment-meters p19 “[1(1.8)]” -> control/band
+technical-supplement/alignment-meters p19 “[2(3.5)]” -> control/band
+technical-supplement/alignment-meters p19 “[3(7)]” -> control/band
+technical-supplement/alignment-meters p19 “[SELECT]” -> control/select
+technical-supplement/alignment-meters p19 “[SELECT]” -> control/select
+technical-supplement/alignment-meters p19 “[SELECT]” -> control/select
+technical-supplement/alignment-meters p19 “[SELECT]” -> control/select
+technical-supplement/alignment-meters p19 “[SELECT]” -> control/select
+technical-supplement/alignment-meters p19 “[SELECT]” -> control/select
+technical-supplement/alignment-meters p19 “[MENU]” -> control/menu
+technical-supplement/alignment-local p20 “[1(1.8)]” -> control/band
+technical-supplement/alignment-local p20 “[2(3.5)]” -> control/band
+technical-supplement/alignment-local p20 “[3(7)]” -> control/band
+technical-supplement/alignment-local p20 “[SELECT]” -> control/select
+technical-supplement/alignment-local p20 “[SELECT]” -> control/select
+technical-supplement/alignment-local p20 “[MENU]” -> control/menu
+technical-supplement/alignment-local p20 “SSB” -> mode/ssb
+technical-supplement/alignment-main-receiver p22 “[IPO]” -> control/ipo
+technical-supplement/alignment-main-receiver p22 “[ATT]” -> control/att
+technical-supplement/alignment-main-receiver p22 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-main-receiver p22 “[AGC]” -> control/agc
+technical-supplement/alignment-main-receiver p22 “[RF GAIN]” -> control/rf-gain
+technical-supplement/alignment-main-receiver p22 “[MODE]” -> control/mode
+technical-supplement/alignment-main-receiver p22 “CW” -> mode/cw
+technical-supplement/alignment-main-receiver p22 “[1(1.8)]” -> control/band
+technical-supplement/alignment-main-receiver p22 “[2(3.5)]” -> control/band
+technical-supplement/alignment-main-receiver p22 “[3(7)]” -> control/band
+technical-supplement/alignment-main-receiver p22 “[SELECT]” -> control/select
+technical-supplement/alignment-main-receiver p22 “[SELECT]” -> control/select
+technical-supplement/alignment-main-receiver p22 “[MENU]” -> control/menu
+technical-supplement/alignment-main-receiver p22 “[IPO]” -> control/ipo
+technical-supplement/alignment-main-receiver p22 “[ATT]” -> control/att
+technical-supplement/alignment-main-receiver p22 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-main-receiver p22 “[AGC]” -> control/agc
+technical-supplement/alignment-main-receiver p22 “[RF GAIN]” -> control/rf-gain
+technical-supplement/alignment-main-receiver p22 “[IPO]” -> control/ipo
+technical-supplement/alignment-main-receiver p22 “[ATT]” -> control/att
+technical-supplement/alignment-main-receiver p22 “[AGC]” -> control/agc
+technical-supplement/alignment-main-receiver p22 “[RF GAIN]” -> control/rf-gain
+technical-supplement/alignment-main-receiver p22 “[MODE]” -> control/mode
+technical-supplement/alignment-main-receiver p22 “EXT SP” -> connector/ext-spkr
+technical-supplement/alignment-main-receiver p22 “ANT 1” -> connector/ant
+technical-supplement/alignment-main-receiver p22 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-main-receiver p22 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-main-receiver p22 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-main-receiver p23 “[IPO]” -> control/ipo
+technical-supplement/alignment-main-receiver p23 “[ATT]” -> control/att
+technical-supplement/alignment-main-receiver p23 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-main-receiver p23 “[AGC]” -> control/agc
+technical-supplement/alignment-main-receiver p23 “[RF GAIN]” -> control/rf-gain
+technical-supplement/alignment-main-receiver p23 “EXT SP” -> connector/ext-spkr
+technical-supplement/alignment-main-receiver p23 “ANT 1” -> connector/ant
+technical-supplement/alignment-main-receiver p23 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-main-receiver p23 “AM” -> mode/am
+technical-supplement/alignment-main-receiver p23 “IPO” -> feature/ipo
+technical-supplement/alignment-main-receiver p23 “[IPO]” -> control/ipo
+technical-supplement/alignment-main-receiver p23 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-main-receiver p23 “[IPO]” -> control/ipo
+technical-supplement/alignment-main-receiver p24 “Noise Blanker” -> feature/noise-blanker
+technical-supplement/alignment-main-receiver p24 “[IPO]” -> control/ipo
+technical-supplement/alignment-main-receiver p24 “[ATT]” -> control/att
+technical-supplement/alignment-main-receiver p24 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-main-receiver p24 “[AGC]” -> control/agc
+technical-supplement/alignment-main-receiver p24 “[NB]” -> control/nb-switch
+technical-supplement/alignment-main-receiver p24 “[NB]” -> control/nb-knob
+technical-supplement/alignment-main-receiver p24 “[RF GAIN]” -> control/rf-gain
+technical-supplement/alignment-main-receiver p24 “[VRF]” -> control/vrf
+technical-supplement/alignment-main-receiver p24 “ANT 1” -> connector/ant
+technical-supplement/alignment-main-receiver p24 “[NB]” -> control/nb-switch
+technical-supplement/alignment-main-receiver p24 “[IPO]” -> control/ipo
+technical-supplement/alignment-main-receiver p24 “[ATT]” -> control/att
+technical-supplement/alignment-main-receiver p24 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-main-receiver p24 “[AGC]” -> control/agc
+technical-supplement/alignment-main-receiver p24 “[RF GAIN]” -> control/rf-gain
+technical-supplement/alignment-main-receiver p24 “[VRF]” -> control/vrf
+technical-supplement/alignment-main-receiver p24 “EXT SP” -> connector/ext-spkr
+technical-supplement/alignment-main-receiver p24 “ANT 1” -> connector/ant
+technical-supplement/alignment-main-receiver p24 “109 RGEN IF OUT” -> menu/109
+technical-supplement/alignment-main-receiver p24 “[IPO]” -> control/ipo
+technical-supplement/alignment-main-receiver p24 “[ATT]” -> control/att
+technical-supplement/alignment-main-receiver p24 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-main-receiver p24 “[AGC]” -> control/agc
+technical-supplement/alignment-main-receiver p24 “[RF GAIN]” -> control/rf-gain
+technical-supplement/alignment-main-receiver p24 “[VRF]” -> control/vrf
+technical-supplement/alignment-main-receiver p24 “[IPO]” -> control/ipo
+technical-supplement/alignment-main-receiver p24 “[ATT]” -> control/att
+technical-supplement/alignment-main-receiver p24 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-main-receiver p24 “[AGC]” -> control/agc
+technical-supplement/alignment-main-receiver p24 “[RF GAIN]” -> control/rf-gain
+technical-supplement/alignment-main-receiver p24 “[VRF]” -> control/vrf
+technical-supplement/alignment-main-receiver p24 “ANT 1” -> connector/ant
+technical-supplement/alignment-main-receiver p25 “[IPO]” -> control/ipo
+technical-supplement/alignment-main-receiver p25 “[ATT]” -> control/att
+technical-supplement/alignment-main-receiver p25 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-main-receiver p25 “[AGC]” -> control/agc
+technical-supplement/alignment-main-receiver p25 “[RF GAIN]” -> control/rf-gain
+technical-supplement/alignment-main-receiver p25 “[MODE]” -> control/mode
+technical-supplement/alignment-main-receiver p25 “ANT 1” -> connector/ant
+technical-supplement/alignment-main-receiver p25 “[1(1.8)]” -> control/band
+technical-supplement/alignment-main-receiver p25 “[2(3.5)]” -> control/band
+technical-supplement/alignment-main-receiver p25 “[3(7)]” -> control/band
+technical-supplement/alignment-main-receiver p25 “[SELECT]” -> control/select
+technical-supplement/alignment-main-receiver p25 “[SELECT]” -> control/select
+technical-supplement/alignment-main-receiver p25 “[MENU]” -> control/menu
+technical-supplement/alignment-main-receiver p25 “[IPO]” -> control/ipo
+technical-supplement/alignment-main-receiver p25 “[ATT]” -> control/att
+technical-supplement/alignment-main-receiver p25 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-main-receiver p25 “[AGC]” -> control/agc
+technical-supplement/alignment-main-receiver p25 “[PITCH]” -> control/pitch
+technical-supplement/alignment-main-receiver p25 “[RF GAIN]” -> control/rf-gain
+technical-supplement/alignment-main-receiver p25 “[MODE]” -> control/mode
+technical-supplement/alignment-main-receiver p25 “EXT SP” -> connector/ext-spkr
+technical-supplement/alignment-main-receiver p25 “ANT 1” -> connector/ant
+technical-supplement/alignment-main-receiver p25 “[1(1.8)]” -> control/band
+technical-supplement/alignment-main-receiver p25 “[2(3.5)]” -> control/band
+technical-supplement/alignment-main-receiver p25 “[3(7)]” -> control/band
+technical-supplement/alignment-main-receiver p25 “[AF GAIN]” -> control/af-gain
+technical-supplement/alignment-main-receiver p25 “[SELECT]” -> control/select
+technical-supplement/alignment-main-receiver p25 “[SELECT]” -> control/select
+technical-supplement/alignment-main-receiver p25 “[MENU]” -> control/menu
+technical-supplement/alignment-main-receiver p26 “[IPO]” -> control/ipo
+technical-supplement/alignment-main-receiver p26 “[ATT]” -> control/att
+technical-supplement/alignment-main-receiver p26 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-main-receiver p26 “[AGC]” -> control/agc
+technical-supplement/alignment-main-receiver p26 “[RF GAIN]” -> control/rf-gain
+technical-supplement/alignment-main-receiver p26 “ANT 1” -> connector/ant
+technical-supplement/alignment-main-receiver p26 “[1(1.8)]” -> control/band
+technical-supplement/alignment-main-receiver p26 “[2(3.5)]” -> control/band
+technical-supplement/alignment-main-receiver p26 “[3(7)]” -> control/band
+technical-supplement/alignment-main-receiver p26 “[SELECT]” -> control/select
+technical-supplement/alignment-main-receiver p26 “[SELECT]” -> control/select
+technical-supplement/alignment-main-receiver p26 “[ENT]” -> control/band
+technical-supplement/alignment-main-receiver p26 “[MENU]” -> control/menu
+technical-supplement/alignment-main-receiver p26 “[IPO]” -> control/ipo
+technical-supplement/alignment-main-receiver p26 “[ATT]” -> control/att
+technical-supplement/alignment-main-receiver p26 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-main-receiver p26 “[AGC]” -> control/agc
+technical-supplement/alignment-main-receiver p26 “[RF GAIN]” -> control/rf-gain
+technical-supplement/alignment-main-receiver p26 “ANT 1” -> connector/ant
+technical-supplement/alignment-main-receiver p26 “[1(1.8)]” -> control/band
+technical-supplement/alignment-main-receiver p26 “[2(3.5)]” -> control/band
+technical-supplement/alignment-main-receiver p26 “[3(7)]” -> control/band
+technical-supplement/alignment-main-receiver p26 “[SELECT]” -> control/select
+technical-supplement/alignment-main-receiver p26 “[SELECT]” -> control/select
+technical-supplement/alignment-main-receiver p26 “[ENT]” -> control/band
+technical-supplement/alignment-main-receiver p26 “[MENU]” -> control/menu
+technical-supplement/alignment-main-receiver p27 “FM” -> mode/fm
+technical-supplement/alignment-main-receiver p27 “[IPO]” -> control/ipo
+technical-supplement/alignment-main-receiver p27 “[ATT]” -> control/att
+technical-supplement/alignment-main-receiver p27 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-main-receiver p27 “[AGC]” -> control/agc
+technical-supplement/alignment-main-receiver p27 “[RF GAIN]” -> control/rf-gain
+technical-supplement/alignment-main-receiver p27 “FM” -> mode/fm
+technical-supplement/alignment-main-receiver p27 “[1(1.8)]” -> control/band
+technical-supplement/alignment-main-receiver p27 “[2(3.5)]” -> control/band
+technical-supplement/alignment-main-receiver p27 “[3(7)]” -> control/band
+technical-supplement/alignment-main-receiver p27 “[SELECT]” -> control/select
+technical-supplement/alignment-main-receiver p27 “[SELECT]” -> control/select
+technical-supplement/alignment-main-receiver p27 “[MENU]” -> control/menu
+technical-supplement/alignment-main-receiver p27 “[1(1.8)]” -> control/band
+technical-supplement/alignment-main-receiver p27 “[2(3.5)]” -> control/band
+technical-supplement/alignment-main-receiver p27 “[3(7)]” -> control/band
+technical-supplement/alignment-main-receiver p27 “[MENU]” -> control/menu
+technical-supplement/alignment-sub-receiver p28 “[IPO]” -> control/ipo
+technical-supplement/alignment-sub-receiver p28 “[ATT]” -> control/att
+technical-supplement/alignment-sub-receiver p28 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-sub-receiver p28 “[AGC]” -> control/agc
+technical-supplement/alignment-sub-receiver p28 “[RF GAIN]” -> control/rf-gain
+technical-supplement/alignment-sub-receiver p28 “[MODE]” -> control/mode
+technical-supplement/alignment-sub-receiver p28 “CW” -> mode/cw
+technical-supplement/alignment-sub-receiver p28 “[1(1.8)]” -> control/band
+technical-supplement/alignment-sub-receiver p28 “[2(3.5)]” -> control/band
+technical-supplement/alignment-sub-receiver p28 “[3(7)]” -> control/band
+technical-supplement/alignment-sub-receiver p28 “[SELECT]” -> control/select
+technical-supplement/alignment-sub-receiver p28 “[SELECT]” -> control/select
+technical-supplement/alignment-sub-receiver p28 “[MENU]” -> control/menu
+technical-supplement/alignment-sub-receiver p28 “[IPO]” -> control/ipo
+technical-supplement/alignment-sub-receiver p28 “[ATT]” -> control/att
+technical-supplement/alignment-sub-receiver p28 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-sub-receiver p28 “[AGC]” -> control/agc
+technical-supplement/alignment-sub-receiver p28 “[RF GAIN]” -> control/rf-gain
+technical-supplement/alignment-sub-receiver p28 “[IPO]” -> control/ipo
+technical-supplement/alignment-sub-receiver p28 “[ATT]” -> control/att
+technical-supplement/alignment-sub-receiver p28 “[AGC]” -> control/agc
+technical-supplement/alignment-sub-receiver p28 “[RF GAIN]” -> control/rf-gain
+technical-supplement/alignment-sub-receiver p28 “[MODE]” -> control/mode
+technical-supplement/alignment-sub-receiver p28 “EXT SP” -> connector/ext-spkr
+technical-supplement/alignment-sub-receiver p28 “ANT 1” -> connector/ant
+technical-supplement/alignment-sub-receiver p28 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-sub-receiver p28 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-sub-receiver p28 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-sub-receiver p29 “[IPO]” -> control/ipo
+technical-supplement/alignment-sub-receiver p29 “[ATT]” -> control/att
+technical-supplement/alignment-sub-receiver p29 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-sub-receiver p29 “[AGC]” -> control/agc
+technical-supplement/alignment-sub-receiver p29 “[RF GAIN]” -> control/rf-gain
+technical-supplement/alignment-sub-receiver p29 “EXT SP” -> connector/ext-spkr
+technical-supplement/alignment-sub-receiver p29 “ANT 1” -> connector/ant
+technical-supplement/alignment-sub-receiver p29 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-sub-receiver p29 “AM” -> mode/am
+technical-supplement/alignment-sub-receiver p29 “IPO” -> feature/ipo
+technical-supplement/alignment-sub-receiver p29 “[IPO]” -> control/ipo
+technical-supplement/alignment-sub-receiver p29 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-sub-receiver p29 “[IPO]” -> control/ipo
+technical-supplement/alignment-sub-receiver p30 “Noise Blanker” -> feature/noise-blanker
+technical-supplement/alignment-sub-receiver p30 “[IPO]” -> control/ipo
+technical-supplement/alignment-sub-receiver p30 “[ATT]” -> control/att
+technical-supplement/alignment-sub-receiver p30 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-sub-receiver p30 “[AGC]” -> control/agc
+technical-supplement/alignment-sub-receiver p30 “[NB]” -> control/nb-switch
+technical-supplement/alignment-sub-receiver p30 “[RF GAIN]” -> control/rf-gain
+technical-supplement/alignment-sub-receiver p30 “ANT 1” -> connector/ant
+technical-supplement/alignment-sub-receiver p30 “[NB]” -> control/nb-switch
+technical-supplement/alignment-sub-receiver p30 “[IPO]” -> control/ipo
+technical-supplement/alignment-sub-receiver p30 “[ATT]” -> control/att
+technical-supplement/alignment-sub-receiver p30 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-sub-receiver p30 “[AGC]” -> control/agc
+technical-supplement/alignment-sub-receiver p30 “[RF GAIN]” -> control/rf-gain
+technical-supplement/alignment-sub-receiver p30 “[VRF]” -> control/vrf
+technical-supplement/alignment-sub-receiver p30 “EXT SP” -> connector/ext-spkr
+technical-supplement/alignment-sub-receiver p30 “ANT 1” -> connector/ant
+technical-supplement/alignment-sub-receiver p30 “[IPO]” -> control/ipo
+technical-supplement/alignment-sub-receiver p30 “[ATT]” -> control/att
+technical-supplement/alignment-sub-receiver p30 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-sub-receiver p30 “[AGC]” -> control/agc
+technical-supplement/alignment-sub-receiver p30 “[RF GAIN]” -> control/rf-gain
+technical-supplement/alignment-sub-receiver p30 “[MODE]” -> control/mode
+technical-supplement/alignment-sub-receiver p30 “ANT 1” -> connector/ant
+technical-supplement/alignment-sub-receiver p30 “[1(1.8)]” -> control/band
+technical-supplement/alignment-sub-receiver p30 “[2(3.5)]” -> control/band
+technical-supplement/alignment-sub-receiver p30 “[3(7)]” -> control/band
+technical-supplement/alignment-sub-receiver p30 “[SELECT]” -> control/select
+technical-supplement/alignment-sub-receiver p30 “[SELECT]” -> control/select
+technical-supplement/alignment-sub-receiver p30 “[MENU]” -> control/menu
+technical-supplement/alignment-sub-receiver p31 “[IPO]” -> control/ipo
+technical-supplement/alignment-sub-receiver p31 “[ATT]” -> control/att
+technical-supplement/alignment-sub-receiver p31 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-sub-receiver p31 “[AGC]” -> control/agc
+technical-supplement/alignment-sub-receiver p31 “[PITCH]” -> control/pitch
+technical-supplement/alignment-sub-receiver p31 “[RF GAIN]” -> control/rf-gain
+technical-supplement/alignment-sub-receiver p31 “[MODE]” -> control/mode
+technical-supplement/alignment-sub-receiver p31 “EXT SP” -> connector/ext-spkr
+technical-supplement/alignment-sub-receiver p31 “ANT 1” -> connector/ant
+technical-supplement/alignment-sub-receiver p31 “[1(1.8)]” -> control/band
+technical-supplement/alignment-sub-receiver p31 “[2(3.5)]” -> control/band
+technical-supplement/alignment-sub-receiver p31 “[3(7)]” -> control/band
+technical-supplement/alignment-sub-receiver p31 “[AF GAIN]” -> control/af-gain
+technical-supplement/alignment-sub-receiver p31 “[SELECT]” -> control/select
+technical-supplement/alignment-sub-receiver p31 “[SELECT]” -> control/select
+technical-supplement/alignment-sub-receiver p31 “[MENU]” -> control/menu
+technical-supplement/alignment-sub-receiver p31 “[IPO]” -> control/ipo
+technical-supplement/alignment-sub-receiver p31 “[ATT]” -> control/att
+technical-supplement/alignment-sub-receiver p31 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-sub-receiver p31 “[AGC]” -> control/agc
+technical-supplement/alignment-sub-receiver p31 “[RF GAIN]” -> control/rf-gain
+technical-supplement/alignment-sub-receiver p31 “ANT 1” -> connector/ant
+technical-supplement/alignment-sub-receiver p31 “[1(1.8)]” -> control/band
+technical-supplement/alignment-sub-receiver p31 “[2(3.5)]” -> control/band
+technical-supplement/alignment-sub-receiver p31 “[3(7)]” -> control/band
+technical-supplement/alignment-sub-receiver p31 “[SELECT]” -> control/select
+technical-supplement/alignment-sub-receiver p31 “[SELECT]” -> control/select
+technical-supplement/alignment-sub-receiver p31 “[ENT]” -> control/band
+technical-supplement/alignment-sub-receiver p31 “[MENU]” -> control/menu
+technical-supplement/alignment-sub-receiver p32 “[IPO]” -> control/ipo
+technical-supplement/alignment-sub-receiver p32 “[ATT]” -> control/att
+technical-supplement/alignment-sub-receiver p32 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-sub-receiver p32 “[AGC]” -> control/agc
+technical-supplement/alignment-sub-receiver p32 “[RF GAIN]” -> control/rf-gain
+technical-supplement/alignment-sub-receiver p32 “ANT 1” -> connector/ant
+technical-supplement/alignment-sub-receiver p32 “[1(1.8)]” -> control/band
+technical-supplement/alignment-sub-receiver p32 “[2(3.5)]” -> control/band
+technical-supplement/alignment-sub-receiver p32 “[3(7)]” -> control/band
+technical-supplement/alignment-sub-receiver p32 “[SELECT]” -> control/select
+technical-supplement/alignment-sub-receiver p32 “[SELECT]” -> control/select
+technical-supplement/alignment-sub-receiver p32 “[ENT]” -> control/band
+technical-supplement/alignment-sub-receiver p32 “[MENU]” -> control/menu
+technical-supplement/alignment-sub-receiver p32 “FM” -> mode/fm
+technical-supplement/alignment-sub-receiver p32 “[IPO]” -> control/ipo
+technical-supplement/alignment-sub-receiver p32 “[ATT]” -> control/att
+technical-supplement/alignment-sub-receiver p32 “[R.FLT]” -> control/r-flt
+technical-supplement/alignment-sub-receiver p32 “[AGC]” -> control/agc
+technical-supplement/alignment-sub-receiver p32 “[RF GAIN]” -> control/rf-gain
+technical-supplement/alignment-sub-receiver p32 “FM” -> mode/fm
+technical-supplement/alignment-sub-receiver p32 “[1(1.8)]” -> control/band
+technical-supplement/alignment-sub-receiver p32 “[2(3.5)]” -> control/band
+technical-supplement/alignment-sub-receiver p32 “[3(7)]” -> control/band
+technical-supplement/alignment-sub-receiver p32 “[SELECT]” -> control/select
+technical-supplement/alignment-sub-receiver p32 “[SELECT]” -> control/select
+technical-supplement/alignment-sub-receiver p32 “[MENU]” -> control/menu
+technical-supplement/alignment-sub-receiver p32 “[1(1.8)]” -> control/band
+technical-supplement/alignment-sub-receiver p32 “[2(3.5)]” -> control/band
+technical-supplement/alignment-sub-receiver p32 “[3(7)]” -> control/band
+technical-supplement/alignment-sub-receiver p32 “[MENU]” -> control/menu
+technical-supplement/alignment-transmitter p33 “FM” -> mode/fm
+technical-supplement/alignment-transmitter p33 “[RF PWR]” -> control/rf-pwr
+technical-supplement/alignment-transmitter p33 “CW” -> mode/cw
+technical-supplement/alignment-transmitter p33 “[RF PWR]” -> control/rf-pwr
+technical-supplement/alignment-transmitter p33 “[RF PWR]” -> control/rf-pwr
+technical-supplement/alignment-pa-unit p34 “[1(1.8)]” -> control/band
+technical-supplement/alignment-pa-unit p34 “[2(3.5)]” -> control/band
+technical-supplement/alignment-pa-unit p34 “[3(7)]” -> control/band
+technical-supplement/alignment-pa-unit p34 “[SELECT]” -> control/select
+technical-supplement/alignment-pa-unit p34 “[SELECT]” -> control/select
+technical-supplement/alignment-pa-unit p34 “[SELECT]” -> control/select
+technical-supplement/alignment-pa-unit p34 “[SELECT]” -> control/select
+technical-supplement/alignment-pa-unit p34 “[SELECT]” -> control/select
+technical-supplement/alignment-pa-unit p34 “[SELECT]” -> control/select
+technical-supplement/alignment-pa-unit p34 “[SELECT]” -> control/select
+technical-supplement/alignment-pa-unit p34 “[SELECT]” -> control/select
+technical-supplement/alignment-pa-unit p34 “[SELECT]” -> control/select
+technical-supplement/alignment-pa-unit p34 “CLASS-A” -> feature/class-a
+technical-supplement/alignment-pa-unit p34 “[SELECT]” -> control/select
+technical-supplement/alignment-pa-unit p34 “[SELECT]” -> control/select
+technical-supplement/alignment-pa-unit p34 “[SELECT]” -> control/select
+technical-supplement/alignment-pa-unit p34 “[MENU]” -> control/menu
+technical-supplement/alignment-transmitter-mode p36 “ANT 1” -> connector/ant
+technical-supplement/alignment-transmitter-mode p36 “MIC” -> connector/mic
+technical-supplement/alignment-transmitter-mode p36 “[1(1.8)]” -> control/band
+technical-supplement/alignment-transmitter-mode p36 “[2(3.5)]” -> control/band
+technical-supplement/alignment-transmitter-mode p36 “[3(7)]” -> control/band
+technical-supplement/alignment-transmitter-mode p36 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p36 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p36 “[MIC]” -> control/mic
+technical-supplement/alignment-transmitter-mode p36 “[MIC]” -> control/mic
+technical-supplement/alignment-transmitter-mode p36 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p36 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p36 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p36 “[MIC]” -> control/mic
+technical-supplement/alignment-transmitter-mode p36 “[MIC]” -> control/mic
+technical-supplement/alignment-transmitter-mode p36 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p36 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p36 “[MIC]” -> control/mic
+technical-supplement/alignment-transmitter-mode p36 “[MIC]” -> control/mic
+technical-supplement/alignment-transmitter-mode p36 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p36 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p36 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p36 “[MIC]” -> control/mic
+technical-supplement/alignment-transmitter-mode p36 “[MIC]” -> control/mic
+technical-supplement/alignment-transmitter-mode p36 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p36 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p36 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p36 “[MIC]” -> control/mic
+technical-supplement/alignment-transmitter-mode p36 “[MIC]” -> control/mic
+technical-supplement/alignment-transmitter-mode p36 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p36 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p36 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p36 “[MIC]” -> control/mic
+technical-supplement/alignment-transmitter-mode p36 “[MIC]” -> control/mic
+technical-supplement/alignment-transmitter-mode p36 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p36 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p36 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p37 “[MIC]” -> control/mic
+technical-supplement/alignment-transmitter-mode p37 “[MIC]” -> control/mic
+technical-supplement/alignment-transmitter-mode p37 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p37 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p37 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p37 “[MIC]” -> control/mic
+technical-supplement/alignment-transmitter-mode p37 “[MIC]” -> control/mic
+technical-supplement/alignment-transmitter-mode p37 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p37 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p37 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p37 “[MIC]” -> control/mic
+technical-supplement/alignment-transmitter-mode p37 “[MIC]” -> control/mic
+technical-supplement/alignment-transmitter-mode p37 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p37 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p37 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p37 “[MIC]” -> control/mic
+technical-supplement/alignment-transmitter-mode p37 “[MIC]” -> control/mic
+technical-supplement/alignment-transmitter-mode p37 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p37 “[MENU]” -> control/menu
+technical-supplement/alignment-transmitter-mode p37 “ANT 1” -> connector/ant
+technical-supplement/alignment-transmitter-mode p37 “[RF PWR]” -> control/rf-pwr
+technical-supplement/alignment-transmitter-mode p37 “CW” -> mode/cw
+technical-supplement/alignment-transmitter-mode p37 “[1(1.8)]” -> control/band
+technical-supplement/alignment-transmitter-mode p37 “[2(3.5)]” -> control/band
+technical-supplement/alignment-transmitter-mode p37 “[3(7)]” -> control/band
+technical-supplement/alignment-transmitter-mode p37 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p37 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p37 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p37 “[MENU]” -> control/menu
+technical-supplement/alignment-transmitter-mode p37 “ANT 1” -> connector/ant
+technical-supplement/alignment-transmitter-mode p37 “MIC” -> connector/mic
+technical-supplement/alignment-transmitter-mode p37 “USB” -> mode/ssb
+technical-supplement/alignment-transmitter-mode p37 “[MIC]” -> control/mic
+technical-supplement/alignment-transmitter-mode p37 “[RF PWR]” -> control/rf-pwr
+technical-supplement/alignment-transmitter-mode p37 “[1(1.8)]” -> control/band
+technical-supplement/alignment-transmitter-mode p37 “[2(3.5)]” -> control/band
+technical-supplement/alignment-transmitter-mode p37 “[3(7)]” -> control/band
+technical-supplement/alignment-transmitter-mode p37 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p37 “[ENT]” -> control/band
+technical-supplement/alignment-transmitter-mode p37 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p37 “[MENU]” -> control/menu
+technical-supplement/alignment-transmitter-mode p38 “SSB” -> mode/ssb
+technical-supplement/alignment-transmitter-mode p38 “[1(1.8)]” -> control/band
+technical-supplement/alignment-transmitter-mode p38 “[2(3.5)]” -> control/band
+technical-supplement/alignment-transmitter-mode p38 “[3(7)]” -> control/band
+technical-supplement/alignment-transmitter-mode p38 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p38 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p38 “[MENU]” -> control/menu
+technical-supplement/alignment-transmitter-mode p38 “ANT 1” -> connector/ant
+technical-supplement/alignment-transmitter-mode p38 “[1(1.8)]” -> control/band
+technical-supplement/alignment-transmitter-mode p38 “[2(3.5)]” -> control/band
+technical-supplement/alignment-transmitter-mode p38 “[3(7)]” -> control/band
+technical-supplement/alignment-transmitter-mode p38 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p38 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p38 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p38 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p38 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p38 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p38 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p38 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p38 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p38 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p38 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p38 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p38 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p38 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p38 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p38 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p38 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p38 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p38 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p38 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p38 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p38 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p38 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p38 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p39 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p39 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p39 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p39 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p39 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p39 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p39 “[TUNE]” -> control/tune
+technical-supplement/alignment-transmitter-mode p39 “FM” -> mode/fm
+technical-supplement/alignment-transmitter-mode p39 “[RF PWR]” -> control/rf-pwr
+technical-supplement/alignment-transmitter-mode p40 “CLASS-A” -> feature/class-a
+technical-supplement/alignment-transmitter-mode p40 “ANT 1” -> connector/ant
+technical-supplement/alignment-transmitter-mode p40 “[RF PWR]” -> control/rf-pwr
+technical-supplement/alignment-transmitter-mode p40 “[1(1.8)]” -> control/band
+technical-supplement/alignment-transmitter-mode p40 “[2(3.5)]” -> control/band
+technical-supplement/alignment-transmitter-mode p40 “[3(7)]” -> control/band
+technical-supplement/alignment-transmitter-mode p40 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p40 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p40 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p40 “[MENU]” -> control/menu
+technical-supplement/alignment-transmitter-mode p40 “AM” -> mode/am
+technical-supplement/alignment-transmitter-mode p40 “ANT 1” -> connector/ant
+technical-supplement/alignment-transmitter-mode p40 “[RF PWR]” -> control/rf-pwr
+technical-supplement/alignment-transmitter-mode p40 “AM” -> mode/am
+technical-supplement/alignment-transmitter-mode p40 “[1(1.8)]” -> control/band
+technical-supplement/alignment-transmitter-mode p40 “[2(3.5)]” -> control/band
+technical-supplement/alignment-transmitter-mode p40 “[3(7)]” -> control/band
+technical-supplement/alignment-transmitter-mode p40 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p40 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p40 “[ENT]” -> control/band
+technical-supplement/alignment-transmitter-mode p40 “[MENU]” -> control/menu
+technical-supplement/alignment-transmitter-mode p40 “ANT 1” -> connector/ant
+technical-supplement/alignment-transmitter-mode p40 “[1(1.8)]” -> control/band
+technical-supplement/alignment-transmitter-mode p40 “[2(3.5)]” -> control/band
+technical-supplement/alignment-transmitter-mode p40 “[3(7)]” -> control/band
+technical-supplement/alignment-transmitter-mode p40 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p40 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p40 “[ENT]” -> control/band
+technical-supplement/alignment-transmitter-mode p40 “[MENU]” -> control/menu
+technical-supplement/alignment-transmitter-mode p40 “ANT 1” -> connector/ant
+technical-supplement/alignment-transmitter-mode p40 “[1(1.8)]” -> control/band
+technical-supplement/alignment-transmitter-mode p40 “[2(3.5)]” -> control/band
+technical-supplement/alignment-transmitter-mode p40 “[3(7)]” -> control/band
+technical-supplement/alignment-transmitter-mode p40 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p40 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p40 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p40 “[MENU]” -> control/menu
+technical-supplement/alignment-transmitter-mode p41 “FM” -> mode/fm
+technical-supplement/alignment-transmitter-mode p41 “ANT 1” -> connector/ant
+technical-supplement/alignment-transmitter-mode p41 “MIC” -> connector/mic
+technical-supplement/alignment-transmitter-mode p41 “[1(1.8)]” -> control/band
+technical-supplement/alignment-transmitter-mode p41 “[2(3.5)]” -> control/band
+technical-supplement/alignment-transmitter-mode p41 “[3(7)]” -> control/band
+technical-supplement/alignment-transmitter-mode p41 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p41 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p41 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p41 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p41 “[MENU]” -> control/menu
+technical-supplement/alignment-transmitter-mode p41 “ANT 1” -> connector/ant
+technical-supplement/alignment-transmitter-mode p41 “[RF PWR]” -> control/rf-pwr
+technical-supplement/alignment-transmitter-mode p41 “[1(1.8)]” -> control/band
+technical-supplement/alignment-transmitter-mode p41 “[2(3.5)]” -> control/band
+technical-supplement/alignment-transmitter-mode p41 “[3(7)]” -> control/band
+technical-supplement/alignment-transmitter-mode p41 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p41 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p41 “[ENT]” -> control/band
+technical-supplement/alignment-transmitter-mode p41 “[MENU]” -> control/menu
+technical-supplement/alignment-transmitter-mode p41 “[1(1.8)]” -> control/band
+technical-supplement/alignment-transmitter-mode p41 “[2(3.5)]” -> control/band
+technical-supplement/alignment-transmitter-mode p41 “[3(7)]” -> control/band
+technical-supplement/alignment-transmitter-mode p41 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p41 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p41 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p41 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p42 “DMU-2000” -> accessory/dmu-2000
+technical-supplement/alignment-transmitter-mode p42 “[METER]” -> control/meter
+technical-supplement/alignment-transmitter-mode p42 “ANT 1” -> connector/ant
+technical-supplement/alignment-transmitter-mode p42 “[METER]” -> control/meter
+technical-supplement/alignment-transmitter-mode p42 “[1(1.8)]” -> control/band
+technical-supplement/alignment-transmitter-mode p42 “[2(3.5)]” -> control/band
+technical-supplement/alignment-transmitter-mode p42 “[3(7)]” -> control/band
+technical-supplement/alignment-transmitter-mode p42 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p42 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p42 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p42 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p42 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p42 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p42 “[SELECT]” -> control/select
+technical-supplement/alignment-transmitter-mode p42 “[MENU]” -> control/menu
+technical-supplement/alignment-scp-unit p43 “[1(1.8)]” -> control/band
+technical-supplement/alignment-scp-unit p43 “[2(3.5)]” -> control/band
+technical-supplement/alignment-scp-unit p43 “[3(7)]” -> control/band
+technical-supplement/alignment-scp-unit p43 “[SELECT]” -> control/select
+technical-supplement/alignment-scp-unit p43 “[1(1.8)]” -> control/band
+technical-supplement/alignment-scp-unit p43 “[2(3.5)]” -> control/band
+technical-supplement/alignment-scp-unit p43 “[3(7)]” -> control/band
+technical-supplement/alignment-scp-unit p43 “[SELECT]” -> control/select
+technical-supplement/alignment-scp-unit p44 “ANT 1” -> connector/ant
+technical-supplement/alignment-scp-unit p44 “CW” -> mode/cw
+technical-supplement/alignment-scp-unit p44 “[RF PWR]” -> control/rf-pwr
+technical-supplement/alignment-scp-unit p44 “[1(1.8)]” -> control/band
+technical-supplement/alignment-scp-unit p44 “[2(3.5)]” -> control/band
+technical-supplement/alignment-scp-unit p44 “[3(7)]” -> control/band
+technical-supplement/alignment-scp-unit p44 “[SELECT]” -> control/select
+technical-supplement/alignment-scp-unit p44 “DMU-2000” -> accessory/dmu-2000
+technical-supplement/alignment-scp-unit p44 “[1(1.8)]” -> control/band
+technical-supplement/alignment-scp-unit p44 “[2(3.5)]” -> control/band
+technical-supplement/alignment-scp-unit p44 “[3(7)]” -> control/band
+technical-supplement/alignment-scp-unit p44 “[SELECT]” -> control/select

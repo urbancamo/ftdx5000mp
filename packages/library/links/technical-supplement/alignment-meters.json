@@ -1,0 +1,248 @@
+{
+ "2:items.0": [
+  {
+   "start": 22,
+   "end": 30,
+   "text": "[1(1.8)]",
+   "to": "control/band"
+  },
+  {
+   "start": 32,
+   "end": 40,
+   "text": "[2(3.5)]",
+   "to": "control/band"
+  },
+  {
+   "start": 46,
+   "end": 52,
+   "text": "[3(7)]",
+   "to": "control/band"
+  }
+ ],
+ "2:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "2:items.2": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "2:items.3": [
+  {
+   "start": 22,
+   "end": 28,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
+ "5:items.2": [
+  {
+   "start": 22,
+   "end": 30,
+   "text": "[1(1.8)]",
+   "to": "control/band"
+  },
+  {
+   "start": 32,
+   "end": 40,
+   "text": "[2(3.5)]",
+   "to": "control/band"
+  },
+  {
+   "start": 46,
+   "end": 52,
+   "text": "[3(7)]",
+   "to": "control/band"
+  }
+ ],
+ "5:items.3": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "5:items.4": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[ENT]",
+   "to": "control/band"
+  },
+  {
+   "start": 44,
+   "end": 52,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "5:items.5": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "5:items.6": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "5:items.7": [
+  {
+   "start": 22,
+   "end": 28,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
+ "8:items.0": [
+  {
+   "start": 12,
+   "end": 20,
+   "text": "DMU-2000",
+   "to": "accessory/dmu-2000"
+  }
+ ],
+ "8:items.1": [
+  {
+   "start": 22,
+   "end": 30,
+   "text": "[1(1.8)]",
+   "to": "control/band"
+  },
+  {
+   "start": 32,
+   "end": 40,
+   "text": "[2(3.5)]",
+   "to": "control/band"
+  },
+  {
+   "start": 46,
+   "end": 52,
+   "text": "[3(7)]",
+   "to": "control/band"
+  }
+ ],
+ "8:items.2": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "8:items.3": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "8:items.5": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "8:items.7": [
+  {
+   "start": 22,
+   "end": 28,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
+ "11:items.1": [
+  {
+   "start": 22,
+   "end": 30,
+   "text": "[1(1.8)]",
+   "to": "control/band"
+  },
+  {
+   "start": 32,
+   "end": 40,
+   "text": "[2(3.5)]",
+   "to": "control/band"
+  },
+  {
+   "start": 46,
+   "end": 52,
+   "text": "[3(7)]",
+   "to": "control/band"
+  }
+ ],
+ "11:items.2": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "11:items.3": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "11:items.5": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "11:items.7": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "11:items.9": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "11:items.11": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "11:items.13": [
+  {
+   "start": 22,
+   "end": 28,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ]
+}

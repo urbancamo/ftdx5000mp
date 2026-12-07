@@ -338,5 +338,13 @@
    "text": "[ANT 1-4]",
    "to": "control/ant-1-4"
   }
+ ],
+ "39:text": [
+  {
+   "start": 49,
+   "end": 54,
+   "text": "ANT 1",
+   "to": "connector/ant"
+  }
  ]
 }

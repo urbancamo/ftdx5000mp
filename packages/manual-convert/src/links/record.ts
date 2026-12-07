@@ -21,6 +21,7 @@ export interface LinkBuild {
  */
 export const LINKED: Record<string, { itself?: string }> = {
   'operating-manual': {},
+  'technical-supplement': {},
   'station-monitor': { itself: 'accessory/sm-5000' },
 };
 const TRANSCEIVERS_JACK = /^ jacks? on the FTDX5000/;

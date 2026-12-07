@@ -159,8 +159,9 @@ const CONTROLS: Control[] = [
     at: ['fh-2-switches#fh-2-dec-switch'] },
 ];
 
-/** The band keys, however the manual writes them: [14], [14/5], [14(5)], [GEN/.]. */
-const BAND_KEY = /^(?:1\.8|3\.5|7(?:\.0)?|10|14|18|21|24|28|50|GEN)(?:[/(][\d.]\)?)?$/;
+/** The band keys, however the manual writes them: [14], [14/5], [14(5)], [GEN/.], [1(1.8)]. */
+// The service manual writes the first three with the digit first: [1(1.8)].
+const BAND_KEY = /^(?:(?:1\.8|3\.5|7(?:\.0)?|10|14|18|21|24|28|50|GEN)(?:[/(][\d.]\)?)?|1\(1\.8\)|2\(3\.5\)|3\(7\))$/;
 // The word for the control may follow a run of names: "[MONI]/[PROC] knobs", "[UP] or [DWN] button".
 const KIND = /^(?:\s*(?:\/|,|~|and|or)?\s*(?:\([^)]*\))?\[[^\]\n]*\])*(?:\s*\([^)\n]*\))?\s*(?:mode |MHz band |scanning )?(knob|control|switch|button|key)/i;
 

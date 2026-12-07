@@ -60,4 +60,13 @@ export const LINK_LOADERS: Record<string, () => Promise<{ default: unknown }>> =
   'station-monitor/front-and-rear-panels': () => import('../links/station-monitor/front-and-rear-panels.json'),
   'station-monitor/spectrum-scope': () => import('../links/station-monitor/spectrum-scope.json'),
   'station-monitor/audio-and-display-settings': () => import('../links/station-monitor/audio-and-display-settings.json'),
+  'technical-supplement/alignment-preparation': () => import('../links/technical-supplement/alignment-preparation.json'),
+  'technical-supplement/alignment-meters': () => import('../links/technical-supplement/alignment-meters.json'),
+  'technical-supplement/alignment-local': () => import('../links/technical-supplement/alignment-local.json'),
+  'technical-supplement/alignment-main-receiver': () => import('../links/technical-supplement/alignment-main-receiver.json'),
+  'technical-supplement/alignment-sub-receiver': () => import('../links/technical-supplement/alignment-sub-receiver.json'),
+  'technical-supplement/alignment-transmitter': () => import('../links/technical-supplement/alignment-transmitter.json'),
+  'technical-supplement/alignment-pa-unit': () => import('../links/technical-supplement/alignment-pa-unit.json'),
+  'technical-supplement/alignment-transmitter-mode': () => import('../links/technical-supplement/alignment-transmitter-mode.json'),
+  'technical-supplement/alignment-scp-unit': () => import('../links/technical-supplement/alignment-scp-unit.json'),
 };

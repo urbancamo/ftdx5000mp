@@ -47,6 +47,10 @@ export const EXCEPTIONS: Exception[] = [
     section: 'operating-manual/connector-pinouts', under: 'rtty', text: 'RTTY', action: 'suppress',
     reason: 'The heading of the RTTY jack’s pinout, not the mode.',
   },
+  ...['alignment-main-receiver', 'alignment-sub-receiver'].map((slug): Exception => ({
+    section: `technical-supplement/${slug}`, under: 'rf-agc-adjustment', text: 'AGC', action: 'suppress',
+    reason: 'The RF AGC circuit being aligned, not the AGC setting.',
+  })),
   {
     section: 'station-monitor/spectrum-scope', text: 'ATT', action: 'suppress',
     reason: 'A setting in the scope’s own menu, not the transceiver’s attenuator.',

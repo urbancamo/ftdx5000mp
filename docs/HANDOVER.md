@@ -1,6 +1,6 @@
 # Handover / working memory
 
-Last updated 2026-12-07, with the `v0.8.0` release. It records state that is not in the code, the commits or the
+Last updated 2026-12-07, with the `v0.9.0` release. It records state that is not in the code, the commits or the
 ignored `work/` folders. Update it or delete it once it is out of date.
 
 ## Where things stand
@@ -42,6 +42,8 @@ ignored `work/` folders. Update it or delete it once it is out of date.
 
 - The SM-5000 manual has links, and names in headings link, including a thing's own heading (`v0.8.0`, 2026-12-07).
   Neither had a separate review. The CAT reference has no links.
+- The Technical Supplement's sections have links (`v0.9.0`, 2026-12-07), without a separate review. [FLT],
+  [SUB(VFO-B)], [ANT 1/2] and [MNU] are printed there but match no control, so are left plain.
 
 ## Zooming drawings (`docs/requirements/zoom/`)
 

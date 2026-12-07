@@ -18,6 +18,8 @@ jack, an accessory, later a part) can see what the library holds about it, and g
   (controls, menu items, features, accessories) links as in the operating manual, and its page references go to its own
   pages. It does not link the SM-5000 to itself or its own switches, and a jack links only where the text says it is the
   transceiver's, since the monitor has jacks of the same names. A reference page names the manual of such a mention.
+- The **Technical Supplement's** sections too (owner's request, 2026-12-07), mostly the alignment procedures'
+  controls. Its alignment parameters, and names the transceiver has no control for ([FLT], [SUB(VFO-B)]), are not linked.
 - Names in headings link too (owner's request, 2026-12-07), including the heading of a thing's own description, so
   each description leads to the page that gathers the rest. The words under that heading are still not linked.
 - Hovering or focusing a link shows a short summary of what is available; following it opens a page for that thing.
@@ -27,7 +29,7 @@ jack, an accessory, later a part) can see what the library holds about it, and g
 ## Not now
 
 - **Schematics**: parked as a future feature (owner, 2026-12-07).
-- Links in the text of the CAT reference and the Technical Supplement (part references, the last category, are the exception).
+- Links in the text of the CAT reference, and in the parts lists (part references, the last category, are the exception).
 - Links in search results, Ask answers or the front-panel explorer.
 
 ## It has failed if

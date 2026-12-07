@@ -1,0 +1,38 @@
+{
+ "2:items.1": [
+  {
+   "start": 57,
+   "end": 59,
+   "text": "FM",
+   "to": "mode/fm"
+  },
+  {
+   "start": 82,
+   "end": 90,
+   "text": "[RF PWR]",
+   "to": "control/rf-pwr"
+  }
+ ],
+ "4:items.1": [
+  {
+   "start": 57,
+   "end": 59,
+   "text": "CW",
+   "to": "mode/cw"
+  },
+  {
+   "start": 82,
+   "end": 90,
+   "text": "[RF PWR]",
+   "to": "control/rf-pwr"
+  }
+ ],
+ "7:items.1": [
+  {
+   "start": 82,
+   "end": 90,
+   "text": "[RF PWR]",
+   "to": "control/rf-pwr"
+  }
+ ]
+}
