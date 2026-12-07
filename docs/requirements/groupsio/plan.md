@@ -39,6 +39,9 @@ paging, message fields, 429 back-off).
 3. A local review page (like the manual's `preview.ts`): each thread with its triage labels, summary and cited posts.
 4. The owner labels about 100 threads (keep / drop, type, outcome); measure triage precision and recall against them
    and tune the prompt until dropped threads are rarely useful ones.
+   The review page starts each control with triage's own answer; only threads the owner accepts or changes are
+   exported. `score.ts` weights kept and dropped threads by how much of each was reviewed, so all the dropped ones
+   can be checked with only a sample of the kept ones.
 5. Measure tokens per thread and project the cost of the full backfill. Owner approves before Phase 2.
 
 ### Pilot results (2026-12-06)
