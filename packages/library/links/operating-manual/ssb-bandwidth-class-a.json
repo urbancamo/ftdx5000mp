@@ -1,5 +1,27 @@
 {
+ "1:text": [
+  {
+   "start": 4,
+   "end": 7,
+   "text": "SSB",
+   "to": "mode/ssb"
+  }
+ ],
+ "3:items.0": [
+  {
+   "start": 10,
+   "end": 16,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
  "3:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
   {
    "start": 55,
    "end": 69,
@@ -7,12 +29,84 @@
    "to": "menu/104"
   }
  ],
+ "5:items.0": [
+  {
+   "start": 118,
+   "end": 124,
+   "text": "[MONI]",
+   "to": "control/moni-switch"
+  },
+  {
+   "start": 151,
+   "end": 157,
+   "text": "[MONI]",
+   "to": "control/moni-knob"
+  }
+ ],
+ "5:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "DMU-2000",
+   "to": "accessory/dmu-2000"
+  }
+ ],
+ "6:items.1": [
+  {
+   "start": 176,
+   "end": 207,
+   "text": "Parametric Microphone Equalizer",
+   "to": "feature/mic-equalizer"
+  }
+ ],
+ "9:items.0": [
+  {
+   "start": 39,
+   "end": 48,
+   "text": "[CLASS-A]",
+   "to": "control/class-a"
+  },
+  {
+   "start": 62,
+   "end": 69,
+   "text": "CLASS-A",
+   "to": "indication/class-a"
+  }
+ ],
  "9:items.1": [
+  {
+   "start": 147,
+   "end": 153,
+   "text": "[MENU]",
+   "to": "control/menu"
+  },
+  {
+   "start": 211,
+   "end": 219,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
   {
    "start": 248,
    "end": 261,
    "text": "170 TGEN BIAS",
    "to": "menu/170"
+  }
+ ],
+ "12:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "DMU-2000",
+   "to": "accessory/dmu-2000"
+  }
+ ],
+ "13:items.1": [
+  {
+   "start": 48,
+   "end": 55,
+   "text": "VL-1000",
+   "to": "accessory/vl-1000"
   }
  ]
 }

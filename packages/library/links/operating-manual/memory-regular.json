@@ -1,4 +1,68 @@
 {
+ "1:text": [
+  {
+   "start": 219,
+   "end": 232,
+   "text": "Memory Groups",
+   "to": "feature/memory-groups"
+  },
+  {
+   "start": 282,
+   "end": 285,
+   "text": "PMS",
+   "to": "feature/pms"
+  },
+  {
+   "start": 306,
+   "end": 309,
+   "text": "QMB",
+   "to": "feature/qmb"
+  }
+ ],
+ "3:items.1": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[A►M]",
+   "to": "control/a-to-m"
+  }
+ ],
+ "3:items.2": [
+  {
+   "start": 11,
+   "end": 24,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
+ "6:items.0": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[V/M]",
+   "to": "control/v-m"
+  },
+  {
+   "start": 157,
+   "end": 160,
+   "text": "M R",
+   "to": "indication/mr"
+  }
+ ],
+ "6:items.1": [
+  {
+   "start": 19,
+   "end": 29,
+   "text": "[BAND/MCH]",
+   "to": "control/band-mch"
+  },
+  {
+   "start": 157,
+   "end": 170,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
  "8:text": [
   {
    "start": 55,
@@ -6,6 +70,120 @@
    "text": "page 105",
    "to": "page/105",
    "href": "/library/operating-manual/memory-groups#page-105"
+  },
+  {
+   "start": 85,
+   "end": 95,
+   "text": "[CLAR/GRP]",
+   "to": "control/clar-grp"
+  }
+ ],
+ "11:items.0": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[A►M]",
+   "to": "control/a-to-m"
+  }
+ ],
+ "11:items.1": [
+  {
+   "start": 11,
+   "end": 24,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
+ "13:items.1": [
+  {
+   "start": 340,
+   "end": 345,
+   "text": "[M►A]",
+   "to": "control/m-to-a"
+  }
+ ],
+ "15:items.0": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[A►M]",
+   "to": "control/a-to-m"
+  }
+ ],
+ "15:items.1": [
+  {
+   "start": 11,
+   "end": 24,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
+ "15:items.2": [
+  {
+   "start": 10,
+   "end": 16,
+   "text": "[LOCK]",
+   "to": "control/lock"
+  }
+ ],
+ "20:items.0": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[V/M]",
+   "to": "control/v-m"
+  }
+ ],
+ "20:items.1": [
+  {
+   "start": 19,
+   "end": 29,
+   "text": "[BAND/MCH]",
+   "to": "control/band-mch"
+  },
+  {
+   "start": 160,
+   "end": 173,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
+ "20:items.3": [
+  {
+   "start": 22,
+   "end": 27,
+   "text": "[M►A]",
+   "to": "control/m-to-a"
+  }
+ ],
+ "25:items.0": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[V/M]",
+   "to": "control/v-m"
+  }
+ ],
+ "26:items.0": [
+  {
+   "start": 5,
+   "end": 8,
+   "text": "M T",
+   "to": "indication/mt"
+  },
+  {
+   "start": 33,
+   "end": 36,
+   "text": "M R",
+   "to": "indication/mr"
+  }
+ ],
+ "26:items.1": [
+  {
+   "start": 77,
+   "end": 86,
+   "text": "Clarifier",
+   "to": "feature/clarifier"
   }
  ]
 }

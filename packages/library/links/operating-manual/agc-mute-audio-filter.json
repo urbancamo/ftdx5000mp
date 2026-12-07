@@ -1,4 +1,44 @@
 {
+ "3:items.0": [
+  {
+   "start": 10,
+   "end": 13,
+   "text": "[A]",
+   "to": "control/a-b-select"
+  }
+ ],
+ "3:items.1": [
+  {
+   "start": 9,
+   "end": 14,
+   "text": "[AGC]",
+   "to": "control/agc"
+  }
+ ],
+ "3:items.3": [
+  {
+   "start": 131,
+   "end": 134,
+   "text": "ATT",
+   "to": "feature/att"
+  }
+ ],
+ "6:items.0": [
+  {
+   "start": 10,
+   "end": 13,
+   "text": "[B]",
+   "to": "control/a-b-select"
+  }
+ ],
+ "6:items.1": [
+  {
+   "start": 9,
+   "end": 14,
+   "text": "[AGC]",
+   "to": "control/agc"
+  }
+ ],
  "10:text": [
   {
    "start": 123,
@@ -19,12 +59,96 @@
    "to": "menu/006"
   }
  ],
+ "17:items.0": [
+  {
+   "start": 10,
+   "end": 16,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
  "17:items.1": [
+  {
+   "start": 15,
+   "end": 23,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
   {
    "start": 50,
    "end": 66,
    "text": "107 ROUT AGC SLP",
    "to": "menu/107"
+  }
+ ],
+ "20:text": [
+  {
+   "start": 30,
+   "end": 42,
+   "text": "Dual Receive",
+   "to": "feature/dual-receive"
+  }
+ ],
+ "21:text": [
+  {
+   "start": 17,
+   "end": 21,
+   "text": "[RX]",
+   "to": "control/rx"
+  }
+ ],
+ "24:text": [
+  {
+   "start": 17,
+   "end": 24,
+   "text": "[POWER]",
+   "to": "control/power"
+  }
+ ],
+ "27:items.0": [
+  {
+   "start": 10,
+   "end": 16,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
+ "27:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 149,
+   "end": 151,
+   "text": "AM",
+   "to": "mode/am"
+  },
+  {
+   "start": 243,
+   "end": 245,
+   "text": "CW",
+   "to": "mode/cw"
+  },
+  {
+   "start": 337,
+   "end": 339,
+   "text": "FM",
+   "to": "mode/fm"
+  },
+  {
+   "start": 431,
+   "end": 435,
+   "text": "RTTY",
+   "to": "mode/rtty"
+  },
+  {
+   "start": 531,
+   "end": 534,
+   "text": "SSB",
+   "to": "mode/ssb"
   }
  ],
  "29:rows.0.1": [

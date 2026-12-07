@@ -1,10 +1,40 @@
 {
+ "0:text": [
+  {
+   "start": 62,
+   "end": 65,
+   "text": "TRV",
+   "to": "connector/trv"
+  }
+ ],
+ "2:items.0": [
+  {
+   "start": 10,
+   "end": 16,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
  "2:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
   {
    "start": 53,
    "end": 69,
    "text": "151 TUNE MY BAND",
    "to": "menu/151"
+  }
+ ],
+ "2:items.3": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[ENT]",
+   "to": "control/band"
   }
  ],
  "2:items.4": [
@@ -15,7 +45,29 @@
    "to": "menu/173"
   }
  ],
+ "2:items.5": [
+  {
+   "start": 123,
+   "end": 129,
+   "text": "TX GND",
+   "to": "connector/tx-gnd"
+  }
+ ],
+ "7:items.1": [
+  {
+   "start": 10,
+   "end": 16,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
  "7:items.2": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
   {
    "start": 120,
    "end": 136,
@@ -36,6 +88,12 @@
   }
  ],
  "10:items.1": [
+  {
+   "start": 40,
+   "end": 48,
+   "text": "MY Bands",
+   "to": "feature/my-bands"
+  },
   {
    "start": 77,
    "end": 84,

@@ -1,0 +1,46 @@
+{
+ "0:text": [
+  {
+   "start": 14,
+   "end": 27,
+   "text": "Antenna Tuner",
+   "to": "feature/antenna-tuner"
+  }
+ ],
+ "3:items.0": [
+  {
+   "start": 11,
+   "end": 19,
+   "text": "[RF PWR]",
+   "to": "control/rf-pwr"
+  }
+ ],
+ "3:items.2": [
+  {
+   "start": 10,
+   "end": 16,
+   "text": "[TUNE]",
+   "to": "control/tune"
+  },
+  {
+   "start": 114,
+   "end": 119,
+   "text": "TUNER",
+   "to": "indication/tuner"
+  }
+ ],
+ "13:text": [
+  {
+   "start": 58,
+   "end": 64,
+   "text": "HI-SWR",
+   "to": "indication/hi-swr"
+  },
+  {
+   "start": 119,
+   "end": 125,
+   "text": "[TUNE]",
+   "to": "control/tune"
+  }
+ ]
+}

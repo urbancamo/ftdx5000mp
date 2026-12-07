@@ -1,4 +1,12 @@
 {
+ "3:text": [
+  {
+   "start": 76,
+   "end": 79,
+   "text": "SSB",
+   "to": "mode/ssb"
+  }
+ ],
  "4:items.1": [
   {
    "start": 256,
@@ -41,6 +49,20 @@
    "href": "/library/operating-manual/menu-groups-1#page-122"
   }
  ],
+ "10:text": [
+  {
+   "start": 64,
+   "end": 66,
+   "text": "CW",
+   "to": "mode/cw"
+  },
+  {
+   "start": 232,
+   "end": 239,
+   "text": "[KEYER]",
+   "to": "control/keyer"
+  }
+ ],
  "11:text": [
   {
    "start": 240,
@@ -64,6 +86,12 @@
  ],
  "14:text": [
   {
+   "start": 117,
+   "end": 124,
+   "text": "[SPEED]",
+   "to": "control/speed"
+  },
+  {
    "start": 251,
    "end": 264,
    "text": "018 DISP INDI",
@@ -83,7 +111,29 @@
    "href": "/library/operating-manual/menu-groups-1#page-122"
   }
  ],
+ "17:text": [
+  {
+   "start": 123,
+   "end": 128,
+   "text": "[VOX]",
+   "to": "control/vox-switch"
+  }
+ ],
+ "19:text": [
+  {
+   "start": 49,
+   "end": 52,
+   "text": "VOX",
+   "to": "feature/vox"
+  }
+ ],
  "20:text": [
+  {
+   "start": 122,
+   "end": 129,
+   "text": "[SPEED]",
+   "to": "control/speed"
+  },
   {
    "start": 256,
    "end": 269,

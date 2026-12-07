@@ -95,7 +95,43 @@
    "to": "menu/088"
   }
  ],
+ "7:items.0": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[PKT]",
+   "to": "control/mode"
+  }
+ ],
+ "8:items.0": [
+  {
+   "start": 135,
+   "end": 138,
+   "text": "LSB",
+   "to": "mode/ssb"
+  },
+  {
+   "start": 169,
+   "end": 172,
+   "text": "PKT",
+   "to": "indication/mode"
+  }
+ ],
+ "8:items.2": [
+  {
+   "start": 11,
+   "end": 17,
+   "text": "Packet",
+   "to": "mode/packet"
+  }
+ ],
  "10:items.0": [
+  {
+   "start": 70,
+   "end": 76,
+   "text": "PACKET",
+   "to": "connector/packet"
+  },
   {
    "start": 119,
    "end": 135,
@@ -107,6 +143,22 @@
    "end": 261,
    "text": "070 DATA DT GAIN",
    "to": "menu/070"
+  }
+ ],
+ "10:items.1": [
+  {
+   "start": 72,
+   "end": 75,
+   "text": "MIC",
+   "to": "connector/mic"
+  }
+ ],
+ "11:text": [
+  {
+   "start": 104,
+   "end": 112,
+   "text": "[RF PWR]",
+   "to": "control/rf-pwr"
   }
  ],
  "18:rows.0.0": [
@@ -189,6 +241,26 @@
    "to": "menu/098"
   }
  ],
+ "20:items.0": [
+  {
+   "start": 10,
+   "end": 16,
+   "text": "[RTTY]",
+   "to": "control/mode"
+  },
+  {
+   "start": 46,
+   "end": 50,
+   "text": "RTTY",
+   "to": "mode/rtty"
+  },
+  {
+   "start": 210,
+   "end": 214,
+   "text": "RTTY",
+   "to": "indication/mode"
+  }
+ ],
  "21:items.0": [
   {
    "start": 120,
@@ -215,6 +287,14 @@
    "end": 413,
    "text": "094 RTTY T PLRTY",
    "to": "menu/094"
+  }
+ ],
+ "22:text": [
+  {
+   "start": 104,
+   "end": 112,
+   "text": "[RF PWR]",
+   "to": "control/rf-pwr"
   }
  ]
 }

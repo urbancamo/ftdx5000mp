@@ -1,10 +1,70 @@
 {
+ "1:text": [
+  {
+   "start": 169,
+   "end": 171,
+   "text": "AM",
+   "to": "mode/am"
+  },
+  {
+   "start": 262,
+   "end": 265,
+   "text": "PMS",
+   "to": "feature/pms"
+  }
+ ],
+ "5:items.0": [
+  {
+   "start": 10,
+   "end": 16,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
  "5:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
   {
    "start": 53,
    "end": 69,
    "text": "036 GENE MEM GRP",
    "to": "menu/036"
+  }
+ ],
+ "11:items.0": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[V/M]",
+   "to": "control/v-m"
+  }
+ ],
+ "11:items.1": [
+  {
+   "start": 19,
+   "end": 29,
+   "text": "[CLAR/GRP]",
+   "to": "control/clar-grp"
+  }
+ ],
+ "11:items.2": [
+  {
+   "start": 11,
+   "end": 24,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
+ "11:items.3": [
+  {
+   "start": 19,
+   "end": 29,
+   "text": "[BAND/MCH]",
+   "to": "control/band-mch"
   }
  ]
 }

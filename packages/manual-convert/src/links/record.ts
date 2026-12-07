@@ -14,15 +14,15 @@ export interface LinkBuild {
   skipped: string[];
 }
 
-/** The character ranges of the text's unbroken runs: a link can only be drawn inside one of them. */
-function leaves(src: Inline): [number, number][] {
-  const out: [number, number][] = [];
+/** The character ranges of the text's unbroken runs, and of its display icons, which can only be linked whole. */
+function leaves(src: Inline): { text: [number, number][]; code: [number, number][] } {
+  const out: { text: [number, number][]; code: [number, number][] } = { text: [], code: [] };
   let at = 0;
   const walk = (nodes: InlineNode[]) => {
     for (const n of nodes) {
       if ('children' in n) { walk(n.children); continue; }
       const length = n.kind === 'br' ? 1 : n.text.length;
-      if (n.kind === 'text') out.push([at, at + length]);
+      if (n.kind === 'text' || n.kind === 'code') out[n.kind].push([at, at + length]);
       at += length;
     }
   };
@@ -41,10 +41,14 @@ export function buildLinks(sections: ManualSection[], categories: Category[], ex
     let anchor: string | null = null;
     let heading: string | null = null;
     let linked = new Set<string>(); // entries already linked under this heading
+    const inSection = new Set<string>(); // and anywhere in this section
+    const chain: { id: string; level: number }[] = []; // the headings the current block sits under
 
     section.blocks.forEach((block, index) => {
       if (block.type === 'heading') {
         anchor = block.id;
+        while (chain.length && chain.at(-1)!.level >= block.level) chain.pop();
+        chain.push({ id: block.id, level: block.level });
         heading = linkText(block.text);
         linked = new Set();
         return;
@@ -61,15 +65,17 @@ export function buildLinks(sections: ManualSection[], categories: Category[], ex
         const plain = linkText(text);
         const own = fixed.get(slot);
         if (own !== undefined) {
-          if (entries.has(own)) add(slot, { start: 0, end: plain.length, text: plain, to: own });
+          if (entries.has(own)) { add(slot, { start: 0, end: plain.length, text: plain, to: own }); inSection.add(own); }
           continue;
         }
         const runs = leaves(text);
         const found = catalogue.flatMap(({ category, items }) => {
-          const result = category.find(plain, items);
+          if (category.skip?.includes(section.id) || (category.tables === false && block.type === 'table')) return [];
+          const result = category.find(plain, items, { section: section.id, code: runs.code });
           build.skipped.push(...result.skipped.map((s) => `${where} “${s.text}”: ${s.reason}`));
-          return result.found;
-        }).sort((a, b) => a.start - b.start);
+          return result.found.map((f) => ({ ...f, once: category.once }));
+          // Where two start together the longer wins, then the category listed first (the sort keeps their order).
+        }).sort((a, b) => a.start - b.start || b.end - a.end);
 
         let after = 0;
         for (const f of found) {
@@ -79,7 +85,8 @@ export function buildLinks(sections: ManualSection[], categories: Category[], ex
           const exception = exceptions.find((x) => x.section === section.id && x.text === words);
           if (exception) used.add(exception);
           if (exception?.action === 'suppress') continue;
-          const whole = runs.some(([a, b]) => f.start >= a && f.end <= b);
+          const whole = runs.text.some(([a, b]) => f.start >= a && f.end <= b)
+            || runs.code.some(([a, b]) => f.start === a && f.end === b);
 
           // A direct link has nothing to gather: no entry, no mention, and every one is linked.
           if (f.href !== undefined) {
@@ -93,12 +100,16 @@ export function buildLinks(sections: ManualSection[], categories: Category[], ex
 
           const entry = entries.get(to);
           if (!entry) { build.skipped.push(`${where} “${words}”: no entry ${to}`); continue; }
-          if (entry.home.anchor !== null && entry.home.section === section.id && entry.home.anchor === anchor) continue;
+          // Its own description: that heading and everything under it (the whole section, if it has no heading).
+          const own = [entry.home, ...(entry.also ?? [])]
+            .some((d) => d.section === section.id && (d.anchor === null || chain.some((h) => h.id === d.anchor)));
+          if (own) continue;
           if (!whole) { build.skipped.push(`${where} “${words}”: split by formatting`); continue; }
 
           if (!entry.mentions.some((m) => m.section === section.id && m.anchor === anchor)) entry.mentions.push(place);
-          if (linked.has(to)) continue;
+          if (linked.has(to) || (f.once === 'section' && inSection.has(to))) continue;
           linked.add(to);
+          inSection.add(to);
           add(slot, { start: f.start, end: f.end, text: words, to, ...(note ? { note } : {}) });
         }
       }

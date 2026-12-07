@@ -1,0 +1,166 @@
+{
+ "4:text": [
+  {
+   "start": 52,
+   "end": 55,
+   "text": "VRF",
+   "to": "feature/vrf"
+  }
+ ],
+ "8:text": [
+  {
+   "start": 8,
+   "end": 15,
+   "text": "Contour",
+   "to": "feature/contour"
+  }
+ ],
+ "14:text": [
+  {
+   "start": 4,
+   "end": 12,
+   "text": "IF Notch",
+   "to": "feature/if-notch"
+  }
+ ],
+ "16:text": [
+  {
+   "start": 10,
+   "end": 33,
+   "text": "Digital Noise Reduction",
+   "to": "feature/dnr"
+  }
+ ],
+ "18:text": [
+  {
+   "start": 73,
+   "end": 93,
+   "text": "Digital Notch Filter",
+   "to": "feature/dnf"
+  }
+ ],
+ "20:text": [
+  {
+   "start": 4,
+   "end": 7,
+   "text": "AGC",
+   "to": "feature/agc"
+  }
+ ],
+ "31:items.0": [
+  {
+   "start": 10,
+   "end": 13,
+   "text": "[A]",
+   "to": "control/a-b-select"
+  }
+ ],
+ "31:items.1": [
+  {
+   "start": 9,
+   "end": 14,
+   "text": "[IPO]",
+   "to": "control/ipo"
+  }
+ ],
+ "38:items.0": [
+  {
+   "start": 10,
+   "end": 13,
+   "text": "[B]",
+   "to": "control/a-b-select"
+  }
+ ],
+ "38:items.1": [
+  {
+   "start": 9,
+   "end": 14,
+   "text": "[IPO]",
+   "to": "control/ipo"
+  }
+ ],
+ "46:text": [
+  {
+   "start": 14,
+   "end": 17,
+   "text": "IPO",
+   "to": "feature/ipo"
+  },
+  {
+   "start": 141,
+   "end": 146,
+   "text": "[ATT]",
+   "to": "control/att"
+  }
+ ],
+ "48:items.0": [
+  {
+   "start": 10,
+   "end": 13,
+   "text": "[A]",
+   "to": "control/a-b-select"
+  }
+ ],
+ "48:items.1": [
+  {
+   "start": 9,
+   "end": 14,
+   "text": "[ATT]",
+   "to": "control/att"
+  }
+ ],
+ "54:items.0": [
+  {
+   "start": 10,
+   "end": 13,
+   "text": "[B]",
+   "to": "control/a-b-select"
+  }
+ ],
+ "54:items.1": [
+  {
+   "start": 9,
+   "end": 14,
+   "text": "[ATT]",
+   "to": "control/att"
+  }
+ ],
+ "63:text": [
+  {
+   "start": 11,
+   "end": 20,
+   "text": "[RF GAIN]",
+   "to": "control/rf-gain"
+  }
+ ],
+ "67:items.0": [
+  {
+   "start": 17,
+   "end": 21,
+   "text": "[RX]",
+   "to": "control/rx"
+  },
+  {
+   "start": 43,
+   "end": 55,
+   "text": "Dual Receive",
+   "to": "feature/dual-receive"
+  }
+ ],
+ "67:items.1": [
+  {
+   "start": 58,
+   "end": 67,
+   "text": "[RF GAIN]",
+   "to": "control/rf-gain"
+  }
+ ],
+ "70:items.1": [
+  {
+   "start": 44,
+   "end": 47,
+   "text": "ATT",
+   "to": "feature/att"
+  }
+ ]
+}

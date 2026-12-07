@@ -1,10 +1,138 @@
 {
+ "2:items.0": [
+  {
+   "start": 10,
+   "end": 24,
+   "text": "[TX CLAR/LOCK]",
+   "to": "control/tx-clar"
+  },
+  {
+   "start": 46,
+   "end": 50,
+   "text": "CLAR",
+   "to": "indication/clar"
+  }
+ ],
+ "3:text": [
+  {
+   "start": 85,
+   "end": 90,
+   "text": "[A/B]",
+   "to": "control/a-b"
+  }
+ ],
+ "4:items.0": [
+  {
+   "start": 11,
+   "end": 24,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
+ "5:text": [
+  {
+   "start": 40,
+   "end": 42,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ],
+ "7:items.1": [
+  {
+   "start": 111,
+   "end": 125,
+   "text": "[RX CLAR/FAST]",
+   "to": "control/rx-clar"
+  }
+ ],
+ "7:items.3": [
+  {
+   "start": 216,
+   "end": 223,
+   "text": "[CLEAR]",
+   "to": "control/clear"
+  }
+ ],
+ "10:items.0": [
+  {
+   "start": 10,
+   "end": 16,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
  "10:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
   {
    "start": 53,
    "end": 69,
    "text": "012 DISP BAR SEL",
    "to": "menu/012"
+  }
+ ],
+ "15:items.2": [
+  {
+   "start": 14,
+   "end": 21,
+   "text": "[SPLIT]",
+   "to": "control/split"
+  },
+  {
+   "start": 94,
+   "end": 98,
+   "text": "[RX]",
+   "to": "control/rx"
+  },
+  {
+   "start": 130,
+   "end": 134,
+   "text": "[TX]",
+   "to": "control/tx"
+  }
+ ],
+ "17:items.0": [
+  {
+   "start": 126,
+   "end": 139,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
+ "17:items.1": [
+  {
+   "start": 37,
+   "end": 42,
+   "text": "[A⇆B]",
+   "to": "control/a-b-swap"
+  }
+ ],
+ "17:items.2": [
+  {
+   "start": 126,
+   "end": 138,
+   "text": "Dual Receive",
+   "to": "feature/dual-receive"
+  }
+ ],
+ "17:items.3": [
+  {
+   "start": 93,
+   "end": 98,
+   "text": "[TXW]",
+   "to": "control/txw"
+  }
+ ],
+ "17:items.4": [
+  {
+   "start": 62,
+   "end": 65,
+   "text": "LSB",
+   "to": "mode/ssb"
   }
  ],
  "18:items.1": [
@@ -16,7 +144,21 @@
    "href": "/library/operating-manual/split-operation#page-85"
   }
  ],
+ "20:text": [
+  {
+   "start": 129,
+   "end": 142,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
  "24:items.0": [
+  {
+   "start": 29,
+   "end": 33,
+   "text": "[RX]",
+   "to": "control/rx"
+  },
   {
    "start": 100,
    "end": 114,
@@ -24,7 +166,51 @@
    "to": "menu/038"
   }
  ],
+ "24:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "27:items.0": [
+  {
+   "start": 62,
+   "end": 66,
+   "text": "[RX]",
+   "to": "control/rx"
+  },
+  {
+   "start": 98,
+   "end": 102,
+   "text": "[TX]",
+   "to": "control/tx"
+  }
+ ],
+ "27:items.1": [
+  {
+   "start": 22,
+   "end": 29,
+   "text": "[SPLIT]",
+   "to": "control/split"
+  }
+ ],
+ "30:items.0": [
+  {
+   "start": 10,
+   "end": 16,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
  "30:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
   {
    "start": 53,
    "end": 69,

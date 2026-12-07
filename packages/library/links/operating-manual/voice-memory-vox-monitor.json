@@ -1,10 +1,128 @@
 {
+ "1:text": [
+  {
+   "start": 88,
+   "end": 92,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  },
+  {
+   "start": 135,
+   "end": 141,
+   "text": "REMOTE",
+   "to": "connector/remote"
+  }
+ ],
+ "4:items.0": [
+  {
+   "start": 11,
+   "end": 14,
+   "text": "LSB",
+   "to": "mode/ssb"
+  },
+  {
+   "start": 21,
+   "end": 23,
+   "text": "AM",
+   "to": "mode/am"
+  },
+  {
+   "start": 28,
+   "end": 30,
+   "text": "FM",
+   "to": "mode/fm"
+  },
+  {
+   "start": 58,
+   "end": 64,
+   "text": "[MODE]",
+   "to": "control/mode"
+  }
+ ],
+ "4:items.1": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[MEM]",
+   "to": "control/fh-2-mem"
+  },
+  {
+   "start": 27,
+   "end": 31,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  },
+  {
+   "start": 53,
+   "end": 56,
+   "text": "REC",
+   "to": "indication/rec"
+  }
+ ],
+ "10:items.0": [
+  {
+   "start": 29,
+   "end": 34,
+   "text": "[MOX]",
+   "to": "control/mox"
+  },
+  {
+   "start": 39,
+   "end": 44,
+   "text": "[VOX]",
+   "to": "control/vox-switch"
+  }
+ ],
+ "10:items.1": [
+  {
+   "start": 10,
+   "end": 14,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  },
+  {
+   "start": 17,
+   "end": 20,
+   "text": "[1]",
+   "to": "control/fh-2-1-5"
+  }
+ ],
  "12:text": [
   {
    "start": 66,
    "end": 80,
    "text": "020 DVS RX LVL",
    "to": "menu/020"
+  }
+ ],
+ "14:items.0": [
+  {
+   "start": 58,
+   "end": 64,
+   "text": "[MODE]",
+   "to": "control/mode"
+  }
+ ],
+ "14:items.1": [
+  {
+   "start": 22,
+   "end": 29,
+   "text": "[BK-IN]",
+   "to": "control/bk-in"
+  }
+ ],
+ "14:items.2": [
+  {
+   "start": 10,
+   "end": 14,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  },
+  {
+   "start": 17,
+   "end": 20,
+   "text": "[1]",
+   "to": "control/fh-2-1-5"
   }
  ],
  "16:text": [
@@ -15,13 +133,49 @@
    "to": "menu/021"
   }
  ],
+ "18:text": [
+  {
+   "start": 64,
+   "end": 69,
+   "text": "[MOX]",
+   "to": "control/mox"
+  }
+ ],
  "19:items.0": [
+  {
+   "start": 11,
+   "end": 16,
+   "text": "[MIC]",
+   "to": "control/mic"
+  },
   {
    "start": 58,
    "end": 65,
    "text": "page 70",
    "to": "page/70",
    "href": "/library/operating-manual/ssb-am-transmission#page-70"
+  }
+ ],
+ "19:items.1": [
+  {
+   "start": 8,
+   "end": 13,
+   "text": "[VOX]",
+   "to": "control/vox-knob"
+  },
+  {
+   "start": 18,
+   "end": 25,
+   "text": "[DELAY]",
+   "to": "control/delay"
+  }
+ ],
+ "19:items.2": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[VOX]",
+   "to": "control/vox-switch"
   }
  ],
  "22:text": [
@@ -59,6 +213,50 @@
    "end": 117,
    "text": "175 TGEN VOX SEL",
    "to": "menu/175"
+  }
+ ],
+ "28:items.0": [
+  {
+   "start": 10,
+   "end": 16,
+   "text": "[MONI]",
+   "to": "control/moni-switch"
+  },
+  {
+   "start": 30,
+   "end": 34,
+   "text": "MONI",
+   "to": "indication/moni"
+  }
+ ],
+ "28:items.1": [
+  {
+   "start": 32,
+   "end": 38,
+   "text": "[MONI]",
+   "to": "control/moni-knob"
+  }
+ ],
+ "30:items.0": [
+  {
+   "start": 180,
+   "end": 183,
+   "text": "VOX",
+   "to": "feature/vox"
+  }
+ ],
+ "30:items.1": [
+  {
+   "start": 137,
+   "end": 153,
+   "text": "Speech Processor",
+   "to": "feature/speech-processor"
+  },
+  {
+   "start": 157,
+   "end": 177,
+   "text": "Parametric Equalizer",
+   "to": "feature/mic-equalizer"
   }
  ]
 }

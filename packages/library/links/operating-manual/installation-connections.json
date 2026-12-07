@@ -1,5 +1,25 @@
 {
+ "8:text": [
+  {
+   "start": 49,
+   "end": 51,
+   "text": "CW",
+   "to": "mode/cw"
+  },
+  {
+   "start": 132,
+   "end": 148,
+   "text": "Electronic Keyer",
+   "to": "feature/keyer"
+  }
+ ],
  "9:text": [
+  {
+   "start": 65,
+   "end": 68,
+   "text": "KEY",
+   "to": "connector/key"
+  },
   {
    "start": 215,
    "end": 229,
@@ -11,6 +31,14 @@
    "end": 461,
    "text": "059 A1A R-TYPE",
    "to": "menu/059"
+  }
+ ],
+ "16:text": [
+  {
+   "start": 202,
+   "end": 208,
+   "text": "[TUNE]",
+   "to": "control/tune"
   }
  ],
  "21:items.0": [

@@ -3,6 +3,7 @@
 // followed and the reader is told.
 import { linkText, type Block, type Place, type RefFact } from '@ftdx5000/corpus';
 import type { ManualSection } from '@ftdx5000/library';
+import { catFact } from './catalogue.ts';
 import type { CatalogueEntry, Category, Found, Skipped } from './types.ts';
 
 /** Ways the manual spells a name that its item's heading and menu-list row do not. */
@@ -20,9 +21,17 @@ const plain = (s: string) => linkText(s).replace(/[¹²³⁴]/g, '').trim();
 
 /** Every name an item goes by: its heading's, its menu-list row's and the known spellings. */
 export function namesOf(e: CatalogueEntry): string[] {
-  const listed = e.facts.length ? `${e.facts[0]!.value} ${e.facts[1]!.value}` : '';
+  const listed = e.facts[0]?.label === 'Group' ? `${e.facts[0].value} ${e.facts[1]!.value}` : '';
   const names = [e.name.slice(4), listed.replace(/[¹²³⁴]/g, '').trim(), ...(SPELLINGS[e.id] ?? [])];
   return [...new Set(names.filter(Boolean))];
+}
+
+const CAT_MENU = 'command-tables-eu-ex';
+
+function catMenu(sections: ManualSection[], id: string): RefFact[] {
+  const cat = sections.find((s) => s.id === `cat-reference/${CAT_MENU}`);
+  const row = cat?.blocks.flatMap((b) => (b.type === 'table' && b.header[0] === 'P1' ? b.rows : [])).find((r) => r[0] === id);
+  return row ? [catFact(sections, `${CAT_MENU}#ex`, (heading) => `${heading}, P1 = ${id} (${linkText(row[1]!)})`)] : [];
 }
 
 function entries(sections: ManualSection[]): CatalogueEntry[] {
@@ -57,7 +66,9 @@ function entries(sections: ManualSection[]): CatalogueEntry[] {
       found.push({
         key: `menu/${id}`, category: 'menu', id, name,
         home: { section: s.id, anchor: b.id, heading: name, page: b.page },
-        facts: rows.get(id) ?? [],
+        // Every item is set by the CAT command EX with its number: the CAT reference's table was read against the
+        // operating manual's list, all 177 side by side.
+        facts: [...(rows.get(id) ?? []), ...catMenu(sections, id)],
       });
     }
   }

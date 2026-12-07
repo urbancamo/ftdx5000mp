@@ -1,11 +1,75 @@
 {
+ "1:text": [
+  {
+   "start": 68,
+   "end": 71,
+   "text": "KEY",
+   "to": "connector/key"
+  }
+ ],
+ "3:items.0": [
+  {
+   "start": 10,
+   "end": 14,
+   "text": "[CW]",
+   "to": "control/mode"
+  },
+  {
+   "start": 56,
+   "end": 58,
+   "text": "CW",
+   "to": "indication/mode"
+  }
+ ],
+ "4:items.0": [
+  {
+   "start": 127,
+   "end": 130,
+   "text": "[A]",
+   "to": "control/a-b-select"
+  }
+ ],
  "4:items.1": [
+  {
+   "start": 90,
+   "end": 100,
+   "text": "CW Reverse",
+   "to": "feature/cw-reverse"
+  },
   {
    "start": 112,
    "end": 119,
    "text": "page 92",
    "to": "page/92",
    "href": "/library/operating-manual/cw-convenience#page-92"
+  },
+  {
+   "start": 203,
+   "end": 206,
+   "text": "USB",
+   "to": "mode/ssb"
+  }
+ ],
+ "5:items.1": [
+  {
+   "start": 10,
+   "end": 17,
+   "text": "[KEYER]",
+   "to": "control/keyer"
+  },
+  {
+   "start": 31,
+   "end": 36,
+   "text": "KEYER",
+   "to": "indication/keyer"
+  }
+ ],
+ "5:items.2": [
+  {
+   "start": 11,
+   "end": 18,
+   "text": "[SPEED]",
+   "to": "control/speed"
   }
  ],
  "6:items.0": [
@@ -29,6 +93,36 @@
    "href": "/library/operating-manual/menu-groups-1#page-122"
   }
  ],
+ "7:items.0": [
+  {
+   "start": 17,
+   "end": 24,
+   "text": "[BK-IN]",
+   "to": "control/bk-in"
+  }
+ ],
+ "7:items.1": [
+  {
+   "start": 132,
+   "end": 138,
+   "text": "[MONI]",
+   "to": "control/moni-knob"
+  }
+ ],
+ "8:items.0": [
+  {
+   "start": 48,
+   "end": 54,
+   "text": "[MONI]",
+   "to": "control/moni-switch"
+  },
+  {
+   "start": 68,
+   "end": 72,
+   "text": "MONI",
+   "to": "indication/moni"
+  }
+ ],
  "8:items.1": [
   {
    "start": 309,
@@ -38,12 +132,36 @@
    "href": "/library/operating-manual/cw-convenience#page-93"
   }
  ],
+ "8:items.2": [
+  {
+   "start": 30,
+   "end": 38,
+   "text": "[RF PWR]",
+   "to": "control/rf-pwr"
+  }
+ ],
  "11:text": [
   {
    "start": 133,
    "end": 146,
    "text": "063 A1A BK-IN",
    "to": "menu/063"
+  }
+ ],
+ "12:items.0": [
+  {
+   "start": 10,
+   "end": 16,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
+ "12:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
   }
  ]
 }

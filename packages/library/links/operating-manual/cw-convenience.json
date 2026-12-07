@@ -1,4 +1,20 @@
 {
+ "2:text": [
+  {
+   "start": 33,
+   "end": 40,
+   "text": "[PITCH]",
+   "to": "control/pitch"
+  }
+ ],
+ "5:text": [
+  {
+   "start": 31,
+   "end": 37,
+   "text": "[SPOT]",
+   "to": "control/spot"
+  }
+ ],
  "8:items.1": [
   {
    "start": 137,
@@ -7,7 +23,21 @@
    "to": "menu/012"
   }
  ],
+ "11:items.0": [
+  {
+   "start": 125,
+   "end": 132,
+   "text": "[PITCH]",
+   "to": "control/pitch"
+  }
+ ],
  "11:items.1": [
+  {
+   "start": 133,
+   "end": 136,
+   "text": "USB",
+   "to": "mode/ssb"
+  },
   {
    "start": 422,
    "end": 438,
@@ -15,7 +45,75 @@
    "to": "menu/066"
   }
  ],
+ "14:items.1": [
+  {
+   "start": 83,
+   "end": 87,
+   "text": "[CW]",
+   "to": "control/mode"
+  },
+  {
+   "start": 116,
+   "end": 118,
+   "text": "CW",
+   "to": "indication/mode"
+  }
+ ],
+ "14:items.2": [
+  {
+   "start": 11,
+   "end": 23,
+   "text": "Dual Receive",
+   "to": "feature/dual-receive"
+  },
+  {
+   "start": 35,
+   "end": 38,
+   "text": "[B]",
+   "to": "control/a-b-select"
+  }
+ ],
+ "22:items.0": [
+  {
+   "start": 71,
+   "end": 81,
+   "text": "[CONT/APF]",
+   "to": "control/cont-apf"
+  },
+  {
+   "start": 270,
+   "end": 278,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "25:text": [
+  {
+   "start": 26,
+   "end": 29,
+   "text": "QSK",
+   "to": "feature/break-in"
+  },
+  {
+   "start": 226,
+   "end": 229,
+   "text": "VOX",
+   "to": "feature/vox"
+  },
+  {
+   "start": 341,
+   "end": 348,
+   "text": "[DELAY]",
+   "to": "control/delay"
+  }
+ ],
  "26:items.0": [
+  {
+   "start": 10,
+   "end": 17,
+   "text": "[BK-IN]",
+   "to": "control/bk-in"
+  },
   {
    "start": 63,
    "end": 76,
@@ -44,7 +142,21 @@
    "href": "/library/operating-manual/menu-groups-1#page-122"
   }
  ],
+ "30:text": [
+  {
+   "start": 30,
+   "end": 37,
+   "text": "[PITCH]",
+   "to": "control/pitch"
+  }
+ ],
  "31:text": [
+  {
+   "start": 113,
+   "end": 119,
+   "text": "[PROC]",
+   "to": "control/proc-knob"
+  },
   {
    "start": 246,
    "end": 259,

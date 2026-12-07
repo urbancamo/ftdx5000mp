@@ -2,12 +2,12 @@ import { LIBRARY } from '@ftdx5000/library';
 import { menu, namesOf } from './menu.ts';
 
 const E = menu.entries(LIBRARY);
-const to = (s: string) => menu.find(s, E).found.map((f) => [s.slice(f.start, f.end), f.to, f.note ?? null]);
+const to = (s: string) => menu.find(s, E, { section: '', code: [] }).found.map((f) => [s.slice(f.start, f.end), f.to, f.note ?? null]);
 
 describe('menu items in the operating manual', () => {
   it('has all 177 items, each with its menu-list facts', () => {
     expect(E).toHaveLength(177);
-    expect(E.every((e) => e.facts.filter((f) => f.label !== 'Note').length === 4)).toBe(true);
+    expect(E.every((e) => e.facts.filter((f) => f.label !== 'Note' && f.label !== 'CAT command').length === 4)).toBe(true);
     expect(E.find((e) => e.key === 'menu/143')).toMatchObject({ name: '143 TUN DIAL STP', home: { section: 'operating-manual/menu-groups-5', anchor: 'menu-143', page: 133 } });
   });
 

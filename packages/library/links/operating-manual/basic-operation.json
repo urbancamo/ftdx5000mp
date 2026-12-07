@@ -51,6 +51,12 @@
  ],
  "1:items.4": [
   {
+   "start": 12,
+   "end": 21,
+   "text": "[AF GAIN]",
+   "to": "control/af-gain"
+  },
+  {
    "start": 141,
    "end": 148,
    "text": "page 21",
@@ -60,11 +66,93 @@
  ],
  "1:items.5": [
   {
+   "start": 11,
+   "end": 19,
+   "text": "[RF PWR]",
+   "to": "control/rf-pwr"
+  },
+  {
    "start": 88,
    "end": 95,
    "text": "page 20",
    "to": "page/20",
    "href": "/library/operating-manual/front-panel-controls-3#page-20"
+  }
+ ],
+ "1:items.6": [
+  {
+   "start": 239,
+   "end": 246,
+   "text": "[POWER]",
+   "to": "control/power"
+  }
+ ],
+ "4:items.2": [
+  {
+   "start": 46,
+   "end": 49,
+   "text": "LSB",
+   "to": "mode/ssb"
+  }
+ ],
+ "8:items.0": [
+  {
+   "start": 17,
+   "end": 21,
+   "text": "[RX]",
+   "to": "control/rx"
+  }
+ ],
+ "9:items.1": [
+  {
+   "start": 39,
+   "end": 53,
+   "text": "Dual Reception",
+   "to": "feature/dual-receive"
+  }
+ ],
+ "10:items.0": [
+  {
+   "start": 10,
+   "end": 16,
+   "text": "[BAND]",
+   "to": "control/band"
+  }
+ ],
+ "11:items.1": [
+  {
+   "start": 224,
+   "end": 226,
+   "text": "CW",
+   "to": "mode/cw"
+  },
+  {
+   "start": 236,
+   "end": 240,
+   "text": "RTTY",
+   "to": "mode/rtty"
+  }
+ ],
+ "12:items.0": [
+  {
+   "start": 17,
+   "end": 27,
+   "text": "[BAND/MCH]",
+   "to": "control/band-mch"
+  },
+  {
+   "start": 74,
+   "end": 87,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
+ "13:items.0": [
+  {
+   "start": 10,
+   "end": 19,
+   "text": "[▼(DOWN)]",
+   "to": "control/down-up"
   }
  ],
  "14:text": [
@@ -82,7 +170,43 @@
    "href": "/library/operating-manual/menu-groups-5#page-133"
   }
  ],
+ "15:items.0": [
+  {
+   "start": 9,
+   "end": 18,
+   "text": "[ANT 1-4]",
+   "to": "control/ant-1-4"
+  },
+  {
+   "start": 130,
+   "end": 138,
+   "text": "[RX ANT]",
+   "to": "control/rx-ant"
+  }
+ ],
+ "16:items.1": [
+  {
+   "start": 114,
+   "end": 120,
+   "text": "RX ANT",
+   "to": "connector/rx-ant-in"
+  }
+ ],
+ "18:items.0": [
+  {
+   "start": 22,
+   "end": 28,
+   "text": "[MODE]",
+   "to": "control/mode"
+  }
+ ],
  "19:items.1": [
+  {
+   "start": 235,
+   "end": 242,
+   "text": "[PITCH]",
+   "to": "control/pitch"
+  },
   {
    "start": 432,
    "end": 448,
@@ -95,6 +219,28 @@
    "text": "page 127",
    "to": "page/127",
    "href": "/library/operating-manual/menu-groups-3#page-127"
+  }
+ ],
+ "19:items.2": [
+  {
+   "start": 22,
+   "end": 24,
+   "text": "FM",
+   "to": "mode/fm"
+  },
+  {
+   "start": 62,
+   "end": 67,
+   "text": "[SQL]",
+   "to": "control/sql"
+  }
+ ],
+ "21:items.0": [
+  {
+   "start": 306,
+   "end": 312,
+   "text": "[FAST]",
+   "to": "control/fast"
   }
  ],
  "23:items.0": [
@@ -127,11 +273,59 @@
    "href": "/library/operating-manual/rotator-frequency-navigation#page-49"
   },
   {
+   "start": 170,
+   "end": 174,
+   "text": "[UP]",
+   "to": "control/mic-up-dwn"
+  },
+  {
    "start": 235,
    "end": 242,
    "text": "page 49",
    "to": "page/49",
    "href": "/library/operating-manual/rotator-frequency-navigation#page-49"
+  }
+ ],
+ "25:text": [
+  {
+   "start": 4,
+   "end": 18,
+   "text": "[RX CLAR/FAST]",
+   "to": "control/rx-clar"
+  },
+  {
+   "start": 20,
+   "end": 27,
+   "text": "[CLEAR]",
+   "to": "control/clear"
+  },
+  {
+   "start": 29,
+   "end": 43,
+   "text": "[TX CLAR/LOCK]",
+   "to": "control/tx-clar"
+  },
+  {
+   "start": 61,
+   "end": 74,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
+ "28:items.0": [
+  {
+   "start": 38,
+   "end": 42,
+   "text": "CLAR",
+   "to": "indication/clar"
+  }
+ ],
+ "29:text": [
+  {
+   "start": 64,
+   "end": 69,
+   "text": "[A/B]",
+   "to": "control/a-b"
   }
  ],
  "33:text": [
@@ -143,12 +337,42 @@
    "href": "/library/operating-manual/split-operation#page-82"
   }
  ],
+ "36:items.0": [
+  {
+   "start": 10,
+   "end": 16,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
  "36:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
   {
    "start": 53,
    "end": 69,
    "text": "012 DISP BAR SEL",
    "to": "menu/012"
+  }
+ ],
+ "41:text": [
+  {
+   "start": 54,
+   "end": 60,
+   "text": "[LOCK]",
+   "to": "control/lock"
+  }
+ ],
+ "46:text": [
+  {
+   "start": 44,
+   "end": 49,
+   "text": "[DIM]",
+   "to": "control/dim"
   }
  ],
  "48:items.0": [
@@ -181,6 +405,48 @@
    "end": 17,
    "text": "011 DISP DIM ELCD",
    "to": "menu/011"
+  },
+  {
+   "start": 62,
+   "end": 69,
+   "text": "SM-5000",
+   "to": "accessory/sm-5000"
+  }
+ ],
+ "50:text": [
+  {
+   "start": 187,
+   "end": 190,
+   "text": "PMS",
+   "to": "feature/pms"
+  }
+ ],
+ "53:items.0": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[V/M]",
+   "to": "control/v-m"
+  },
+  {
+   "start": 76,
+   "end": 79,
+   "text": "M R",
+   "to": "indication/mr"
+  }
+ ],
+ "53:items.1": [
+  {
+   "start": 22,
+   "end": 32,
+   "text": "[BAND/MCH]",
+   "to": "control/band-mch"
+  },
+  {
+   "start": 117,
+   "end": 130,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
   }
  ]
 }

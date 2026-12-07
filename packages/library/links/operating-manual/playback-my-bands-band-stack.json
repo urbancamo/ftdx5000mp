@@ -1,10 +1,220 @@
 {
+ "1:text": [
+  {
+   "start": 191,
+   "end": 195,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  },
+  {
+   "start": 247,
+   "end": 253,
+   "text": "REMOTE",
+   "to": "connector/remote"
+  }
+ ],
+ "3:items.0": [
+  {
+   "start": 22,
+   "end": 26,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  },
+  {
+   "start": 29,
+   "end": 34,
+   "text": "[P/B]",
+   "to": "control/fh-2-pb"
+  },
+  {
+   "start": 83,
+   "end": 86,
+   "text": "REC",
+   "to": "indication/rec"
+  }
+ ],
+ "7:items.0": [
+  {
+   "start": 10,
+   "end": 14,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  },
+  {
+   "start": 17,
+   "end": 22,
+   "text": "[P/B]",
+   "to": "control/fh-2-pb"
+  },
+  {
+   "start": 115,
+   "end": 119,
+   "text": "PLAY",
+   "to": "indication/play"
+  }
+ ],
+ "8:text": [
+  {
+   "start": 65,
+   "end": 74,
+   "text": "[AF GAIN]",
+   "to": "control/af-gain"
+  }
+ ],
+ "10:text": [
+  {
+   "start": 61,
+   "end": 74,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
+ "13:items.0": [
+  {
+   "start": 10,
+   "end": 16,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
  "13:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
   {
    "start": 53,
    "end": 68,
    "text": "151 TUN MY BAND",
    "to": "menu/151"
+  }
+ ],
+ "13:items.2": [
+  {
+   "start": 123,
+   "end": 136,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  },
+  {
+   "start": 253,
+   "end": 264,
+   "text": "Transverter",
+   "to": "feature/transverter"
+  }
+ ],
+ "13:items.3": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[ENT]",
+   "to": "control/band"
+  }
+ ],
+ "17:items.0": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[V/M]",
+   "to": "control/v-m"
+  }
+ ],
+ "17:items.1": [
+  {
+   "start": 10,
+   "end": 20,
+   "text": "[BAND/MCH]",
+   "to": "control/band-mch"
+  }
+ ],
+ "17:items.2": [
+  {
+   "start": 11,
+   "end": 24,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
+ "21:text": [
+  {
+   "start": 222,
+   "end": 224,
+   "text": "CW",
+   "to": "mode/cw"
+  },
+  {
+   "start": 226,
+   "end": 230,
+   "text": "RTTY",
+   "to": "mode/rtty"
+  },
+  {
+   "start": 236,
+   "end": 239,
+   "text": "USB",
+   "to": "mode/ssb"
+  },
+  {
+   "start": 302,
+   "end": 306,
+   "text": "[14]",
+   "to": "control/band"
+  }
+ ],
+ "28:text": [
+  {
+   "start": 71,
+   "end": 76,
+   "text": "[C.S]",
+   "to": "control/c-s"
+  }
+ ],
+ "30:items.0": [
+  {
+   "start": 10,
+   "end": 16,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
+ "30:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 94,
+   "end": 99,
+   "text": "[C.S]",
+   "to": "control/c-s"
+  }
+ ],
+ "33:items.0": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[C.S]",
+   "to": "control/c-s"
+  }
+ ],
+ "33:items.1": [
+  {
+   "start": 30,
+   "end": 38,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "33:items.2": [
+  {
+   "start": 10,
+   "end": 16,
+   "text": "[MENU]",
+   "to": "control/menu"
   }
  ]
 }

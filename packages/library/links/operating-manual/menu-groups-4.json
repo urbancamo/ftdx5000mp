@@ -1,0 +1,82 @@
+{
+ "1:text": [
+  {
+   "start": 53,
+   "end": 56,
+   "text": "LSB",
+   "to": "mode/ssb"
+  }
+ ],
+ "6:text": [
+  {
+   "start": 40,
+   "end": 43,
+   "text": "AGC",
+   "to": "feature/agc"
+  }
+ ],
+ "10:text": [
+  {
+   "start": 79,
+   "end": 91,
+   "text": "Dual Receive",
+   "to": "feature/dual-receive"
+  }
+ ],
+ "14:text": [
+  {
+   "start": 70,
+   "end": 76,
+   "text": "IF OUT",
+   "to": "connector/if-out"
+  }
+ ],
+ "21:text": [
+  {
+   "start": 39,
+   "end": 56,
+   "text": "Audio Peak Filter",
+   "to": "feature/apf"
+  }
+ ],
+ "23:text": [
+  {
+   "start": 34,
+   "end": 41,
+   "text": "Contour",
+   "to": "feature/contour"
+  }
+ ],
+ "29:text": [
+  {
+   "start": 73,
+   "end": 75,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ],
+ "34:text": [
+  {
+   "start": 73,
+   "end": 76,
+   "text": "PKT",
+   "to": "mode/packet"
+  }
+ ],
+ "39:text": [
+  {
+   "start": 73,
+   "end": 77,
+   "text": "RTTY",
+   "to": "mode/rtty"
+  }
+ ],
+ "71:text": [
+  {
+   "start": 55,
+   "end": 63,
+   "text": "DMU-2000",
+   "to": "accessory/dmu-2000"
+  }
+ ]
+}

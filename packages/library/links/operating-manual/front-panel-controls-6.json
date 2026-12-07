@@ -1,0 +1,196 @@
+{
+ "2:text": [
+  {
+   "start": 62,
+   "end": 74,
+   "text": "[CLAR/VFO-B]",
+   "to": "control/clar-vfo-b"
+  },
+  {
+   "start": 288,
+   "end": 300,
+   "text": "memory group",
+   "to": "feature/memory-groups"
+  }
+ ],
+ "4:text": [
+  {
+   "start": 73,
+   "end": 86,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  },
+  {
+   "start": 140,
+   "end": 151,
+   "text": "[CLAR/GRP)]",
+   "to": "control/clar-grp"
+  }
+ ],
+ "6:text": [
+  {
+   "start": 40,
+   "end": 53,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  },
+  {
+   "start": 398,
+   "end": 407,
+   "text": "Clarifier",
+   "to": "feature/clarifier"
+  }
+ ],
+ "14:text": [
+  {
+   "start": 185,
+   "end": 193,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "16:text": [
+  {
+   "start": 37,
+   "end": 40,
+   "text": "VRF",
+   "to": "feature/vrf"
+  },
+  {
+   "start": 144,
+   "end": 152,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "19:text": [
+  {
+   "start": 106,
+   "end": 114,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "21:text": [
+  {
+   "start": 7,
+   "end": 10,
+   "text": "SSB",
+   "to": "mode/ssb"
+  },
+  {
+   "start": 12,
+   "end": 14,
+   "text": "AM",
+   "to": "mode/am"
+  },
+  {
+   "start": 20,
+   "end": 22,
+   "text": "FM",
+   "to": "mode/fm"
+  },
+  {
+   "start": 182,
+   "end": 190,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 284,
+   "end": 286,
+   "text": "CW",
+   "to": "mode/cw"
+  },
+  {
+   "start": 330,
+   "end": 333,
+   "text": "APF",
+   "to": "feature/apf"
+  }
+ ],
+ "26:text": [
+  {
+   "start": 9,
+   "end": 19,
+   "text": "[CLAR/GRP]",
+   "to": "control/clar-grp"
+  },
+  {
+   "start": 281,
+   "end": 295,
+   "text": "[RX CLAR/FAST]",
+   "to": "control/rx-clar"
+  },
+  {
+   "start": 310,
+   "end": 324,
+   "text": "[TX CLAR/LOCK]",
+   "to": "control/tx-clar"
+  },
+  {
+   "start": 850,
+   "end": 857,
+   "text": "[CLEAR]",
+   "to": "control/clear"
+  }
+ ],
+ "28:text": [
+  {
+   "start": 9,
+   "end": 19,
+   "text": "[BAND/MCH]",
+   "to": "control/band-mch"
+  },
+  {
+   "start": 190,
+   "end": 198,
+   "text": "My Bands",
+   "to": "feature/my-bands"
+  }
+ ],
+ "30:text": [
+  {
+   "start": 22,
+   "end": 32,
+   "text": "[BAND/MCH]",
+   "to": "control/band-mch"
+  },
+  {
+   "start": 196,
+   "end": 206,
+   "text": "[CLAR/GRP]",
+   "to": "control/clar-grp"
+  }
+ ],
+ "32:text": [
+  {
+   "start": 9,
+   "end": 14,
+   "text": "[A/B]",
+   "to": "control/a-b"
+  }
+ ],
+ "34:text": [
+  {
+   "start": 9,
+   "end": 23,
+   "text": "[RX CLAR/FAST]",
+   "to": "control/rx-clar"
+  }
+ ],
+ "36:text": [
+  {
+   "start": 9,
+   "end": 23,
+   "text": "[TX CLAR/LOCK]",
+   "to": "control/tx-clar"
+  },
+  {
+   "start": 131,
+   "end": 145,
+   "text": "[RX CLAR/FAST]",
+   "to": "control/rx-clar"
+  }
+ ]
+}

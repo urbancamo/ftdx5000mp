@@ -1,4 +1,120 @@
 {
+ "3:items.0": [
+  {
+   "start": 0,
+   "end": 8,
+   "text": "[RX ANT]",
+   "to": "control/rx-ant"
+  }
+ ],
+ "3:items.1": [
+  {
+   "start": 0,
+   "end": 9,
+   "text": "[ANT 1-4]",
+   "to": "control/ant-1-4"
+  }
+ ],
+ "3:items.2": [
+  {
+   "start": 0,
+   "end": 5,
+   "text": "[ATT]",
+   "to": "control/att"
+  }
+ ],
+ "3:items.3": [
+  {
+   "start": 0,
+   "end": 5,
+   "text": "[IPO]",
+   "to": "control/ipo"
+  }
+ ],
+ "3:items.4": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "[R.FLT]",
+   "to": "control/r-flt"
+  }
+ ],
+ "3:items.5": [
+  {
+   "start": 0,
+   "end": 5,
+   "text": "[AGC]",
+   "to": "control/agc"
+  }
+ ],
+ "3:items.6": [
+  {
+   "start": 0,
+   "end": 5,
+   "text": "[NAR]",
+   "to": "control/nar"
+  }
+ ],
+ "3:items.7": [
+  {
+   "start": 0,
+   "end": 6,
+   "text": "[BAND]",
+   "to": "control/band"
+  }
+ ],
+ "3:items.8": [
+  {
+   "start": 0,
+   "end": 6,
+   "text": "[MODE]",
+   "to": "control/mode"
+  }
+ ],
+ "3:items.9": [
+  {
+   "start": 0,
+   "end": 4,
+   "text": "[NB]",
+   "to": "control/nb-switch"
+  }
+ ],
+ "6:text": [
+  {
+   "start": 108,
+   "end": 111,
+   "text": "QMB",
+   "to": "feature/qmb"
+  },
+  {
+   "start": 202,
+   "end": 204,
+   "text": "FM",
+   "to": "mode/fm"
+  }
+ ],
+ "11:footnotes.0": [
+  {
+   "start": 22,
+   "end": 29,
+   "text": "[WIDTH]",
+   "to": "control/width"
+  }
+ ],
+ "17:text": [
+  {
+   "start": 171,
+   "end": 174,
+   "text": "SSB",
+   "to": "mode/ssb"
+  },
+  {
+   "start": 225,
+   "end": 232,
+   "text": "CLASS-A",
+   "to": "indication/class-a"
+  }
+ ],
  "18:text": [
   {
    "start": 78,
@@ -14,6 +130,30 @@
    "href": "/library/operating-manual/menu-groups-6#page-136"
   }
  ],
+ "20:text": [
+  {
+   "start": 127,
+   "end": 133,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
+ "24:text": [
+  {
+   "start": 147,
+   "end": 156,
+   "text": "Clarifier",
+   "to": "feature/clarifier"
+  }
+ ],
+ "27:text": [
+  {
+   "start": 201,
+   "end": 207,
+   "text": "[FAST]",
+   "to": "control/fast"
+  }
+ ],
  "29:items.0": [
   {
    "start": 106,
@@ -23,6 +163,12 @@
   }
  ],
  "29:items.1": [
+  {
+   "start": 46,
+   "end": 48,
+   "text": "AM",
+   "to": "mode/am"
+  },
   {
    "start": 77,
    "end": 93,

@@ -1,0 +1,144 @@
+{
+ "2:text": [
+  {
+   "start": 40,
+   "end": 52,
+   "text": "notch filter",
+   "to": "feature/if-notch"
+  },
+  {
+   "start": 151,
+   "end": 159,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "4:text": [
+  {
+   "start": 116,
+   "end": 124,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "8:text": [
+  {
+   "start": 39,
+   "end": 62,
+   "text": "Digital Noise Reduction",
+   "to": "feature/dnr"
+  },
+  {
+   "start": 154,
+   "end": 162,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "12:text": [
+  {
+   "start": 39,
+   "end": 59,
+   "text": "Digital Notch Filter",
+   "to": "feature/dnf"
+  }
+ ],
+ "14:text": [
+  {
+   "start": 185,
+   "end": 193,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "16:text": [
+  {
+   "start": 37,
+   "end": 40,
+   "text": "VRF",
+   "to": "feature/vrf"
+  },
+  {
+   "start": 140,
+   "end": 148,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "18:text": [
+  {
+   "start": 106,
+   "end": 114,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "20:text": [
+  {
+   "start": 7,
+   "end": 10,
+   "text": "SSB",
+   "to": "mode/ssb"
+  },
+  {
+   "start": 12,
+   "end": 14,
+   "text": "AM",
+   "to": "mode/am"
+  },
+  {
+   "start": 20,
+   "end": 22,
+   "text": "FM",
+   "to": "mode/fm"
+  },
+  {
+   "start": 67,
+   "end": 74,
+   "text": "Contour",
+   "to": "feature/contour"
+  },
+  {
+   "start": 176,
+   "end": 184,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 280,
+   "end": 282,
+   "text": "CW",
+   "to": "mode/cw"
+  },
+  {
+   "start": 326,
+   "end": 329,
+   "text": "APF",
+   "to": "feature/apf"
+  }
+ ],
+ "22:text": [
+  {
+   "start": 145,
+   "end": 153,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "24:text": [
+  {
+   "start": 116,
+   "end": 124,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "28:text": [
+  {
+   "start": 154,
+   "end": 162,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ]
+}

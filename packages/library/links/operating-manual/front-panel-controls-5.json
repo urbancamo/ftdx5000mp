@@ -1,4 +1,18 @@
 {
+ "6:text": [
+  {
+   "start": 92,
+   "end": 94,
+   "text": "MR",
+   "to": "indication/mr"
+  },
+  {
+   "start": 100,
+   "end": 102,
+   "text": "MT",
+   "to": "indication/mt"
+  }
+ ],
  "10:text": [
   {
    "start": 213,
@@ -15,6 +29,46 @@
    "text": "page 116",
    "to": "page/116",
    "href": "/library/operating-manual/menu-mode-using#page-116"
+  }
+ ],
+ "15:text": [
+  {
+   "start": 25,
+   "end": 38,
+   "text": "Noise Blanker",
+   "to": "feature/noise-blanker"
+  },
+  {
+   "start": 122,
+   "end": 124,
+   "text": "NB",
+   "to": "indication/nb-w"
+  }
+ ],
+ "17:text": [
+  {
+   "start": 33,
+   "end": 35,
+   "text": "CW",
+   "to": "mode/cw"
+  },
+  {
+   "start": 76,
+   "end": 81,
+   "text": "KEYER",
+   "to": "indication/keyer"
+  },
+  {
+   "start": 168,
+   "end": 175,
+   "text": "[SPEED]",
+   "to": "control/speed"
+  },
+  {
+   "start": 235,
+   "end": 242,
+   "text": "[DELAY]",
+   "to": "control/delay"
   }
  ],
  "18:text": [
@@ -45,6 +99,66 @@
    "text": "page 122",
    "to": "page/122",
    "href": "/library/operating-manual/menu-groups-1#page-122"
+  }
+ ],
+ "23:text": [
+  {
+   "start": 25,
+   "end": 33,
+   "text": "break-in",
+   "to": "feature/break-in"
+  },
+  {
+   "start": 98,
+   "end": 103,
+   "text": "BK-IN",
+   "to": "indication/bk-in"
+  }
+ ],
+ "29:text": [
+  {
+   "start": 60,
+   "end": 65,
+   "text": "[A/B]",
+   "to": "control/a-b"
+  }
+ ],
+ "30:text": [
+  {
+   "start": 86,
+   "end": 95,
+   "text": "Clarifier",
+   "to": "feature/clarifier"
+  },
+  {
+   "start": 404,
+   "end": 411,
+   "text": "[CLEAR]",
+   "to": "control/clear"
+  }
+ ],
+ "35:text": [
+  {
+   "start": 61,
+   "end": 66,
+   "text": "[A/B]",
+   "to": "control/a-b"
+  }
+ ],
+ "36:text": [
+  {
+   "start": 409,
+   "end": 416,
+   "text": "[CLEAR]",
+   "to": "control/clear"
+  }
+ ],
+ "37:text": [
+  {
+   "start": 85,
+   "end": 98,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
   }
  ]
 }

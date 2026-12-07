@@ -1,10 +1,92 @@
 {
+ "2:items.0": [
+  {
+   "start": 43,
+   "end": 50,
+   "text": "[AM/FM]",
+   "to": "control/mode"
+  },
+  {
+   "start": 84,
+   "end": 86,
+   "text": "FM",
+   "to": "indication/mode"
+  }
+ ],
+ "3:items.0": [
+  {
+   "start": 78,
+   "end": 81,
+   "text": "[A]",
+   "to": "control/a-b-select"
+  }
+ ],
+ "4:items.0": [
+  {
+   "start": 131,
+   "end": 135,
+   "text": "[UP]",
+   "to": "control/mic-up-dwn"
+  }
+ ],
+ "4:items.1": [
+  {
+   "start": 58,
+   "end": 63,
+   "text": "[MOX]",
+   "to": "control/mox"
+  }
+ ],
  "4:items.2": [
   {
    "start": 200,
    "end": 215,
    "text": "079 F3E MICGAIN",
    "to": "menu/079"
+  },
+  {
+   "start": 331,
+   "end": 336,
+   "text": "[MIC]",
+   "to": "control/mic"
+  }
+ ],
+ "5:items.0": [
+  {
+   "start": 111,
+   "end": 117,
+   "text": "[MONI]",
+   "to": "control/moni-switch"
+  },
+  {
+   "start": 149,
+   "end": 155,
+   "text": "[MONI]",
+   "to": "control/moni-knob"
+  }
+ ],
+ "8:items.1": [
+  {
+   "start": 65,
+   "end": 72,
+   "text": "[AM/FM]",
+   "to": "control/mode"
+  }
+ ],
+ "8:items.2": [
+  {
+   "start": 72,
+   "end": 80,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "8:items.4": [
+  {
+   "start": 46,
+   "end": 51,
+   "text": "[MOX]",
+   "to": "control/mox"
   }
  ],
  "11:text": [

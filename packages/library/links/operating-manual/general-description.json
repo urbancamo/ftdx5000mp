@@ -1,0 +1,126 @@
+{
+ "3:text": [
+  {
+   "start": 177,
+   "end": 180,
+   "text": "SSB",
+   "to": "mode/ssb"
+  },
+  {
+   "start": 182,
+   "end": 184,
+   "text": "CW",
+   "to": "mode/cw"
+  },
+  {
+   "start": 190,
+   "end": 192,
+   "text": "FM",
+   "to": "mode/fm"
+  },
+  {
+   "start": 203,
+   "end": 205,
+   "text": "AM",
+   "to": "mode/am"
+  }
+ ],
+ "4:text": [
+  {
+   "start": 28,
+   "end": 36,
+   "text": "DMU-2000",
+   "to": "accessory/dmu-2000"
+  }
+ ],
+ "5:text": [
+  {
+   "start": 20,
+   "end": 23,
+   "text": "VRF",
+   "to": "feature/vrf"
+  }
+ ],
+ "6:text": [
+  {
+   "start": 204,
+   "end": 207,
+   "text": "IPO",
+   "to": "feature/ipo"
+  },
+  {
+   "start": 569,
+   "end": 577,
+   "text": "IF Shift",
+   "to": "feature/if-shift"
+  },
+  {
+   "start": 592,
+   "end": 599,
+   "text": "Contour",
+   "to": "feature/contour"
+  },
+  {
+   "start": 608,
+   "end": 631,
+   "text": "Digital Noise Reduction",
+   "to": "feature/dnr"
+  },
+  {
+   "start": 712,
+   "end": 720,
+   "text": "IF Notch",
+   "to": "feature/if-notch"
+  }
+ ],
+ "7:text": [
+  {
+   "start": 53,
+   "end": 84,
+   "text": "Parametric Microphone Equalizer",
+   "to": "feature/mic-equalizer"
+  }
+ ],
+ "8:text": [
+  {
+   "start": 79,
+   "end": 95,
+   "text": "Speech Processor",
+   "to": "feature/speech-processor"
+  },
+  {
+   "start": 167,
+   "end": 170,
+   "text": "QSK",
+   "to": "feature/break-in"
+  },
+  {
+   "start": 186,
+   "end": 199,
+   "text": "Noise Blanker",
+   "to": "feature/noise-blanker"
+  }
+ ],
+ "11:text": [
+  {
+   "start": 80,
+   "end": 89,
+   "text": "clarifier",
+   "to": "feature/clarifier"
+  },
+  {
+   "start": 153,
+   "end": 156,
+   "text": "QMB",
+   "to": "feature/qmb"
+  }
+ ],
+ "12:text": [
+  {
+   "start": 23,
+   "end": 36,
+   "text": "antenna tuner",
+   "to": "feature/antenna-tuner"
+  }
+ ]
+}

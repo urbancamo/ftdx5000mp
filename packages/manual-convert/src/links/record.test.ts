@@ -4,7 +4,9 @@ import { LIBRARY, type ManualSection } from '@ftdx5000/library';
 import { EXCEPTIONS } from './exceptions.ts';
 import { categoriesFor } from './categories.ts';
 import { menu } from './menu.ts';
+import { pageReferences } from './pages.ts';
 import { buildLinks, generatedFiles } from './record.ts';
+import type { Category } from './types.ts';
 
 const heading = (id: string, text: string): Block => ({ type: 'heading', level: 3, id, text, page: 1 });
 const p = (text: string): Block => ({ type: 'p', text, page: 1 });
@@ -73,7 +75,11 @@ describe('the link record', () => {
       }
     }
     for (const e of build.entries) {
-      expect(LIBRARY.find((s) => s.id === e.home.section)!.blocks.some((b) => b.type === 'heading' && b.id === e.home.anchor)).toBe(true);
+      for (const d of [e.home, ...(e.also ?? [])]) {
+        const s = LIBRARY.find((x) => x.id === d.section);
+        expect(s, e.key).toBeDefined();
+        if (d.anchor !== null) expect(s!.blocks.some((b) => b.type === 'heading' && b.id === d.anchor), e.key).toBe(true);
+      }
     }
   });
 
@@ -84,7 +90,7 @@ describe('the link record', () => {
 
   it('suppresses a page reference by exception, but will not redirect one', () => {
     const text = section('text', [p('See page 122.')]);
-    const pages = categoriesFor(LIBRARY);
+    const pages = [pageReferences(LIBRARY)];
     const quiet = buildLinks([items, text], pages, [{ section: text.id, text: 'page 122', action: 'suppress', reason: 'x' }]);
     expect(quiet.sections).toEqual({});
     expect(() => buildLinks([items, text], pages, [{ section: text.id, text: 'page 122', action: { to: 'menu/143' }, reason: 'x' }]))
@@ -100,7 +106,7 @@ describe('the link record', () => {
       for (const [at, list] of Object.entries(links)) {
         const text = linkText(slotsOf(s.blocks[Number(at.split(':')[0])]!).find((x) => x.slot === at.split(':')[1])!.text);
         for (const span of list.filter((x) => x.to.startsWith('page/'))) {
-          const before = menu.find(text, build.entries).found.filter((f) => f.end <= span.start && span.start - f.start <= 110);
+          const before = menu.find(text, build.entries.filter((e) => e.category === 'menu'), { section: id, code: [] }).found.filter((f) => f.end <= span.start && span.start - f.start <= 110);
           if (!before.length) continue;
           checked++;
           expect(before.map((f) => home.get(f.to)), `${id} ${span.text}`).toContain(Number(span.to.split('/')[1]));
@@ -108,6 +114,40 @@ describe('the link record', () => {
       }
     }
     expect(checked).toBeGreaterThan(25);
+  });
+
+  const thing = (once?: 'section', tables?: boolean): Category => ({
+    id: 'thing', once, tables,
+    entries: () => [{
+      key: 'thing/x', category: 'thing', id: 'x', name: 'X', facts: [],
+      home: { section: 'operating-manual/home', anchor: 'own', heading: 'Own' },
+      also: [{ section: 'operating-manual/other', anchor: null, heading: null }],
+    }],
+    find: (plain) => ({ found: [...plain.matchAll(/X(?: Y)?/g)].map((m) => ({ start: m.index, end: m.index + m[0].length, to: 'thing/x' })), skipped: [] }),
+  });
+  const h2 = (id: string): Block => ({ type: 'heading', level: 2, id, text: id, page: 1 });
+
+  it('does not link a thing anywhere in its own description, subheadings and other descriptions included', () => {
+    const home = section('home', [h2('own'), p('X'), heading('sub', 'Sub'), p('X'), h2('next'), p('X')]);
+    const other = section('other', [p('X')]);
+    const b = buildLinks([home, other], [thing()], []);
+    expect(Object.keys(b.sections)).toEqual(['operating-manual/home']);
+    expect(Object.keys(b.sections['operating-manual/home']!)).toEqual(['5:text']);
+  });
+
+  it('can link once per section, and keep out of tables', () => {
+    const text = section('text', [
+      { type: 'table', header: ['X'], rows: [['X']], page: 1 }, h2('a'), p('X'), h2('b'), p('X'),
+    ]);
+    expect(Object.keys(buildLinks([text], [thing('section', false)], []).sections['operating-manual/text']!)).toEqual(['2:text']);
+    expect(Object.keys(buildLinks([text], [thing()], []).sections['operating-manual/text']!)).toEqual(['0:header.0', '2:text', '4:text']);
+  });
+
+  it('links a display icon only as a whole', () => {
+    const icons = section('icons', [p('The `X Y` icon'), h2('a'), p('The `X Z` icon')]);
+    const b = buildLinks([icons], [thing()], []);
+    expect(spans(b, icons.id).map((s) => s.text)).toEqual(['X Y']);
+    expect(b.skipped).toEqual(['operating-manual/icons p1 “X”: split by formatting']);
   });
 
   it('refuses an exception that matches nothing', () => {

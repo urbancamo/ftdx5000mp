@@ -1,4 +1,26 @@
 {
+ "14:text": [
+  {
+   "start": 68,
+   "end": 70,
+   "text": "FM",
+   "to": "mode/fm"
+  }
+ ],
+ "16:text": [
+  {
+   "start": 63,
+   "end": 65,
+   "text": "CW",
+   "to": "mode/cw"
+  },
+  {
+   "start": 67,
+   "end": 71,
+   "text": "RTTY",
+   "to": "mode/rtty"
+  }
+ ],
  "17:items.1": [
   {
    "start": 65,
@@ -6,6 +28,74 @@
    "text": "142 TUN DIAL STP",
    "to": "menu/143",
    "note": "The manual prints 142; the item with this name is 143 (site note)."
+  }
+ ],
+ "19:text": [
+  {
+   "start": 42,
+   "end": 51,
+   "text": "[▼(DOWN)]",
+   "to": "control/down-up"
+  }
+ ],
+ "21:text": [
+  {
+   "start": 56,
+   "end": 60,
+   "text": "[UP]",
+   "to": "control/mic-up-dwn"
+  },
+  {
+   "start": 79,
+   "end": 81,
+   "text": "AM",
+   "to": "mode/am"
+  }
+ ],
+ "23:text": [
+  {
+   "start": 56,
+   "end": 60,
+   "text": "[UP]",
+   "to": "control/mic-up-dwn"
+  }
+ ],
+ "25:text": [
+  {
+   "start": 55,
+   "end": 68,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
+ "27:text": [
+  {
+   "start": 55,
+   "end": 68,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
+ "31:text": [
+  {
+   "start": 72,
+   "end": 85,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
+ "32:text": [
+  {
+   "start": 53,
+   "end": 61,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 165,
+   "end": 170,
+   "text": "[ENT]",
+   "to": "control/band"
   }
  ],
  "36:items.1": [
@@ -54,6 +144,14 @@
    "text": "159 TAUD EQ3 BW",
    "to": "menu/160",
    "note": "The manual prints 159; the item with this name is 160 (site note)."
+  }
+ ],
+ "56:text": [
+  {
+   "start": 107,
+   "end": 123,
+   "text": "speech processor",
+   "to": "feature/speech-processor"
   }
  ],
  "57:items.1": [

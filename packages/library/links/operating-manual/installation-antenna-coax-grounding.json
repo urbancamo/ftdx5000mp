@@ -1,0 +1,18 @@
+{
+ "1:text": [
+  {
+   "start": 294,
+   "end": 307,
+   "text": "Antenna Tuner",
+   "to": "feature/antenna-tuner"
+  }
+ ],
+ "5:text": [
+  {
+   "start": 86,
+   "end": 92,
+   "text": "RX ANT",
+   "to": "connector/rx-ant-in"
+  }
+ ]
+}

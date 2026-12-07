@@ -1,5 +1,45 @@
 {
+ "1:text": [
+  {
+   "start": 52,
+   "end": 54,
+   "text": "CW",
+   "to": "mode/cw"
+  },
+  {
+   "start": 120,
+   "end": 124,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  },
+  {
+   "start": 167,
+   "end": 173,
+   "text": "REMOTE",
+   "to": "connector/remote"
+  },
+  {
+   "start": 377,
+   "end": 385,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "7:items.0": [
+  {
+   "start": 10,
+   "end": 16,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
  "7:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
   {
    "start": 174,
    "end": 189,
@@ -31,6 +71,50 @@
    "to": "menu/029"
   }
  ],
+ "11:items.1": [
+  {
+   "start": 8,
+   "end": 15,
+   "text": "[BK-IN]",
+   "to": "control/bk-in"
+  }
+ ],
+ "11:items.2": [
+  {
+   "start": 18,
+   "end": 34,
+   "text": "Electronic Keyer",
+   "to": "feature/keyer"
+  },
+  {
+   "start": 56,
+   "end": 63,
+   "text": "[KEYER]",
+   "to": "control/keyer"
+  }
+ ],
+ "11:items.3": [
+  {
+   "start": 10,
+   "end": 14,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  },
+  {
+   "start": 17,
+   "end": 22,
+   "text": "[MEM]",
+   "to": "control/fh-2-mem"
+  }
+ ],
+ "13:items.0": [
+  {
+   "start": 10,
+   "end": 13,
+   "text": "[1]",
+   "to": "control/fh-2-1-5"
+  }
+ ],
  "17:items.1": [
   {
    "start": 75,
@@ -45,12 +129,76 @@
    "to": "menu/059"
   }
  ],
+ "19:items.0": [
+  {
+   "start": 13,
+   "end": 21,
+   "text": "Break-in",
+   "to": "feature/break-in"
+  },
+  {
+   "start": 51,
+   "end": 58,
+   "text": "[BK-IN]",
+   "to": "control/bk-in"
+  }
+ ],
+ "19:items.1": [
+  {
+   "start": 10,
+   "end": 16,
+   "text": "[MONI]",
+   "to": "control/moni-switch"
+  }
+ ],
+ "19:items.2": [
+  {
+   "start": 10,
+   "end": 14,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  },
+  {
+   "start": 17,
+   "end": 20,
+   "text": "[1]",
+   "to": "control/fh-2-1-5"
+  }
+ ],
+ "21:text": [
+  {
+   "start": 35,
+   "end": 41,
+   "text": "[MONI]",
+   "to": "control/moni-knob"
+  }
+ ],
  "23:items.0": [
+  {
+   "start": 10,
+   "end": 17,
+   "text": "[BK-IN]",
+   "to": "control/bk-in"
+  },
   {
    "start": 135,
    "end": 148,
    "text": "063 A1A BK-IN",
    "to": "menu/063"
+  }
+ ],
+ "23:items.1": [
+  {
+   "start": 9,
+   "end": 13,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  },
+  {
+   "start": 16,
+   "end": 19,
+   "text": "[1]",
+   "to": "control/fh-2-1-5"
   }
  ],
  "26:text": [
@@ -61,7 +209,21 @@
    "to": "menu/022"
   }
  ],
+ "31:items.0": [
+  {
+   "start": 10,
+   "end": 16,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
  "31:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
   {
    "start": 173,
    "end": 188,
@@ -93,7 +255,105 @@
    "to": "menu/029"
   }
  ],
+ "34:items.1": [
+  {
+   "start": 8,
+   "end": 15,
+   "text": "[BK-IN]",
+   "to": "control/bk-in"
+  }
+ ],
+ "34:items.2": [
+  {
+   "start": 64,
+   "end": 71,
+   "text": "[KEYER]",
+   "to": "control/keyer"
+  }
+ ],
+ "34:items.3": [
+  {
+   "start": 10,
+   "end": 14,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  },
+  {
+   "start": 17,
+   "end": 22,
+   "text": "[MEM]",
+   "to": "control/fh-2-mem"
+  }
+ ],
+ "36:items.0": [
+  {
+   "start": 10,
+   "end": 13,
+   "text": "[1]",
+   "to": "control/fh-2-1-5"
+  }
+ ],
+ "38:items.0": [
+  {
+   "start": 15,
+   "end": 18,
+   "text": "[◄]",
+   "to": "control/fh-2-arrows"
+  }
+ ],
+ "40:text": [
+  {
+   "start": 48,
+   "end": 56,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "46:items.0": [
+  {
+   "start": 51,
+   "end": 58,
+   "text": "[BK-IN]",
+   "to": "control/bk-in"
+  }
+ ],
+ "46:items.1": [
+  {
+   "start": 10,
+   "end": 16,
+   "text": "[MONI]",
+   "to": "control/moni-switch"
+  }
+ ],
+ "46:items.2": [
+  {
+   "start": 9,
+   "end": 13,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  },
+  {
+   "start": 14,
+   "end": 17,
+   "text": "[1]",
+   "to": "control/fh-2-1-5"
+  }
+ ],
+ "48:text": [
+  {
+   "start": 35,
+   "end": 41,
+   "text": "[MONI]",
+   "to": "control/moni-knob"
+  }
+ ],
  "50:items.0": [
+  {
+   "start": 10,
+   "end": 17,
+   "text": "[BK-IN]",
+   "to": "control/bk-in"
+  },
   {
    "start": 142,
    "end": 155,
@@ -101,12 +361,68 @@
    "to": "menu/063"
   }
  ],
+ "50:items.1": [
+  {
+   "start": 10,
+   "end": 14,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  },
+  {
+   "start": 17,
+   "end": 20,
+   "text": "[1]",
+   "to": "control/fh-2-1-5"
+  }
+ ],
+ "55:items.0": [
+  {
+   "start": 10,
+   "end": 16,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
  "55:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
   {
    "start": 53,
    "end": 68,
    "text": "024 KEY CONTEST",
    "to": "menu/024"
+  }
+ ],
+ "56:text": [
+  {
+   "start": 10,
+   "end": 17,
+   "text": "[CLEAR]",
+   "to": "control/clear"
+  },
+  {
+   "start": 52,
+   "end": 65,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
+ "60:text": [
+  {
+   "start": 10,
+   "end": 14,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  },
+  {
+   "start": 25,
+   "end": 30,
+   "text": "[DEC]",
+   "to": "control/fh-2-dec"
   }
  ]
 }

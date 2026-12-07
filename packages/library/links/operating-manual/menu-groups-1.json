@@ -1,10 +1,180 @@
 {
+ "2:text": [
+  {
+   "start": 38,
+   "end": 41,
+   "text": "AGC",
+   "to": "feature/agc"
+  }
+ ],
+ "15:text": [
+  {
+   "start": 76,
+   "end": 84,
+   "text": "DMU-2000",
+   "to": "accessory/dmu-2000"
+  }
+ ],
+ "19:text": [
+  {
+   "start": 56,
+   "end": 61,
+   "text": "[DIM]",
+   "to": "control/dim"
+  }
+ ],
+ "22:text": [
+  {
+   "start": 56,
+   "end": 61,
+   "text": "[DIM]",
+   "to": "control/dim"
+  }
+ ],
+ "25:text": [
+  {
+   "start": 56,
+   "end": 61,
+   "text": "[DIM]",
+   "to": "control/dim"
+  }
+ ],
+ "27:text": [
+  {
+   "start": 81,
+   "end": 88,
+   "text": "SM-5000",
+   "to": "accessory/sm-5000"
+  }
+ ],
+ "28:items.0": [
+  {
+   "start": 56,
+   "end": 61,
+   "text": "[DIM]",
+   "to": "control/dim"
+  }
+ ],
+ "30:text": [
+  {
+   "start": 105,
+   "end": 109,
+   "text": "CLAR",
+   "to": "feature/clarifier"
+  },
+  {
+   "start": 112,
+   "end": 114,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ],
  "37:text": [
   {
    "start": 89,
    "end": 105,
    "text": "014 DISP RTR STU",
    "to": "menu/014"
+  }
+ ],
+ "39:text": [
+  {
+   "start": 31,
+   "end": 34,
+   "text": "QMB",
+   "to": "feature/qmb"
+  },
+  {
+   "start": 116,
+   "end": 124,
+   "text": "DMU-2000",
+   "to": "accessory/dmu-2000"
+  }
+ ],
+ "42:text": [
+  {
+   "start": 182,
+   "end": 185,
+   "text": "VOX",
+   "to": "feature/vox"
+  }
+ ],
+ "43:text": [
+  {
+   "start": 45,
+   "end": 53,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 115,
+   "end": 120,
+   "text": "[ENT]",
+   "to": "control/band"
+  }
+ ],
+ "50:items.0": [
+  {
+   "start": 106,
+   "end": 114,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "54:text": [
+  {
+   "start": 47,
+   "end": 59,
+   "text": "voice memory",
+   "to": "feature/voice-memory"
+  }
+ ],
+ "65:text": [
+  {
+   "start": 10,
+   "end": 17,
+   "text": "[CLEAR]",
+   "to": "control/clear"
+  }
+ ],
+ "68:items.0": [
+  {
+   "start": 44,
+   "end": 48,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  }
+ ],
+ "71:items.0": [
+  {
+   "start": 44,
+   "end": 48,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  }
+ ],
+ "74:items.0": [
+  {
+   "start": 44,
+   "end": 48,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  }
+ ],
+ "77:items.0": [
+  {
+   "start": 44,
+   "end": 48,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  }
+ ],
+ "80:items.0": [
+  {
+   "start": 44,
+   "end": 48,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
   }
  ]
 }

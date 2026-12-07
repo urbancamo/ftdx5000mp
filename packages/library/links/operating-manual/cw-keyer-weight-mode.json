@@ -1,5 +1,19 @@
 {
+ "4:items.0": [
+  {
+   "start": 10,
+   "end": 16,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
  "4:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
   {
    "start": 53,
    "end": 67,
@@ -7,7 +21,29 @@
    "to": "menu/065"
   }
  ],
+ "7:text": [
+  {
+   "start": 97,
+   "end": 100,
+   "text": "KEY",
+   "to": "connector/key"
+  }
+ ],
+ "8:items.0": [
+  {
+   "start": 10,
+   "end": 16,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
  "8:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
   {
    "start": 53,
    "end": 67,

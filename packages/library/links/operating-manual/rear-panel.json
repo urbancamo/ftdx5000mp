@@ -5,6 +5,34 @@
    "end": 96,
    "text": "109 RGEN IF OUT",
    "to": "menu/109"
+  },
+  {
+   "start": 157,
+   "end": 171,
+   "text": "roofing filter",
+   "to": "feature/roofing-filters"
+  }
+ ],
+ "4:text": [
+  {
+   "start": 237,
+   "end": 246,
+   "text": "RX ANT IN",
+   "to": "connector/rx-ant-in"
+  },
+  {
+   "start": 292,
+   "end": 305,
+   "text": "antenna tuner",
+   "to": "feature/antenna-tuner"
+  }
+ ],
+ "7:text": [
+  {
+   "start": 261,
+   "end": 269,
+   "text": "[RX ANT]",
+   "to": "control/rx-ant"
   }
  ],
  "9:text": [
@@ -16,7 +44,21 @@
    "href": "/library/operating-manual/installation-antenna-coax-grounding#page-9"
   }
  ],
+ "15:text": [
+  {
+   "start": 118,
+   "end": 125,
+   "text": "VL-1000",
+   "to": "accessory/vl-1000"
+  }
+ ],
  "17:text": [
+  {
+   "start": 142,
+   "end": 148,
+   "text": "Packet",
+   "to": "mode/packet"
+  },
   {
    "start": 173,
    "end": 180,
@@ -34,12 +76,74 @@
    "href": "/library/operating-manual/connector-pinouts#page-15"
   }
  ],
+ "22:text": [
+  {
+   "start": 468,
+   "end": 477,
+   "text": "[AF GAIN]",
+   "to": "control/af-gain"
+  }
+ ],
+ "24:text": [
+  {
+   "start": 67,
+   "end": 74,
+   "text": "SM-5000",
+   "to": "accessory/sm-5000"
+  }
+ ],
+ "26:text": [
+  {
+   "start": 148,
+   "end": 155,
+   "text": "SP-2000",
+   "to": "accessory/sp-2000"
+  }
+ ],
+ "30:text": [
+  {
+   "start": 152,
+   "end": 157,
+   "text": "[MOX]",
+   "to": "control/mox"
+  },
+  {
+   "start": 230,
+   "end": 234,
+   "text": "RTTY",
+   "to": "connector/rtty"
+  }
+ ],
+ "32:text": [
+  {
+   "start": 60,
+   "end": 71,
+   "text": "transverter",
+   "to": "feature/transverter"
+  }
+ ],
  "36:text": [
   {
    "start": 189,
    "end": 205,
    "text": "173 TGEN ETX-GND",
    "to": "menu/173"
+  }
+ ],
+ "40:text": [
+  {
+   "start": 98,
+   "end": 104,
+   "text": "[MONI]",
+   "to": "control/moni-switch"
+  }
+ ],
+ "42:text": [
+  {
+   "start": 112,
+   "end": 114,
+   "text": "CW",
+   "to": "mode/cw"
   }
  ],
  "46:text": [
@@ -55,6 +159,36 @@
    "end": 284,
    "text": "059 A1A R-TYPE",
    "to": "menu/059"
+  }
+ ],
+ "49:text": [
+  {
+   "start": 130,
+   "end": 137,
+   "text": "[POWER]",
+   "to": "control/power"
+  }
+ ],
+ "58:text": [
+  {
+   "start": 66,
+   "end": 74,
+   "text": "DMU-2000",
+   "to": "accessory/dmu-2000"
+  },
+  {
+   "start": 99,
+   "end": 106,
+   "text": "SM-5000",
+   "to": "accessory/sm-5000"
+  }
+ ],
+ "64:text": [
+  {
+   "start": 25,
+   "end": 29,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
   }
  ]
 }

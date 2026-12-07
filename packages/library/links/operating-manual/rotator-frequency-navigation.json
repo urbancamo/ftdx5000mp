@@ -1,4 +1,12 @@
 {
+ "2:items.0": [
+  {
+   "start": 22,
+   "end": 27,
+   "text": "[ENT]",
+   "to": "control/band"
+  }
+ ],
  "6:items.0": [
   {
    "start": 101,
@@ -13,6 +21,46 @@
    "end": 185,
    "text": "015 DISP RTR ADJ",
    "to": "menu/015"
+  }
+ ],
+ "12:items.0": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[ENT]",
+   "to": "control/band"
+  }
+ ],
+ "14:items.0": [
+  {
+   "start": 10,
+   "end": 13,
+   "text": "[B]",
+   "to": "control/a-b-select"
+  }
+ ],
+ "14:items.1": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[ENT]",
+   "to": "control/band"
+  }
+ ],
+ "17:items.0": [
+  {
+   "start": 55,
+   "end": 62,
+   "text": "[▲(UP)]",
+   "to": "control/down-up"
+  }
+ ],
+ "17:items.1": [
+  {
+   "start": 55,
+   "end": 58,
+   "text": "[B]",
+   "to": "control/a-b-select"
   }
  ],
  "18:text": [
@@ -30,7 +78,27 @@
    "href": "/library/operating-manual/menu-groups-5#page-133"
   }
  ],
+ "21:text": [
+  {
+   "start": 120,
+   "end": 126,
+   "text": "[FAST]",
+   "to": "control/fast"
+  }
+ ],
  "23:text": [
+  {
+   "start": 7,
+   "end": 9,
+   "text": "AM",
+   "to": "mode/am"
+  },
+  {
+   "start": 14,
+   "end": 16,
+   "text": "FM",
+   "to": "mode/fm"
+  },
   {
    "start": 144,
    "end": 159,
@@ -42,6 +110,28 @@
    "end": 181,
    "text": "147 TUN FM STEP",
    "to": "menu/147"
+  }
+ ],
+ "25:text": [
+  {
+   "start": 4,
+   "end": 7,
+   "text": "[◄]",
+   "to": "control/fh-2-arrows"
+  },
+  {
+   "start": 45,
+   "end": 49,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  }
+ ],
+ "26:text": [
+  {
+   "start": 91,
+   "end": 95,
+   "text": "[UP]",
+   "to": "control/mic-up-dwn"
   }
  ]
 }

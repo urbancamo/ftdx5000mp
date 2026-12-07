@@ -1,0 +1,160 @@
+{
+ "1:text": [
+  {
+   "start": 19,
+   "end": 21,
+   "text": "CW",
+   "to": "mode/cw"
+  },
+  {
+   "start": 23,
+   "end": 31,
+   "text": "break-in",
+   "to": "feature/break-in"
+  }
+ ],
+ "2:items.0": [
+  {
+   "start": 123,
+   "end": 130,
+   "text": "[DELAY]",
+   "to": "control/delay"
+  }
+ ],
+ "6:text": [
+  {
+   "start": 51,
+   "end": 67,
+   "text": "electronic keyer",
+   "to": "feature/keyer"
+  }
+ ],
+ "9:items.0": [
+  {
+   "start": 101,
+   "end": 104,
+   "text": "SSB",
+   "to": "mode/ssb"
+  }
+ ],
+ "11:text": [
+  {
+   "start": 96,
+   "end": 102,
+   "text": "PACKET",
+   "to": "connector/packet"
+  }
+ ],
+ "16:text": [
+  {
+   "start": 56,
+   "end": 59,
+   "text": "PKT",
+   "to": "mode/packet"
+  }
+ ],
+ "17:items.0": [
+  {
+   "start": 57,
+   "end": 63,
+   "text": "PACKET",
+   "to": "connector/packet"
+  }
+ ],
+ "21:text": [
+  {
+   "start": 86,
+   "end": 92,
+   "text": "PACKET",
+   "to": "connector/packet"
+  }
+ ],
+ "23:text": [
+  {
+   "start": 76,
+   "end": 82,
+   "text": "PACKET",
+   "to": "connector/packet"
+  }
+ ],
+ "25:text": [
+  {
+   "start": 23,
+   "end": 26,
+   "text": "VOX",
+   "to": "feature/vox"
+  }
+ ],
+ "30:text": [
+  {
+   "start": 87,
+   "end": 89,
+   "text": "FM",
+   "to": "mode/fm"
+  }
+ ],
+ "39:text": [
+  {
+   "start": 90,
+   "end": 95,
+   "text": "[MIC]",
+   "to": "control/mic"
+  }
+ ],
+ "42:items.0": [
+  {
+   "start": 59,
+   "end": 62,
+   "text": "MIC",
+   "to": "connector/mic"
+  }
+ ],
+ "42:items.1": [
+  {
+   "start": 55,
+   "end": 61,
+   "text": "PACKET",
+   "to": "connector/packet"
+  }
+ ],
+ "62:text": [
+  {
+   "start": 87,
+   "end": 91,
+   "text": "RTTY",
+   "to": "mode/rtty"
+  }
+ ],
+ "74:text": [
+  {
+   "start": 86,
+   "end": 90,
+   "text": "RTTY",
+   "to": "connector/rtty"
+  }
+ ],
+ "76:text": [
+  {
+   "start": 80,
+   "end": 84,
+   "text": "RTTY",
+   "to": "connector/rtty"
+  }
+ ],
+ "92:items.0": [
+  {
+   "start": 59,
+   "end": 62,
+   "text": "MIC",
+   "to": "connector/mic"
+  }
+ ],
+ "92:items.1": [
+  {
+   "start": 55,
+   "end": 61,
+   "text": "PACKET",
+   "to": "connector/packet"
+  }
+ ]
+}

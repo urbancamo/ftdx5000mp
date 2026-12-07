@@ -9,7 +9,13 @@ export interface Place { section: string; anchor: string | null; heading: string
 export interface RefFact { label: string; value: string; at: Place }
 
 /** Something that can be linked to, and where the library speaks of it. `key` is `<category>/<id>`. */
-export interface RefEntry { key: string; category: string; id: string; name: string; home: Place; facts: RefFact[]; mentions: Place[] }
+export interface RefEntry {
+  key: string; category: string; id: string; name: string;
+  home: Place;
+  /** Further descriptions of the same thing: a pair of controls, a pinout. */
+  also?: Place[];
+  facts: RefFact[]; mentions: Place[];
+}
 
 /** `start`/`end` index `linkText(source)`; `text` is that slice, kept to detect a stale record. */
 /** A span with an `href` is a direct link: it goes there, and has no entry or summary. */

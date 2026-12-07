@@ -1,0 +1,154 @@
+{
+ "3:items.1": [
+  {
+   "start": 54,
+   "end": 64,
+   "text": "band stack",
+   "to": "feature/band-stack"
+  }
+ ],
+ "12:text": [
+  {
+   "start": 47,
+   "end": 50,
+   "text": "CAT",
+   "to": "connector/cat"
+  }
+ ],
+ "16:text": [
+  {
+   "start": 27,
+   "end": 39,
+   "text": "Memory Group",
+   "to": "feature/memory-groups"
+  }
+ ],
+ "20:text": [
+  {
+   "start": 19,
+   "end": 31,
+   "text": "VFO Tracking",
+   "to": "feature/vfo-tracking"
+  }
+ ],
+ "26:text": [
+  {
+   "start": 79,
+   "end": 90,
+   "text": "transverter",
+   "to": "feature/transverter"
+  }
+ ],
+ "36:items.0": [
+  {
+   "start": 64,
+   "end": 72,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "36:items.2": [
+  {
+   "start": 47,
+   "end": 50,
+   "text": "VRF",
+   "to": "feature/vrf"
+  }
+ ],
+ "39:text": [
+  {
+   "start": 64,
+   "end": 68,
+   "text": "[UP]",
+   "to": "control/mic-up-dwn"
+  }
+ ],
+ "45:text": [
+  {
+   "start": 89,
+   "end": 97,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "49:text": [
+  {
+   "start": 87,
+   "end": 89,
+   "text": "AM",
+   "to": "mode/am"
+  }
+ ],
+ "58:text": [
+  {
+   "start": 92,
+   "end": 97,
+   "text": "[MIC]",
+   "to": "control/mic"
+  }
+ ],
+ "61:items.0": [
+  {
+   "start": 61,
+   "end": 64,
+   "text": "MIC",
+   "to": "connector/mic"
+  }
+ ],
+ "61:items.1": [
+  {
+   "start": 55,
+   "end": 61,
+   "text": "PACKET",
+   "to": "connector/packet"
+  }
+ ],
+ "64:text": [
+  {
+   "start": 87,
+   "end": 89,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ],
+ "72:text": [
+  {
+   "start": 95,
+   "end": 98,
+   "text": "KEY",
+   "to": "connector/key"
+  }
+ ],
+ "75:text": [
+  {
+   "start": 66,
+   "end": 69,
+   "text": "KEY",
+   "to": "connector/key"
+  }
+ ],
+ "78:text": [
+  {
+   "start": 94,
+   "end": 97,
+   "text": "KEY",
+   "to": "connector/key"
+  }
+ ],
+ "81:text": [
+  {
+   "start": 64,
+   "end": 67,
+   "text": "KEY",
+   "to": "connector/key"
+  }
+ ],
+ "84:text": [
+  {
+   "start": 56,
+   "end": 59,
+   "text": "SSB",
+   "to": "mode/ssb"
+  }
+ ]
+}

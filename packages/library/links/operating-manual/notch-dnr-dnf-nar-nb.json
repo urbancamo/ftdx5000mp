@@ -1,4 +1,48 @@
 {
+ "3:items.0": [
+  {
+   "start": 17,
+   "end": 24,
+   "text": "[NOTCH]",
+   "to": "control/notch"
+  },
+  {
+   "start": 190,
+   "end": 198,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "3:items.2": [
+  {
+   "start": 17,
+   "end": 24,
+   "text": "[RESET]",
+   "to": "control/reset"
+  }
+ ],
+ "6:items.0": [
+  {
+   "start": 17,
+   "end": 24,
+   "text": "[NOTCH]",
+   "to": "control/notch"
+  },
+  {
+   "start": 193,
+   "end": 201,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "6:items.2": [
+  {
+   "start": 17,
+   "end": 24,
+   "text": "[RESET]",
+   "to": "control/reset"
+  }
+ ],
  "8:items.0": [
   {
    "start": 64,
@@ -22,6 +66,88 @@
    "href": "/library/operating-manual/menu-groups-1#page-122"
   }
  ],
+ "8:items.2": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "DMU-2000",
+   "to": "accessory/dmu-2000"
+  }
+ ],
+ "12:text": [
+  {
+   "start": 157,
+   "end": 160,
+   "text": "SSB",
+   "to": "mode/ssb"
+  },
+  {
+   "start": 188,
+   "end": 193,
+   "text": "[DNR]",
+   "to": "control/dnr"
+  }
+ ],
+ "14:items.0": [
+  {
+   "start": 17,
+   "end": 22,
+   "text": "[DNR]",
+   "to": "control/dnr"
+  },
+  {
+   "start": 152,
+   "end": 160,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "14:items.2": [
+  {
+   "start": 17,
+   "end": 24,
+   "text": "[RESET]",
+   "to": "control/reset"
+  }
+ ],
+ "14:items.3": [
+  {
+   "start": 47,
+   "end": 54,
+   "text": "[NOTCH]",
+   "to": "control/notch"
+  }
+ ],
+ "17:items.0": [
+  {
+   "start": 17,
+   "end": 22,
+   "text": "[DNR]",
+   "to": "control/dnr"
+  },
+  {
+   "start": 161,
+   "end": 169,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "17:items.2": [
+  {
+   "start": 17,
+   "end": 24,
+   "text": "[RESET]",
+   "to": "control/reset"
+  }
+ ],
+ "17:items.3": [
+  {
+   "start": 47,
+   "end": 54,
+   "text": "[NOTCH]",
+   "to": "control/notch"
+  }
+ ],
  "19:text": [
   {
    "start": 102,
@@ -37,6 +163,78 @@
    "href": "/library/operating-manual/menu-groups-1#page-122"
   }
  ],
+ "22:text": [
+  {
+   "start": 87,
+   "end": 99,
+   "text": "notch filter",
+   "to": "feature/if-notch"
+  }
+ ],
+ "24:items.0": [
+  {
+   "start": 17,
+   "end": 22,
+   "text": "[DNF]",
+   "to": "control/dnf"
+  }
+ ],
+ "27:items.0": [
+  {
+   "start": 17,
+   "end": 22,
+   "text": "[DNF]",
+   "to": "control/dnf"
+  }
+ ],
+ "31:items.0": [
+  {
+   "start": 10,
+   "end": 13,
+   "text": "[A]",
+   "to": "control/a-b-select"
+  }
+ ],
+ "31:items.1": [
+  {
+   "start": 13,
+   "end": 18,
+   "text": "[NAR]",
+   "to": "control/nar"
+  }
+ ],
+ "32:text": [
+  {
+   "start": 44,
+   "end": 47,
+   "text": "NAR",
+   "to": "indication/nar"
+  }
+ ],
+ "35:items.0": [
+  {
+   "start": 10,
+   "end": 13,
+   "text": "[B]",
+   "to": "control/a-b-select"
+  }
+ ],
+ "35:items.1": [
+  {
+   "start": 13,
+   "end": 18,
+   "text": "[NAR]",
+   "to": "control/nar"
+  }
+ ],
+ "36:text": [
+  {
+   "start": 44,
+   "end": 47,
+   "text": "NAR",
+   "to": "indication/nar"
+  }
+ ],
  "39:text": [
   {
    "start": 102,
@@ -50,6 +248,66 @@
    "text": "page 122",
    "to": "page/122",
    "href": "/library/operating-manual/menu-groups-1#page-122"
+  }
+ ],
+ "43:items.0": [
+  {
+   "start": 10,
+   "end": 13,
+   "text": "[A]",
+   "to": "control/a-b-select"
+  }
+ ],
+ "43:items.1": [
+  {
+   "start": 10,
+   "end": 14,
+   "text": "[NB]",
+   "to": "control/nb-switch"
+  },
+  {
+   "start": 145,
+   "end": 147,
+   "text": "NB",
+   "to": "indication/nb-w"
+  }
+ ],
+ "43:items.3": [
+  {
+   "start": 18,
+   "end": 22,
+   "text": "[NB]",
+   "to": "control/nb-knob"
+  }
+ ],
+ "46:items.0": [
+  {
+   "start": 10,
+   "end": 13,
+   "text": "[B]",
+   "to": "control/a-b-select"
+  }
+ ],
+ "46:items.1": [
+  {
+   "start": 10,
+   "end": 14,
+   "text": "[NB]",
+   "to": "control/nb-switch"
+  },
+  {
+   "start": 145,
+   "end": 147,
+   "text": "NB",
+   "to": "indication/nb-w"
+  }
+ ],
+ "46:items.3": [
+  {
+   "start": 18,
+   "end": 22,
+   "text": "[NB]",
+   "to": "control/nb-knob"
   }
  ]
 }

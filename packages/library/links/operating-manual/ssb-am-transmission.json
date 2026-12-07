@@ -1,4 +1,68 @@
 {
+ "1:items.0": [
+  {
+   "start": 41,
+   "end": 47,
+   "text": "[MODE]",
+   "to": "control/mode"
+  },
+  {
+   "start": 127,
+   "end": 130,
+   "text": "[A]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 580,
+   "end": 582,
+   "text": "AM",
+   "to": "indication/mode"
+  }
+ ],
+ "2:text": [
+  {
+   "start": 163,
+   "end": 165,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ],
+ "3:items.0": [
+  {
+   "start": 99,
+   "end": 103,
+   "text": "[UP]",
+   "to": "control/mic-up-dwn"
+  },
+  {
+   "start": 134,
+   "end": 141,
+   "text": "MH-31B8",
+   "to": "accessory/mh-31b8"
+  }
+ ],
+ "4:items.1": [
+  {
+   "start": 45,
+   "end": 53,
+   "text": "[RF PWR]",
+   "to": "control/rf-pwr"
+  }
+ ],
+ "5:items.0": [
+  {
+   "start": 108,
+   "end": 115,
+   "text": "[METER]",
+   "to": "control/meter"
+  },
+  {
+   "start": 237,
+   "end": 242,
+   "text": "[MIC]",
+   "to": "control/mic"
+  }
+ ],
  "6:items.0": [
   {
    "start": 156,
@@ -37,7 +101,33 @@
    "href": "/library/operating-manual/menu-groups-1#page-122"
   }
  ],
+ "8:items.2": [
+  {
+   "start": 188,
+   "end": 208,
+   "text": "parametric equalizer",
+   "to": "feature/mic-equalizer"
+  }
+ ],
  "8:items.4": [
+  {
+   "start": 238,
+   "end": 241,
+   "text": "PTT",
+   "to": "connector/ptt"
+  },
+  {
+   "start": 377,
+   "end": 382,
+   "text": "[MOX]",
+   "to": "control/mox"
+  },
+  {
+   "start": 477,
+   "end": 480,
+   "text": "VOX",
+   "to": "feature/vox"
+  },
   {
    "start": 620,
    "end": 627,

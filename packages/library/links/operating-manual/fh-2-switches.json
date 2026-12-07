@@ -1,4 +1,36 @@
 {
+ "0:text": [
+  {
+   "start": 69,
+   "end": 81,
+   "text": "voice memory",
+   "to": "feature/voice-memory"
+  },
+  {
+   "start": 101,
+   "end": 104,
+   "text": "SSB",
+   "to": "mode/ssb"
+  },
+  {
+   "start": 105,
+   "end": 107,
+   "text": "AM",
+   "to": "mode/am"
+  },
+  {
+   "start": 108,
+   "end": 110,
+   "text": "FM",
+   "to": "mode/fm"
+  },
+  {
+   "start": 155,
+   "end": 157,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ],
  "1:items.0": [
   {
    "start": 133,
@@ -31,6 +63,20 @@
    "text": "page 45",
    "to": "page/45",
    "href": "/library/operating-manual/playback-my-bands-band-stack#page-45"
+  }
+ ],
+ "6:text": [
+  {
+   "start": 153,
+   "end": 157,
+   "text": "[UP]",
+   "to": "control/mic-up-dwn"
+  },
+  {
+   "start": 263,
+   "end": 283,
+   "text": "Contest Memory Keyer",
+   "to": "feature/contest-keyer"
   }
  ]
 }

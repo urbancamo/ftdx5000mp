@@ -7,4 +7,9 @@ export interface Exception {
   reason: string;
 }
 
-export const EXCEPTIONS: Exception[] = [];
+export const EXCEPTIONS: Exception[] = [
+  {
+    section: 'operating-manual/installation-connections', text: 'FM', action: 'suppress',
+    reason: '“TV/FM antennas” means broadcast FM, not the transceiver’s mode.',
+  },
+];

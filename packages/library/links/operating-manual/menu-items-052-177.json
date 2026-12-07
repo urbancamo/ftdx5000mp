@@ -863,6 +863,14 @@
    "to": "menu/159"
   }
  ],
+ "1:footnotes.0": [
+  {
+   "start": 20,
+   "end": 28,
+   "text": "DMU-2000",
+   "to": "accessory/dmu-2000"
+  }
+ ],
  "2:rows.0.0": [
   {
    "start": 0,

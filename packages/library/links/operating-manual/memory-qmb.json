@@ -1,0 +1,106 @@
+{
+ "1:text": [
+  {
+   "start": 170,
+   "end": 173,
+   "text": "QMB",
+   "to": "feature/qmb"
+  }
+ ],
+ "2:items.2": [
+  {
+   "start": 0,
+   "end": 9,
+   "text": "Clarifier",
+   "to": "feature/clarifier"
+  }
+ ],
+ "2:items.4": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "ATT",
+   "to": "feature/att"
+  }
+ ],
+ "2:items.5": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "IPO",
+   "to": "feature/ipo"
+  }
+ ],
+ "2:items.6": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "VRF",
+   "to": "feature/vrf"
+  }
+ ],
+ "2:items.8": [
+  {
+   "start": 0,
+   "end": 13,
+   "text": "Noise Blanker",
+   "to": "feature/noise-blanker"
+  }
+ ],
+ "2:items.9": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "CONTOUR",
+   "to": "feature/contour"
+  }
+ ],
+ "2:items.10": [
+  {
+   "start": 21,
+   "end": 24,
+   "text": "DNR",
+   "to": "feature/dnr"
+  }
+ ],
+ "2:items.13": [
+  {
+   "start": 23,
+   "end": 26,
+   "text": "DNF",
+   "to": "feature/dnf"
+  }
+ ],
+ "5:text": [
+  {
+   "start": 112,
+   "end": 115,
+   "text": "PMS",
+   "to": "feature/pms"
+  }
+ ],
+ "7:items.1": [
+  {
+   "start": 15,
+   "end": 20,
+   "text": "[STO]",
+   "to": "control/sto"
+  }
+ ],
+ "11:items.0": [
+  {
+   "start": 15,
+   "end": 20,
+   "text": "[RCL]",
+   "to": "control/rcl"
+  }
+ ],
+ "11:items.2": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[V/M]",
+   "to": "control/v-m"
+  }
+ ]
+}

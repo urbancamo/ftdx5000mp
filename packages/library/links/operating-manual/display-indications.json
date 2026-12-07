@@ -1,0 +1,226 @@
+{
+ "2:items.0": [
+  {
+   "start": 86,
+   "end": 95,
+   "text": "[ANT 1-4]",
+   "to": "control/ant-1-4"
+  },
+  {
+   "start": 100,
+   "end": 108,
+   "text": "[RX ANT]",
+   "to": "control/rx-ant"
+  }
+ ],
+ "2:items.1": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "ATT",
+   "to": "feature/att"
+  },
+  {
+   "start": 108,
+   "end": 113,
+   "text": "[ATT]",
+   "to": "control/att"
+  }
+ ],
+ "2:items.2": [
+  {
+   "start": 5,
+   "end": 8,
+   "text": "VRF",
+   "to": "feature/vrf"
+  },
+  {
+   "start": 98,
+   "end": 107,
+   "text": "[VRF/μ-T]",
+   "to": "control/vrf"
+  }
+ ],
+ "4:items.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "IPO",
+   "to": "feature/ipo"
+  },
+  {
+   "start": 109,
+   "end": 114,
+   "text": "[IPO]",
+   "to": "control/ipo"
+  }
+ ],
+ "4:items.1": [
+  {
+   "start": 0,
+   "end": 5,
+   "text": "R.FLT",
+   "to": "feature/roofing-filters"
+  },
+  {
+   "start": 111,
+   "end": 118,
+   "text": "[R.FLT]",
+   "to": "control/r-flt"
+  }
+ ],
+ "6:items.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "AGC",
+   "to": "feature/agc"
+  },
+  {
+   "start": 100,
+   "end": 105,
+   "text": "[AGC]",
+   "to": "control/agc"
+  }
+ ],
+ "9:items.1": [
+  {
+   "start": 225,
+   "end": 230,
+   "text": "[SQL]",
+   "to": "control/sql"
+  }
+ ],
+ "15:text": [
+  {
+   "start": 65,
+   "end": 78,
+   "text": "Noise Blanker",
+   "to": "feature/noise-blanker"
+  }
+ ],
+ "20:items.0": [
+  {
+   "start": 86,
+   "end": 95,
+   "text": "[ANT 1-4]",
+   "to": "control/ant-1-4"
+  },
+  {
+   "start": 100,
+   "end": 108,
+   "text": "[RX ANT]",
+   "to": "control/rx-ant"
+  }
+ ],
+ "20:items.1": [
+  {
+   "start": 108,
+   "end": 113,
+   "text": "[ATT]",
+   "to": "control/att"
+  }
+ ],
+ "20:items.2": [
+  {
+   "start": 90,
+   "end": 95,
+   "text": "[VRF]",
+   "to": "control/vrf"
+  }
+ ],
+ "20:items.3": [
+  {
+   "start": 103,
+   "end": 108,
+   "text": "[IPO]",
+   "to": "control/ipo"
+  }
+ ],
+ "20:items.4": [
+  {
+   "start": 99,
+   "end": 106,
+   "text": "[R.FLT]",
+   "to": "control/r-flt"
+  }
+ ],
+ "20:items.5": [
+  {
+   "start": 100,
+   "end": 105,
+   "text": "[AGC]",
+   "to": "control/agc"
+  },
+  {
+   "start": 150,
+   "end": 173,
+   "text": "Digital Noise Reduction",
+   "to": "feature/dnr"
+  }
+ ],
+ "22:items.1": [
+  {
+   "start": 225,
+   "end": 230,
+   "text": "[SQL]",
+   "to": "control/sql"
+  }
+ ],
+ "22:items.2": [
+  {
+   "start": 38,
+   "end": 51,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
+ "33:text": [
+  {
+   "start": 41,
+   "end": 43,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ],
+ "35:text": [
+  {
+   "start": 31,
+   "end": 39,
+   "text": "break-in",
+   "to": "feature/break-in"
+  }
+ ],
+ "37:text": [
+  {
+   "start": 36,
+   "end": 52,
+   "text": "Speech Processor",
+   "to": "feature/speech-processor"
+  }
+ ],
+ "39:text": [
+  {
+   "start": 51,
+   "end": 64,
+   "text": "Antenna Tuner",
+   "to": "feature/antenna-tuner"
+  }
+ ],
+ "50:text": [
+  {
+   "start": 43,
+   "end": 74,
+   "text": "Parametric Microphone Equalizer",
+   "to": "feature/mic-equalizer"
+  }
+ ],
+ "54:text": [
+  {
+   "start": 208,
+   "end": 217,
+   "text": "clarifier",
+   "to": "feature/clarifier"
+  }
+ ]
+}

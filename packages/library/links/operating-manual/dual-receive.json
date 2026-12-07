@@ -1,4 +1,64 @@
 {
+ "3:items.0": [
+  {
+   "start": 75,
+   "end": 79,
+   "text": "[RX]",
+   "to": "control/rx"
+  },
+  {
+   "start": 121,
+   "end": 134,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
+ "3:items.1": [
+  {
+   "start": 73,
+   "end": 82,
+   "text": "[AF GAIN]",
+   "to": "control/af-gain"
+  }
+ ],
+ "3:items.2": [
+  {
+   "start": 10,
+   "end": 13,
+   "text": "[B]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 203,
+   "end": 209,
+   "text": "[MODE]",
+   "to": "control/mode"
+  }
+ ],
+ "3:items.3": [
+  {
+   "start": 23,
+   "end": 29,
+   "text": "[BAND]",
+   "to": "control/band"
+  }
+ ],
+ "4:text": [
+  {
+   "start": 78,
+   "end": 83,
+   "text": "[A/B]",
+   "to": "control/a-b"
+  }
+ ],
+ "7:text": [
+  {
+   "start": 36,
+   "end": 39,
+   "text": "LSB",
+   "to": "mode/ssb"
+  }
+ ],
  "8:items.0": [
   {
    "start": 166,
@@ -16,6 +76,18 @@
  ],
  "8:items.1": [
   {
+   "start": 32,
+   "end": 34,
+   "text": "CW",
+   "to": "mode/cw"
+  },
+  {
+   "start": 235,
+   "end": 242,
+   "text": "[PITCH]",
+   "to": "control/pitch"
+  },
+  {
    "start": 432,
    "end": 448,
    "text": "066 A1A FRQ DISP",
@@ -29,7 +101,27 @@
    "href": "/library/operating-manual/menu-groups-3#page-127"
   }
  ],
+ "8:items.2": [
+  {
+   "start": 22,
+   "end": 24,
+   "text": "FM",
+   "to": "mode/fm"
+  },
+  {
+   "start": 71,
+   "end": 76,
+   "text": "[SQL]",
+   "to": "control/sql"
+  }
+ ],
  "10:text": [
+  {
+   "start": 87,
+   "end": 93,
+   "text": "PHONES",
+   "to": "connector/phones"
+  },
   {
    "start": 210,
    "end": 226,
@@ -54,6 +146,36 @@
    "to": "menu/038"
   }
  ],
+ "17:text": [
+  {
+   "start": 26,
+   "end": 28,
+   "text": "AM",
+   "to": "mode/am"
+  }
+ ],
+ "18:text": [
+  {
+   "start": 100,
+   "end": 106,
+   "text": "PHONES",
+   "to": "connector/phones"
+  }
+ ],
+ "19:items.1": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[A►B]",
+   "to": "control/a-to-b"
+  },
+  {
+   "start": 82,
+   "end": 88,
+   "text": "[MODE]",
+   "to": "control/mode"
+  }
+ ],
  "19:items.2": [
   {
    "start": 91,
@@ -62,12 +184,60 @@
    "to": "menu/108"
   }
  ],
+ "19:items.3": [
+  {
+   "start": 11,
+   "end": 20,
+   "text": "[AF GAIN]",
+   "to": "control/af-gain"
+  }
+ ],
+ "19:items.4": [
+  {
+   "start": 136,
+   "end": 140,
+   "text": "[RX]",
+   "to": "control/rx"
+  }
+ ],
+ "21:text": [
+  {
+   "start": 197,
+   "end": 204,
+   "text": "[WIDTH]",
+   "to": "control/width"
+  }
+ ],
+ "23:items.2": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[A►B]",
+   "to": "control/a-to-b"
+  }
+ ],
  "23:items.3": [
   {
    "start": 91,
    "end": 107,
    "text": "108 ROUT HEADPHN",
    "to": "menu/108"
+  }
+ ],
+ "23:items.4": [
+  {
+   "start": 11,
+   "end": 20,
+   "text": "[AF GAIN]",
+   "to": "control/af-gain"
+  }
+ ],
+ "23:items.5": [
+  {
+   "start": 25,
+   "end": 32,
+   "text": "[SHIFT]",
+   "to": "control/shift"
   }
  ]
 }

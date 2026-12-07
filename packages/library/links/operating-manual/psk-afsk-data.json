@@ -95,7 +95,57 @@
    "to": "menu/088"
   }
  ],
+ "7:items.0": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[V/M]",
+   "to": "control/v-m"
+  },
+  {
+   "start": 76,
+   "end": 79,
+   "text": "M R",
+   "to": "indication/mr"
+  }
+ ],
+ "7:items.1": [
+  {
+   "start": 22,
+   "end": 32,
+   "text": "[BAND/MCH]",
+   "to": "control/band-mch"
+  },
+  {
+   "start": 117,
+   "end": 130,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
+ "7:items.2": [
+  {
+   "start": 126,
+   "end": 129,
+   "text": "USB",
+   "to": "mode/ssb"
+  }
+ ],
+ "7:items.3": [
+  {
+   "start": 165,
+   "end": 168,
+   "text": "PSK",
+   "to": "mode/psk"
+  }
+ ],
  "8:items.0": [
+  {
+   "start": 70,
+   "end": 76,
+   "text": "PACKET",
+   "to": "connector/packet"
+  },
   {
    "start": 119,
    "end": 135,
@@ -109,12 +159,34 @@
    "to": "menu/070"
   }
  ],
+ "8:items.1": [
+  {
+   "start": 69,
+   "end": 72,
+   "text": "MIC",
+   "to": "connector/mic"
+  }
+ ],
+ "9:text": [
+  {
+   "start": 104,
+   "end": 112,
+   "text": "[RF PWR]",
+   "to": "control/rf-pwr"
+  }
+ ],
  "14:text": [
   {
    "start": 36,
    "end": 52,
    "text": "175 TGEN VOX SEL",
    "to": "menu/175"
+  },
+  {
+   "start": 100,
+   "end": 103,
+   "text": "VOX",
+   "to": "feature/vox"
   }
  ]
 }

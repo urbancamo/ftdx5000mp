@@ -1,4 +1,12 @@
 {
+ "2:text": [
+  {
+   "start": 159,
+   "end": 171,
+   "text": "[MAIN POWER]",
+   "to": "control/main-power"
+  }
+ ],
  "3:items.1": [
   {
    "start": 386,
@@ -23,7 +31,33 @@
    "href": "/library/operating-manual/menu-groups-2#page-124"
   }
  ],
+ "8:text": [
+  {
+   "start": 198,
+   "end": 206,
+   "text": "YH-77STA",
+   "to": "accessory/yh-77sta"
+  },
+  {
+   "start": 287,
+   "end": 299,
+   "text": "Dual Receive",
+   "to": "feature/dual-receive"
+  }
+ ],
  "11:text": [
+  {
+   "start": 40,
+   "end": 42,
+   "text": "CW",
+   "to": "mode/cw"
+  },
+  {
+   "start": 82,
+   "end": 98,
+   "text": "electronic keyer",
+   "to": "feature/keyer"
+  },
   {
    "start": 165,
    "end": 172,
@@ -75,6 +109,118 @@
    "end": 17,
    "text": "011 DISP DIM ELCD",
    "to": "menu/011"
+  },
+  {
+   "start": 62,
+   "end": 69,
+   "text": "SM-5000",
+   "to": "accessory/sm-5000"
+  }
+ ],
+ "21:text": [
+  {
+   "start": 74,
+   "end": 77,
+   "text": "SSB",
+   "to": "mode/ssb"
+  },
+  {
+   "start": 79,
+   "end": 81,
+   "text": "AM",
+   "to": "mode/am"
+  },
+  {
+   "start": 87,
+   "end": 89,
+   "text": "FM",
+   "to": "mode/fm"
+  },
+  {
+   "start": 188,
+   "end": 193,
+   "text": "[VOX]",
+   "to": "control/vox-knob"
+  },
+  {
+   "start": 198,
+   "end": 205,
+   "text": "[DELAY]",
+   "to": "control/delay"
+  }
+ ],
+ "23:text": [
+  {
+   "start": 55,
+   "end": 68,
+   "text": "Antenna Tuner",
+   "to": "feature/antenna-tuner"
+  }
+ ],
+ "24:text": [
+  {
+   "start": 130,
+   "end": 135,
+   "text": "TUNER",
+   "to": "indication/tuner"
+  }
+ ],
+ "29:text": [
+  {
+   "start": 77,
+   "end": 81,
+   "text": "MONI",
+   "to": "indication/moni"
+  },
+  {
+   "start": 120,
+   "end": 126,
+   "text": "[MONI]",
+   "to": "control/moni-knob"
+  }
+ ],
+ "30:text": [
+  {
+   "start": 59,
+   "end": 79,
+   "text": "Parametric Equalizer",
+   "to": "feature/mic-equalizer"
+  }
+ ],
+ "32:text": [
+  {
+   "start": 24,
+   "end": 40,
+   "text": "Speech Processor",
+   "to": "feature/speech-processor"
+  },
+  {
+   "start": 85,
+   "end": 89,
+   "text": "PROC",
+   "to": "indication/proc"
+  },
+  {
+   "start": 180,
+   "end": 186,
+   "text": "[PROC]",
+   "to": "control/proc-knob"
+  }
+ ],
+ "33:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "DMU-2000",
+   "to": "accessory/dmu-2000"
+  }
+ ],
+ "35:text": [
+  {
+   "start": 53,
+   "end": 59,
+   "text": "RX ANT",
+   "to": "connector/rx-ant-in"
   }
  ]
 }

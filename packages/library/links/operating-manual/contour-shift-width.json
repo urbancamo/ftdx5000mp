@@ -1,4 +1,48 @@
 {
+ "3:items.0": [
+  {
+   "start": 17,
+   "end": 27,
+   "text": "[CONT/APF]",
+   "to": "control/cont-apf"
+  },
+  {
+   "start": 185,
+   "end": 193,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "3:items.2": [
+  {
+   "start": 17,
+   "end": 24,
+   "text": "[RESET]",
+   "to": "control/reset"
+  }
+ ],
+ "6:items.0": [
+  {
+   "start": 17,
+   "end": 27,
+   "text": "[CONT/APF]",
+   "to": "control/cont-apf"
+  },
+  {
+   "start": 187,
+   "end": 195,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "6:items.2": [
+  {
+   "start": 17,
+   "end": 24,
+   "text": "[RESET]",
+   "to": "control/reset"
+  }
+ ],
  "8:items.0": [
   {
    "start": 74,
@@ -30,6 +74,66 @@
    "href": "/library/operating-manual/menu-groups-1#page-122"
   }
  ],
+ "8:items.3": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "DMU-2000",
+   "to": "accessory/dmu-2000"
+  }
+ ],
+ "9:text": [
+  {
+   "start": 45,
+   "end": 47,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ],
+ "16:items.0": [
+  {
+   "start": 17,
+   "end": 24,
+   "text": "[SHIFT]",
+   "to": "control/shift"
+  },
+  {
+   "start": 172,
+   "end": 180,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "16:items.2": [
+  {
+   "start": 17,
+   "end": 24,
+   "text": "[RESET]",
+   "to": "control/reset"
+  }
+ ],
+ "19:items.0": [
+  {
+   "start": 17,
+   "end": 24,
+   "text": "[SHIFT]",
+   "to": "control/shift"
+  },
+  {
+   "start": 173,
+   "end": 181,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "19:items.2": [
+  {
+   "start": 17,
+   "end": 24,
+   "text": "[RESET]",
+   "to": "control/reset"
+  }
+ ],
  "23:text": [
   {
    "start": 102,
@@ -45,6 +149,58 @@
    "href": "/library/operating-manual/menu-groups-1#page-122"
   }
  ],
+ "27:items.0": [
+  {
+   "start": 17,
+   "end": 24,
+   "text": "[WIDTH]",
+   "to": "control/width"
+  },
+  {
+   "start": 172,
+   "end": 180,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "27:items.2": [
+  {
+   "start": 17,
+   "end": 24,
+   "text": "[RESET]",
+   "to": "control/reset"
+  }
+ ],
+ "30:items.0": [
+  {
+   "start": 17,
+   "end": 24,
+   "text": "[WIDTH]",
+   "to": "control/width"
+  },
+  {
+   "start": 173,
+   "end": 181,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "30:items.2": [
+  {
+   "start": 17,
+   "end": 24,
+   "text": "[RESET]",
+   "to": "control/reset"
+  }
+ ],
+ "35:text": [
+  {
+   "start": 111,
+   "end": 116,
+   "text": "[NAR]",
+   "to": "control/nar"
+  }
+ ],
  "37:text": [
   {
    "start": 102,
@@ -58,6 +214,48 @@
    "text": "page 122",
    "to": "page/122",
    "href": "/library/operating-manual/menu-groups-1#page-122"
+  }
+ ],
+ "40:text": [
+  {
+   "start": 4,
+   "end": 12,
+   "text": "IF Shift",
+   "to": "feature/if-shift"
+  }
+ ],
+ "41:text": [
+  {
+   "start": 139,
+   "end": 146,
+   "text": "[WIDTH]",
+   "to": "control/width"
+  },
+  {
+   "start": 203,
+   "end": 211,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 314,
+   "end": 321,
+   "text": "[SHIFT]",
+   "to": "control/shift"
+  }
+ ],
+ "43:text": [
+  {
+   "start": 194,
+   "end": 201,
+   "text": "Contour",
+   "to": "feature/contour"
+  },
+  {
+   "start": 310,
+   "end": 318,
+   "text": "IF Notch",
+   "to": "feature/if-notch"
   }
  ]
 }

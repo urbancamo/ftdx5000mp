@@ -13,6 +13,46 @@
    "to": "menu/177"
   }
  ],
+ "2:items.0": [
+  {
+   "start": 10,
+   "end": 16,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
+ "2:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "3:text": [
+  {
+   "start": 10,
+   "end": 17,
+   "text": "[CLEAR]",
+   "to": "control/clear"
+  }
+ ],
+ "8:items.0": [
+  {
+   "start": 21,
+   "end": 28,
+   "text": "[POWER]",
+   "to": "control/power"
+  }
+ ],
+ "8:items.1": [
+  {
+   "start": 22,
+   "end": 28,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
  "9:rows.0.0": [
   {
    "start": 0,
@@ -419,6 +459,14 @@
    "end": 3,
    "text": "051",
    "to": "menu/051"
+  }
+ ],
+ "9:footnotes.0": [
+  {
+   "start": 20,
+   "end": 28,
+   "text": "DMU-2000",
+   "to": "accessory/dmu-2000"
   }
  ]
 }
