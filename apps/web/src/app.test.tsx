@@ -10,7 +10,7 @@ import { BlockView } from "./library/Blocks";
 import { pageRange } from "./library/citation";
 import { excerpt } from "./library/excerpt";
 import { FrontPanel } from "./home/FrontPanel";
-import { FRONT_PANEL } from "./home/frontPanel";
+import { FRONT_PANEL } from "./home/frontPanelData";
 
 const SECTION_ROUTE = "library/:pub/:slug";
 const at = (path: string, element: React.ReactNode, route = SECTION_ROUTE) =>

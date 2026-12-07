@@ -5,7 +5,7 @@ import { BlockView } from "../library/Blocks";
 import { excerpt } from "../library/excerpt";
 import { pageRange } from "../library/citation";
 import { useSection } from "../library/useSection";
-import { FRONT_PANEL, type Hotspot } from "./frontPanel";
+import { FRONT_PANEL, type Hotspot } from "./frontPanelData";
 
 /** The front-panel photograph with clickable controls; choosing one opens the manual's description of it. */
 export function FrontPanel() {

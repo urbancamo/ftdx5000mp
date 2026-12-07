@@ -53,7 +53,7 @@
 - Sidebar: every publication; the one being read expands to its contents.
 - Figures are served from `/library/<id>/figures/…` (`scripts/sync-figures.mjs`).
 - Front-panel explorer (`src/home/`): the photo (`public/images/ftdx5000-front-{1200,2000}.jpg`, cropped from
-  `docs/assets/FTDX5000Front_Detail2.JPG`), hotspots in percent of the image in `frontPanel.ts`, each pointing at an
+  `docs/assets/FTDX5000Front_Detail2.JPG`), hotspots in percent of the image in `frontPanelData.ts`, each pointing at an
   operating-manual section and heading. The panel shows the blocks under that heading (`excerpt`) with the publication
   and page. A test checks every hotspot's target heading exists.
 
