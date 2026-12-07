@@ -47,7 +47,9 @@ writeFileSync(outlineOut, [
   '',
   "/** Each section's content by id, loaded on demand (one chunk per section in the web build). */",
   'export const LOADERS: Record<string, () => Promise<{ default: unknown }>> = {',
-  ...present.map((p) => `  '${p.id}': () => import('${p.file}', { with: { type: 'json' } }),`),
+  // No import attribute here: Vite's dev server leaves it on a dynamic import while serving the JSON as JavaScript, and
+  // the browser then refuses the module. Only the web app (through Vite) uses these loaders.
+  ...present.map((p) => `  '${p.id}': () => import('${p.file}'),`),
   '};',
   '',
 ].join('\n'));
