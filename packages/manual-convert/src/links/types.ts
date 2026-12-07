@@ -1,0 +1,16 @@
+import type { RefEntry } from '@ftdx5000/corpus';
+import type { ManualSection } from '@ftdx5000/library';
+
+/** An entry before the record has found where it is mentioned. */
+export type CatalogueEntry = Omit<RefEntry, 'mentions'>;
+
+export interface Found { start: number; end: number; to: string; note?: string }
+export interface Skipped { text: string; reason: string }
+
+/** One kind of thing that can be linked. A new kind is a new Category; the record builder does not change. */
+export interface Category {
+  id: string;
+  entries(sections: ManualSection[]): CatalogueEntry[];
+  /** `plain` is text as the reader sees it (`linkText`). */
+  find(plain: string, entries: CatalogueEntry[]): { found: Found[]; skipped: Skipped[] };
+}
