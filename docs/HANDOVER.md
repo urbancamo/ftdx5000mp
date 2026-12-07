@@ -8,9 +8,8 @@ code, the commits or the ignored `work/` folders. Update it or delete it once it
 - Library: operating manual, CAT reference and SM-5000 Station Monitor manual are live in `v0.3.0` (released
   2026-12-07, the first release to include the SM-5000). It is credited as printed, to *Vertex Standard Co., Ltd.*
   (owner's decision 2026-12-06). The production index has 71 documents.
-- **Vector index incomplete** (2026-12-07): 108 of 755 chunks had no embedding (all 33 SM-5000, 75 CAT reference)
-  because Voyage was rate-limiting. Keyword search covers them. Run `npx convex run embeddings:embedMissing` (from
-  `apps/web`, see below) once; it retries by itself. If it still embeds nothing, check the Voyage account's limits.
+- The vector index is complete (755 of 755 chunks). Voyage limits an account with no payment method to 3 requests
+  and 10K tokens a minute, which stalls indexing; a card was added on 2026-12-07.
 - groups.io consent: the owner is seeking the moderators' agreement and has said to proceed on the assumption it will
   be given (recorded in `docs/CATALOG.md` and `docs/requirements/groupsio/requirements.md`). Record who agreed, when and
   any conditions there when it arrives; also ask them for the group's guidelines.
