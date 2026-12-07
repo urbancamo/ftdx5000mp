@@ -29,6 +29,22 @@
    "to": "menu/104"
   }
  ],
+ "3:items.2": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "3:items.3": [
+  {
+   "start": 22,
+   "end": 28,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
  "5:items.0": [
   {
    "start": 118,
@@ -91,6 +107,46 @@
    "end": 261,
    "text": "170 TGEN BIAS",
    "to": "menu/170"
+  },
+  {
+   "start": 285,
+   "end": 293,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 607,
+   "end": 615,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 776,
+   "end": 782,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
+ "9:items.2": [
+  {
+   "start": 41,
+   "end": 50,
+   "text": "[CLASS-A]",
+   "to": "control/class-a"
+  },
+  {
+   "start": 74,
+   "end": 81,
+   "text": "CLASS-A",
+   "to": "indication/class-a"
+  }
+ ],
+ "12:items.0": [
+  {
+   "start": 405,
+   "end": 418,
+   "text": "170 TGEN BIAS",
+   "to": "menu/170"
   }
  ],
  "12:items.1": [
@@ -99,6 +155,12 @@
    "end": 26,
    "text": "DMU-2000",
    "to": "accessory/dmu-2000"
+  },
+  {
+   "start": 403,
+   "end": 416,
+   "text": "170 TGEN BIAS",
+   "to": "menu/170"
   }
  ],
  "13:items.1": [

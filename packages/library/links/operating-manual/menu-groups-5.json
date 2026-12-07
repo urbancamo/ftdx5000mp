@@ -36,6 +36,12 @@
    "end": 51,
    "text": "[▼(DOWN)]",
    "to": "control/down-up"
+  },
+  {
+   "start": 54,
+   "end": 61,
+   "text": "[▲(UP)]",
+   "to": "control/down-up"
   }
  ],
  "21:text": [
@@ -43,6 +49,12 @@
    "start": 56,
    "end": 60,
    "text": "[UP]",
+   "to": "control/mic-up-dwn"
+  },
+  {
+   "start": 61,
+   "end": 66,
+   "text": "[DWN]",
    "to": "control/mic-up-dwn"
   },
   {
@@ -57,6 +69,12 @@
    "start": 56,
    "end": 60,
    "text": "[UP]",
+   "to": "control/mic-up-dwn"
+  },
+  {
+   "start": 61,
+   "end": 66,
+   "text": "[DWN]",
    "to": "control/mic-up-dwn"
   }
  ],
@@ -92,9 +110,21 @@
    "to": "control/select"
   },
   {
+   "start": 130,
+   "end": 143,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  },
+  {
    "start": 165,
    "end": 170,
    "text": "[ENT]",
+   "to": "control/band"
+  },
+  {
+   "start": 187,
+   "end": 193,
+   "text": "[BAND]",
    "to": "control/band"
   }
  ],

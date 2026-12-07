@@ -29,6 +29,48 @@
    "to": "indication/tuner"
   }
  ],
+ "4:text": [
+  {
+   "start": 23,
+   "end": 29,
+   "text": "[TUNE]",
+   "to": "control/tune"
+  }
+ ],
+ "5:items.0": [
+  {
+   "start": 22,
+   "end": 28,
+   "text": "[TUNE]",
+   "to": "control/tune"
+  },
+  {
+   "start": 121,
+   "end": 126,
+   "text": "TUNER",
+   "to": "indication/tuner"
+  },
+  {
+   "start": 264,
+   "end": 269,
+   "text": "TUNER",
+   "to": "indication/tuner"
+  }
+ ],
+ "5:items.1": [
+  {
+   "start": 56,
+   "end": 62,
+   "text": "[TUNE]",
+   "to": "control/tune"
+  },
+  {
+   "start": 84,
+   "end": 89,
+   "text": "TUNER",
+   "to": "indication/tuner"
+  }
+ ],
  "13:text": [
   {
    "start": 58,
@@ -41,6 +83,14 @@
    "end": 125,
    "text": "[TUNE]",
    "to": "control/tune"
+  }
+ ],
+ "17:text": [
+  {
+   "start": 282,
+   "end": 288,
+   "text": "HI-SWR",
+   "to": "indication/hi-swr"
   }
  ]
 }

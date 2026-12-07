@@ -7,8 +7,22 @@
    "to": "control/notch"
   },
   {
+   "start": 44,
+   "end": 51,
+   "text": "[NOTCH]",
+   "to": "control/notch"
+  },
+  {
    "start": 190,
    "end": 198,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "3:items.1": [
+  {
+   "start": 18,
+   "end": 26,
    "text": "[SELECT]",
    "to": "control/select"
   }
@@ -21,10 +35,24 @@
    "to": "control/reset"
   }
  ],
+ "3:items.3": [
+  {
+   "start": 52,
+   "end": 59,
+   "text": "[NOTCH]",
+   "to": "control/notch"
+  }
+ ],
  "6:items.0": [
   {
    "start": 17,
    "end": 24,
+   "text": "[NOTCH]",
+   "to": "control/notch"
+  },
+  {
+   "start": 44,
+   "end": 51,
    "text": "[NOTCH]",
    "to": "control/notch"
   },
@@ -35,12 +63,28 @@
    "to": "control/select"
   }
  ],
+ "6:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
  "6:items.2": [
   {
    "start": 17,
    "end": 24,
    "text": "[RESET]",
    "to": "control/reset"
+  }
+ ],
+ "6:items.3": [
+  {
+   "start": 52,
+   "end": 59,
+   "text": "[NOTCH]",
+   "to": "control/notch"
   }
  ],
  "8:items.0": [
@@ -72,6 +116,26 @@
    "end": 26,
    "text": "DMU-2000",
    "to": "accessory/dmu-2000"
+  },
+  {
+   "start": 457,
+   "end": 465,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "9:text": [
+  {
+   "start": 30,
+   "end": 38,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 208,
+   "end": 216,
+   "text": "[SELECT]",
+   "to": "control/select"
   }
  ],
  "12:text": [
@@ -102,6 +166,14 @@
    "to": "control/select"
   }
  ],
+ "14:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
  "14:items.2": [
   {
    "start": 17,
@@ -118,8 +190,22 @@
    "to": "control/dnr"
   },
   {
+   "start": 42,
+   "end": 47,
+   "text": "[DNR]",
+   "to": "control/dnr"
+  },
+  {
    "start": 161,
    "end": 169,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "17:items.1": [
+  {
+   "start": 18,
+   "end": 26,
    "text": "[SELECT]",
    "to": "control/select"
   }
@@ -163,10 +249,26 @@
    "to": "control/dnf"
   }
  ],
+ "24:items.1": [
+  {
+   "start": 47,
+   "end": 52,
+   "text": "[DNF]",
+   "to": "control/dnf"
+  }
+ ],
  "27:items.0": [
   {
    "start": 17,
    "end": 22,
+   "text": "[DNF]",
+   "to": "control/dnf"
+  }
+ ],
+ "27:items.1": [
+  {
+   "start": 47,
+   "end": 52,
    "text": "[DNF]",
    "to": "control/dnf"
   }
@@ -180,6 +282,14 @@
   }
  ],
  "31:items.1": [
+  {
+   "start": 13,
+   "end": 18,
+   "text": "[NAR]",
+   "to": "control/nar"
+  }
+ ],
+ "31:items.2": [
   {
    "start": 13,
    "end": 18,
@@ -204,6 +314,14 @@
   }
  ],
  "35:items.1": [
+  {
+   "start": 13,
+   "end": 18,
+   "text": "[NAR]",
+   "to": "control/nar"
+  }
+ ],
+ "35:items.2": [
   {
    "start": 13,
    "end": 18,
@@ -256,6 +374,20 @@
    "to": "indication/nb-w"
   }
  ],
+ "43:items.2": [
+  {
+   "start": 10,
+   "end": 14,
+   "text": "[NB]",
+   "to": "control/nb-switch"
+  },
+  {
+   "start": 81,
+   "end": 83,
+   "text": "NB",
+   "to": "indication/nb-w"
+  }
+ ],
  "43:items.3": [
   {
    "start": 18,
@@ -264,10 +396,36 @@
    "to": "control/nb-knob"
   }
  ],
+ "43:items.4": [
+  {
+   "start": 42,
+   "end": 46,
+   "text": "[NB]",
+   "to": "control/nb-switch"
+  },
+  {
+   "start": 70,
+   "end": 72,
+   "text": "NB",
+   "to": "indication/nb-w"
+  },
+  {
+   "start": 79,
+   "end": 81,
+   "text": "NB",
+   "to": "indication/nb-w"
+  }
+ ],
  "46:items.0": [
   {
    "start": 10,
    "end": 13,
+   "text": "[B]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 26,
+   "end": 29,
    "text": "[B]",
    "to": "control/a-b-select"
   }
@@ -286,12 +444,46 @@
    "to": "indication/nb-w"
   }
  ],
+ "46:items.2": [
+  {
+   "start": 10,
+   "end": 14,
+   "text": "[NB]",
+   "to": "control/nb-switch"
+  },
+  {
+   "start": 81,
+   "end": 83,
+   "text": "NB",
+   "to": "indication/nb-w"
+  }
+ ],
  "46:items.3": [
   {
    "start": 18,
    "end": 22,
    "text": "[NB]",
    "to": "control/nb-knob"
+  }
+ ],
+ "46:items.4": [
+  {
+   "start": 42,
+   "end": 46,
+   "text": "[NB]",
+   "to": "control/nb-switch"
+  },
+  {
+   "start": 70,
+   "end": 72,
+   "text": "NB",
+   "to": "indication/nb-w"
+  },
+  {
+   "start": 79,
+   "end": 81,
+   "text": "NB",
+   "to": "indication/nb-w"
   }
  ]
 }

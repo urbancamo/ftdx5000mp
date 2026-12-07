@@ -15,6 +15,14 @@
    "to": "control/spot"
   }
  ],
+ "6:text": [
+  {
+   "start": 12,
+   "end": 18,
+   "text": "[SPOT]",
+   "to": "control/spot"
+  }
+ ],
  "8:items.1": [
   {
    "start": 137,
@@ -29,6 +37,12 @@
    "end": 132,
    "text": "[PITCH]",
    "to": "control/pitch"
+  },
+  {
+   "start": 297,
+   "end": 303,
+   "text": "[SPOT]",
+   "to": "control/spot"
   }
  ],
  "11:items.1": [
@@ -57,6 +71,12 @@
    "end": 118,
    "text": "CW",
    "to": "indication/mode"
+  },
+  {
+   "start": 125,
+   "end": 128,
+   "text": "LSB",
+   "to": "indication/mode"
   }
  ],
  "14:items.2": [
@@ -71,6 +91,32 @@
    "end": 38,
    "text": "[B]",
    "to": "control/a-b-select"
+  },
+  {
+   "start": 127,
+   "end": 131,
+   "text": "[CW]",
+   "to": "control/mode"
+  }
+ ],
+ "14:items.3": [
+  {
+   "start": 10,
+   "end": 14,
+   "text": "[CW]",
+   "to": "control/mode"
+  },
+  {
+   "start": 120,
+   "end": 122,
+   "text": "CW",
+   "to": "indication/mode"
+  },
+  {
+   "start": 129,
+   "end": 132,
+   "text": "USB",
+   "to": "indication/mode"
   }
  ],
  "22:items.0": [
@@ -83,6 +129,36 @@
   {
    "start": 270,
    "end": 278,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "22:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "22:items.2": [
+  {
+   "start": 37,
+   "end": 47,
+   "text": "[CONT/APF]",
+   "to": "control/cont-apf"
+  }
+ ],
+ "22:items.3": [
+  {
+   "start": 67,
+   "end": 77,
+   "text": "[CONT/APF]",
+   "to": "control/cont-apf"
+  },
+  {
+   "start": 116,
+   "end": 124,
    "text": "[SELECT]",
    "to": "control/select"
   }
@@ -121,7 +197,21 @@
    "to": "menu/063"
   }
  ],
+ "26:items.1": [
+  {
+   "start": 30,
+   "end": 37,
+   "text": "[DELAY]",
+   "to": "control/delay"
+  }
+ ],
  "27:text": [
+  {
+   "start": 104,
+   "end": 111,
+   "text": "[DELAY]",
+   "to": "control/delay"
+  },
   {
    "start": 238,
    "end": 251,

@@ -13,12 +13,28 @@
    "to": "control/select"
   }
  ],
+ "3:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
  "3:items.2": [
   {
    "start": 17,
    "end": 24,
    "text": "[RESET]",
    "to": "control/reset"
+  }
+ ],
+ "3:items.3": [
+  {
+   "start": 43,
+   "end": 53,
+   "text": "[CONT/APF]",
+   "to": "control/cont-apf"
   }
  ],
  "6:items.0": [
@@ -35,12 +51,28 @@
    "to": "control/select"
   }
  ],
+ "6:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
  "6:items.2": [
   {
    "start": 17,
    "end": 24,
    "text": "[RESET]",
    "to": "control/reset"
+  }
+ ],
+ "6:items.3": [
+  {
+   "start": 43,
+   "end": 53,
+   "text": "[CONT/APF]",
+   "to": "control/cont-apf"
   }
  ],
  "8:items.0": [
@@ -80,6 +112,12 @@
    "end": 26,
    "text": "DMU-2000",
    "to": "accessory/dmu-2000"
+  },
+  {
+   "start": 86,
+   "end": 94,
+   "text": "DMU-2000",
+   "to": "accessory/dmu-2000"
   }
  ],
  "9:text": [
@@ -88,6 +126,32 @@
    "end": 47,
    "text": "CW",
    "to": "mode/cw"
+  },
+  {
+   "start": 115,
+   "end": 131,
+   "text": "113 RDSP CNTR LV",
+   "to": "menu/113"
+  }
+ ],
+ "11:text": [
+  {
+   "start": 77,
+   "end": 83,
+   "text": "[CONT]",
+   "to": "control/cont-apf"
+  },
+  {
+   "start": 245,
+   "end": 261,
+   "text": "113 RDSP CNTR LV",
+   "to": "menu/113"
+  },
+  {
+   "start": 334,
+   "end": 342,
+   "text": "[SELECT]",
+   "to": "control/select"
   }
  ],
  "16:items.0": [
@@ -98,8 +162,22 @@
    "to": "control/shift"
   },
   {
+   "start": 44,
+   "end": 51,
+   "text": "[SHIFT]",
+   "to": "control/shift"
+  },
+  {
    "start": 172,
    "end": 180,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "16:items.1": [
+  {
+   "start": 18,
+   "end": 26,
    "text": "[SELECT]",
    "to": "control/select"
   }
@@ -112,10 +190,30 @@
    "to": "control/reset"
   }
  ],
+ "16:items.3": [
+  {
+   "start": 55,
+   "end": 62,
+   "text": "[SHIFT]",
+   "to": "control/shift"
+  },
+  {
+   "start": 103,
+   "end": 110,
+   "text": "[SHIFT]",
+   "to": "control/shift"
+  }
+ ],
  "19:items.0": [
   {
    "start": 17,
    "end": 24,
+   "text": "[SHIFT]",
+   "to": "control/shift"
+  },
+  {
+   "start": 44,
+   "end": 51,
    "text": "[SHIFT]",
    "to": "control/shift"
   },
@@ -126,12 +224,48 @@
    "to": "control/select"
   }
  ],
+ "19:items.1": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
  "19:items.2": [
   {
    "start": 17,
    "end": 24,
    "text": "[RESET]",
    "to": "control/reset"
+  }
+ ],
+ "19:items.3": [
+  {
+   "start": 55,
+   "end": 62,
+   "text": "[SHIFT]",
+   "to": "control/shift"
+  },
+  {
+   "start": 103,
+   "end": 110,
+   "text": "[SHIFT]",
+   "to": "control/shift"
+  }
+ ],
+ "21:text": [
+  {
+   "start": 127,
+   "end": 134,
+   "text": "[SHIFT]",
+   "to": "control/shift"
+  },
+  {
+   "start": 288,
+   "end": 296,
+   "text": "[SELECT]",
+   "to": "control/select"
   }
  ],
  "23:text": [
@@ -157,8 +291,22 @@
    "to": "control/width"
   },
   {
+   "start": 44,
+   "end": 51,
+   "text": "[WIDTH]",
+   "to": "control/width"
+  },
+  {
    "start": 172,
    "end": 180,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "27:items.1": [
+  {
+   "start": 18,
+   "end": 26,
    "text": "[SELECT]",
    "to": "control/select"
   }
@@ -171,6 +319,20 @@
    "to": "control/reset"
   }
  ],
+ "27:items.3": [
+  {
+   "start": 55,
+   "end": 62,
+   "text": "[WIDTH]",
+   "to": "control/width"
+  },
+  {
+   "start": 103,
+   "end": 110,
+   "text": "[WIDTH]",
+   "to": "control/width"
+  }
+ ],
  "30:items.0": [
   {
    "start": 17,
@@ -179,8 +341,22 @@
    "to": "control/width"
   },
   {
+   "start": 44,
+   "end": 51,
+   "text": "[WIDTH]",
+   "to": "control/width"
+  },
+  {
    "start": 173,
    "end": 181,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "30:items.1": [
+  {
+   "start": 18,
+   "end": 26,
    "text": "[SELECT]",
    "to": "control/select"
   }
@@ -193,12 +369,56 @@
    "to": "control/reset"
   }
  ],
+ "30:items.3": [
+  {
+   "start": 55,
+   "end": 62,
+   "text": "[WIDTH]",
+   "to": "control/width"
+  },
+  {
+   "start": 103,
+   "end": 110,
+   "text": "[WIDTH]",
+   "to": "control/width"
+  }
+ ],
+ "32:text": [
+  {
+   "start": 64,
+   "end": 71,
+   "text": "[WIDTH]",
+   "to": "control/width"
+  }
+ ],
+ "33:text": [
+  {
+   "start": 16,
+   "end": 24,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 110,
+   "end": 118,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
  "35:text": [
   {
    "start": 111,
    "end": 116,
    "text": "[NAR]",
    "to": "control/nar"
+  }
+ ],
+ "36:footnotes.0": [
+  {
+   "start": 16,
+   "end": 23,
+   "text": "[WIDTH]",
+   "to": "control/width"
   }
  ],
  "37:text": [
@@ -214,6 +434,14 @@
    "text": "page 122",
    "to": "page/122",
    "href": "/library/operating-manual/menu-groups-1#page-122"
+  }
+ ],
+ "38:text": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
   }
  ],
  "40:text": [
@@ -242,6 +470,24 @@
    "end": 321,
    "text": "[SHIFT]",
    "to": "control/shift"
+  },
+  {
+   "start": 359,
+   "end": 367,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 396,
+   "end": 403,
+   "text": "[SHIFT]",
+   "to": "control/shift"
+  },
+  {
+   "start": 499,
+   "end": 507,
+   "text": "[SELECT]",
+   "to": "control/select"
   }
  ],
  "43:text": [

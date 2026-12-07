@@ -23,6 +23,12 @@
    "end": 385,
    "text": "[SELECT]",
    "to": "control/select"
+  },
+  {
+   "start": 402,
+   "end": 410,
+   "text": "[SELECT]",
+   "to": "control/select"
   }
  ],
  "7:items.0": [
@@ -71,6 +77,22 @@
    "to": "menu/029"
   }
  ],
+ "7:items.2": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "7:items.3": [
+  {
+   "start": 22,
+   "end": 28,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
  "11:items.1": [
   {
    "start": 8,
@@ -113,6 +135,32 @@
    "end": 13,
    "text": "[1]",
    "to": "control/fh-2-1-5"
+  },
+  {
+   "start": 16,
+   "end": 19,
+   "text": "[5]",
+   "to": "control/fh-2-1-5"
+  },
+  {
+   "start": 31,
+   "end": 35,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  }
+ ],
+ "15:items.1": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[MEM]",
+   "to": "control/fh-2-mem"
+  },
+  {
+   "start": 27,
+   "end": 31,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
   }
  ],
  "17:items.1": [
@@ -163,6 +211,12 @@
    "end": 20,
    "text": "[1]",
    "to": "control/fh-2-1-5"
+  },
+  {
+   "start": 23,
+   "end": 26,
+   "text": "[5]",
+   "to": "control/fh-2-1-5"
   }
  ],
  "21:text": [
@@ -199,6 +253,12 @@
    "end": 19,
    "text": "[1]",
    "to": "control/fh-2-1-5"
+  },
+  {
+   "start": 22,
+   "end": 25,
+   "text": "[5]",
+   "to": "control/fh-2-1-5"
   }
  ],
  "26:text": [
@@ -207,6 +267,24 @@
    "end": 357,
    "text": "022 KEY BEACON",
    "to": "menu/022"
+  },
+  {
+   "start": 454,
+   "end": 457,
+   "text": "[1]",
+   "to": "control/fh-2-1-5"
+  },
+  {
+   "start": 460,
+   "end": 463,
+   "text": "[5]",
+   "to": "control/fh-2-1-5"
+  },
+  {
+   "start": 475,
+   "end": 479,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
   }
  ],
  "31:items.0": [
@@ -255,6 +333,22 @@
    "to": "menu/029"
   }
  ],
+ "31:items.2": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "31:items.3": [
+  {
+   "start": 22,
+   "end": 28,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
  "34:items.1": [
   {
    "start": 8,
@@ -291,13 +385,49 @@
    "end": 13,
    "text": "[1]",
    "to": "control/fh-2-1-5"
+  },
+  {
+   "start": 16,
+   "end": 19,
+   "text": "[5]",
+   "to": "control/fh-2-1-5"
+  },
+  {
+   "start": 31,
+   "end": 35,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
   }
  ],
  "38:items.0": [
   {
+   "start": 8,
+   "end": 12,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  },
+  {
    "start": 15,
    "end": 18,
    "text": "[◄]",
+   "to": "control/fh-2-arrows"
+  },
+  {
+   "start": 23,
+   "end": 26,
+   "text": "[►]",
+   "to": "control/fh-2-arrows"
+  },
+  {
+   "start": 71,
+   "end": 74,
+   "text": "[▲]",
+   "to": "control/fh-2-arrows"
+  },
+  {
+   "start": 79,
+   "end": 82,
+   "text": "[▼]",
    "to": "control/fh-2-arrows"
   }
  ],
@@ -307,6 +437,26 @@
    "end": 56,
    "text": "[SELECT]",
    "to": "control/select"
+  },
+  {
+   "start": 113,
+   "end": 121,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "42:items.1": [
+  {
+   "start": 22,
+   "end": 26,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  },
+  {
+   "start": 27,
+   "end": 32,
+   "text": "[MEM]",
+   "to": "control/fh-2-mem"
   }
  ],
  "46:items.0": [
@@ -336,6 +486,12 @@
    "start": 14,
    "end": 17,
    "text": "[1]",
+   "to": "control/fh-2-1-5"
+  },
+  {
+   "start": 20,
+   "end": 23,
+   "text": "[5]",
    "to": "control/fh-2-1-5"
   }
  ],
@@ -373,6 +529,12 @@
    "end": 20,
    "text": "[1]",
    "to": "control/fh-2-1-5"
+  },
+  {
+   "start": 23,
+   "end": 26,
+   "text": "[5]",
+   "to": "control/fh-2-1-5"
   }
  ],
  "55:items.0": [
@@ -397,6 +559,14 @@
    "to": "menu/024"
   }
  ],
+ "55:items.2": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
  "56:text": [
   {
    "start": 10,
@@ -411,6 +581,14 @@
    "to": "control/clar-vfo-b"
   }
  ],
+ "57:items.0": [
+  {
+   "start": 22,
+   "end": 28,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
  "60:text": [
   {
    "start": 10,
@@ -421,6 +599,12 @@
   {
    "start": 25,
    "end": 30,
+   "text": "[DEC]",
+   "to": "control/fh-2-dec"
+  },
+  {
+   "start": 97,
+   "end": 102,
    "text": "[DEC]",
    "to": "control/fh-2-dec"
   }

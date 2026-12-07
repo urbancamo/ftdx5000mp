@@ -11,6 +11,12 @@
    "end": 300,
    "text": "memory group",
    "to": "feature/memory-groups"
+  },
+  {
+   "start": 311,
+   "end": 324,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
   }
  ],
  "4:text": [
@@ -25,12 +31,36 @@
    "end": 151,
    "text": "[CLAR/GRP)]",
    "to": "control/clar-grp"
+  },
+  {
+   "start": 269,
+   "end": 282,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  },
+  {
+   "start": 297,
+   "end": 307,
+   "text": "[CLAR/GRP]",
+   "to": "control/clar-grp"
   }
  ],
  "6:text": [
   {
    "start": 40,
    "end": 53,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  },
+  {
+   "start": 175,
+   "end": 188,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  },
+  {
+   "start": 333,
+   "end": 346,
    "text": "[CLAR(VFO-B)]",
    "to": "control/clar-vfo-b"
   },
@@ -107,6 +137,12 @@
    "end": 333,
    "text": "APF",
    "to": "feature/apf"
+  },
+  {
+   "start": 443,
+   "end": 451,
+   "text": "[SELECT]",
+   "to": "control/select"
   }
  ],
  "26:text": [
@@ -125,6 +161,30 @@
   {
    "start": 310,
    "end": 324,
+   "text": "[TX CLAR/LOCK]",
+   "to": "control/tx-clar"
+  },
+  {
+   "start": 442,
+   "end": 456,
+   "text": "[RX CLAR/FAST]",
+   "to": "control/rx-clar"
+  },
+  {
+   "start": 537,
+   "end": 551,
+   "text": "[RX CLAR/FAST]",
+   "to": "control/rx-clar"
+  },
+  {
+   "start": 648,
+   "end": 662,
+   "text": "[TX CLAR/LOCK]",
+   "to": "control/tx-clar"
+  },
+  {
+   "start": 759,
+   "end": 773,
    "text": "[TX CLAR/LOCK]",
    "to": "control/tx-clar"
   },
@@ -175,6 +235,12 @@
   {
    "start": 9,
    "end": 23,
+   "text": "[RX CLAR/FAST]",
+   "to": "control/rx-clar"
+  },
+  {
+   "start": 138,
+   "end": 152,
    "text": "[RX CLAR/FAST]",
    "to": "control/rx-clar"
   }

@@ -73,6 +73,12 @@
    "to": "control/mic-up-dwn"
   },
   {
+   "start": 158,
+   "end": 163,
+   "text": "[DWN]",
+   "to": "control/mic-up-dwn"
+  },
+  {
    "start": 263,
    "end": 283,
    "text": "Contest Memory Keyer",

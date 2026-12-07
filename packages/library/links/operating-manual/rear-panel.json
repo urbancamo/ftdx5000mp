@@ -167,6 +167,12 @@
    "end": 137,
    "text": "[POWER]",
    "to": "control/power"
+  },
+  {
+   "start": 197,
+   "end": 204,
+   "text": "[POWER]",
+   "to": "control/power"
   }
  ],
  "58:text": [

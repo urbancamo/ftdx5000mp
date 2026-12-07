@@ -15,10 +15,34 @@
  ],
  "3:text": [
   {
+   "start": 8,
+   "end": 12,
+   "text": "CLAR",
+   "to": "indication/clar"
+  },
+  {
    "start": 85,
    "end": 90,
    "text": "[A/B]",
    "to": "control/a-b"
+  },
+  {
+   "start": 132,
+   "end": 137,
+   "text": "[A/B]",
+   "to": "control/a-b"
+  },
+  {
+   "start": 169,
+   "end": 174,
+   "text": "[A/B]",
+   "to": "control/a-b"
+  },
+  {
+   "start": 208,
+   "end": 222,
+   "text": "[TX CLAR/LOCK]",
+   "to": "control/tx-clar"
   }
  ],
  "4:items.0": [
@@ -27,6 +51,14 @@
    "end": 24,
    "text": "[CLAR(VFO-B)]",
    "to": "control/clar-vfo-b"
+  }
+ ],
+ "4:items.1": [
+  {
+   "start": 47,
+   "end": 61,
+   "text": "[TX CLAR/LOCK]",
+   "to": "control/tx-clar"
   }
  ],
  "5:text": [
@@ -41,6 +73,12 @@
   {
    "start": 111,
    "end": 125,
+   "text": "[RX CLAR/FAST]",
+   "to": "control/rx-clar"
+  },
+  {
+   "start": 290,
+   "end": 304,
    "text": "[RX CLAR/FAST]",
    "to": "control/rx-clar"
   }
@@ -75,6 +113,22 @@
    "to": "menu/012"
   }
  ],
+ "10:items.2": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "10:items.3": [
+  {
+   "start": 22,
+   "end": 28,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
  "15:items.2": [
   {
    "start": 14,
@@ -93,14 +147,78 @@
    "end": 134,
    "text": "[TX]",
    "to": "control/tx"
+  },
+  {
+   "start": 158,
+   "end": 162,
+   "text": "[RX]",
+   "to": "control/rx"
+  },
+  {
+   "start": 186,
+   "end": 190,
+   "text": "[TX]",
+   "to": "control/tx"
+  }
+ ],
+ "15:items.3": [
+  {
+   "start": 144,
+   "end": 151,
+   "text": "[SPLIT]",
+   "to": "control/split"
+  },
+  {
+   "start": 212,
+   "end": 216,
+   "text": "[RX]",
+   "to": "control/rx"
+  },
+  {
+   "start": 248,
+   "end": 252,
+   "text": "[TX]",
+   "to": "control/tx"
+  },
+  {
+   "start": 282,
+   "end": 286,
+   "text": "[RX]",
+   "to": "control/rx"
+  },
+  {
+   "start": 310,
+   "end": 314,
+   "text": "[TX]",
+   "to": "control/tx"
+  }
+ ],
+ "15:items.4": [
+  {
+   "start": 30,
+   "end": 34,
+   "text": "[TX]",
+   "to": "control/tx"
   }
  ],
  "17:items.0": [
+  {
+   "start": 75,
+   "end": 79,
+   "text": "[TX]",
+   "to": "control/tx"
+  },
   {
    "start": 126,
    "end": 139,
    "text": "[CLAR(VFO-B)]",
    "to": "control/clar-vfo-b"
+  },
+  {
+   "start": 184,
+   "end": 188,
+   "text": "[TX]",
+   "to": "control/tx"
   }
  ],
  "17:items.1": [
@@ -109,9 +227,27 @@
    "end": 42,
    "text": "[A⇆B]",
    "to": "control/a-b-swap"
+  },
+  {
+   "start": 106,
+   "end": 111,
+   "text": "[A⇆B]",
+   "to": "control/a-b-swap"
   }
  ],
  "17:items.2": [
+  {
+   "start": 48,
+   "end": 52,
+   "text": "[RX]",
+   "to": "control/rx"
+  },
+  {
+   "start": 90,
+   "end": 103,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  },
   {
    "start": 126,
    "end": 138,
@@ -125,6 +261,12 @@
    "end": 98,
    "text": "[TXW]",
    "to": "control/txw"
+  },
+  {
+   "start": 122,
+   "end": 129,
+   "text": "[SPLIT]",
+   "to": "control/split"
   }
  ],
  "17:items.4": [
@@ -135,13 +277,41 @@
    "to": "mode/ssb"
   }
  ],
+ "18:text": [
+  {
+   "start": 4,
+   "end": 11,
+   "text": "[SPLIT]",
+   "to": "control/split"
+  }
+ ],
+ "18:items.0": [
+  {
+   "start": 10,
+   "end": 17,
+   "text": "[SPLIT]",
+   "to": "control/split"
+  }
+ ],
  "18:items.1": [
+  {
+   "start": 22,
+   "end": 29,
+   "text": "[SPLIT]",
+   "to": "control/split"
+  },
   {
    "start": 210,
    "end": 217,
    "text": "page 85",
    "to": "page/85",
    "href": "/library/operating-manual/split-operation#page-85"
+  },
+  {
+   "start": 242,
+   "end": 249,
+   "text": "[SPLIT]",
+   "to": "control/split"
   }
  ],
  "20:text": [
@@ -174,6 +344,14 @@
    "to": "control/select"
   }
  ],
+ "24:items.2": [
+  {
+   "start": 29,
+   "end": 33,
+   "text": "[RX]",
+   "to": "control/rx"
+  }
+ ],
  "27:items.0": [
   {
    "start": 62,
@@ -186,9 +364,53 @@
    "end": 102,
    "text": "[TX]",
    "to": "control/tx"
+  },
+  {
+   "start": 132,
+   "end": 136,
+   "text": "[RX]",
+   "to": "control/rx"
+  },
+  {
+   "start": 160,
+   "end": 164,
+   "text": "[TX]",
+   "to": "control/tx"
   }
  ],
  "27:items.1": [
+  {
+   "start": 22,
+   "end": 29,
+   "text": "[SPLIT]",
+   "to": "control/split"
+  },
+  {
+   "start": 218,
+   "end": 222,
+   "text": "[RX]",
+   "to": "control/rx"
+  },
+  {
+   "start": 254,
+   "end": 258,
+   "text": "[TX]",
+   "to": "control/tx"
+  },
+  {
+   "start": 282,
+   "end": 286,
+   "text": "[RX]",
+   "to": "control/rx"
+  },
+  {
+   "start": 310,
+   "end": 314,
+   "text": "[TX]",
+   "to": "control/tx"
+  }
+ ],
+ "27:items.2": [
   {
    "start": 22,
    "end": 29,
@@ -216,6 +438,28 @@
    "end": 69,
    "text": "037 GENE Q SPLIT",
    "to": "menu/037"
+  }
+ ],
+ "30:items.2": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "30:items.3": [
+  {
+   "start": 63,
+   "end": 69,
+   "text": "[MENU]",
+   "to": "control/menu"
+  },
+  {
+   "start": 169,
+   "end": 175,
+   "text": "[MENU]",
+   "to": "control/menu"
   }
  ]
 }

@@ -87,10 +87,26 @@
    "to": "control/sto"
   }
  ],
+ "7:items.2": [
+  {
+   "start": 28,
+   "end": 33,
+   "text": "[STO]",
+   "to": "control/sto"
+  }
+ ],
  "11:items.0": [
   {
    "start": 15,
    "end": 20,
+   "text": "[RCL]",
+   "to": "control/rcl"
+  }
+ ],
+ "11:items.1": [
+  {
+   "start": 24,
+   "end": 29,
    "text": "[RCL]",
    "to": "control/rcl"
   }

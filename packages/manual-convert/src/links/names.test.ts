@@ -71,6 +71,18 @@ describe('connectors, accessories and indications', () => {
 });
 
 describe('names that mean something else', () => {
+  it('does not take the rear panel’s [POWER] switch for the front one', () => {
+    expect(find('control', 'then turn the rear panel’s [POWER] switch “off.”')).toEqual([]);
+  });
+
+  it('knows the keypad’s keys in a range and its bare arrows', () => {
+    expect(find('control', '[ ] : [100Hz]')).toEqual([]);
+    expect(find('control', 'the FH-2’s keys numbered [1] through [5]'))
+      .toEqual([['[1]', 'control/fh-2-1-5'], ['[5]', 'control/fh-2-1-5']]);
+    expect(find('control', 'and use the [▲] and [▼] keys'))
+      .toEqual([['[▲]', 'control/fh-2-arrows'], ['[▼]', 'control/fh-2-arrows']]);
+  });
+
   it('leaves a microphone’s or another unit’s key alone', () => {
     expect(find('control', 'when the microphone [FAST] key is pressed')).toEqual([]);
     expect(find('control', 'pressing the [F SET] or [TUNE] key on the VL-1000')).toEqual([]);

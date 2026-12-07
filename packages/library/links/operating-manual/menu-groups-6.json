@@ -7,12 +7,32 @@
    "to": "control/rf-pwr"
   }
  ],
+ "7:items.0": [
+  {
+   "start": 14,
+   "end": 22,
+   "text": "[RF PWR]",
+   "to": "control/rf-pwr"
+  }
+ ],
  "7:items.1": [
+  {
+   "start": 13,
+   "end": 21,
+   "text": "[RF PWR]",
+   "to": "control/rf-pwr"
+  },
   {
    "start": 58,
    "end": 61,
    "text": "SSB",
    "to": "mode/ssb"
+  },
+  {
+   "start": 149,
+   "end": 157,
+   "text": "[RF PWR]",
+   "to": "control/rf-pwr"
   }
  ],
  "9:text": [

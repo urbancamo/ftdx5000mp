@@ -19,17 +19,71 @@
    "end": 58,
    "text": "CW",
    "to": "indication/mode"
+  },
+  {
+   "start": 65,
+   "end": 68,
+   "text": "USB",
+   "to": "indication/mode"
   }
  ],
  "4:items.0": [
+  {
+   "start": 41,
+   "end": 47,
+   "text": "[MODE]",
+   "to": "control/mode"
+  },
   {
    "start": 127,
    "end": 130,
    "text": "[A]",
    "to": "control/a-b-select"
+  },
+  {
+   "start": 134,
+   "end": 137,
+   "text": "[B]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 215,
+   "end": 218,
+   "text": "[A]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 299,
+   "end": 302,
+   "text": "[B]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 401,
+   "end": 404,
+   "text": "[A]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 408,
+   "end": 411,
+   "text": "[B]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 461,
+   "end": 465,
+   "text": "[CW]",
+   "to": "control/mode"
   }
  ],
  "4:items.1": [
+  {
+   "start": 47,
+   "end": 51,
+   "text": "[CW]",
+   "to": "control/mode"
+  },
   {
    "start": 90,
    "end": 100,
@@ -48,6 +102,18 @@
    "end": 206,
    "text": "USB",
    "to": "mode/ssb"
+  },
+  {
+   "start": 293,
+   "end": 295,
+   "text": "CW",
+   "to": "indication/mode"
+  },
+  {
+   "start": 302,
+   "end": 305,
+   "text": "LSB",
+   "to": "indication/mode"
   }
  ],
  "5:items.1": [
@@ -70,9 +136,21 @@
    "end": 18,
    "text": "[SPEED]",
    "to": "control/speed"
+  },
+  {
+   "start": 97,
+   "end": 104,
+   "text": "[SPEED]",
+   "to": "control/speed"
   }
  ],
  "6:items.0": [
+  {
+   "start": 106,
+   "end": 113,
+   "text": "[SPEED]",
+   "to": "control/speed"
+  },
   {
    "start": 240,
    "end": 253,
@@ -162,6 +240,28 @@
    "end": 26,
    "text": "[SELECT]",
    "to": "control/select"
+  },
+  {
+   "start": 53,
+   "end": 66,
+   "text": "063 A1A BK-IN",
+   "to": "menu/063"
+  }
+ ],
+ "12:items.2": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "12:items.3": [
+  {
+   "start": 22,
+   "end": 28,
+   "text": "[MENU]",
+   "to": "control/menu"
   }
  ]
 }

@@ -79,6 +79,14 @@
    "to": "control/nb-switch"
   }
  ],
+ "3:items.10": [
+  {
+   "start": 0,
+   "end": 8,
+   "text": "[RX ANT]",
+   "to": "control/rx-ant"
+  }
+ ],
  "6:text": [
   {
    "start": 108,
@@ -111,6 +119,12 @@
   {
    "start": 225,
    "end": 232,
+   "text": "CLASS-A",
+   "to": "indication/class-a"
+  },
+  {
+   "start": 368,
+   "end": 375,
    "text": "CLASS-A",
    "to": "indication/class-a"
   }
@@ -154,12 +168,26 @@
    "to": "control/fast"
   }
  ],
+ "28:footnotes.0": [
+  {
+   "start": 47,
+   "end": 53,
+   "text": "[FAST]",
+   "to": "control/fast"
+  }
+ ],
  "29:items.0": [
   {
    "start": 106,
    "end": 123,
    "text": "143 TUN DIAL STEP",
    "to": "menu/143"
+  },
+  {
+   "start": 208,
+   "end": 214,
+   "text": "[FAST]",
+   "to": "control/fast"
   }
  ],
  "29:items.1": [

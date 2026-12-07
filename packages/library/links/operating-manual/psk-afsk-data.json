@@ -153,6 +153,12 @@
    "to": "menu/072"
   },
   {
+   "start": 223,
+   "end": 229,
+   "text": "PACKET",
+   "to": "connector/packet"
+  },
+  {
    "start": 251,
    "end": 267,
    "text": "070 DATA DT GAIN",
@@ -160,6 +166,12 @@
   }
  ],
  "8:items.1": [
+  {
+   "start": 40,
+   "end": 46,
+   "text": "PACKET",
+   "to": "connector/packet"
+  },
   {
    "start": 69,
    "end": 72,
@@ -173,6 +185,14 @@
    "end": 112,
    "text": "[RF PWR]",
    "to": "control/rf-pwr"
+  }
+ ],
+ "10:text": [
+  {
+   "start": 0,
+   "end": 6,
+   "text": "PACKET",
+   "to": "connector/packet"
   }
  ],
  "14:text": [

@@ -7,11 +7,25 @@
    "to": "control/sql"
   }
  ],
+ "3:text": [
+  {
+   "start": 54,
+   "end": 59,
+   "text": "[SQL]",
+   "to": "control/sql"
+  }
+ ],
  "4:items.0": [
   {
    "start": 33,
    "end": 37,
    "text": "[UP]",
+   "to": "control/mic-up-dwn"
+  },
+  {
+   "start": 41,
+   "end": 46,
+   "text": "[DWN]",
    "to": "control/mic-up-dwn"
   }
  ],
@@ -21,6 +35,18 @@
    "end": 63,
    "text": "[B]",
    "to": "control/a-b-select"
+  },
+  {
+   "start": 182,
+   "end": 186,
+   "text": "[UP]",
+   "to": "control/mic-up-dwn"
+  },
+  {
+   "start": 190,
+   "end": 195,
+   "text": "[DWN]",
+   "to": "control/mic-up-dwn"
   }
  ],
  "6:items.0": [
@@ -49,6 +75,20 @@
    "to": "mode/am"
   }
  ],
+ "6:items.1": [
+  {
+   "start": 41,
+   "end": 45,
+   "text": "[UP]",
+   "to": "control/mic-up-dwn"
+  },
+  {
+   "start": 49,
+   "end": 54,
+   "text": "[DWN]",
+   "to": "control/mic-up-dwn"
+  }
+ ],
  "9:text": [
   {
    "start": 124,
@@ -65,6 +105,18 @@
   }
  ],
  "10:text": [
+  {
+   "start": 75,
+   "end": 79,
+   "text": "[UP]",
+   "to": "control/mic-up-dwn"
+  },
+  {
+   "start": 80,
+   "end": 85,
+   "text": "[DWN]",
+   "to": "control/mic-up-dwn"
+  },
   {
    "start": 187,
    "end": 203,
@@ -94,6 +146,26 @@
    "end": 39,
    "text": "[UP]",
    "to": "control/mic-up-dwn"
+  },
+  {
+   "start": 43,
+   "end": 48,
+   "text": "[DWN]",
+   "to": "control/mic-up-dwn"
+  }
+ ],
+ "12:items.5": [
+  {
+   "start": 47,
+   "end": 51,
+   "text": "[UP]",
+   "to": "control/mic-up-dwn"
+  },
+  {
+   "start": 55,
+   "end": 60,
+   "text": "[DWN]",
+   "to": "control/mic-up-dwn"
   }
  ],
  "14:items.0": [
@@ -102,6 +174,20 @@
    "end": 19,
    "text": "Memory Group",
    "to": "feature/memory-groups"
+  }
+ ],
+ "14:items.1": [
+  {
+   "start": 62,
+   "end": 66,
+   "text": "[UP]",
+   "to": "control/mic-up-dwn"
+  },
+  {
+   "start": 70,
+   "end": 75,
+   "text": "[DWN]",
+   "to": "control/mic-up-dwn"
   }
  ],
  "14:items.3": [
@@ -120,6 +206,18 @@
   }
  ],
  "15:text": [
+  {
+   "start": 75,
+   "end": 79,
+   "text": "[UP]",
+   "to": "control/mic-up-dwn"
+  },
+  {
+   "start": 80,
+   "end": 85,
+   "text": "[DWN]",
+   "to": "control/mic-up-dwn"
+  },
   {
    "start": 187,
    "end": 203,
@@ -152,8 +250,22 @@
    "to": "control/band-mch"
   },
   {
+   "start": 58,
+   "end": 68,
+   "text": "[BAND/MCH]",
+   "to": "control/band-mch"
+  },
+  {
    "start": 152,
    "end": 165,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
+ "18:items.3": [
+  {
+   "start": 11,
+   "end": 24,
    "text": "[CLAR(VFO-B)]",
    "to": "control/clar-vfo-b"
   }
@@ -166,11 +278,25 @@
    "to": "control/sql"
   }
  ],
+ "18:items.5": [
+  {
+   "start": 164,
+   "end": 169,
+   "text": "[V/M]",
+   "to": "control/v-m"
+  }
+ ],
  "18:items.6": [
   {
    "start": 35,
    "end": 39,
    "text": "[UP]",
+   "to": "control/mic-up-dwn"
+  },
+  {
+   "start": 43,
+   "end": 48,
+   "text": "[DWN]",
    "to": "control/mic-up-dwn"
   }
  ]

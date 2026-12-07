@@ -45,6 +45,20 @@
    "end": 72,
    "text": "[SELECT]",
    "to": "control/select"
+  },
+  {
+   "start": 172,
+   "end": 180,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "36:items.1": [
+  {
+   "start": 62,
+   "end": 70,
+   "text": "[SELECT]",
+   "to": "control/select"
   }
  ],
  "36:items.2": [
@@ -60,6 +74,12 @@
    "start": 64,
    "end": 68,
    "text": "[UP]",
+   "to": "control/mic-up-dwn"
+  },
+  {
+   "start": 69,
+   "end": 74,
+   "text": "[DWN]",
    "to": "control/mic-up-dwn"
   }
  ],

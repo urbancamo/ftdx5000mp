@@ -19,12 +19,24 @@
    "end": 82,
    "text": "[AF GAIN]",
    "to": "control/af-gain"
+  },
+  {
+   "start": 140,
+   "end": 149,
+   "text": "[AF GAIN]",
+   "to": "control/af-gain"
   }
  ],
  "3:items.2": [
   {
    "start": 10,
    "end": 13,
+   "text": "[B]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 82,
+   "end": 85,
    "text": "[B]",
    "to": "control/a-b-select"
   },
@@ -43,12 +55,74 @@
    "to": "control/band"
   }
  ],
+ "3:items.4": [
+  {
+   "start": 59,
+   "end": 62,
+   "text": "[A]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 98,
+   "end": 101,
+   "text": "[B]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 114,
+   "end": 117,
+   "text": "[A]",
+   "to": "control/a-b-select"
+  }
+ ],
+ "3:items.5": [
+  {
+   "start": 84,
+   "end": 97,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
  "4:text": [
   {
    "start": 78,
    "end": 83,
    "text": "[A/B]",
    "to": "control/a-b"
+  },
+  {
+   "start": 128,
+   "end": 133,
+   "text": "[A/B]",
+   "to": "control/a-b"
+  },
+  {
+   "start": 156,
+   "end": 161,
+   "text": "[A/B]",
+   "to": "control/a-b"
+  },
+  {
+   "start": 201,
+   "end": 214,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
+ "5:items.0": [
+  {
+   "start": 91,
+   "end": 95,
+   "text": "[RX]",
+   "to": "control/rx"
+  }
+ ],
+ "6:text": [
+  {
+   "start": 25,
+   "end": 28,
+   "text": "[B]",
+   "to": "control/a-b-select"
   }
  ],
  "7:text": [
@@ -111,6 +185,18 @@
   {
    "start": 71,
    "end": 76,
+   "text": "[SQL]",
+   "to": "control/sql"
+  },
+  {
+   "start": 244,
+   "end": 249,
+   "text": "[SQL]",
+   "to": "control/sql"
+  },
+  {
+   "start": 385,
+   "end": 390,
    "text": "[SQL]",
    "to": "control/sql"
   }
@@ -194,10 +280,22 @@
  ],
  "19:items.4": [
   {
+   "start": 76,
+   "end": 85,
+   "text": "[AF GAIN]",
+   "to": "control/af-gain"
+  },
+  {
    "start": 136,
    "end": 140,
    "text": "[RX]",
    "to": "control/rx"
+  },
+  {
+   "start": 322,
+   "end": 338,
+   "text": "108 ROUT HEADPHN",
+   "to": "menu/108"
   }
  ],
  "21:text": [
@@ -238,6 +336,12 @@
    "end": 32,
    "text": "[SHIFT]",
    "to": "control/shift"
+  },
+  {
+   "start": 37,
+   "end": 44,
+   "text": "[WIDTH]",
+   "to": "control/width"
   }
  ]
 }

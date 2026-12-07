@@ -40,8 +40,7 @@ export function buildLinks(sections: ManualSection[], categories: Category[], ex
     const links: SectionLinks = {};
     let anchor: string | null = null;
     let heading: string | null = null;
-    let linked = new Set<string>(); // entries already linked under this heading
-    const inSection = new Set<string>(); // and anywhere in this section
+    const inSection = new Set<string>(); // entries already linked in this section
     const chain: { id: string; level: number }[] = []; // the headings the current block sits under
 
     section.blocks.forEach((block, index) => {
@@ -50,7 +49,6 @@ export function buildLinks(sections: ManualSection[], categories: Category[], ex
         while (chain.length && chain.at(-1)!.level >= block.level) chain.pop();
         chain.push({ id: block.id, level: block.level });
         heading = linkText(block.text);
-        linked = new Set();
         return;
       }
       const where = `${section.id} p${block.page ?? '?'}`;
@@ -108,8 +106,8 @@ export function buildLinks(sections: ManualSection[], categories: Category[], ex
           if (!whole) { build.skipped.push(`${where} “${words}”: split by formatting`); continue; }
 
           if (!entry.mentions.some((m) => m.section === section.id && m.anchor === anchor)) entry.mentions.push(place);
-          if (linked.has(to) || (f.once === 'section' && inSection.has(to))) continue;
-          linked.add(to);
+          // Every mention is a link; only ordinary words (features, modes) are linked once a section.
+          if (f.once === 'section' && inSection.has(to)) continue;
           inSection.add(to);
           add(slot, { start: f.start, end: f.end, text: words, to, ...(note ? { note } : {}) });
         }

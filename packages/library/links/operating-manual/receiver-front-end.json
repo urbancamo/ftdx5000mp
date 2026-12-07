@@ -53,6 +53,12 @@
    "end": 13,
    "text": "[A]",
    "to": "control/a-b-select"
+  },
+  {
+   "start": 53,
+   "end": 56,
+   "text": "[A]",
+   "to": "control/a-b-select"
   }
  ],
  "31:items.1": [
@@ -63,10 +69,24 @@
    "to": "control/ipo"
   }
  ],
+ "34:items.0": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[IPO]",
+   "to": "control/ipo"
+  }
+ ],
  "38:items.0": [
   {
    "start": 10,
    "end": 13,
+   "text": "[B]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 53,
+   "end": 56,
    "text": "[B]",
    "to": "control/a-b-select"
   }
@@ -75,6 +95,14 @@
   {
    "start": 9,
    "end": 14,
+   "text": "[IPO]",
+   "to": "control/ipo"
+  }
+ ],
+ "41:items.0": [
+  {
+   "start": 10,
+   "end": 15,
    "text": "[IPO]",
    "to": "control/ipo"
   }
@@ -99,6 +127,12 @@
    "end": 13,
    "text": "[A]",
    "to": "control/a-b-select"
+  },
+  {
+   "start": 53,
+   "end": 56,
+   "text": "[A]",
+   "to": "control/a-b-select"
   }
  ],
  "48:items.1": [
@@ -109,10 +143,24 @@
    "to": "control/att"
   }
  ],
+ "51:items.0": [
+  {
+   "start": 82,
+   "end": 87,
+   "text": "[ATT]",
+   "to": "control/att"
+  }
+ ],
  "54:items.0": [
   {
    "start": 10,
    "end": 13,
+   "text": "[B]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 53,
+   "end": 56,
    "text": "[B]",
    "to": "control/a-b-select"
   }
@@ -121,6 +169,40 @@
   {
    "start": 9,
    "end": 14,
+   "text": "[ATT]",
+   "to": "control/att"
+  }
+ ],
+ "57:items.0": [
+  {
+   "start": 82,
+   "end": 87,
+   "text": "[ATT]",
+   "to": "control/att"
+  }
+ ],
+ "59:text": [
+  {
+   "start": 81,
+   "end": 86,
+   "text": "[ATT]",
+   "to": "control/att"
+  },
+  {
+   "start": 365,
+   "end": 370,
+   "text": "[ATT]",
+   "to": "control/att"
+  },
+  {
+   "start": 651,
+   "end": 656,
+   "text": "[ATT]",
+   "to": "control/att"
+  },
+  {
+   "start": 701,
+   "end": 706,
    "text": "[ATT]",
    "to": "control/att"
   }
@@ -145,12 +227,56 @@
    "end": 55,
    "text": "Dual Receive",
    "to": "feature/dual-receive"
+  },
+  {
+   "start": 78,
+   "end": 82,
+   "text": "[RX]",
+   "to": "control/rx"
   }
  ],
  "67:items.1": [
   {
    "start": 58,
    "end": 67,
+   "text": "[RF GAIN]",
+   "to": "control/rf-gain"
+  }
+ ],
+ "69:items.0": [
+  {
+   "start": 7,
+   "end": 16,
+   "text": "[RF GAIN]",
+   "to": "control/rf-gain"
+  }
+ ],
+ "69:items.1": [
+  {
+   "start": 13,
+   "end": 22,
+   "text": "[RF GAIN]",
+   "to": "control/rf-gain"
+  }
+ ],
+ "69:items.2": [
+  {
+   "start": 11,
+   "end": 20,
+   "text": "[RF GAIN]",
+   "to": "control/rf-gain"
+  },
+  {
+   "start": 61,
+   "end": 70,
+   "text": "[RF GAIN]",
+   "to": "control/rf-gain"
+  }
+ ],
+ "70:items.0": [
+  {
+   "start": 49,
+   "end": 58,
    "text": "[RF GAIN]",
    "to": "control/rf-gain"
   }

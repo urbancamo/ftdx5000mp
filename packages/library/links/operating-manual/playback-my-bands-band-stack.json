@@ -33,6 +33,26 @@
    "to": "indication/rec"
   }
  ],
+ "3:items.1": [
+  {
+   "start": 10,
+   "end": 14,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  },
+  {
+   "start": 17,
+   "end": 22,
+   "text": "[P/B]",
+   "to": "control/fh-2-pb"
+  },
+  {
+   "start": 59,
+   "end": 62,
+   "text": "REC",
+   "to": "indication/rec"
+  }
+ ],
  "7:items.0": [
   {
    "start": 10,
@@ -53,6 +73,20 @@
    "to": "indication/play"
   }
  ],
+ "7:items.1": [
+  {
+   "start": 45,
+   "end": 50,
+   "text": "[P/B]",
+   "to": "control/fh-2-pb"
+  },
+  {
+   "start": 98,
+   "end": 103,
+   "text": "[P/B]",
+   "to": "control/fh-2-pb"
+  }
+ ],
  "8:text": [
   {
    "start": 65,
@@ -65,6 +99,12 @@
   {
    "start": 61,
    "end": 74,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  },
+  {
+   "start": 248,
+   "end": 261,
    "text": "[CLAR(VFO-B)]",
    "to": "control/clar-vfo-b"
   }
@@ -93,6 +133,12 @@
  ],
  "13:items.2": [
   {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
    "start": 123,
    "end": 136,
    "text": "[CLAR(VFO-B)]",
@@ -111,6 +157,20 @@
    "end": 15,
    "text": "[ENT]",
    "to": "control/band"
+  },
+  {
+   "start": 35,
+   "end": 41,
+   "text": "[BAND]",
+   "to": "control/band"
+  }
+ ],
+ "13:items.5": [
+  {
+   "start": 22,
+   "end": 28,
+   "text": "[MENU]",
+   "to": "control/menu"
   }
  ],
  "17:items.0": [
@@ -163,6 +223,38 @@
    "to": "control/band"
   }
  ],
+ "23:items.0": [
+  {
+   "start": 44,
+   "end": 48,
+   "text": "[14]",
+   "to": "control/band"
+  }
+ ],
+ "23:items.1": [
+  {
+   "start": 46,
+   "end": 50,
+   "text": "[14]",
+   "to": "control/band"
+  }
+ ],
+ "23:items.2": [
+  {
+   "start": 45,
+   "end": 49,
+   "text": "[14]",
+   "to": "control/band"
+  }
+ ],
+ "24:text": [
+  {
+   "start": 61,
+   "end": 65,
+   "text": "[14]",
+   "to": "control/band"
+  }
+ ],
  "28:text": [
   {
    "start": 71,
@@ -191,6 +283,22 @@
    "end": 99,
    "text": "[C.S]",
    "to": "control/c-s"
+  }
+ ],
+ "30:items.2": [
+  {
+   "start": 22,
+   "end": 27,
+   "text": "[C.S]",
+   "to": "control/c-s"
+  }
+ ],
+ "30:items.3": [
+  {
+   "start": 22,
+   "end": 28,
+   "text": "[MENU]",
+   "to": "control/menu"
   }
  ],
  "33:items.0": [

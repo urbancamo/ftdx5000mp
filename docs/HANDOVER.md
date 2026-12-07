@@ -30,6 +30,8 @@ ignored `work/` folders. Update it or delete it once it is out of date.
 - Left for later from the stage 2 review (none new with stage 2): reloading a section opens it at the top; a mangled
   address such as `#%E0` breaks the section page; item pages (`/ref/…`) open at the top even on Back; a page reached by
   a link from far down a section can open part-way down instead of at the top (seen on the home page).
+- Since `v0.6.1` every mention is linked (owner, after finding repeats unlinked on the CW Convenience page), except
+  features and modes (once per section), a thing's own description, and cases that cannot be told apart.
 - The manual sometimes names one control and means another (p. 21 `[SPEED]` under PITCH and DELAY, p. 64 `[NOTCH]` in
   the DNR steps, and others); those are not linked (`exceptions.ts` says why). Worth attributed notes some day.
 - Left for later from the stages 3–8 review: the VFO-B DNF button is printed as “(VFO-A)” (check the PDF), so its page

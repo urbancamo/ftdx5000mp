@@ -5,6 +5,12 @@
    "end": 13,
    "text": "[A]",
    "to": "control/a-b-select"
+  },
+  {
+   "start": 61,
+   "end": 64,
+   "text": "[A]",
+   "to": "control/a-b-select"
   }
  ],
  "3:items.1": [
@@ -15,10 +21,38 @@
    "to": "control/agc"
   }
  ],
+ "3:items.2": [
+  {
+   "start": 9,
+   "end": 14,
+   "text": "[AGC]",
+   "to": "control/agc"
+  }
+ ],
+ "3:items.3": [
+  {
+   "start": 72,
+   "end": 77,
+   "text": "[AGC]",
+   "to": "control/agc"
+  },
+  {
+   "start": 109,
+   "end": 114,
+   "text": "[AGC]",
+   "to": "control/agc"
+  }
+ ],
  "6:items.0": [
   {
    "start": 10,
    "end": 13,
+   "text": "[B]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 26,
+   "end": 29,
    "text": "[B]",
    "to": "control/a-b-select"
   }
@@ -27,6 +61,28 @@
   {
    "start": 9,
    "end": 14,
+   "text": "[AGC]",
+   "to": "control/agc"
+  }
+ ],
+ "6:items.2": [
+  {
+   "start": 9,
+   "end": 14,
+   "text": "[AGC]",
+   "to": "control/agc"
+  }
+ ],
+ "6:items.3": [
+  {
+   "start": 72,
+   "end": 77,
+   "text": "[AGC]",
+   "to": "control/agc"
+  },
+  {
+   "start": 109,
+   "end": 114,
    "text": "[AGC]",
    "to": "control/agc"
   }
@@ -73,6 +129,22 @@
    "to": "menu/107"
   }
  ],
+ "17:items.2": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "17:items.3": [
+  {
+   "start": 22,
+   "end": 28,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
  "20:text": [
   {
    "start": 30,
@@ -85,6 +157,20 @@
   {
    "start": 17,
    "end": 21,
+   "text": "[RX]",
+   "to": "control/rx"
+  },
+  {
+   "start": 163,
+   "end": 167,
+   "text": "[RX]",
+   "to": "control/rx"
+  }
+ ],
+ "22:text": [
+  {
+   "start": 75,
+   "end": 79,
    "text": "[RX]",
    "to": "control/rx"
   }
@@ -141,6 +227,28 @@
    "end": 534,
    "text": "SSB",
    "to": "mode/ssb"
+  }
+ ],
+ "27:items.2": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "27:items.3": [
+  {
+   "start": 63,
+   "end": 69,
+   "text": "[MENU]",
+   "to": "control/menu"
+  },
+  {
+   "start": 170,
+   "end": 176,
+   "text": "[MENU]",
+   "to": "control/menu"
   }
  ],
  "29:rows.0.1": [

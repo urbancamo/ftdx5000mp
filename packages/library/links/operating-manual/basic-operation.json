@@ -87,12 +87,50 @@
    "to": "control/power"
   }
  ],
+ "4:items.1": [
+  {
+   "start": 34,
+   "end": 41,
+   "text": "[POWER]",
+   "to": "control/power"
+  }
+ ],
  "4:items.2": [
   {
    "start": 46,
    "end": 49,
    "text": "LSB",
    "to": "mode/ssb"
+  }
+ ],
+ "5:text": [
+  {
+   "start": 53,
+   "end": 60,
+   "text": "[POWER]",
+   "to": "control/power"
+  }
+ ],
+ "6:items.0": [
+  {
+   "start": 18,
+   "end": 27,
+   "text": "[AF GAIN]",
+   "to": "control/af-gain"
+  },
+  {
+   "start": 129,
+   "end": 138,
+   "text": "[AF GAIN]",
+   "to": "control/af-gain"
+  }
+ ],
+ "7:text": [
+  {
+   "start": 52,
+   "end": 61,
+   "text": "[AF GAIN]",
+   "to": "control/af-gain"
   }
  ],
  "8:items.0": [
@@ -103,12 +141,44 @@
    "to": "control/rx"
   }
  ],
+ "9:items.0": [
+  {
+   "start": 24,
+   "end": 28,
+   "text": "[RX]",
+   "to": "control/rx"
+  },
+  {
+   "start": 183,
+   "end": 187,
+   "text": "[RX]",
+   "to": "control/rx"
+  }
+ ],
  "9:items.1": [
+  {
+   "start": 17,
+   "end": 21,
+   "text": "[RX]",
+   "to": "control/rx"
+  },
   {
    "start": 39,
    "end": 53,
    "text": "Dual Reception",
    "to": "feature/dual-receive"
+  },
+  {
+   "start": 142,
+   "end": 146,
+   "text": "[RX]",
+   "to": "control/rx"
+  },
+  {
+   "start": 280,
+   "end": 289,
+   "text": "[AF GAIN]",
+   "to": "control/af-gain"
   }
  ],
  "10:items.0": [
@@ -131,6 +201,12 @@
    "end": 240,
    "text": "RTTY",
    "to": "mode/rtty"
+  },
+  {
+   "start": 320,
+   "end": 324,
+   "text": "[14]",
+   "to": "control/band"
   }
  ],
  "12:items.0": [
@@ -152,6 +228,12 @@
    "start": 10,
    "end": 19,
    "text": "[▼(DOWN)]",
+   "to": "control/down-up"
+  },
+  {
+   "start": 20,
+   "end": 27,
+   "text": "[▲(UP)]",
    "to": "control/down-up"
   }
  ],
@@ -233,12 +315,26 @@
    "end": 67,
    "text": "[SQL]",
    "to": "control/sql"
+  },
+  {
+   "start": 381,
+   "end": 386,
+   "text": "[SQL]",
+   "to": "control/sql"
   }
  ],
  "21:items.0": [
   {
    "start": 306,
    "end": 312,
+   "text": "[FAST]",
+   "to": "control/fast"
+  }
+ ],
+ "22:footnotes.0": [
+  {
+   "start": 6,
+   "end": 12,
    "text": "[FAST]",
    "to": "control/fast"
   }
@@ -279,6 +375,12 @@
    "to": "control/mic-up-dwn"
   },
   {
+   "start": 175,
+   "end": 180,
+   "text": "[DWN]",
+   "to": "control/mic-up-dwn"
+  },
+  {
    "start": 235,
    "end": 242,
    "text": "page 49",
@@ -310,9 +412,27 @@
    "end": 74,
    "text": "[CLAR(VFO-B)]",
    "to": "control/clar-vfo-b"
+  },
+  {
+   "start": 462,
+   "end": 476,
+   "text": "[RX CLAR/FAST]",
+   "to": "control/rx-clar"
+  },
+  {
+   "start": 481,
+   "end": 495,
+   "text": "[TX CLAR/LOCK]",
+   "to": "control/tx-clar"
   }
  ],
  "28:items.0": [
+  {
+   "start": 10,
+   "end": 24,
+   "text": "[RX CLAR/FAST]",
+   "to": "control/rx-clar"
+  },
   {
    "start": 38,
    "end": 42,
@@ -322,10 +442,64 @@
  ],
  "29:text": [
   {
+   "start": 8,
+   "end": 12,
+   "text": "CLAR",
+   "to": "indication/clar"
+  },
+  {
    "start": 64,
    "end": 69,
    "text": "[A/B]",
    "to": "control/a-b"
+  },
+  {
+   "start": 108,
+   "end": 113,
+   "text": "[A/B]",
+   "to": "control/a-b"
+  },
+  {
+   "start": 145,
+   "end": 150,
+   "text": "[A/B]",
+   "to": "control/a-b"
+  },
+  {
+   "start": 184,
+   "end": 198,
+   "text": "[RX CLAR/FAST]",
+   "to": "control/rx-clar"
+  }
+ ],
+ "30:items.0": [
+  {
+   "start": 16,
+   "end": 29,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
+ "31:text": [
+  {
+   "start": 41,
+   "end": 55,
+   "text": "[RX CLAR/FAST]",
+   "to": "control/rx-clar"
+  },
+  {
+   "start": 69,
+   "end": 73,
+   "text": "CLAR",
+   "to": "indication/clar"
+  }
+ ],
+ "32:text": [
+  {
+   "start": 221,
+   "end": 228,
+   "text": "[CLEAR]",
+   "to": "control/clear"
   }
  ],
  "33:text": [
@@ -359,10 +533,32 @@
    "to": "menu/012"
   }
  ],
+ "36:items.2": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "36:items.3": [
+  {
+   "start": 22,
+   "end": 28,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
  "41:text": [
   {
    "start": 54,
    "end": 60,
+   "text": "[LOCK]",
+   "to": "control/lock"
+  },
+  {
+   "start": 197,
+   "end": 203,
    "text": "[LOCK]",
    "to": "control/lock"
   }
@@ -371,6 +567,20 @@
   {
    "start": 44,
    "end": 49,
+   "text": "[DIM]",
+   "to": "control/dim"
+  },
+  {
+   "start": 137,
+   "end": 142,
+   "text": "[DIM]",
+   "to": "control/dim"
+  }
+ ],
+ "48:text": [
+  {
+   "start": 126,
+   "end": 131,
    "text": "[DIM]",
    "to": "control/dim"
   }
@@ -447,6 +657,14 @@
    "end": 130,
    "text": "[CLAR(VFO-B)]",
    "to": "control/clar-vfo-b"
+  }
+ ],
+ "53:items.3": [
+  {
+   "start": 75,
+   "end": 80,
+   "text": "[V/M]",
+   "to": "control/v-m"
   }
  ]
 }

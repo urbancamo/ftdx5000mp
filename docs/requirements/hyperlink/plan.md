@@ -15,7 +15,7 @@
 - Work on branch `hyperlinks`; commit per task; do not push, release or deploy without the owner's say-so.
 - Content files under `packages/library/content/` are never modified.
 - A missing link is better than a wrong one.
-- Only the first mention under each heading is linked. No links in headings, in a thing's own description, or in notes added by the site (`by`).
+- Every mention is linked (changed in `v0.6.1`; first built as the first mention under each heading only). No links in headings, in a thing's own description, or in notes added by the site (`by`).
 - Site note copy, exactly: `The manual prints 142; the item with this name is 143 (site note).` (numbers as applicable)
 - Gathered page URL: `/ref/<category>/<id>`; entry key `<category>/<id>`, e.g. `menu/143`.
 - No `dangerouslySetInnerHTML`. Everything gathered is cited (author, publication, page) and linked.

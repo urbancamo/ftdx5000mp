@@ -29,12 +29,34 @@
    "to": "control/select"
   }
  ],
+ "2:items.2": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
  "3:text": [
   {
    "start": 10,
    "end": 17,
    "text": "[CLEAR]",
    "to": "control/clear"
+  }
+ ],
+ "4:items.0": [
+  {
+   "start": 70,
+   "end": 76,
+   "text": "[MENU]",
+   "to": "control/menu"
+  },
+  {
+   "start": 188,
+   "end": 194,
+   "text": "[MENU]",
+   "to": "control/menu"
   }
  ],
  "8:items.0": [
@@ -49,6 +71,18 @@
   {
    "start": 22,
    "end": 28,
+   "text": "[MENU]",
+   "to": "control/menu"
+  },
+  {
+   "start": 72,
+   "end": 79,
+   "text": "[POWER]",
+   "to": "control/power"
+  },
+  {
+   "start": 136,
+   "end": 142,
    "text": "[MENU]",
    "to": "control/menu"
   }

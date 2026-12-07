@@ -35,6 +35,20 @@
    "to": "control/clar-vfo-b"
   }
  ],
+ "3:items.3": [
+  {
+   "start": 22,
+   "end": 27,
+   "text": "[A►M]",
+   "to": "control/a-to-m"
+  },
+  {
+   "start": 173,
+   "end": 178,
+   "text": "[A►M]",
+   "to": "control/a-to-m"
+  }
+ ],
  "6:items.0": [
   {
    "start": 10,
@@ -57,8 +71,28 @@
    "to": "control/band-mch"
   },
   {
+   "start": 58,
+   "end": 68,
+   "text": "[BAND/MCH]",
+   "to": "control/band-mch"
+  },
+  {
    "start": 157,
    "end": 170,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
+ "6:items.2": [
+  {
+   "start": 19,
+   "end": 29,
+   "text": "[BAND/MCH]",
+   "to": "control/band-mch"
+  },
+  {
+   "start": 57,
+   "end": 70,
    "text": "[CLAR(VFO-B)]",
    "to": "control/clar-vfo-b"
   }
@@ -76,6 +110,24 @@
    "end": 95,
    "text": "[CLAR/GRP]",
    "to": "control/clar-grp"
+  },
+  {
+   "start": 166,
+   "end": 179,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  },
+  {
+   "start": 244,
+   "end": 254,
+   "text": "[BAND/MCH]",
+   "to": "control/band-mch"
+  },
+  {
+   "start": 283,
+   "end": 293,
+   "text": "[BAND/MCH]",
+   "to": "control/band-mch"
   }
  ],
  "11:items.0": [
@@ -92,9 +144,21 @@
    "end": 24,
    "text": "[CLAR(VFO-B)]",
    "to": "control/clar-vfo-b"
+  },
+  {
+   "start": 114,
+   "end": 119,
+   "text": "[A►M]",
+   "to": "control/a-to-m"
   }
  ],
  "13:items.1": [
+  {
+   "start": 166,
+   "end": 171,
+   "text": "[A►M]",
+   "to": "control/a-to-m"
+  },
   {
    "start": 340,
    "end": 345,
@@ -142,8 +206,22 @@
    "to": "control/band-mch"
   },
   {
+   "start": 57,
+   "end": 67,
+   "text": "[BAND/MCH]",
+   "to": "control/band-mch"
+  },
+  {
    "start": 160,
    "end": 173,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
+ "20:items.2": [
+  {
+   "start": 11,
+   "end": 24,
    "text": "[CLAR(VFO-B)]",
    "to": "control/clar-vfo-b"
   }
@@ -184,6 +262,20 @@
    "end": 86,
    "text": "Clarifier",
    "to": "feature/clarifier"
+  }
+ ],
+ "27:items.0": [
+  {
+   "start": 10,
+   "end": 15,
+   "text": "[V/M]",
+   "to": "control/v-m"
+  },
+  {
+   "start": 138,
+   "end": 143,
+   "text": "[V/M]",
+   "to": "control/v-m"
   }
  ]
 }

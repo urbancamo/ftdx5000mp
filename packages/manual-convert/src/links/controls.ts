@@ -166,8 +166,10 @@ const KIND = /^(?:\s*(?:\/|,|~|and|or)?\s*(?:\([^)]*\))?\[[^\]\n]*\])*\s*(?:mode
 
 /** Which control a bracketed name means here, or why that cannot be told. */
 function meaning(token: string, before: string, after: string, section: string): { id: string } | { reason: string } | undefined {
+  // The rear panel's [POWER] switch is not the front panel's.
+  if (token === 'POWER' && /rear panel(?:’s)? $/.test(before)) return { reason: 'the rear panel switch' };
   // "[1] ~ [5]" is only ever the keypad's five keys; its two ends are often emboldened apart, so each links.
-  if ((token === '1' && /^ ?~ ?\[5\]/.test(after)) || (token === '5' && /\[1\] ?~ ?$/.test(before))) return { id: 'fh-2-1-5' };
+  if ((token === '1' && /^ ?(?:~|through) ?\[5\]/.test(after)) || (token === '5' && /\[1\] ?(?:~|through) ?$/.test(before))) return { id: 'fh-2-1-5' };
   // A key on the microphone or the amplifier is not the transceiver's control of that name.
   if (/microphone(?:’s)? $/.test(before) && token !== 'UP' && token !== 'DWN') return { reason: 'a microphone key' };
   if (/^[^.]{0,20}\bon the VL-1000/.test(after)) return { reason: 'a key on the VL-1000' };
@@ -176,8 +178,8 @@ function meaning(token: string, before: string, after: string, section: string):
   if (token === 'MEM') return { id: 'fh-2-mem' };
   if (token === 'DEC') return { id: 'fh-2-dec' };
   if (token === 'P/B') return { id: 'fh-2-pb' };
-  if (token === '◄' || token === '►') return { id: 'fh-2-arrows' };
-  if (token === '▲' || token === '▼') return keypad || /\[[◄►]\]\//.test(before) ? { id: 'fh-2-arrows' } : { reason: 'which arrow key?' };
+  // The transceiver's own arrow buttons are written [▲(UP)] and [▼(DOWN)]: a bare arrow is the keypad's.
+  if (/^[◄►▲▼]$/.test(token)) return { id: 'fh-2-arrows' };
   if (token === 'LOCK' && keypad) return { id: 'fh-2-lock' };
   if (/^[1-5]$/.test(token)) return keypad ? { id: 'fh-2-1-5' } : { reason: 'which key?' };
   if (BAND_KEY.test(token)) return { id: 'band' };

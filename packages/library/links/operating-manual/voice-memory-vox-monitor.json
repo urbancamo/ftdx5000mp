@@ -59,6 +59,48 @@
    "to": "indication/rec"
   }
  ],
+ "6:items.0": [
+  {
+   "start": 17,
+   "end": 21,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  },
+  {
+   "start": 38,
+   "end": 41,
+   "text": "[1]",
+   "to": "control/fh-2-1-5"
+  },
+  {
+   "start": 50,
+   "end": 53,
+   "text": "[5]",
+   "to": "control/fh-2-1-5"
+  }
+ ],
+ "8:items.0": [
+  {
+   "start": 48,
+   "end": 51,
+   "text": "REC",
+   "to": "indication/rec"
+  }
+ ],
+ "8:items.2": [
+  {
+   "start": 10,
+   "end": 14,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  },
+  {
+   "start": 17,
+   "end": 22,
+   "text": "[MEM]",
+   "to": "control/fh-2-mem"
+  }
+ ],
  "10:items.0": [
   {
    "start": 29,
@@ -84,6 +126,12 @@
    "start": 17,
    "end": 20,
    "text": "[1]",
+   "to": "control/fh-2-1-5"
+  },
+  {
+   "start": 23,
+   "end": 26,
+   "text": "[5]",
    "to": "control/fh-2-1-5"
   }
  ],
@@ -122,6 +170,12 @@
    "start": 17,
    "end": 20,
    "text": "[1]",
+   "to": "control/fh-2-1-5"
+  },
+  {
+   "start": 23,
+   "end": 26,
+   "text": "[5]",
    "to": "control/fh-2-1-5"
   }
  ],
@@ -176,9 +230,51 @@
    "end": 15,
    "text": "[VOX]",
    "to": "control/vox-switch"
+  },
+  {
+   "start": 61,
+   "end": 66,
+   "text": "[VOX]",
+   "to": "control/vox-switch"
+  }
+ ],
+ "19:items.3": [
+  {
+   "start": 66,
+   "end": 71,
+   "text": "[VOX]",
+   "to": "control/vox-knob"
+  }
+ ],
+ "20:text": [
+  {
+   "start": 34,
+   "end": 39,
+   "text": "[VOX]",
+   "to": "control/vox-knob"
+  }
+ ],
+ "21:items.0": [
+  {
+   "start": 139,
+   "end": 146,
+   "text": "[DELAY]",
+   "to": "control/delay"
+  },
+  {
+   "start": 271,
+   "end": 278,
+   "text": "[DELAY]",
+   "to": "control/delay"
   }
  ],
  "22:text": [
+  {
+   "start": 122,
+   "end": 129,
+   "text": "[DELAY]",
+   "to": "control/delay"
+  },
   {
    "start": 256,
    "end": 269,
@@ -197,6 +293,14 @@
    "text": "page 122",
    "to": "page/122",
    "href": "/library/operating-manual/menu-groups-1#page-122"
+  }
+ ],
+ "24:items.0": [
+  {
+   "start": 38,
+   "end": 43,
+   "text": "[VOX]",
+   "to": "control/vox-switch"
   }
  ],
  "25:items.0": [
@@ -237,12 +341,38 @@
    "to": "control/moni-knob"
   }
  ],
+ "28:items.2": [
+  {
+   "start": 43,
+   "end": 49,
+   "text": "[MONI]",
+   "to": "control/moni-switch"
+  },
+  {
+   "start": 81,
+   "end": 85,
+   "text": "MONI",
+   "to": "indication/moni"
+  }
+ ],
  "30:items.0": [
+  {
+   "start": 97,
+   "end": 103,
+   "text": "[MONI]",
+   "to": "control/moni-knob"
+  },
   {
    "start": 180,
    "end": 183,
    "text": "VOX",
    "to": "feature/vox"
+  },
+  {
+   "start": 360,
+   "end": 366,
+   "text": "[MONI]",
+   "to": "control/moni-knob"
   }
  ],
  "30:items.1": [

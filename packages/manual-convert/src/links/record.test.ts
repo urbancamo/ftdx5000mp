@@ -22,10 +22,11 @@ const build = buildLinks(LIBRARY, categoriesFor(LIBRARY), EXCEPTIONS);
 const all = Object.values(build.sections).flatMap((s) => Object.values(s).flat());
 
 describe('the link record', () => {
-  it('links the first mention under each heading only', () => {
-    const text = section('text', [p('See “143 TUN DIAL STP”.'), p('Again “143 TUN DIAL STP”.'), heading('a', 'A'), p('And “143 TUN DIAL STP”.')]);
+  it('links every mention, and records each heading it is mentioned under once', () => {
+    const text = section('text', [p('See “143 TUN DIAL STP”.'), p('Again “143 TUN DIAL STP”, “143 TUN DIAL STP”.'), heading('a', 'A'), p('And “143 TUN DIAL STP”.')]);
     const b = buildLinks([items, text], [menu], []);
-    expect(Object.keys(b.sections['operating-manual/text']!)).toEqual(['0:text', '3:text']);
+    expect(Object.entries(b.sections['operating-manual/text']!).map(([k, v]) => [k, v.length]))
+      .toEqual([['0:text', 1], ['1:text', 2], ['3:text', 1]]);
     expect(b.entries[0]!.mentions.map((m) => [m.section, m.anchor, m.heading])).toEqual([
       ['operating-manual/text', null, null], ['operating-manual/text', 'a', 'A'],
     ]);
@@ -85,7 +86,7 @@ describe('the link record', () => {
 
   it('links every page reference, repeats included', () => {
     expect(all.filter((s) => s.to.startsWith('page/'))).toHaveLength(69);
-    expect(all.filter((s) => s.to.startsWith('menu/'))).toHaveLength(402);
+    expect(all.filter((s) => s.to.startsWith('menu/'))).toHaveLength(416);
   });
 
   it('suppresses a page reference by exception, but will not redirect one', () => {
@@ -140,7 +141,7 @@ describe('the link record', () => {
       { type: 'table', header: ['X'], rows: [['X']], page: 1 }, h2('a'), p('X'), h2('b'), p('X'),
     ]);
     expect(Object.keys(buildLinks([text], [thing('section', false)], []).sections['operating-manual/text']!)).toEqual(['2:text']);
-    expect(Object.keys(buildLinks([text], [thing()], []).sections['operating-manual/text']!)).toEqual(['0:header.0', '2:text', '4:text']);
+    expect(Object.keys(buildLinks([text], [thing()], []).sections['operating-manual/text']!)).toEqual(['0:header.0', '0:rows.0.0', '2:text', '4:text']);
   });
 
   it('links a display icon only as a whole', () => {

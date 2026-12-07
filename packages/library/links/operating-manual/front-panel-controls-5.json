@@ -43,6 +43,18 @@
    "end": 124,
    "text": "NB",
    "to": "indication/nb-w"
+  },
+  {
+   "start": 283,
+   "end": 285,
+   "text": "NB",
+   "to": "indication/nb-w"
+  },
+  {
+   "start": 352,
+   "end": 354,
+   "text": "NB",
+   "to": "indication/nb-w"
   }
  ],
  "17:text": [
@@ -125,6 +137,12 @@
  ],
  "30:text": [
   {
+   "start": 20,
+   "end": 25,
+   "text": "[A/B]",
+   "to": "control/a-b"
+  },
+  {
    "start": 86,
    "end": 95,
    "text": "Clarifier",
@@ -137,6 +155,14 @@
    "to": "control/clear"
   }
  ],
+ "31:text": [
+  {
+   "start": 5,
+   "end": 10,
+   "text": "[A/B]",
+   "to": "control/a-b"
+  }
+ ],
  "35:text": [
   {
    "start": 61,
@@ -147,6 +173,12 @@
  ],
  "36:text": [
   {
+   "start": 9,
+   "end": 14,
+   "text": "[A/B]",
+   "to": "control/a-b"
+  },
+  {
    "start": 409,
    "end": 416,
    "text": "[CLEAR]",
@@ -155,8 +187,20 @@
  ],
  "37:text": [
   {
+   "start": 9,
+   "end": 14,
+   "text": "[A/B]",
+   "to": "control/a-b"
+  },
+  {
    "start": 85,
    "end": 98,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  },
+  {
+   "start": 175,
+   "end": 188,
    "text": "[CLAR(VFO-B)]",
    "to": "control/clar-vfo-b"
   }

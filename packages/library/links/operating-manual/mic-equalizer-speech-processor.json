@@ -37,10 +37,30 @@
    "to": "indication/mic-eq"
   },
   {
+   "start": 261,
+   "end": 267,
+   "text": "[PROC]",
+   "to": "control/proc-switch"
+  },
+  {
+   "start": 286,
+   "end": 292,
+   "text": "MIC EQ",
+   "to": "indication/mic-eq"
+  },
+  {
    "start": 299,
    "end": 303,
    "text": "PROC",
    "to": "indication/proc"
+  }
+ ],
+ "6:text": [
+  {
+   "start": 12,
+   "end": 18,
+   "text": "MIC EQ",
+   "to": "indication/mic-eq"
   }
  ],
  "7:items.0": [
@@ -71,6 +91,28 @@
    "end": 26,
    "text": "[SELECT]",
    "to": "control/select"
+  }
+ ],
+ "7:items.3": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "7:items.5": [
+  {
+   "start": 63,
+   "end": 69,
+   "text": "[MENU]",
+   "to": "control/menu"
+  },
+  {
+   "start": 170,
+   "end": 176,
+   "text": "[MENU]",
+   "to": "control/menu"
   }
  ],
  "12:items.0": [
@@ -110,6 +152,12 @@
  ],
  "13:text": [
   {
+   "start": 12,
+   "end": 18,
+   "text": "MIC EQ",
+   "to": "indication/mic-eq"
+  },
+  {
    "start": 114,
    "end": 130,
    "text": "152 TAUD EQ1 FRQ",
@@ -124,6 +172,44 @@
   {
    "start": 158,
    "end": 174,
+   "text": "158 TAUD EQ3 FRQ",
+   "to": "menu/158"
+  }
+ ],
+ "14:items.1": [
+  {
+   "start": 61,
+   "end": 67,
+   "text": "[PROC]",
+   "to": "control/proc-switch"
+  },
+  {
+   "start": 97,
+   "end": 103,
+   "text": "MIC EQ",
+   "to": "indication/mic-eq"
+  }
+ ],
+ "16:rows.0.1": [
+  {
+   "start": 1,
+   "end": 17,
+   "text": "152 TAUD EQ1 FRQ",
+   "to": "menu/152"
+  }
+ ],
+ "16:rows.1.1": [
+  {
+   "start": 1,
+   "end": 17,
+   "text": "155 TAUD EQ2 FRQ",
+   "to": "menu/155"
+  }
+ ],
+ "16:rows.2.1": [
+  {
+   "start": 1,
+   "end": 17,
    "text": "158 TAUD EQ3 FRQ",
    "to": "menu/158"
   }
@@ -285,6 +371,12 @@
  ],
  "22:text": [
   {
+   "start": 12,
+   "end": 18,
+   "text": "MIC EQ",
+   "to": "indication/mic-eq"
+  },
+  {
    "start": 39,
    "end": 70,
    "text": "Parametric Microphone Equalizer",
@@ -319,6 +411,12 @@
  ],
  "24:text": [
   {
+   "start": 144,
+   "end": 150,
+   "text": "[PROC]",
+   "to": "control/proc-knob"
+  },
+  {
    "start": 277,
    "end": 290,
    "text": "018 DISP INDI",
@@ -344,6 +442,42 @@
    "end": 18,
    "text": "[METER]",
    "to": "control/meter"
+  }
+ ],
+ "26:text": [
+  {
+   "start": 30,
+   "end": 36,
+   "text": "[PROC]",
+   "to": "control/proc-knob"
+  }
+ ],
+ "27:items.0": [
+  {
+   "start": 46,
+   "end": 52,
+   "text": "[PROC]",
+   "to": "control/proc-switch"
+  },
+  {
+   "start": 82,
+   "end": 88,
+   "text": "MIC EQ",
+   "to": "indication/mic-eq"
+  },
+  {
+   "start": 95,
+   "end": 99,
+   "text": "PROC",
+   "to": "indication/proc"
+  }
+ ],
+ "29:items.0": [
+  {
+   "start": 29,
+   "end": 35,
+   "text": "[PROC]",
+   "to": "control/proc-knob"
   }
  ],
  "29:items.1": [

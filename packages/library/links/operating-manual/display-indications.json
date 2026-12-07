@@ -175,6 +175,14 @@
    "to": "control/clar-vfo-b"
   }
  ],
+ "22:items.3": [
+  {
+   "start": 38,
+   "end": 51,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
+  }
+ ],
  "33:text": [
   {
    "start": 41,

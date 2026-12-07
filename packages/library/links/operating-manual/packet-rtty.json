@@ -105,6 +105,12 @@
  ],
  "8:items.0": [
   {
+   "start": 85,
+   "end": 90,
+   "text": "[PKT]",
+   "to": "control/mode"
+  },
+  {
    "start": 135,
    "end": 138,
    "text": "LSB",
@@ -115,6 +121,32 @@
    "end": 172,
    "text": "PKT",
    "to": "indication/mode"
+  },
+  {
+   "start": 179,
+   "end": 182,
+   "text": "LSB",
+   "to": "indication/mode"
+  }
+ ],
+ "8:items.1": [
+  {
+   "start": 71,
+   "end": 76,
+   "text": "[PKT]",
+   "to": "control/mode"
+  },
+  {
+   "start": 114,
+   "end": 117,
+   "text": "PKT",
+   "to": "indication/mode"
+  },
+  {
+   "start": 124,
+   "end": 126,
+   "text": "FM",
+   "to": "indication/mode"
   }
  ],
  "8:items.2": [
@@ -123,6 +155,24 @@
    "end": 17,
    "text": "Packet",
    "to": "mode/packet"
+  },
+  {
+   "start": 67,
+   "end": 72,
+   "text": "[PKT]",
+   "to": "control/mode"
+  },
+  {
+   "start": 96,
+   "end": 99,
+   "text": "PKT",
+   "to": "indication/mode"
+  },
+  {
+   "start": 106,
+   "end": 109,
+   "text": "USB",
+   "to": "indication/mode"
   }
  ],
  "10:items.0": [
@@ -139,6 +189,12 @@
    "to": "menu/072"
   },
   {
+   "start": 209,
+   "end": 215,
+   "text": "PACKET",
+   "to": "connector/packet"
+  },
+  {
    "start": 245,
    "end": 261,
    "text": "070 DATA DT GAIN",
@@ -146,6 +202,12 @@
   }
  ],
  "10:items.1": [
+  {
+   "start": 43,
+   "end": 49,
+   "text": "PACKET",
+   "to": "connector/packet"
+  },
   {
    "start": 72,
    "end": 75,
@@ -159,6 +221,14 @@
    "end": 112,
    "text": "[RF PWR]",
    "to": "control/rf-pwr"
+  }
+ ],
+ "12:text": [
+  {
+   "start": 0,
+   "end": 6,
+   "text": "PACKET",
+   "to": "connector/packet"
   }
  ],
  "18:rows.0.0": [
@@ -255,10 +325,46 @@
    "to": "mode/rtty"
   },
   {
+   "start": 74,
+   "end": 80,
+   "text": "[RTTY]",
+   "to": "control/mode"
+  },
+  {
    "start": 210,
    "end": 214,
    "text": "RTTY",
    "to": "indication/mode"
+  },
+  {
+   "start": 221,
+   "end": 224,
+   "text": "LSB",
+   "to": "indication/mode"
+  },
+  {
+   "start": 311,
+   "end": 317,
+   "text": "[RTTY]",
+   "to": "control/mode"
+  },
+  {
+   "start": 346,
+   "end": 350,
+   "text": "RTTY",
+   "to": "indication/mode"
+  },
+  {
+   "start": 357,
+   "end": 360,
+   "text": "USB",
+   "to": "indication/mode"
+  },
+  {
+   "start": 400,
+   "end": 406,
+   "text": "[RTTY]",
+   "to": "control/mode"
   }
  ],
  "21:items.0": [

@@ -9,6 +9,18 @@
  ],
  "3:items.1": [
   {
+   "start": 110,
+   "end": 122,
+   "text": "[MAIN POWER]",
+   "to": "control/main-power"
+  },
+  {
+   "start": 336,
+   "end": 348,
+   "text": "[MAIN POWER]",
+   "to": "control/main-power"
+  },
+  {
    "start": 386,
    "end": 393,
    "text": "page 35",
@@ -203,6 +215,14 @@
   {
    "start": 180,
    "end": 186,
+   "text": "[PROC]",
+   "to": "control/proc-knob"
+  }
+ ],
+ "33:items.0": [
+  {
+   "start": 104,
+   "end": 110,
    "text": "[PROC]",
    "to": "control/proc-knob"
   }

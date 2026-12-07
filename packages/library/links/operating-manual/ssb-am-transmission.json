@@ -13,6 +13,60 @@
    "to": "control/a-b-select"
   },
   {
+   "start": 134,
+   "end": 137,
+   "text": "[B]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 214,
+   "end": 217,
+   "text": "[A]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 301,
+   "end": 304,
+   "text": "[B]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 327,
+   "end": 330,
+   "text": "[B]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 393,
+   "end": 396,
+   "text": "[A]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 400,
+   "end": 403,
+   "text": "[B]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 453,
+   "end": 458,
+   "text": "[LSB]",
+   "to": "control/mode"
+  },
+  {
+   "start": 462,
+   "end": 467,
+   "text": "[USB]",
+   "to": "control/mode"
+  },
+  {
+   "start": 543,
+   "end": 550,
+   "text": "[AM/FM]",
+   "to": "control/mode"
+  },
+  {
    "start": 580,
    "end": 582,
    "text": "AM",
@@ -32,6 +86,12 @@
    "start": 99,
    "end": 103,
    "text": "[UP]",
+   "to": "control/mic-up-dwn"
+  },
+  {
+   "start": 104,
+   "end": 109,
+   "text": "[DWN]",
    "to": "control/mic-up-dwn"
   },
   {
@@ -69,9 +129,27 @@
    "end": 172,
    "text": "051 A3E MIC GAIN",
    "to": "menu/051"
+  },
+  {
+   "start": 281,
+   "end": 286,
+   "text": "[MIC]",
+   "to": "control/mic"
+  },
+  {
+   "start": 353,
+   "end": 358,
+   "text": "[MIC]",
+   "to": "control/mic"
   }
  ],
  "6:items.1": [
+  {
+   "start": 124,
+   "end": 129,
+   "text": "[MIC]",
+   "to": "control/mic"
+  },
   {
    "start": 256,
    "end": 269,
@@ -92,7 +170,51 @@
    "href": "/library/operating-manual/menu-groups-1#page-122"
   }
  ],
+ "8:items.0": [
+  {
+   "start": 268,
+   "end": 273,
+   "text": "[MIC]",
+   "to": "control/mic"
+  },
+  {
+   "start": 325,
+   "end": 330,
+   "text": "[MIC]",
+   "to": "control/mic"
+  }
+ ],
  "8:items.1": [
+  {
+   "start": 11,
+   "end": 19,
+   "text": "[RF PWR]",
+   "to": "control/rf-pwr"
+  },
+  {
+   "start": 84,
+   "end": 92,
+   "text": "[RF PWR]",
+   "to": "control/rf-pwr"
+  },
+  {
+   "start": 383,
+   "end": 391,
+   "text": "[RF PWR]",
+   "to": "control/rf-pwr"
+  },
+  {
+   "start": 518,
+   "end": 531,
+   "text": "018 DISP INDI",
+   "to": "menu/018"
+  },
+  {
+   "start": 608,
+   "end": 624,
+   "text": "017 DISP LVL IND",
+   "to": "menu/017"
+  },
   {
    "start": 630,
    "end": 638,
@@ -109,6 +231,20 @@
    "to": "feature/mic-equalizer"
   }
  ],
+ "8:items.3": [
+  {
+   "start": 51,
+   "end": 56,
+   "text": "[MIC]",
+   "to": "control/mic"
+  },
+  {
+   "start": 60,
+   "end": 68,
+   "text": "[RF PWR]",
+   "to": "control/rf-pwr"
+  }
+ ],
  "8:items.4": [
   {
    "start": 238,
@@ -119,6 +255,12 @@
   {
    "start": 377,
    "end": 382,
+   "text": "[MOX]",
+   "to": "control/mox"
+  },
+  {
+   "start": 430,
+   "end": 435,
    "text": "[MOX]",
    "to": "control/mox"
   },

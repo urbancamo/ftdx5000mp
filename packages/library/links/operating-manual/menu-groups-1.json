@@ -15,6 +15,14 @@
    "to": "accessory/dmu-2000"
   }
  ],
+ "16:text": [
+  {
+   "start": 16,
+   "end": 24,
+   "text": "DMU-2000",
+   "to": "accessory/dmu-2000"
+  }
+ ],
  "19:text": [
   {
    "start": 56,
@@ -55,6 +63,14 @@
    "to": "control/dim"
   }
  ],
+ "28:items.1": [
+  {
+   "start": 16,
+   "end": 23,
+   "text": "SM-5000",
+   "to": "accessory/sm-5000"
+  }
+ ],
  "30:text": [
   {
    "start": 105,
@@ -93,6 +109,14 @@
    "to": "accessory/dmu-2000"
   }
  ],
+ "40:text": [
+  {
+   "start": 16,
+   "end": 24,
+   "text": "DMU-2000",
+   "to": "accessory/dmu-2000"
+  }
+ ],
  "42:text": [
   {
    "start": 182,
@@ -113,12 +137,38 @@
    "end": 120,
    "text": "[ENT]",
    "to": "control/band"
+  },
+  {
+   "start": 137,
+   "end": 143,
+   "text": "[BAND]",
+   "to": "control/band"
   }
  ],
  "50:items.0": [
   {
    "start": 106,
    "end": 114,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 230,
+   "end": 238,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "50:items.1": [
+  {
+   "start": 106,
+   "end": 114,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 226,
+   "end": 234,
    "text": "[SELECT]",
    "to": "control/select"
   }

@@ -21,6 +21,22 @@
    "to": "menu/177"
   }
  ],
+ "2:items.2": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "2:items.3": [
+  {
+   "start": 22,
+   "end": 28,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
  "2:items.4": [
   {
    "start": 10,
@@ -39,6 +55,22 @@
    "end": 163,
    "text": "[CLAR(VFO-B)]",
    "to": "control/clar-vfo-b"
+  }
+ ],
+ "5:items.0": [
+  {
+   "start": 146,
+   "end": 162,
+   "text": "177 TGEN EMRGNCY",
+   "to": "menu/177"
+  }
+ ],
+ "5:items.1": [
+  {
+   "start": 117,
+   "end": 133,
+   "text": "177 TGEN EMRGNCY",
+   "to": "menu/177"
   }
  ]
 }

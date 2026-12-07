@@ -29,6 +29,22 @@
    "to": "menu/036"
   }
  ],
+ "5:items.2": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "5:items.3": [
+  {
+   "start": 22,
+   "end": 28,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
  "11:items.0": [
   {
    "start": 10,
@@ -41,6 +57,12 @@
   {
    "start": 19,
    "end": 29,
+   "text": "[CLAR/GRP]",
+   "to": "control/clar-grp"
+  },
+  {
+   "start": 58,
+   "end": 68,
    "text": "[CLAR/GRP]",
    "to": "control/clar-grp"
   }
@@ -59,6 +81,20 @@
    "end": 29,
    "text": "[BAND/MCH]",
    "to": "control/band-mch"
+  },
+  {
+   "start": 42,
+   "end": 52,
+   "text": "[BAND/MCH]",
+   "to": "control/band-mch"
+  }
+ ],
+ "11:items.4": [
+  {
+   "start": 11,
+   "end": 24,
+   "text": "[CLAR(VFO-B)]",
+   "to": "control/clar-vfo-b"
   }
  ]
 }

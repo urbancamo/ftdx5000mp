@@ -21,6 +21,22 @@
    "to": "menu/065"
   }
  ],
+ "4:items.2": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "4:items.3": [
+  {
+   "start": 45,
+   "end": 51,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
  "7:text": [
   {
    "start": 97,
@@ -51,10 +67,38 @@
    "to": "menu/057"
   },
   {
+   "start": 84,
+   "end": 87,
+   "text": "KEY",
+   "to": "connector/key"
+  },
+  {
    "start": 98,
    "end": 112,
    "text": "059 A1A R-TYPE",
    "to": "menu/059"
+  },
+  {
+   "start": 134,
+   "end": 137,
+   "text": "KEY",
+   "to": "connector/key"
+  }
+ ],
+ "8:items.2": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "8:items.3": [
+  {
+   "start": 45,
+   "end": 51,
+   "text": "[MENU]",
+   "to": "control/menu"
   }
  ]
 }

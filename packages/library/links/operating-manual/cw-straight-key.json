@@ -35,6 +35,12 @@
    "to": "indication/mode"
   },
   {
+   "start": 65,
+   "end": 68,
+   "text": "USB",
+   "to": "indication/mode"
+  },
+  {
    "start": 109,
    "end": 113,
    "text": "MONI",
@@ -43,13 +49,61 @@
  ],
  "5:items.0": [
   {
+   "start": 41,
+   "end": 47,
+   "text": "[MODE]",
+   "to": "control/mode"
+  },
+  {
    "start": 119,
    "end": 122,
    "text": "[A]",
    "to": "control/a-b-select"
+  },
+  {
+   "start": 126,
+   "end": 129,
+   "text": "[B]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 208,
+   "end": 211,
+   "text": "[A]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 292,
+   "end": 295,
+   "text": "[B]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 395,
+   "end": 398,
+   "text": "[A]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 402,
+   "end": 405,
+   "text": "[B]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 455,
+   "end": 459,
+   "text": "[CW]",
+   "to": "control/mode"
   }
  ],
  "5:items.1": [
+  {
+   "start": 47,
+   "end": 51,
+   "text": "[CW]",
+   "to": "control/mode"
+  },
   {
    "start": 91,
    "end": 101,
@@ -121,6 +175,20 @@
    "end": 54,
    "text": "[MONI]",
    "to": "control/moni-switch"
+  },
+  {
+   "start": 68,
+   "end": 72,
+   "text": "MONI",
+   "to": "indication/moni"
+  }
+ ],
+ "9:items.1": [
+  {
+   "start": 15,
+   "end": 22,
+   "text": "[BK-IN]",
+   "to": "control/bk-in"
   }
  ],
  "9:items.2": [

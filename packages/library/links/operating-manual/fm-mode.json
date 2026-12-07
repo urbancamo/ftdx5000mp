@@ -15,10 +15,52 @@
  ],
  "3:items.0": [
   {
+   "start": 41,
+   "end": 47,
+   "text": "[MODE]",
+   "to": "control/mode"
+  },
+  {
    "start": 78,
    "end": 81,
    "text": "[A]",
    "to": "control/a-b-select"
+  },
+  {
+   "start": 85,
+   "end": 88,
+   "text": "[B]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 228,
+   "end": 231,
+   "text": "[A]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 310,
+   "end": 313,
+   "text": "[B]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 412,
+   "end": 415,
+   "text": "[A]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 419,
+   "end": 422,
+   "text": "[B]",
+   "to": "control/a-b-select"
+  },
+  {
+   "start": 472,
+   "end": 479,
+   "text": "[AM/FM]",
+   "to": "control/mode"
   }
  ],
  "4:items.0": [
@@ -27,12 +69,24 @@
    "end": 135,
    "text": "[UP]",
    "to": "control/mic-up-dwn"
+  },
+  {
+   "start": 139,
+   "end": 144,
+   "text": "[DWN]",
+   "to": "control/mic-up-dwn"
   }
  ],
  "4:items.1": [
   {
    "start": 58,
    "end": 63,
+   "text": "[MOX]",
+   "to": "control/mox"
+  },
+  {
+   "start": 155,
+   "end": 160,
    "text": "[MOX]",
    "to": "control/mox"
   }
@@ -75,16 +129,48 @@
  ],
  "8:items.2": [
   {
+   "start": 36,
+   "end": 43,
+   "text": "[AM/FM]",
+   "to": "control/mode"
+  },
+  {
    "start": 72,
    "end": 80,
    "text": "[SELECT]",
    "to": "control/select"
+  },
+  {
+   "start": 321,
+   "end": 329,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 468,
+   "end": 475,
+   "text": "[AM/FM]",
+   "to": "control/mode"
+  }
+ ],
+ "8:items.3": [
+  {
+   "start": 22,
+   "end": 29,
+   "text": "[AM/FM]",
+   "to": "control/mode"
   }
  ],
  "8:items.4": [
   {
    "start": 46,
    "end": 51,
+   "text": "[MOX]",
+   "to": "control/mox"
+  },
+  {
+   "start": 286,
+   "end": 291,
    "text": "[MOX]",
    "to": "control/mox"
   }

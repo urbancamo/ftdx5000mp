@@ -13,12 +13,28 @@
    "to": "control/select"
   }
  ],
+ "4:items.1": [
+  {
+   "start": 26,
+   "end": 34,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
  "5:items.1": [
   {
    "start": 126,
    "end": 133,
    "text": "[RESET]",
    "to": "control/reset"
+  }
+ ],
+ "6:items.0": [
+  {
+   "start": 36,
+   "end": 41,
+   "text": "[VRF]",
+   "to": "control/vrf"
   }
  ],
  "9:items.0": [
@@ -43,8 +59,22 @@
    "to": "control/vrf"
   },
   {
+   "start": 42,
+   "end": 47,
+   "text": "[VRF]",
+   "to": "control/vrf"
+  },
+  {
    "start": 244,
    "end": 252,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "9:items.2": [
+  {
+   "start": 26,
+   "end": 34,
    "text": "[SELECT]",
    "to": "control/select"
   }
@@ -55,6 +85,22 @@
    "end": 133,
    "text": "[RESET]",
    "to": "control/reset"
+  }
+ ],
+ "11:items.0": [
+  {
+   "start": 36,
+   "end": 41,
+   "text": "[VRF]",
+   "to": "control/vrf"
+  }
+ ],
+ "13:items.0": [
+  {
+   "start": 312,
+   "end": 320,
+   "text": "[SELECT]",
+   "to": "control/select"
   }
  ],
  "13:items.2": [
@@ -102,6 +148,14 @@
    "to": "control/r-flt"
   }
  ],
+ "20:items.2": [
+  {
+   "start": 10,
+   "end": 17,
+   "text": "[R.FLT]",
+   "to": "control/r-flt"
+  }
+ ],
  "23:items.0": [
   {
    "start": 10,
@@ -114,6 +168,14 @@
   {
    "start": 9,
    "end": 16,
+   "text": "[R.FLT]",
+   "to": "control/r-flt"
+  }
+ ],
+ "23:items.2": [
+  {
+   "start": 10,
+   "end": 17,
    "text": "[R.FLT]",
    "to": "control/r-flt"
   }

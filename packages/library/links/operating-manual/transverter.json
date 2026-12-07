@@ -29,15 +29,35 @@
    "to": "menu/151"
   }
  ],
+ "2:items.2": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
  "2:items.3": [
   {
    "start": 10,
    "end": 15,
    "text": "[ENT]",
    "to": "control/band"
+  },
+  {
+   "start": 35,
+   "end": 41,
+   "text": "[BAND]",
+   "to": "control/band"
   }
  ],
  "2:items.4": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
   {
    "start": 53,
    "end": 69,
@@ -47,10 +67,24 @@
  ],
  "2:items.5": [
   {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
    "start": 123,
    "end": 129,
    "text": "TX GND",
    "to": "connector/tx-gnd"
+  }
+ ],
+ "2:items.6": [
+  {
+   "start": 19,
+   "end": 25,
+   "text": "[MENU]",
+   "to": "control/menu"
   }
  ],
  "7:items.1": [
@@ -85,6 +119,22 @@
    "end": 175,
    "text": "042 GENE TRV 50M",
    "to": "menu/042"
+  }
+ ],
+ "7:items.3": [
+  {
+   "start": 18,
+   "end": 26,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "7:items.4": [
+  {
+   "start": 19,
+   "end": 25,
+   "text": "[MENU]",
+   "to": "control/menu"
   }
  ],
  "10:items.1": [

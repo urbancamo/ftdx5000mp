@@ -13,6 +13,12 @@
    "end": 27,
    "text": "[A►M]",
    "to": "control/a-to-m"
+  },
+  {
+   "start": 91,
+   "end": 98,
+   "text": "[POWER]",
+   "to": "control/power"
   }
  ],
  "20:items.0": [
@@ -29,6 +35,12 @@
    "end": 28,
    "text": "[MENU]",
    "to": "control/menu"
+  },
+  {
+   "start": 92,
+   "end": 99,
+   "text": "[POWER]",
+   "to": "control/power"
   }
  ],
  "24:items.0": [
@@ -51,6 +63,12 @@
    "end": 39,
    "text": "[LOCK]",
    "to": "control/lock"
+  },
+  {
+   "start": 106,
+   "end": 113,
+   "text": "[POWER]",
+   "to": "control/power"
   }
  ]
 }
