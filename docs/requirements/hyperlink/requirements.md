@@ -3,7 +3,7 @@
 Status: **approved by the owner on 2026-12-07**, including linking by name where the manual's numbers are wrong. The owner's brief is
 [`../convert-manual/hyperlink.md`](../convert-manual/hyperlink.md). The plan for stage 1 is [`plan.md`](plan.md).
 Stage 1 (menu items) was released in `v0.5.0` on 2026-12-07.
-Stages 2–8 are built, by the owner's instruction to do 3–8 together and release ([stage 2](plan-stage-2.md),
+Stages 2–8 were released together in `v0.6.0` on 2026-12-07, by the owner's instruction ([stage 2](plan-stage-2.md),
 [stages 3–8](plan-stages-3-8.md)).
 
 ## Intent

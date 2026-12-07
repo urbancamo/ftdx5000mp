@@ -1,9 +1,9 @@
 # Deployment
 
 The site is a static SPA on **Vercel** with its backend on **Convex**, set up as in sorcerers-cave. **Status: live** at
-https://ftdx5000mp.vercel.app (`v0.5.0`, 2026-12-07: the operating manual, CAT reference, station monitor manual and
-Technical Supplement, with the parts lists, the Technical Supplement's PDF, and menu item links in the operating
-manual).
+https://ftdx5000mp.vercel.app (`v0.6.0`, 2026-12-07: the operating manual, CAT reference, station monitor manual and
+Technical Supplement, with the parts lists, the Technical Supplement's PDF, and links in the operating manual from menu
+items, page references, controls, connectors, indications, accessories, features and modes).
 
 **Copyright.** The operating manual says "No portion of this manual may be reproduced without the permission of YAESU
 MUSEN CO., LTD."; the Technical Supplement is © Vertex Standard and its PDF is marked as not to be copied. Publishing

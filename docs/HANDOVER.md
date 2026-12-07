@@ -1,6 +1,6 @@
 # Handover / working memory
 
-Last updated 2026-12-07, after the `v0.5.0` release. It records state that is not in the code, the commits or the
+Last updated 2026-12-07, after the `v0.6.0` release. It records state that is not in the code, the commits or the
 ignored `work/` folders. Update it or delete it once it is out of date.
 
 ## Where things stand
@@ -24,7 +24,7 @@ ignored `work/` folders. Update it or delete it once it is out of date.
   `stage-1-sample.md` has been read is not recorded. Not tried on a real phone or with a real screen reader.
 - Left for later from the review: on a narrow screen the summary can cover its own word; an item page can show
   "Loading…" indefinitely if its section fails to download; no automated test of the narrow layout.
-- Stages 2–8 are built together (owner: "do stages 3-8 together, then release"). Link counts are in the design.
+- Stages 2–8 are live in `v0.6.0` (2026-12-07; owner: "do stages 3-8 together, then release"). Link counts are in the design.
   Samples for stages 3–8 were not read by the owner before release; `stage-3-8-sample.md` lists some of each kind to
   read, and corrections go in `exceptions.ts` or the catalogues, then a patch release.
 - Left for later from the stage 2 review (none new with stage 2): reloading a section opens it at the top; a mangled
