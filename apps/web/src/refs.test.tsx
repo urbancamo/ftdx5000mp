@@ -228,3 +228,20 @@ describe("the page that gathers an item", () => {
     expect(await screen.findByRole("heading", { name: "Page not found" }, { timeout: 5000 })).toBeInTheDocument();
   });
 });
+
+describe("a page reference", () => {
+  const PAGE = { start: 4, end: 12, text: "page 122", to: "page/122", href: "/library/operating-manual/menu-groups-1#page-122" };
+
+  it("goes straight to the page, with no summary, by mouse or tap", async () => {
+    const { container, router } = at("/", <Inline text="See page 122." links={[PAGE]} />, "/");
+    const link = container.querySelector<HTMLAnchorElement>("a.ref")!;
+    expect(link).toHaveAttribute("href", PAGE.href);
+    fireEvent.focus(link);
+    expect(document.querySelector(".ref-summary")).toBeNull();
+    fireEvent.pointerDown(link, { pointerType: "touch" });
+    await act(async () => { fireEvent.click(link); });
+    expect(router.state.location.pathname).toBe("/library/operating-manual/menu-groups-1");
+    expect(router.state.location.hash).toBe("#page-122");
+    expect(container.textContent).toBe("See page 122.");
+  });
+});

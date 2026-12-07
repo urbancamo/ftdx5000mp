@@ -14,8 +14,15 @@ const OPEN_AFTER = 300, CLOSE_AFTER = 150;
  * For screen readers: a site note is the link's description, so it is heard with the words. A summary shown by hover or
  * focus is only a glimpse of the page the link leads to, and is kept out of the sentence and the Tab order; one shown
  * by a tap is the way on, and is not.
+ *
+ * A span with an `href` (a page reference) is an ordinary link: there is nothing to summarise.
  */
 export function RefLink({ span, children }: { span: LinkSpan; children: ReactNode }) {
+  if (span.href) return <Link className="ref" to={span.href}>{children}</Link>;
+  return <EntryLink span={span}>{children}</EntryLink>;
+}
+
+function EntryLink({ span, children }: { span: LinkSpan; children: ReactNode }) {
   const [open, setOpen] = useState<false | "peek" | "tap">(false);
   const noteId = useId();
   const wrap = useRef<HTMLSpanElement>(null);
