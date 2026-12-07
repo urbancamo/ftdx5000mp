@@ -52,10 +52,12 @@
   never sends), `/about`; `/manual/:slug` redirects.
 - Sidebar: every publication; the one being read expands to its contents.
 - Figures are served from `/library/<id>/figures/…` (`scripts/sync-figures.mjs`).
-- Front-panel explorer (`src/home/`): the photo (`public/images/ftdx5000-front-{1200,2000}.jpg`, cropped from
-  `docs/assets/FTDX5000Front_Detail2.JPG`), hotspots in percent of the image in `frontPanelData.ts`, each pointing at an
-  operating-manual section and heading. The panel shows the blocks under that heading (`excerpt`) with the publication
-  and page. A test checks every hotspot's target heading exists.
+- Front-panel explorer (`src/home/`): the photo (`public/images/ftdx5000-front-2000.jpg`, cropped from
+  `docs/assets/FTDX5000Front_Detail2.JPG`), shown in the same `ZoomView` as the board drawings. `frontPanelData.ts` has
+  one hotspot per control, measured in pixels on the 2000×889 image, each pointing at an operating-manual or SM-5000
+  manual section and heading; a knob is `round`, and the outer knob of a pair is a `ring` with the inner knob drawn on
+  top. The panel shows the blocks under that heading (`excerpt`) with the publication and page. Tests check that every
+  numbered control has a hotspot, every target heading exists, and no hotspot covers part of another.
 
 ## Release
 

@@ -232,6 +232,20 @@
       "type": "p",
       "text": "This button toggles the VFO-A Receiver Digital Notch Filter “on” and “off”. When the Digital Notch Filter is activated, the orange LED in the button will light up. This is an automatic circuit, and there is no adjustment knob for the DNF.",
       "page": 29
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "Site note",
+      "text": "The manual prints “VFO-A” in this heading and description. Control 〔81〕 is on the VFO-B side of the front panel and its LED lights orange, so the VFO-B Receiver’s Digital Notch Filter appears to be meant; 〔71〕 is the VFO-A switch.",
+      "by": {
+        "author": {
+          "name": "FTDX5000MP Information Repository"
+        },
+        "url": "/about",
+        "title": "Site note"
+      },
+      "page": 29
     }
   ]
 }

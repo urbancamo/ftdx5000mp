@@ -20,7 +20,9 @@ feature and opens out to what the manual says about it.
 4. **Old links keep working:** `/manual/<slug>` redirects to `/library/operating-manual/<slug>`.
 5. **Home page as the repository's front door:** what the site is, the library, Ask, search, and the front-panel
    explorer.
-6. **Front-panel explorer:** the photograph with clickable controls. Choosing one shows a one-line summary (site copy)
-   and the operating manual's own text for that control, cited with its page, with links to the full section and to Ask.
+6. **Front-panel explorer:** the photograph with clickable controls: every control numbered in the operating manual's
+   "Front Panel Controls and Switches" and every one on the SM-5000, each with its own highlight (inner and outer knobs
+   separately, each key of a bank separately). Choosing one shows a one-line summary (site copy) and the manual's own
+   text for that control, cited with its page, with links to the full section and to Ask. The photograph can be zoomed.
    Keyboard accessible; works on a phone.
 7. Attribution, rate limits, spend cap and rendering rules in `CLAUDE.md` apply unchanged.

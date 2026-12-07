@@ -5,6 +5,7 @@ import { BlockView } from "../library/Blocks";
 import { excerpt } from "../library/excerpt";
 import { pageRange } from "../library/citation";
 import { useSection } from "../library/useSection";
+import { ZoomView } from "../library/ZoomView";
 import { FRONT_PANEL, type Hotspot } from "./frontPanelData";
 
 /** The front-panel photograph with clickable controls; choosing one opens the manual's description of it. */
@@ -13,23 +14,17 @@ export function FrontPanel() {
   return (
     <section className="front-panel" aria-labelledby="front-panel-title">
       <h2 id="front-panel-title">Explore the front panel</h2>
-      <p className="muted">Choose a control to see what it does, in the operating manual’s own words.</p>
+      <p className="muted">Choose a control to see what it does, in the manual’s own words. Zoom in for the small ones.</p>
       <figure className="panel-photo">
-        <div className="panel-stage">
-          <img
-            src="/images/ftdx5000-front-1200.jpg"
-            srcSet="/images/ftdx5000-front-1200.jpg 1200w, /images/ftdx5000-front-2000.jpg 2000w"
-            sizes="(max-width: 900px) 100vw, 60rem"
-            width={2000} height={889}
-            alt="The front panel of the FTDX5000, with the SM-5000 station monitor on top."
-          />
+        <ZoomView src="/images/ftdx5000-front-2000.jpg" whole="Whole panel"
+          alt="The front panel of the FTDX5000, with the SM-5000 station monitor on top.">
           {FRONT_PANEL.map((h) => {
             const [x, y, w, hgt] = h.box;
             return (
               <button
                 key={h.id}
                 type="button"
-                className={`hotspot${selected?.id === h.id ? " active" : ""}`}
+                className={["hotspot", h.shape, selected?.id === h.id && "active"].filter(Boolean).join(" ")}
                 style={{ left: `${x}%`, top: `${y}%`, width: `${w}%`, height: `${hgt}%` }}
                 aria-label={h.label}
                 aria-pressed={selected?.id === h.id}
@@ -38,7 +33,7 @@ export function FrontPanel() {
               />
             );
           })}
-        </div>
+        </ZoomView>
         <figcaption>Photograph: FTDX5000 with the optional SM-5000 Station Monitor (believed to be a Yaesu product photograph).</figcaption>
       </figure>
       {selected && <Feature key={selected.id} hotspot={selected} onClose={() => setSelected(null)} />}

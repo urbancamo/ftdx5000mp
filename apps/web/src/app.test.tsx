@@ -143,6 +143,74 @@ describe("front panel", () => {
     }
   });
 
+  it("has a highlight for every control the manuals describe on the front panel", () => {
+    const anchors = new Set(FRONT_PANEL.map((h) => `${h.section}#${h.anchor}`));
+    const missing: string[] = [];
+    for (const n of [1, 2, 3, 4, 5, 6, 7]) {
+      const id = `operating-manual/front-panel-controls-${n}`;
+      const headings = LIBRARY.find((s) => s.id === id)!.blocks.flatMap((b) => (b.type === "heading" ? [b] : []));
+      headings.forEach((h, i) => {
+        if (!/^(\p{No}|〔)/u.test(h.text)) return; // the numbered controls
+        const subs: string[] = [];
+        for (const next of headings.slice(i + 1)) {
+          if (next.level <= h.level) break;
+          subs.push(next.id!);
+        }
+        // A numbered pair (two knobs, or STO and RCL) is described one by one: each needs its own.
+        for (const want of subs.length ? subs : [h.id!]) if (!anchors.has(`${id}#${want}`)) missing.push(`${n}#${want}`);
+      });
+    }
+    for (const want of ["speaker", "display", "contrast-switch", "a-b-switch", "mute-a-mute-b-switches"]) {
+      if (!anchors.has(`station-monitor/front-and-rear-panels#${want}`)) missing.push(`sm-5000#${want}`);
+    }
+    expect(missing).toEqual([]);
+  });
+
+  it("gives each key its own highlight", () => {
+    const labels = FRONT_PANEL.map((h) => h.label);
+    for (const key of ["1.8", "3.5", "7.0", "10", "14", "18", "21", "24.5", "28/29", "GEN", "50", "ENT"]) expect(labels).toContain(`${key} band key`);
+    for (const mode of ["LSB", "USB", "CW", "AM/FM", "RTTY", "PKT"]) expect(labels).toContain(`${mode} mode switch`);
+    for (const label of ["A switch", "B switch", "DOWN switch", "UP switch", "SM-5000 contrast − switch", "SM-5000 contrast + switch",
+      "SM-5000 mute A switch", "SM-5000 mute B switch"]) expect(labels).toContain(label);
+    expect(new Set(labels).size).toBe(labels.length);
+    expect(new Set(FRONT_PANEL.map((h) => h.id)).size).toBe(FRONT_PANEL.length);
+  });
+
+  it("never lets one highlight cover part of another, except an inner knob inside its outer ring", () => {
+    type H = (typeof FRONT_PANEL)[number];
+    const inside = (h: H, x: number, y: number) => {
+      const [bx, by, w, hh] = h.box;
+      if (x <= bx || y <= by || x >= bx + w || y >= by + hh) return false;
+      return !h.shape || ((x - bx - w / 2) / (w / 2)) ** 2 + ((y - by - hh / 2) / (hh / 2)) ** 2 < 1;
+    };
+    const clashes: string[] = [];
+    FRONT_PANEL.forEach((a, i) => FRONT_PANEL.slice(i + 1).forEach((b) => {
+      if (a.shape === "ring" && b.shape === "round" && b.box[0] >= a.box[0] && b.box[1] >= a.box[1]
+        && b.box[0] + b.box[2] <= a.box[0] + a.box[2] && b.box[1] + b.box[3] <= a.box[1] + a.box[3]) return; // drawn on top
+      for (let x = a.box[0]; x < a.box[0] + a.box[2]; x += 0.1) {
+        for (let y = a.box[1]; y < a.box[1] + a.box[3]; y += 0.2) {
+          if (inside(a, x, y) && inside(b, x, y)) { clashes.push(`${a.id} / ${b.id}`); return; }
+        }
+      }
+    }));
+    expect(clashes).toEqual([]);
+  });
+
+  it("can be zoomed, for the small controls", () => {
+    at("/", <FrontPanel />, "/");
+    expect(screen.getByRole("button", { name: "Zoom in" })).toBeInTheDocument();
+  });
+
+  it("shows the site's note on the manual's misprinted VFO-B DNF description", async () => {
+    const { container } = at("/", <FrontPanel />, "/");
+    fireEvent.click(screen.getByRole("button", { name: "VFO-B DNF switch" }));
+    await waitFor(() => expect(container.querySelector(".feature [aria-busy]")).toBeNull(), { timeout: 5000 });
+    const excerptText = container.querySelector(".feature-excerpt")!.textContent;
+    expect(excerptText).toContain("This button toggles the VFO-A Receiver Digital Notch Filter"); // as printed
+    expect(excerptText).toContain("VFO-B");
+    expect(excerptText).toContain("not part of the printed text");
+  });
+
   it("opens the manual's description of a control, cited and linked", async () => {
     const { container } = at("/", <FrontPanel />, "/");
     fireEvent.click(screen.getByRole("button", { name: "SPLIT switch" }));

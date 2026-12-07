@@ -229,14 +229,17 @@ figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 0.3rem; }
 
 /* Front-panel explorer */
 .panel-photo { margin: 0.8rem 0 0; }
-.panel-stage { position: relative; line-height: 0; border-radius: 0.5rem; overflow: hidden; background: #000; }
-.panel-stage img { width: 100%; height: auto; border: 0; border-radius: 0; }
+.panel-photo .drawing { background: #000; }
 .hotspot {
-  position: absolute; padding: 0; border-radius: 0.35rem; cursor: pointer; background: transparent;
-  border: 2px solid rgb(255 255 255 / 0.18); transition: border-color 0.15s, background 0.15s, box-shadow 0.15s;
+  position: absolute; box-sizing: border-box; margin: 0; padding: 0; border-radius: 0.2rem; cursor: pointer; background: transparent;
+  border: 1px solid rgb(255 255 255 / 0.14); transition: border-color 0.15s, background 0.15s, box-shadow 0.15s;
 }
-.hotspot:hover, .hotspot:focus-visible { border-color: #f0a04b; background: rgb(240 160 75 / 0.18); outline: none; }
-.hotspot.active { border-color: #f0a04b; background: rgb(240 160 75 / 0.28); box-shadow: 0 0 0 3px rgb(240 160 75 / 0.35); }
+.hotspot.round, .hotspot.ring { border-radius: 50%; }
+.hotspot:hover, .hotspot:focus-visible { border: 2px solid #f0a04b; background: rgb(240 160 75 / 0.22); outline: none; }
+.hotspot.active { border: 2px solid #f0a04b; background: rgb(240 160 75 / 0.32); box-shadow: 0 0 0 2px rgb(240 160 75 / 0.4); }
+/* An outer knob lights up around its inner one, not over it. */
+.hotspot.ring:hover, .hotspot.ring:focus-visible { background: radial-gradient(closest-side, transparent 55%, rgb(240 160 75 / 0.4) 60%); }
+.hotspot.ring.active { background: radial-gradient(closest-side, transparent 55%, rgb(240 160 75 / 0.55) 60%); }
 .feature { margin: 1rem 0 1.5rem; padding: 1rem 1.2rem; border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 0 0.6rem 0.6rem 0; background: var(--surface); }
 .feature-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
 .feature-head h3 { margin: 0; }
