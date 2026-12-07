@@ -1,0 +1,72 @@
+{
+ "14:text": [
+  {
+   "start": 57,
+   "end": 72,
+   "text": "145 TUN MHz SEL",
+   "to": "menu/145"
+  }
+ ],
+ "19:items.1": [
+  {
+   "start": 432,
+   "end": 448,
+   "text": "066 A1A FRQ DISP",
+   "to": "menu/066"
+  }
+ ],
+ "23:items.0": [
+  {
+   "start": 116,
+   "end": 132,
+   "text": "143 TUN DIAL STP",
+   "to": "menu/143"
+  },
+  {
+   "start": 140,
+   "end": 155,
+   "text": "144 TUN CW FINE",
+   "to": "menu/144"
+  }
+ ],
+ "36:items.1": [
+  {
+   "start": 53,
+   "end": 69,
+   "text": "012 DISP BAR SEL",
+   "to": "menu/012"
+  }
+ ],
+ "48:items.0": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "008 DISP DIM MTR",
+   "to": "menu/008"
+  }
+ ],
+ "48:items.1": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "009 DISP DIM VFD",
+   "to": "menu/009"
+  }
+ ],
+ "48:items.2": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "010 DISP DIM OEL",
+   "to": "menu/010"
+  }
+ ],
+ "48:items.3": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "011 DISP DIM ELCD",
+   "to": "menu/011"
+  }
+ ]
+}

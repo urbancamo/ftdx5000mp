@@ -26,6 +26,8 @@ describe('menu items in the operating manual', () => {
     expect(to('“143 TUN DIAL STEP”')[0]![1]).toBe('menu/143');
     expect(to('“151 TUNE MY BAND”')[0]![1]).toBe('menu/151');
     expect(to('043 GENE T DIAL')[0]![1]).toBe('menu/043');
+    expect(to('“079 F3E MICGAIN”')[0]![1]).toBe('menu/079');
+    expect(to('“096 RTTY OUT LEVEL”')[0]![1]).toBe('menu/096');
   });
 
   it('follows the name where the printed number is wrong, and says so', () => {

@@ -1,0 +1,24 @@
+{
+ "6:items.0": [
+  {
+   "start": 156,
+   "end": 172,
+   "text": "051 A3E MIC GAIN",
+   "to": "menu/051"
+  }
+ ],
+ "6:items.1": [
+  {
+   "start": 256,
+   "end": 269,
+   "text": "018 DISP INDI",
+   "to": "menu/018"
+  },
+  {
+   "start": 346,
+   "end": 362,
+   "text": "017 DISP LVL IND",
+   "to": "menu/017"
+  }
+ ]
+}

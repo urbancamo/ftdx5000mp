@@ -1,0 +1,190 @@
+{
+ "10:text": [
+  {
+   "start": 123,
+   "end": 138,
+   "text": "002 AGC FST HLD",
+   "to": "menu/002"
+  },
+  {
+   "start": 142,
+   "end": 157,
+   "text": "004 AGC MID HLD",
+   "to": "menu/004"
+  },
+  {
+   "start": 165,
+   "end": 180,
+   "text": "006 AGC SLW HLD",
+   "to": "menu/006"
+  }
+ ],
+ "17:items.1": [
+  {
+   "start": 50,
+   "end": 66,
+   "text": "107 ROUT AGC SLP",
+   "to": "menu/107"
+  }
+ ],
+ "29:rows.0.1": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "047 A3E LCUT FRQ",
+   "to": "menu/047"
+  }
+ ],
+ "29:rows.1.1": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "048 A3E LCUT SLP",
+   "to": "menu/048"
+  }
+ ],
+ "29:rows.2.1": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "049 A3E HCUT FRQ",
+   "to": "menu/049"
+  }
+ ],
+ "29:rows.3.1": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "050 A3E HCUT SLP",
+   "to": "menu/050"
+  }
+ ],
+ "29:rows.4.1": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "053 A1A LCUT FRQ",
+   "to": "menu/053"
+  }
+ ],
+ "29:rows.5.1": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "054 A1A LCUT SLP",
+   "to": "menu/054"
+  }
+ ],
+ "29:rows.6.1": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "055 A1A HCUT FRQ",
+   "to": "menu/055"
+  }
+ ],
+ "29:rows.7.1": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "056 A1A HCUT SLP",
+   "to": "menu/056"
+  }
+ ],
+ "29:rows.8.1": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "075 F3E LCUT FRQ",
+   "to": "menu/075"
+  }
+ ],
+ "29:rows.9.1": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "076 F3E LCUT SLP",
+   "to": "menu/076"
+  }
+ ],
+ "29:rows.10.1": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "077 F3E HCUT FRQ",
+   "to": "menu/077"
+  }
+ ],
+ "29:rows.11.1": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "078 F3E HCUT SLP",
+   "to": "menu/078"
+  }
+ ],
+ "29:rows.12.1": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "089 RTTY LCUT FRQ",
+   "to": "menu/089"
+  }
+ ],
+ "29:rows.13.1": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "090 RTTY LCUT SLP",
+   "to": "menu/090"
+  }
+ ],
+ "29:rows.14.1": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "091 RTTY HCUT FRQ",
+   "to": "menu/091"
+  }
+ ],
+ "29:rows.15.1": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "092 RTTY HCUT SLP",
+   "to": "menu/092"
+  }
+ ],
+ "29:rows.16.1": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "099 A3J LCUT FRQ",
+   "to": "menu/099"
+  }
+ ],
+ "29:rows.17.1": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "100 A3J LCUT SLP",
+   "to": "menu/100"
+  }
+ ],
+ "29:rows.18.1": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "101 A3J HCUT FRQ",
+   "to": "menu/101"
+  }
+ ],
+ "29:rows.19.1": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "102 A3J HCUT SLP",
+   "to": "menu/102"
+  }
+ ]
+}

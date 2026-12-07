@@ -1,0 +1,120 @@
+{
+ "5:rows.0.0": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "069 DATA DATA IN",
+   "to": "menu/069"
+  }
+ ],
+ "5:rows.1.0": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "070 DATA DT GAIN",
+   "to": "menu/070"
+  }
+ ],
+ "5:rows.2.0": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "071 DATA DT OUT",
+   "to": "menu/071"
+  }
+ ],
+ "5:rows.3.0": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "072 DATA OUT LVL",
+   "to": "menu/072"
+  }
+ ],
+ "5:rows.4.0": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "073 DATA VOX DLY",
+   "to": "menu/073"
+  }
+ ],
+ "5:rows.5.0": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "074 DATA VOX GAIN",
+   "to": "menu/074"
+  }
+ ],
+ "5:rows.6.0": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "083 PKT LCUT FRQ",
+   "to": "menu/083"
+  }
+ ],
+ "5:rows.7.0": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "084 PKT LCUT SLP",
+   "to": "menu/084"
+  }
+ ],
+ "5:rows.8.0": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "085 PKT HCUT FRQ",
+   "to": "menu/085"
+  }
+ ],
+ "5:rows.9.0": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "086 PKT HCUT SLP",
+   "to": "menu/086"
+  }
+ ],
+ "5:rows.10.0": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "087 PKT PKT DISP",
+   "to": "menu/087"
+  }
+ ],
+ "5:rows.11.0": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "088 PKT PKT SFT",
+   "to": "menu/088"
+  }
+ ],
+ "8:items.0": [
+  {
+   "start": 119,
+   "end": 135,
+   "text": "072 DATA OUT LVL",
+   "to": "menu/072"
+  },
+  {
+   "start": 251,
+   "end": 267,
+   "text": "070 DATA DT GAIN",
+   "to": "menu/070"
+  }
+ ],
+ "14:text": [
+  {
+   "start": 36,
+   "end": 52,
+   "text": "175 TGEN VOX SEL",
+   "to": "menu/175"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "18:text": [
+  {
+   "start": 78,
+   "end": 91,
+   "text": "170 TGEN BAIS",
+   "to": "menu/170"
+  }
+ ],
+ "29:items.0": [
+  {
+   "start": 106,
+   "end": 123,
+   "text": "143 TUN DIAL STEP",
+   "to": "menu/143"
+  }
+ ],
+ "29:items.1": [
+  {
+   "start": 77,
+   "end": 93,
+   "text": "148 TUN AM D.LCK",
+   "to": "menu/148"
+  },
+  {
+   "start": 100,
+   "end": 116,
+   "text": "149 TUN FM D.LCK",
+   "to": "menu/149"
+  }
+ ]
+}

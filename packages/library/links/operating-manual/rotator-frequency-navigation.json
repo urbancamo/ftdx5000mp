@@ -1,0 +1,40 @@
+{
+ "6:items.0": [
+  {
+   "start": 101,
+   "end": 117,
+   "text": "014 DISP RTR STU",
+   "to": "menu/014"
+  }
+ ],
+ "6:items.1": [
+  {
+   "start": 169,
+   "end": 185,
+   "text": "015 DISP RTR ADJ",
+   "to": "menu/015"
+  }
+ ],
+ "18:text": [
+  {
+   "start": 92,
+   "end": 107,
+   "text": "145 TUN MHz SEL",
+   "to": "menu/145"
+  }
+ ],
+ "23:text": [
+  {
+   "start": 144,
+   "end": 159,
+   "text": "146 TUN AM STEP",
+   "to": "menu/146"
+  },
+  {
+   "start": 166,
+   "end": 181,
+   "text": "147 TUN FM STEP",
+   "to": "menu/147"
+  }
+ ]
+}

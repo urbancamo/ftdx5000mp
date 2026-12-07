@@ -8,7 +8,8 @@
     "./outline": "./src/outline.ts",
     "./publications": "./src/publications.ts",
     "./parts": "./src/parts.ts",
-    "./parts-data": "./src/parts.generated.ts"
+    "./parts-data": "./src/parts.generated.ts",
+    "./links": "./src/links.ts"
   },
   "types": "./src/index.ts",
   "scripts": {

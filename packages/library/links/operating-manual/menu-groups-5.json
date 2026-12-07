@@ -1,0 +1,107 @@
+{
+ "17:items.1": [
+  {
+   "start": 65,
+   "end": 81,
+   "text": "142 TUN DIAL STP",
+   "to": "menu/143",
+   "note": "The manual prints 142; the item with this name is 143 (site note)."
+  }
+ ],
+ "36:items.1": [
+  {
+   "start": 150,
+   "end": 166,
+   "text": "152 TAUD EQ1 LVL",
+   "to": "menu/153",
+   "note": "The manual prints 152; the item with this name is 153 (site note)."
+  },
+  {
+   "start": 173,
+   "end": 188,
+   "text": "153 TAUD EQ1 BW",
+   "to": "menu/154",
+   "note": "The manual prints 153; the item with this name is 154 (site note)."
+  }
+ ],
+ "43:items.1": [
+  {
+   "start": 152,
+   "end": 168,
+   "text": "155 TAUD EQ2 LVL",
+   "to": "menu/156",
+   "note": "The manual prints 155; the item with this name is 156 (site note)."
+  },
+  {
+   "start": 175,
+   "end": 190,
+   "text": "156 TAUD EQ2 BW",
+   "to": "menu/157",
+   "note": "The manual prints 156; the item with this name is 157 (site note)."
+  }
+ ],
+ "50:items.1": [
+  {
+   "start": 154,
+   "end": 170,
+   "text": "158 TAUD EQ3 LVL",
+   "to": "menu/159",
+   "note": "The manual prints 158; the item with this name is 159 (site note)."
+  },
+  {
+   "start": 177,
+   "end": 192,
+   "text": "159 TAUD EQ3 BW",
+   "to": "menu/160",
+   "note": "The manual prints 159; the item with this name is 160 (site note)."
+  }
+ ],
+ "57:items.1": [
+  {
+   "start": 150,
+   "end": 166,
+   "text": "161 TAUD PE1 LVL",
+   "to": "menu/162",
+   "note": "The manual prints 161; the item with this name is 162 (site note)."
+  },
+  {
+   "start": 173,
+   "end": 188,
+   "text": "162 TAUD PE1 BW",
+   "to": "menu/163",
+   "note": "The manual prints 162; the item with this name is 163 (site note)."
+  }
+ ],
+ "64:items.1": [
+  {
+   "start": 152,
+   "end": 168,
+   "text": "164 TAUD PE2 LVL",
+   "to": "menu/165",
+   "note": "The manual prints 164; the item with this name is 165 (site note)."
+  },
+  {
+   "start": 175,
+   "end": 190,
+   "text": "165 TAUD PE2 BW",
+   "to": "menu/166",
+   "note": "The manual prints 165; the item with this name is 166 (site note)."
+  }
+ ],
+ "71:items.1": [
+  {
+   "start": 154,
+   "end": 170,
+   "text": "167 TAUD PE3 LVL",
+   "to": "menu/168",
+   "note": "The manual prints 167; the item with this name is 168 (site note)."
+  },
+  {
+   "start": 177,
+   "end": 192,
+   "text": "168 TAUD PE3 BW",
+   "to": "menu/169",
+   "note": "The manual prints 168; the item with this name is 169 (site note)."
+  }
+ ]
+}

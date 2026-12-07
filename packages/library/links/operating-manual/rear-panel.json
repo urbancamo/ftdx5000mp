@@ -1,0 +1,26 @@
+{
+ "2:text": [
+  {
+   "start": 81,
+   "end": 96,
+   "text": "109 RGEN IF OUT",
+   "to": "menu/109"
+  }
+ ],
+ "36:text": [
+  {
+   "start": 189,
+   "end": 205,
+   "text": "173 TGEN ETX-GND",
+   "to": "menu/173"
+  }
+ ],
+ "46:text": [
+  {
+   "start": 270,
+   "end": 284,
+   "text": "059 A1A R-TYPE",
+   "to": "menu/059"
+  }
+ ]
+}

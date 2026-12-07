@@ -1,0 +1,42 @@
+{
+ "8:items.0": [
+  {
+   "start": 74,
+   "end": 90,
+   "text": "113 RDSP CNTR LV",
+   "to": "menu/113"
+  }
+ ],
+ "8:items.1": [
+  {
+   "start": 104,
+   "end": 120,
+   "text": "114 RDSP CNTR WI",
+   "to": "menu/114"
+  }
+ ],
+ "8:items.2": [
+  {
+   "start": 102,
+   "end": 117,
+   "text": "019 DISP SELECT",
+   "to": "menu/019"
+  }
+ ],
+ "23:text": [
+  {
+   "start": 102,
+   "end": 117,
+   "text": "019 DISP SELECT",
+   "to": "menu/019"
+  }
+ ],
+ "37:text": [
+  {
+   "start": 102,
+   "end": 117,
+   "text": "019 DISP SELECT",
+   "to": "menu/019"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "10:items.1": [
+  {
+   "start": 53,
+   "end": 69,
+   "text": "012 DISP BAR SEL",
+   "to": "menu/012"
+  }
+ ],
+ "24:items.0": [
+  {
+   "start": 100,
+   "end": 114,
+   "text": "038 GENE TRACK",
+   "to": "menu/038"
+  }
+ ],
+ "30:items.1": [
+  {
+   "start": 53,
+   "end": 69,
+   "text": "037 GENE Q SPLIT",
+   "to": "menu/037"
+  }
+ ]
+}

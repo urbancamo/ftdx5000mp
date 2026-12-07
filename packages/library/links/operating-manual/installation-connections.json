@@ -1,0 +1,24 @@
+{
+ "9:text": [
+  {
+   "start": 215,
+   "end": 229,
+   "text": "057 A1A F-TYPE",
+   "to": "menu/057"
+  },
+  {
+   "start": 447,
+   "end": 461,
+   "text": "059 A1A R-TYPE",
+   "to": "menu/059"
+  }
+ ],
+ "21:items.0": [
+  {
+   "start": 340,
+   "end": 356,
+   "text": "173 TGEN ETX-GND",
+   "to": "menu/173"
+  }
+ ]
+}

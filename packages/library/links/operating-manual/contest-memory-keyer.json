@@ -1,0 +1,112 @@
+{
+ "7:items.1": [
+  {
+   "start": 174,
+   "end": 189,
+   "text": "025 KEY CW MEM1",
+   "to": "menu/025"
+  },
+  {
+   "start": 190,
+   "end": 205,
+   "text": "026 KEY CW MEM2",
+   "to": "menu/026"
+  },
+  {
+   "start": 206,
+   "end": 221,
+   "text": "027 KEY CW MEM3",
+   "to": "menu/027"
+  },
+  {
+   "start": 222,
+   "end": 237,
+   "text": "028 KEY CW MEM4",
+   "to": "menu/028"
+  },
+  {
+   "start": 238,
+   "end": 253,
+   "text": "029 KEY CW MEM5",
+   "to": "menu/029"
+  }
+ ],
+ "17:items.1": [
+  {
+   "start": 75,
+   "end": 89,
+   "text": "057 A1A F-TYPE",
+   "to": "menu/057"
+  },
+  {
+   "start": 99,
+   "end": 113,
+   "text": "059 A1A R-TYPE",
+   "to": "menu/059"
+  }
+ ],
+ "23:items.0": [
+  {
+   "start": 135,
+   "end": 148,
+   "text": "063 A1A BK-IN",
+   "to": "menu/063"
+  }
+ ],
+ "26:text": [
+  {
+   "start": 343,
+   "end": 357,
+   "text": "022 KEY BEACON",
+   "to": "menu/022"
+  }
+ ],
+ "31:items.1": [
+  {
+   "start": 173,
+   "end": 188,
+   "text": "025 KEY CW MEM1",
+   "to": "menu/025"
+  },
+  {
+   "start": 189,
+   "end": 204,
+   "text": "026 KEY CW MEM2",
+   "to": "menu/026"
+  },
+  {
+   "start": 205,
+   "end": 220,
+   "text": "027 KEY CW MEM3",
+   "to": "menu/027"
+  },
+  {
+   "start": 221,
+   "end": 236,
+   "text": "028 KEY CW MEM4",
+   "to": "menu/028"
+  },
+  {
+   "start": 237,
+   "end": 252,
+   "text": "029 KEY CW MEM5",
+   "to": "menu/029"
+  }
+ ],
+ "50:items.0": [
+  {
+   "start": 142,
+   "end": 155,
+   "text": "063 A1A BK-IN",
+   "to": "menu/063"
+  }
+ ],
+ "55:items.1": [
+  {
+   "start": 53,
+   "end": 68,
+   "text": "024 KEY CONTEST",
+   "to": "menu/024"
+  }
+ ]
+}

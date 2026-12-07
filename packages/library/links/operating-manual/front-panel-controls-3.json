@@ -1,0 +1,72 @@
+{
+ "4:items.1": [
+  {
+   "start": 256,
+   "end": 269,
+   "text": "018 DISP INDI",
+   "to": "menu/018"
+  },
+  {
+   "start": 346,
+   "end": 362,
+   "text": "017 DISP LVL IND",
+   "to": "menu/017"
+  }
+ ],
+ "7:text": [
+  {
+   "start": 244,
+   "end": 257,
+   "text": "018 DISP INDI",
+   "to": "menu/018"
+  },
+  {
+   "start": 334,
+   "end": 350,
+   "text": "017 DISP LVL IND",
+   "to": "menu/017"
+  }
+ ],
+ "11:text": [
+  {
+   "start": 240,
+   "end": 253,
+   "text": "018 DISP INDI",
+   "to": "menu/018"
+  },
+  {
+   "start": 330,
+   "end": 346,
+   "text": "017 DISP LVL IND",
+   "to": "menu/017"
+  }
+ ],
+ "14:text": [
+  {
+   "start": 251,
+   "end": 264,
+   "text": "018 DISP INDI",
+   "to": "menu/018"
+  },
+  {
+   "start": 341,
+   "end": 357,
+   "text": "017 DISP LVL IND",
+   "to": "menu/017"
+  }
+ ],
+ "20:text": [
+  {
+   "start": 256,
+   "end": 269,
+   "text": "018 DISP INDI",
+   "to": "menu/018"
+  },
+  {
+   "start": 346,
+   "end": 362,
+   "text": "017 DISP LVL IND",
+   "to": "menu/017"
+  }
+ ]
+}

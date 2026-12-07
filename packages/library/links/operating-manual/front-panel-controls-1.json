@@ -1,0 +1,50 @@
+{
+ "6:text": [
+  {
+   "start": 77,
+   "end": 93,
+   "text": "035 GENE CAT IND",
+   "to": "menu/035"
+  }
+ ],
+ "11:text": [
+  {
+   "start": 343,
+   "end": 357,
+   "text": "057 A1A F-TYPE",
+   "to": "menu/057"
+  }
+ ],
+ "17:items.0": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "008 DISP DIM MTR",
+   "to": "menu/008"
+  }
+ ],
+ "17:items.1": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "009 DISP DIM VFD",
+   "to": "menu/009"
+  }
+ ],
+ "17:items.2": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "010 DISP DIM OEL",
+   "to": "menu/010"
+  }
+ ],
+ "17:items.3": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "011 DISP DIM ELCD",
+   "to": "menu/011"
+  }
+ ]
+}

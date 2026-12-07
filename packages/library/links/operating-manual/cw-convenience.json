@@ -1,0 +1,54 @@
+{
+ "8:items.1": [
+  {
+   "start": 137,
+   "end": 153,
+   "text": "012 DISP BAR SEL",
+   "to": "menu/012"
+  }
+ ],
+ "11:items.1": [
+  {
+   "start": 422,
+   "end": 438,
+   "text": "066 A1A FRQ DISP",
+   "to": "menu/066"
+  }
+ ],
+ "26:items.0": [
+  {
+   "start": 63,
+   "end": 76,
+   "text": "063 A1A BK-IN",
+   "to": "menu/063"
+  }
+ ],
+ "27:text": [
+  {
+   "start": 238,
+   "end": 251,
+   "text": "018 DISP INDI",
+   "to": "menu/018"
+  },
+  {
+   "start": 328,
+   "end": 344,
+   "text": "017 DISP LVL IND",
+   "to": "menu/017"
+  }
+ ],
+ "31:text": [
+  {
+   "start": 246,
+   "end": 259,
+   "text": "018 DISP INDI",
+   "to": "menu/018"
+  },
+  {
+   "start": 336,
+   "end": 352,
+   "text": "017 DISP LVL IND",
+   "to": "menu/017"
+  }
+ ]
+}

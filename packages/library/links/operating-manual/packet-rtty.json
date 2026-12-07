@@ -1,0 +1,220 @@
+{
+ "5:rows.0.0": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "069 DATA DATA IN",
+   "to": "menu/069"
+  }
+ ],
+ "5:rows.1.0": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "070 DATA DT GAIN",
+   "to": "menu/070"
+  }
+ ],
+ "5:rows.2.0": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "071 DATA DT OUT",
+   "to": "menu/071"
+  }
+ ],
+ "5:rows.3.0": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "072 DATA OUT LVL",
+   "to": "menu/072"
+  }
+ ],
+ "5:rows.4.0": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "073 DATA VOX DLY",
+   "to": "menu/073"
+  }
+ ],
+ "5:rows.5.0": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "074 DATA VOX GAIN",
+   "to": "menu/074"
+  }
+ ],
+ "5:rows.6.0": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "083 PKT LCUT FRQ",
+   "to": "menu/083"
+  }
+ ],
+ "5:rows.7.0": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "084 PKT LCUT SLP",
+   "to": "menu/084"
+  }
+ ],
+ "5:rows.8.0": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "085 PKT HCUT FRQ",
+   "to": "menu/085"
+  }
+ ],
+ "5:rows.9.0": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "086 PKT HCUT SLP",
+   "to": "menu/086"
+  }
+ ],
+ "5:rows.10.0": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "087 PKT PKT DISP",
+   "to": "menu/087"
+  }
+ ],
+ "5:rows.11.0": [
+  {
+   "start": 0,
+   "end": 15,
+   "text": "088 PKT PKT SFT",
+   "to": "menu/088"
+  }
+ ],
+ "10:items.0": [
+  {
+   "start": 119,
+   "end": 135,
+   "text": "072 DATA OUT LVL",
+   "to": "menu/072"
+  },
+  {
+   "start": 245,
+   "end": 261,
+   "text": "070 DATA DT GAIN",
+   "to": "menu/070"
+  }
+ ],
+ "18:rows.0.0": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "089 RTTY LCUT FRQ",
+   "to": "menu/089"
+  }
+ ],
+ "18:rows.1.0": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "090 RTTY LCUT SLP",
+   "to": "menu/090"
+  }
+ ],
+ "18:rows.2.0": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "091 RTTY HCUT FRQ",
+   "to": "menu/091"
+  }
+ ],
+ "18:rows.3.0": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "092 RTTY HCUT SLP",
+   "to": "menu/092"
+  }
+ ],
+ "18:rows.4.0": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "093 RTTY R PLRTY",
+   "to": "menu/093"
+  }
+ ],
+ "18:rows.5.0": [
+  {
+   "start": 0,
+   "end": 16,
+   "text": "094 RTTY T PLRTY",
+   "to": "menu/094"
+  }
+ ],
+ "18:rows.6.0": [
+  {
+   "start": 0,
+   "end": 17,
+   "text": "095 RTTY RTTY OUT",
+   "to": "menu/095"
+  }
+ ],
+ "18:rows.7.0": [
+  {
+   "start": 0,
+   "end": 18,
+   "text": "096 RTTY OUT LEVEL",
+   "to": "menu/096"
+  }
+ ],
+ "18:rows.8.0": [
+  {
+   "start": 0,
+   "end": 14,
+   "text": "097 RTTY SHIFT",
+   "to": "menu/097"
+  }
+ ],
+ "18:rows.9.0": [
+  {
+   "start": 0,
+   "end": 13,
+   "text": "098 RTTY TONE",
+   "to": "menu/098"
+  }
+ ],
+ "21:items.0": [
+  {
+   "start": 120,
+   "end": 134,
+   "text": "097 RTTY SHIFT",
+   "to": "menu/097"
+  },
+  {
+   "start": 295,
+   "end": 308,
+   "text": "098 RTTY TONE",
+   "to": "menu/098"
+  }
+ ],
+ "21:items.1": [
+  {
+   "start": 249,
+   "end": 265,
+   "text": "093 RTTY R PLRTY",
+   "to": "menu/093"
+  },
+  {
+   "start": 397,
+   "end": 413,
+   "text": "094 RTTY T PLRTY",
+   "to": "menu/094"
+  }
+ ]
+}

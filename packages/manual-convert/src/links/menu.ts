@@ -1,12 +1,14 @@
 // Menu items ("143 TUN DIAL STP"). Each has a heading of its own in the operating manual and a row in the menu list.
 // A mention is a number and a name; where the manual prints a number that does not belong to the name, the name is
 // followed and the reader is told.
-import { linkText, type Place, type RefFact } from '@ftdx5000/corpus';
+import { linkText, type Block, type Place, type RefFact } from '@ftdx5000/corpus';
 import type { ManualSection } from '@ftdx5000/library';
 import type { CatalogueEntry, Category, Found, Skipped } from './types.ts';
 
 /** Ways the manual spells a name that its item's heading and menu-list row do not. */
 export const SPELLINGS: Record<string, string[]> = {
+  '079': ['F3E MICGAIN'],
+  '096': ['RTTY OUT LEVEL'],
   '143': ['TUN DIAL STEP'],
   '151': ['TUNE MY BAND'],
   '170': ['TGEN BAIS'],
@@ -80,4 +82,10 @@ function find(text: string, items: CatalogueEntry[]): { found: Found[]; skipped:
   return { found, skipped };
 }
 
-export const menu: Category = { id: 'menu', entries, find };
+/** In the menu list, each row's number leads to that item. */
+function fixed(section: ManualSection, block: Block): { slot: string; to: string }[] {
+  if (!MENU_LIST_SECTIONS.includes(section.id) || block.type !== 'table' || plain(block.header[0] ?? '') !== 'No.') return [];
+  return block.rows.map((row, r) => ({ slot: `rows.${r}.0`, to: `menu/${plain(row[0]!)}` }));
+}
+
+export const menu: Category = { id: 'menu', entries, find, fixed };

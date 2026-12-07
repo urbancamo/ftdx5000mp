@@ -1,0 +1,424 @@
+{
+ "0:text": [
+  {
+   "start": 232,
+   "end": 247,
+   "text": "001 AGC FST DLY",
+   "to": "menu/001"
+  },
+  {
+   "start": 253,
+   "end": 269,
+   "text": "177 TGEN EMRGNCY",
+   "to": "menu/177"
+  }
+ ],
+ "9:rows.0.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "001",
+   "to": "menu/001"
+  }
+ ],
+ "9:rows.1.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "002",
+   "to": "menu/002"
+  }
+ ],
+ "9:rows.2.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "003",
+   "to": "menu/003"
+  }
+ ],
+ "9:rows.3.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "004",
+   "to": "menu/004"
+  }
+ ],
+ "9:rows.4.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "005",
+   "to": "menu/005"
+  }
+ ],
+ "9:rows.5.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "006",
+   "to": "menu/006"
+  }
+ ],
+ "9:rows.6.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "007",
+   "to": "menu/007"
+  }
+ ],
+ "9:rows.7.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "008",
+   "to": "menu/008"
+  }
+ ],
+ "9:rows.8.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "009",
+   "to": "menu/009"
+  }
+ ],
+ "9:rows.9.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "010",
+   "to": "menu/010"
+  }
+ ],
+ "9:rows.10.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "011",
+   "to": "menu/011"
+  }
+ ],
+ "9:rows.11.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "012",
+   "to": "menu/012"
+  }
+ ],
+ "9:rows.12.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "013",
+   "to": "menu/013"
+  }
+ ],
+ "9:rows.13.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "014",
+   "to": "menu/014"
+  }
+ ],
+ "9:rows.14.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "015",
+   "to": "menu/015"
+  }
+ ],
+ "9:rows.15.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "016",
+   "to": "menu/016"
+  }
+ ],
+ "9:rows.16.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "017",
+   "to": "menu/017"
+  }
+ ],
+ "9:rows.17.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "018",
+   "to": "menu/018"
+  }
+ ],
+ "9:rows.18.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "019",
+   "to": "menu/019"
+  }
+ ],
+ "9:rows.19.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "020",
+   "to": "menu/020"
+  }
+ ],
+ "9:rows.20.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "021",
+   "to": "menu/021"
+  }
+ ],
+ "9:rows.21.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "022",
+   "to": "menu/022"
+  }
+ ],
+ "9:rows.22.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "023",
+   "to": "menu/023"
+  }
+ ],
+ "9:rows.23.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "024",
+   "to": "menu/024"
+  }
+ ],
+ "9:rows.24.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "025",
+   "to": "menu/025"
+  }
+ ],
+ "9:rows.25.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "026",
+   "to": "menu/026"
+  }
+ ],
+ "9:rows.26.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "027",
+   "to": "menu/027"
+  }
+ ],
+ "9:rows.27.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "028",
+   "to": "menu/028"
+  }
+ ],
+ "9:rows.28.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "029",
+   "to": "menu/029"
+  }
+ ],
+ "9:rows.29.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "030",
+   "to": "menu/030"
+  }
+ ],
+ "9:rows.30.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "031",
+   "to": "menu/031"
+  }
+ ],
+ "9:rows.31.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "032",
+   "to": "menu/032"
+  }
+ ],
+ "9:rows.32.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "033",
+   "to": "menu/033"
+  }
+ ],
+ "9:rows.33.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "034",
+   "to": "menu/034"
+  }
+ ],
+ "9:rows.34.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "035",
+   "to": "menu/035"
+  }
+ ],
+ "9:rows.35.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "036",
+   "to": "menu/036"
+  }
+ ],
+ "9:rows.36.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "037",
+   "to": "menu/037"
+  }
+ ],
+ "9:rows.37.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "038",
+   "to": "menu/038"
+  }
+ ],
+ "9:rows.38.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "039",
+   "to": "menu/039"
+  }
+ ],
+ "9:rows.39.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "040",
+   "to": "menu/040"
+  }
+ ],
+ "9:rows.40.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "041",
+   "to": "menu/041"
+  }
+ ],
+ "9:rows.41.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "042",
+   "to": "menu/042"
+  }
+ ],
+ "9:rows.42.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "043",
+   "to": "menu/043"
+  }
+ ],
+ "9:rows.43.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "044",
+   "to": "menu/044"
+  }
+ ],
+ "9:rows.44.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "045",
+   "to": "menu/045"
+  }
+ ],
+ "9:rows.45.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "046",
+   "to": "menu/046"
+  }
+ ],
+ "9:rows.46.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "047",
+   "to": "menu/047"
+  }
+ ],
+ "9:rows.47.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "048",
+   "to": "menu/048"
+  }
+ ],
+ "9:rows.48.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "049",
+   "to": "menu/049"
+  }
+ ],
+ "9:rows.49.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "050",
+   "to": "menu/050"
+  }
+ ],
+ "9:rows.50.0": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "051",
+   "to": "menu/051"
+  }
+ ]
+}

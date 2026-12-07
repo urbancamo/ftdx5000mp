@@ -1,4 +1,4 @@
-import type { RefEntry } from '@ftdx5000/corpus';
+import type { Block, RefEntry } from '@ftdx5000/corpus';
 import type { ManualSection } from '@ftdx5000/library';
 
 /** An entry before the record has found where it is mentioned. */
@@ -13,4 +13,6 @@ export interface Category {
   entries(sections: ManualSection[]): CatalogueEntry[];
   /** `plain` is text as the reader sees it (`linkText`). */
   find(plain: string, entries: CatalogueEntry[]): { found: Found[]; skipped: Skipped[] };
+  /** Cells that are always linked, whatever the text around them: a list's own number for each of its rows. */
+  fixed?(section: ManualSection, block: Block): { slot: string; to: string }[];
 }

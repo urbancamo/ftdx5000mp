@@ -1,0 +1,124 @@
+// The link record: for every section of the operating manual, which characters of which text point at which entry.
+// The content is only read. The rules here are the same for every category: a missing link is better than a wrong one.
+import { linkText, parseInline, slotsOf, type Inline, type InlineNode, type LinkSpan, type Place, type RefEntry, type SectionLinks } from '@ftdx5000/corpus';
+import type { ManualSection } from '@ftdx5000/library';
+import type { Exception } from './exceptions.ts';
+import type { Category } from './types.ts';
+
+export interface LinkBuild {
+  entries: RefEntry[];
+  sections: Record<string, SectionLinks>;
+  /** One line per link, in reading order. */
+  report: string[];
+  /** What looked like a reference and was left alone, and why. */
+  skipped: string[];
+}
+
+/** The character ranges of the text's unbroken runs: a link can only be drawn inside one of them. */
+function leaves(src: Inline): [number, number][] {
+  const out: [number, number][] = [];
+  let at = 0;
+  const walk = (nodes: InlineNode[]) => {
+    for (const n of nodes) {
+      if ('children' in n) { walk(n.children); continue; }
+      const length = n.kind === 'br' ? 1 : n.text.length;
+      if (n.kind === 'text') out.push([at, at + length]);
+      at += length;
+    }
+  };
+  walk(parseInline(src));
+  return out;
+}
+
+export function buildLinks(sections: ManualSection[], categories: Category[], exceptions: Exception[]): LinkBuild {
+  const catalogue = categories.map((c) => ({ category: c, items: c.entries(sections) }));
+  const entries = new Map<string, RefEntry>(catalogue.flatMap((c) => c.items).map((e) => [e.key, { ...e, mentions: [] }]));
+  const used = new Set<Exception>();
+  const build: LinkBuild = { entries: [...entries.values()], sections: {}, report: [], skipped: [] };
+
+  for (const section of sections.filter((s) => s.collection === 'operating-manual')) {
+    const links: SectionLinks = {};
+    let anchor: string | null = null;
+    let heading: string | null = null;
+    let linked = new Set<string>(); // entries already linked under this heading
+
+    section.blocks.forEach((block, index) => {
+      if (block.type === 'heading') {
+        anchor = block.id;
+        heading = linkText(block.text);
+        linked = new Set();
+        return;
+      }
+      const where = `${section.id} p${block.page ?? '?'}`;
+      const place: Place = { section: section.id, anchor, heading, page: block.page };
+      const add = (slot: string, span: LinkSpan) => {
+        (links[`${index}:${slot}`] ??= []).push(span);
+        build.report.push(`${where} “${span.text}” -> ${span.to}${span.note ? ` (${span.note})` : ''}`);
+      };
+      const fixed = new Map(categories.flatMap((c) => c.fixed?.(section, block) ?? []).map((f) => [f.slot, f.to]));
+
+      for (const { slot, text } of slotsOf(block)) {
+        const plain = linkText(text);
+        const own = fixed.get(slot);
+        if (own !== undefined) {
+          if (entries.has(own)) add(slot, { start: 0, end: plain.length, text: plain, to: own });
+          continue;
+        }
+        const runs = leaves(text);
+        const found = catalogue.flatMap(({ category, items }) => {
+          const result = category.find(plain, items);
+          build.skipped.push(...result.skipped.map((s) => `${where} “${s.text}”: ${s.reason}`));
+          return result.found;
+        }).sort((a, b) => a.start - b.start);
+
+        let after = 0;
+        for (const f of found) {
+          if (f.start < after) continue; // overlaps an earlier match
+          after = f.end;
+          const words = plain.slice(f.start, f.end);
+          const exception = exceptions.find((x) => x.section === section.id && x.text === words);
+          if (exception) used.add(exception);
+          if (exception?.action === 'suppress') continue;
+          const to = exception ? exception.action.to : f.to;
+          const note = exception ? undefined : f.note;
+
+          const entry = entries.get(to);
+          if (!entry) { build.skipped.push(`${where} “${words}”: no entry ${to}`); continue; }
+          if (entry.home.anchor !== null && entry.home.section === section.id && entry.home.anchor === anchor) continue;
+          if (!runs.some(([a, b]) => f.start >= a && f.end <= b)) { build.skipped.push(`${where} “${words}”: split by formatting`); continue; }
+
+          if (!entry.mentions.some((m) => m.section === section.id && m.anchor === anchor)) entry.mentions.push(place);
+          if (linked.has(to)) continue;
+          linked.add(to);
+          add(slot, { start: f.start, end: f.end, text: words, to, ...(note ? { note } : {}) });
+        }
+      }
+    });
+    if (Object.keys(links).length) build.sections[section.id] = links;
+  }
+
+  const unused = exceptions.find((x) => !used.has(x));
+  if (unused) throw new Error(`exception matches nothing: ${unused.section} “${unused.text}”`);
+  return build;
+}
+
+/** Everything the build writes, by path under packages/library. Kept outside `content/`, where every JSON is a section. */
+export function generatedFiles(build: LinkBuild): Record<string, string> {
+  const ids = Object.keys(build.sections);
+  const lines = (values: unknown[]) => `[\n${values.map((v) => `  ${JSON.stringify(v)}`).join(',\n')}\n]\n`;
+  return {
+    'links/entries.json': lines(build.entries),
+    'links/report.txt': `${build.report.join('\n')}\n`,
+    ...Object.fromEntries(ids.map((id) => [`links/${id}.json`, `${JSON.stringify(build.sections[id], null, 1)}\n`])),
+    'src/links.generated.ts': [
+      '// Generated by packages/manual-convert/src/build-links.ts — do not edit.',
+      '// No import attributes: see the note on the outline\'s loaders in build-index.ts.',
+      "export const ENTRIES_LOADER = (): Promise<{ default: unknown }> => import('../links/entries.json');",
+      '',
+      'export const LINK_LOADERS: Record<string, () => Promise<{ default: unknown }>> = {',
+      ...ids.map((id) => `  '${id}': () => import('../links/${id}.json'),`),
+      '};',
+      '',
+    ].join('\n'),
+  };
+}

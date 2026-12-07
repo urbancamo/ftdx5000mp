@@ -1,0 +1,48 @@
+{
+ "12:text": [
+  {
+   "start": 66,
+   "end": 80,
+   "text": "020 DVS RX LVL",
+   "to": "menu/020"
+  }
+ ],
+ "16:text": [
+  {
+   "start": 74,
+   "end": 88,
+   "text": "021 DVS TX LVL",
+   "to": "menu/021"
+  }
+ ],
+ "22:text": [
+  {
+   "start": 256,
+   "end": 269,
+   "text": "018 DISP INDI",
+   "to": "menu/018"
+  },
+  {
+   "start": 346,
+   "end": 362,
+   "text": "017 DISP LVL IND",
+   "to": "menu/017"
+  }
+ ],
+ "25:items.0": [
+  {
+   "start": 195,
+   "end": 212,
+   "text": "176 TGEN ANTI VOX",
+   "to": "menu/176"
+  }
+ ],
+ "25:items.1": [
+  {
+   "start": 101,
+   "end": 117,
+   "text": "175 TGEN VOX SEL",
+   "to": "menu/175"
+  }
+ ]
+}

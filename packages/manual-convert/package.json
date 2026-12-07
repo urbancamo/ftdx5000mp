@@ -10,7 +10,8 @@
     "crop": "node src/crop.ts",
     "verify": "node src/verify.ts",
     "menu-table": "node src/menu-table.ts",
-    "build-index": "node src/build-index.ts"
+    "build-index": "node src/build-index.ts",
+    "build-links": "node src/build-links.ts"
   },
   "dependencies": {
     "@ftdx5000/corpus": "workspace:*",

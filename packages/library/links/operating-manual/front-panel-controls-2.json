@@ -1,0 +1,16 @@
+{
+ "23:text": [
+  {
+   "start": 277,
+   "end": 290,
+   "text": "018 DISP INDI",
+   "to": "menu/018"
+  },
+  {
+   "start": 367,
+   "end": 383,
+   "text": "017 DISP LVL IND",
+   "to": "menu/017"
+  }
+ ]
+}
