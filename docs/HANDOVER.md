@@ -1,6 +1,6 @@
 # Handover / working memory
 
-Last updated 2026-12-07, after the `v0.6.0` release. It records state that is not in the code, the commits or the
+Last updated 2026-12-07, after the `v0.6.1` release. It records state that is not in the code, the commits or the
 ignored `work/` folders. Update it or delete it once it is out of date.
 
 ## Where things stand
