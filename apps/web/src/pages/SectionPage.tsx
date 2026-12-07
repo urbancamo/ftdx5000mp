@@ -3,6 +3,7 @@ import { Link, Navigate, useLocation, useParams } from "react-router";
 import { citationTitle, infoById, outlineOf, publicationById, shortTitle } from "@ftdx5000/library/outline";
 import { BlockView } from "../library/Blocks";
 import { pageRange } from "../library/citation";
+import { linksOfBlock, useSectionLinks } from "../library/useLinks";
 import { useSection } from "../library/useSection";
 import { NotFoundPage } from "./NotFoundPage";
 
@@ -12,6 +13,7 @@ export function SectionPage() {
   const pub = publicationById(pubId);
   const info = infoById(`${pubId}/${slug}`);
   const section = useSection(`${pubId}/${slug}`);
+  const links = useSectionLinks(`${pubId}/${slug}`);
 
   useEffect(() => {
     if (info && pub) document.title = `${shortTitle(info)} · ${pub.shortTitle}`;
@@ -45,7 +47,7 @@ export function SectionPage() {
           Where this differs from <Link to={info.defersTo.url}>{info.defersTo.title}</Link>, go by that: it takes precedence over this section.
         </p>
       )}
-      {section ? section.blocks.map((b, j) => <BlockView key={j} block={b} base={base} />) : <p className="muted" aria-busy="true">Loading…</p>}
+      {section ? section.blocks.map((b, j) => <BlockView key={j} block={b} base={base} links={linksOfBlock(links, j)} />) : <p className="muted" aria-busy="true">Loading…</p>}
       <footer className="attribution">
         <p>
           Source: <a href={info.attribution.author.url} rel="noopener">{info.attribution.author.name}</a>, {citationTitle(pub)}, {pageRange(info.pages)}.

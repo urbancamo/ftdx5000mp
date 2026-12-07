@@ -113,6 +113,9 @@ a { color: var(--link); }
   font-size: 0.75rem; background: var(--surface-2); color: var(--muted); border: 1px solid var(--border); vertical-align: middle;
 }
 
+/* A name that leads to what the library holds about it: quieter than an ordinary link, so a list of them still reads. */
+a.ref { color: inherit; text-decoration: underline dotted currentColor 1px; text-underline-offset: 3px; }
+a.ref:hover, a.ref:focus-visible { color: var(--link); text-decoration-style: solid; }
 kbd.icon {
   display: inline-block; padding: 0 0.3rem; border-radius: 0.2rem; background: var(--icon-bg); color: var(--icon-fg);
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.8em; line-height: 1.4;
