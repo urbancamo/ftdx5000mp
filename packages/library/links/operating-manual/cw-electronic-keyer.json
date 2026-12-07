@@ -1,4 +1,13 @@
 {
+ "4:items.1": [
+  {
+   "start": 112,
+   "end": 119,
+   "text": "page 92",
+   "to": "page/92",
+   "href": "/library/operating-manual/cw-convenience#page-92"
+  }
+ ],
  "6:items.0": [
   {
    "start": 240,
@@ -11,6 +20,22 @@
    "end": 346,
    "text": "017 DISP LVL IND",
    "to": "menu/017"
+  },
+  {
+   "start": 352,
+   "end": 360,
+   "text": "page 122",
+   "to": "page/122",
+   "href": "/library/operating-manual/menu-groups-1#page-122"
+  }
+ ],
+ "8:items.1": [
+  {
+   "start": 309,
+   "end": 316,
+   "text": "page 93",
+   "to": "page/93",
+   "href": "/library/operating-manual/cw-convenience#page-93"
   }
  ],
  "11:text": [

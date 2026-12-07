@@ -1,10 +1,85 @@
 {
+ "1:items.0": [
+  {
+   "start": 46,
+   "end": 52,
+   "text": "page 9",
+   "to": "page/9",
+   "href": "/library/operating-manual/installation-antenna-coax-grounding#page-9"
+  }
+ ],
+ "1:items.1": [
+  {
+   "start": 62,
+   "end": 69,
+   "text": "page 10",
+   "to": "page/10",
+   "href": "/library/operating-manual/installation-connections#page-10"
+  }
+ ],
+ "1:items.2": [
+  {
+   "start": 51,
+   "end": 59,
+   "text": "pages 11",
+   "to": "page/11",
+   "href": "/library/operating-manual/installation-connections#page-11"
+  },
+  {
+   "start": 64,
+   "end": 66,
+   "text": "12",
+   "to": "page/12",
+   "href": "/library/operating-manual/installation-connections#page-12"
+  }
+ ],
+ "1:items.3": [
+  {
+   "start": 95,
+   "end": 103,
+   "text": "pages 13",
+   "to": "page/13",
+   "href": "/library/operating-manual/installation-connections#page-13"
+  },
+  {
+   "start": 108,
+   "end": 110,
+   "text": "14",
+   "to": "page/14",
+   "href": "/library/operating-manual/installation-connections#page-14"
+  }
+ ],
+ "1:items.4": [
+  {
+   "start": 141,
+   "end": 148,
+   "text": "page 21",
+   "to": "page/21",
+   "href": "/library/operating-manual/front-panel-controls-3#page-21"
+  }
+ ],
+ "1:items.5": [
+  {
+   "start": 88,
+   "end": 95,
+   "text": "page 20",
+   "to": "page/20",
+   "href": "/library/operating-manual/front-panel-controls-3#page-20"
+  }
+ ],
  "14:text": [
   {
    "start": 57,
    "end": 72,
    "text": "145 TUN MHz SEL",
    "to": "menu/145"
+  },
+  {
+   "start": 79,
+   "end": 87,
+   "text": "page 133",
+   "to": "page/133",
+   "href": "/library/operating-manual/menu-groups-5#page-133"
   }
  ],
  "19:items.1": [
@@ -13,6 +88,13 @@
    "end": 448,
    "text": "066 A1A FRQ DISP",
    "to": "menu/066"
+  },
+  {
+   "start": 464,
+   "end": 472,
+   "text": "page 127",
+   "to": "page/127",
+   "href": "/library/operating-manual/menu-groups-3#page-127"
   }
  ],
  "23:items.0": [
@@ -27,6 +109,38 @@
    "end": 155,
    "text": "144 TUN CW FINE",
    "to": "menu/144"
+  },
+  {
+   "start": 162,
+   "end": 170,
+   "text": "page 133",
+   "to": "page/133",
+   "href": "/library/operating-manual/menu-groups-5#page-133"
+  }
+ ],
+ "23:items.1": [
+  {
+   "start": 136,
+   "end": 143,
+   "text": "page 49",
+   "to": "page/49",
+   "href": "/library/operating-manual/rotator-frequency-navigation#page-49"
+  },
+  {
+   "start": 235,
+   "end": 242,
+   "text": "page 49",
+   "to": "page/49",
+   "href": "/library/operating-manual/rotator-frequency-navigation#page-49"
+  }
+ ],
+ "33:text": [
+  {
+   "start": 157,
+   "end": 164,
+   "text": "page 82",
+   "to": "page/82",
+   "href": "/library/operating-manual/split-operation#page-82"
   }
  ],
  "36:items.1": [

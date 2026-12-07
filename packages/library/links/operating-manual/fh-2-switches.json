@@ -1,0 +1,36 @@
+{
+ "1:items.0": [
+  {
+   "start": 133,
+   "end": 140,
+   "text": "page 80",
+   "to": "page/80",
+   "href": "/library/operating-manual/voice-memory-vox-monitor#page-80"
+  }
+ ],
+ "1:items.1": [
+  {
+   "start": 120,
+   "end": 128,
+   "text": "pages 94",
+   "to": "page/94",
+   "href": "/library/operating-manual/contest-memory-keyer#page-94"
+  },
+  {
+   "start": 133,
+   "end": 135,
+   "text": "96",
+   "to": "page/96",
+   "href": "/library/operating-manual/contest-memory-keyer#page-96"
+  }
+ ],
+ "1:items.2": [
+  {
+   "start": 65,
+   "end": 72,
+   "text": "page 45",
+   "to": "page/45",
+   "href": "/library/operating-manual/playback-my-bands-band-stack#page-45"
+  }
+ ]
+}

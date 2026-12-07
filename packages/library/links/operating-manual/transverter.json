@@ -34,5 +34,14 @@
    "text": "042 GENE TRV 50M",
    "to": "menu/042"
   }
+ ],
+ "10:items.1": [
+  {
+   "start": 77,
+   "end": 84,
+   "text": "page 46",
+   "to": "page/46",
+   "href": "/library/operating-manual/playback-my-bands-band-stack#page-46"
+  }
  ]
 }

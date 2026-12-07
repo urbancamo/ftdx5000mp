@@ -1,18 +1,48 @@
 {
+ "3:items.1": [
+  {
+   "start": 386,
+   "end": 393,
+   "text": "page 35",
+   "to": "page/35",
+   "href": "/library/operating-manual/rear-panel#page-35"
+  }
+ ],
  "6:text": [
   {
    "start": 77,
    "end": 93,
    "text": "035 GENE CAT IND",
    "to": "menu/035"
+  },
+  {
+   "start": 100,
+   "end": 108,
+   "text": "page 124",
+   "to": "page/124",
+   "href": "/library/operating-manual/menu-groups-2#page-124"
   }
  ],
  "11:text": [
+  {
+   "start": 165,
+   "end": 172,
+   "text": "page 15",
+   "to": "page/15",
+   "href": "/library/operating-manual/connector-pinouts#page-15"
+  },
   {
    "start": 343,
    "end": 357,
    "text": "057 A1A F-TYPE",
    "to": "menu/057"
+  },
+  {
+   "start": 364,
+   "end": 372,
+   "text": "page 126",
+   "to": "page/126",
+   "href": "/library/operating-manual/menu-groups-2#page-126"
   }
  ],
  "17:items.0": [

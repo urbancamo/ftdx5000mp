@@ -7,6 +7,33 @@
    "to": "menu/109"
   }
  ],
+ "9:text": [
+  {
+   "start": 194,
+   "end": 200,
+   "text": "page 9",
+   "to": "page/9",
+   "href": "/library/operating-manual/installation-antenna-coax-grounding#page-9"
+  }
+ ],
+ "17:text": [
+  {
+   "start": 173,
+   "end": 180,
+   "text": "page 15",
+   "to": "page/15",
+   "href": "/library/operating-manual/connector-pinouts#page-15"
+  }
+ ],
+ "20:text": [
+  {
+   "start": 96,
+   "end": 103,
+   "text": "page 15",
+   "to": "page/15",
+   "href": "/library/operating-manual/connector-pinouts#page-15"
+  }
+ ],
  "36:text": [
   {
    "start": 189,
@@ -16,6 +43,13 @@
   }
  ],
  "46:text": [
+  {
+   "start": 142,
+   "end": 149,
+   "text": "page 15",
+   "to": "page/15",
+   "href": "/library/operating-manual/connector-pinouts#page-15"
+  },
   {
    "start": 270,
    "end": 284,

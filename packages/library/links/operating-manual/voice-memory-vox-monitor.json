@@ -15,6 +15,15 @@
    "to": "menu/021"
   }
  ],
+ "19:items.0": [
+  {
+   "start": 58,
+   "end": 65,
+   "text": "page 70",
+   "to": "page/70",
+   "href": "/library/operating-manual/ssb-am-transmission#page-70"
+  }
+ ],
  "22:text": [
   {
    "start": 256,
@@ -27,6 +36,13 @@
    "end": 362,
    "text": "017 DISP LVL IND",
    "to": "menu/017"
+  },
+  {
+   "start": 368,
+   "end": 376,
+   "text": "page 122",
+   "to": "page/122",
+   "href": "/library/operating-manual/menu-groups-1#page-122"
   }
  ],
  "25:items.0": [

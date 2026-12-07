@@ -79,13 +79,22 @@ export function buildLinks(sections: ManualSection[], categories: Category[], ex
           const exception = exceptions.find((x) => x.section === section.id && x.text === words);
           if (exception) used.add(exception);
           if (exception?.action === 'suppress') continue;
+          const whole = runs.some(([a, b]) => f.start >= a && f.end <= b);
+
+          // A direct link has nothing to gather: no entry, no mention, and every one is linked.
+          if (f.href !== undefined) {
+            if (exception) throw new Error(`exception cannot redirect ${section.id} “${words}”`);
+            if (!whole) { build.skipped.push(`${where} “${words}”: split by formatting`); continue; }
+            add(slot, { start: f.start, end: f.end, text: words, to: f.to, href: f.href });
+            continue;
+          }
           const to = exception ? exception.action.to : f.to;
           const note = exception ? undefined : f.note;
 
           const entry = entries.get(to);
           if (!entry) { build.skipped.push(`${where} “${words}”: no entry ${to}`); continue; }
           if (entry.home.anchor !== null && entry.home.section === section.id && entry.home.anchor === anchor) continue;
-          if (!runs.some(([a, b]) => f.start >= a && f.end <= b)) { build.skipped.push(`${where} “${words}”: split by formatting`); continue; }
+          if (!whole) { build.skipped.push(`${where} “${words}”: split by formatting`); continue; }
 
           if (!entry.mentions.some((m) => m.section === section.id && m.anchor === anchor)) entry.mentions.push(place);
           if (linked.has(to)) continue;

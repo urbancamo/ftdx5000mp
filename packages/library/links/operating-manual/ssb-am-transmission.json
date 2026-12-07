@@ -19,6 +19,31 @@
    "end": 362,
    "text": "017 DISP LVL IND",
    "to": "menu/017"
+  },
+  {
+   "start": 368,
+   "end": 376,
+   "text": "page 122",
+   "to": "page/122",
+   "href": "/library/operating-manual/menu-groups-1#page-122"
+  }
+ ],
+ "8:items.1": [
+  {
+   "start": 630,
+   "end": 638,
+   "text": "page 122",
+   "to": "page/122",
+   "href": "/library/operating-manual/menu-groups-1#page-122"
+  }
+ ],
+ "8:items.4": [
+  {
+   "start": 620,
+   "end": 627,
+   "text": "page 81",
+   "to": "page/81",
+   "href": "/library/operating-manual/voice-memory-vox-monitor#page-81"
   }
  ]
 }

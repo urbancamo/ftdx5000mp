@@ -5,13 +5,13 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { LIBRARY } from '@ftdx5000/library';
 import { EXCEPTIONS } from './links/exceptions.ts';
-import { menu } from './links/menu.ts';
+import { categoriesFor } from './links/categories.ts';
 import { buildLinks, generatedFiles } from './links/record.ts';
 
 const root = fileURLToPath(new URL('../../library/', import.meta.url));
 const read = (path: string) => (existsSync(join(root, path)) ? readFileSync(join(root, path), 'utf8') : '');
 
-const build = buildLinks(LIBRARY, [menu], EXCEPTIONS);
+const build = buildLinks(LIBRARY, categoriesFor(LIBRARY), EXCEPTIONS);
 const files = generatedFiles(build);
 const before = read('links/report.txt').split('\n').filter(Boolean);
 

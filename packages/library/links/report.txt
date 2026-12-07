@@ -1,45 +1,85 @@
 operating-manual/installation-connections p12 “057 A1A F-TYPE” -> menu/057
 operating-manual/installation-connections p12 “059 A1A R-TYPE” -> menu/059
 operating-manual/installation-connections p14 “173 TGEN ETX-GND” -> menu/173
+operating-manual/front-panel-controls-1 p16 “page 35” -> page/35
 operating-manual/front-panel-controls-1 p16 “035 GENE CAT IND” -> menu/035
+operating-manual/front-panel-controls-1 p16 “page 124” -> page/124
+operating-manual/front-panel-controls-1 p16 “page 15” -> page/15
 operating-manual/front-panel-controls-1 p16 “057 A1A F-TYPE” -> menu/057
+operating-manual/front-panel-controls-1 p16 “page 126” -> page/126
 operating-manual/front-panel-controls-1 p17 “008 DISP DIM MTR” -> menu/008
 operating-manual/front-panel-controls-1 p17 “009 DISP DIM VFD” -> menu/009
 operating-manual/front-panel-controls-1 p17 “010 DISP DIM OEL” -> menu/010
 operating-manual/front-panel-controls-1 p17 “011 DISP DIM ELCD” -> menu/011
 operating-manual/front-panel-controls-2 p19 “018 DISP INDI” -> menu/018
 operating-manual/front-panel-controls-2 p19 “017 DISP LVL IND” -> menu/017
+operating-manual/front-panel-controls-2 p19 “page 122” -> page/122
 operating-manual/front-panel-controls-3 p20 “018 DISP INDI” -> menu/018
 operating-manual/front-panel-controls-3 p20 “017 DISP LVL IND” -> menu/017
+operating-manual/front-panel-controls-3 p20 “page 122” -> page/122
 operating-manual/front-panel-controls-3 p20 “018 DISP INDI” -> menu/018
 operating-manual/front-panel-controls-3 p20 “017 DISP LVL IND” -> menu/017
+operating-manual/front-panel-controls-3 p20 “page 122” -> page/122
 operating-manual/front-panel-controls-3 p21 “018 DISP INDI” -> menu/018
 operating-manual/front-panel-controls-3 p21 “017 DISP LVL IND” -> menu/017
+operating-manual/front-panel-controls-3 p21 “page 122” -> page/122
 operating-manual/front-panel-controls-3 p21 “018 DISP INDI” -> menu/018
 operating-manual/front-panel-controls-3 p21 “017 DISP LVL IND” -> menu/017
+operating-manual/front-panel-controls-3 p21 “page 122” -> page/122
 operating-manual/front-panel-controls-3 p21 “018 DISP INDI” -> menu/018
 operating-manual/front-panel-controls-3 p21 “017 DISP LVL IND” -> menu/017
+operating-manual/front-panel-controls-3 p21 “page 122” -> page/122
 operating-manual/front-panel-controls-4 p23 “170 TGEN BAIS” -> menu/170
+operating-manual/front-panel-controls-4 p23 “page 136” -> page/136
 operating-manual/front-panel-controls-4 p23 “143 TUN DIAL STEP” -> menu/143
 operating-manual/front-panel-controls-4 p23 “148 TUN AM D.LCK” -> menu/148
 operating-manual/front-panel-controls-4 p23 “149 TUN FM D.LCK” -> menu/149
+operating-manual/front-panel-controls-5 p24 “page 102” -> page/102
+operating-manual/front-panel-controls-5 p24 “page 116” -> page/116
 operating-manual/front-panel-controls-5 p25 “018 DISP INDI” -> menu/018
+operating-manual/front-panel-controls-5 p25 “page 122” -> page/122
 operating-manual/front-panel-controls-5 p25 “018 DISP INDI” -> menu/018
+operating-manual/front-panel-controls-5 p25 “page 122” -> page/122
 operating-manual/rear-panel p33 “109 RGEN IF OUT” -> menu/109
+operating-manual/rear-panel p33 “page 9” -> page/9
+operating-manual/rear-panel p33 “page 15” -> page/15
+operating-manual/rear-panel p34 “page 15” -> page/15
 operating-manual/rear-panel p34 “173 TGEN ETX-GND” -> menu/173
+operating-manual/rear-panel p35 “page 15” -> page/15
 operating-manual/rear-panel p35 “059 A1A R-TYPE” -> menu/059
+operating-manual/fh-2-switches p36 “page 80” -> page/80
+operating-manual/fh-2-switches p36 “pages 94” -> page/94
+operating-manual/fh-2-switches p36 “96” -> page/96
+operating-manual/fh-2-switches p36 “page 45” -> page/45
+operating-manual/basic-operation p37 “page 9” -> page/9
+operating-manual/basic-operation p37 “page 10” -> page/10
+operating-manual/basic-operation p37 “pages 11” -> page/11
+operating-manual/basic-operation p37 “12” -> page/12
+operating-manual/basic-operation p37 “pages 13” -> page/13
+operating-manual/basic-operation p37 “14” -> page/14
+operating-manual/basic-operation p37 “page 21” -> page/21
+operating-manual/basic-operation p37 “page 20” -> page/20
 operating-manual/basic-operation p39 “145 TUN MHz SEL” -> menu/145
+operating-manual/basic-operation p39 “page 133” -> page/133
 operating-manual/basic-operation p39 “066 A1A FRQ DISP” -> menu/066
+operating-manual/basic-operation p39 “page 127” -> page/127
 operating-manual/basic-operation p39 “143 TUN DIAL STP” -> menu/143
 operating-manual/basic-operation p39 “144 TUN CW FINE” -> menu/144
+operating-manual/basic-operation p39 “page 133” -> page/133
+operating-manual/basic-operation p39 “page 49” -> page/49
+operating-manual/basic-operation p39 “page 49” -> page/49
+operating-manual/basic-operation p40 “page 82” -> page/82
 operating-manual/basic-operation p40 “012 DISP BAR SEL” -> menu/012
 operating-manual/basic-operation p41 “008 DISP DIM MTR” -> menu/008
 operating-manual/basic-operation p41 “009 DISP DIM VFD” -> menu/009
 operating-manual/basic-operation p41 “010 DISP DIM OEL” -> menu/010
 operating-manual/basic-operation p41 “011 DISP DIM ELCD” -> menu/011
 operating-manual/dual-receive p42 “108 ROUT HEADPHN” -> menu/108
+operating-manual/dual-receive p42 “page 130” -> page/130
 operating-manual/dual-receive p42 “066 A1A FRQ DISP” -> menu/066
+operating-manual/dual-receive p42 “page 127” -> page/127
 operating-manual/dual-receive p43 “108 ROUT HEADPHN” -> menu/108
+operating-manual/dual-receive p43 “page 84” -> page/84
 operating-manual/dual-receive p43 “038 GENE TRACK” -> menu/038
 operating-manual/dual-receive p43 “108 ROUT HEADPHN” -> menu/108
 operating-manual/dual-receive p44 “108 ROUT HEADPHN” -> menu/108
@@ -47,18 +87,26 @@ operating-manual/playback-my-bands-band-stack p46 “151 TUN MY BAND” -> menu/
 operating-manual/rotator-frequency-navigation p48 “014 DISP RTR STU” -> menu/014
 operating-manual/rotator-frequency-navigation p48 “015 DISP RTR ADJ” -> menu/015
 operating-manual/rotator-frequency-navigation p49 “145 TUN MHz SEL” -> menu/145
+operating-manual/rotator-frequency-navigation p49 “page 133” -> page/133
 operating-manual/rotator-frequency-navigation p49 “146 TUN AM STEP” -> menu/146
 operating-manual/rotator-frequency-navigation p49 “147 TUN FM STEP” -> menu/147
 operating-manual/vrf-roofing-filters p55 “019 DISP SELECT” -> menu/019
+operating-manual/vrf-roofing-filters p55 “page 122” -> page/122
 operating-manual/contour-shift-width p58 “113 RDSP CNTR LV” -> menu/113
 operating-manual/contour-shift-width p58 “114 RDSP CNTR WI” -> menu/114
 operating-manual/contour-shift-width p58 “019 DISP SELECT” -> menu/019
+operating-manual/contour-shift-width p58 “page 122” -> page/122
 operating-manual/contour-shift-width p60 “019 DISP SELECT” -> menu/019
+operating-manual/contour-shift-width p60 “page 122” -> page/122
 operating-manual/contour-shift-width p61 “019 DISP SELECT” -> menu/019
+operating-manual/contour-shift-width p61 “page 122” -> page/122
 operating-manual/notch-dnr-dnf-nar-nb p63 “115 RDSP NOTCH WI” -> menu/115
 operating-manual/notch-dnr-dnf-nar-nb p63 “019 DISP SELECT” -> menu/019
+operating-manual/notch-dnr-dnf-nar-nb p63 “page 122” -> page/122
 operating-manual/notch-dnr-dnf-nar-nb p64 “019 DISP SELECT” -> menu/019
+operating-manual/notch-dnr-dnf-nar-nb p64 “page 122” -> page/122
 operating-manual/notch-dnr-dnf-nar-nb p65 “019 DISP SELECT” -> menu/019
+operating-manual/notch-dnr-dnf-nar-nb p65 “page 122” -> page/122
 operating-manual/agc-mute-audio-filter p67 “002 AGC FST HLD” -> menu/002
 operating-manual/agc-mute-audio-filter p67 “004 AGC MID HLD” -> menu/004
 operating-manual/agc-mute-audio-filter p67 “006 AGC SLW HLD” -> menu/006
@@ -86,6 +134,10 @@ operating-manual/agc-mute-audio-filter p69 “102 A3J HCUT SLP” -> menu/102
 operating-manual/ssb-am-transmission p70 “051 A3E MIC GAIN” -> menu/051
 operating-manual/ssb-am-transmission p70 “018 DISP INDI” -> menu/018
 operating-manual/ssb-am-transmission p70 “017 DISP LVL IND” -> menu/017
+operating-manual/ssb-am-transmission p70 “page 122” -> page/122
+operating-manual/ssb-am-transmission p71 “page 122” -> page/122
+operating-manual/ssb-am-transmission p71 “page 81” -> page/81
+operating-manual/mic-equalizer-speech-processor p75 “page 70” -> page/70
 operating-manual/mic-equalizer-speech-processor p75 “152 TAUD EQ1 FRQ” -> menu/152
 operating-manual/mic-equalizer-speech-processor p75 “155 TAUD EQ2 FRQ” -> menu/155
 operating-manual/mic-equalizer-speech-processor p75 “158 TAUD EQ3 FRQ” -> menu/158
@@ -104,25 +156,35 @@ operating-manual/mic-equalizer-speech-processor p75 “168 TAUD PE3 LVL” -> me
 operating-manual/mic-equalizer-speech-processor p75 “163 TAUD PE1 BW” -> menu/163
 operating-manual/mic-equalizer-speech-processor p75 “166 TAUD PE2 BW” -> menu/166
 operating-manual/mic-equalizer-speech-processor p75 “169 TAUD PE3 BW” -> menu/169
+operating-manual/mic-equalizer-speech-processor p76 “page 70” -> page/70
 operating-manual/mic-equalizer-speech-processor p76 “161 TAUD PE1 FRQ” -> menu/161
 operating-manual/mic-equalizer-speech-processor p76 “164 TAUD PE2 FRQ” -> menu/164
 operating-manual/mic-equalizer-speech-processor p76 “167 TAUD PE3 FRQ” -> menu/167
 operating-manual/mic-equalizer-speech-processor p76 “018 DISP INDI” -> menu/018
 operating-manual/mic-equalizer-speech-processor p76 “017 DISP LVL IND” -> menu/017
+operating-manual/mic-equalizer-speech-processor p76 “page 122” -> page/122
 operating-manual/ssb-bandwidth-class-a p77 “104 A3J TX BPF” -> menu/104
 operating-manual/ssb-bandwidth-class-a p78 “170 TGEN BIAS” -> menu/170
 operating-manual/voice-memory-vox-monitor p80 “020 DVS RX LVL” -> menu/020
 operating-manual/voice-memory-vox-monitor p80 “021 DVS TX LVL” -> menu/021
+operating-manual/voice-memory-vox-monitor p81 “page 70” -> page/70
 operating-manual/voice-memory-vox-monitor p81 “018 DISP INDI” -> menu/018
 operating-manual/voice-memory-vox-monitor p81 “017 DISP LVL IND” -> menu/017
+operating-manual/voice-memory-vox-monitor p81 “page 122” -> page/122
 operating-manual/voice-memory-vox-monitor p81 “176 TGEN ANTI VOX” -> menu/176
 operating-manual/voice-memory-vox-monitor p81 “175 TGEN VOX SEL” -> menu/175
 operating-manual/split-operation p82 “012 DISP BAR SEL” -> menu/012
+operating-manual/split-operation p83 “page 85” -> page/85
 operating-manual/split-operation p84 “038 GENE TRACK” -> menu/038
 operating-manual/split-operation p85 “037 GENE Q SPLIT” -> menu/037
+operating-manual/cw-straight-key p86 “page 92” -> page/92
+operating-manual/cw-straight-key p86 “page 93” -> page/93
 operating-manual/cw-straight-key p86 “063 A1A BK-IN” -> menu/063
+operating-manual/cw-electronic-keyer p88 “page 92” -> page/92
 operating-manual/cw-electronic-keyer p88 “018 DISP INDI” -> menu/018
 operating-manual/cw-electronic-keyer p88 “017 DISP LVL IND” -> menu/017
+operating-manual/cw-electronic-keyer p88 “page 122” -> page/122
+operating-manual/cw-electronic-keyer p89 “page 93” -> page/93
 operating-manual/cw-electronic-keyer p89 “063 A1A BK-IN” -> menu/063
 operating-manual/cw-keyer-weight-mode p90 “065 A1A WEIGHT” -> menu/065
 operating-manual/cw-keyer-weight-mode p90 “057 A1A F-TYPE” -> menu/057
@@ -132,8 +194,10 @@ operating-manual/cw-convenience p91 “066 A1A FRQ DISP” -> menu/066
 operating-manual/cw-convenience p93 “063 A1A BK-IN” -> menu/063
 operating-manual/cw-convenience p93 “018 DISP INDI” -> menu/018
 operating-manual/cw-convenience p93 “017 DISP LVL IND” -> menu/017
+operating-manual/cw-convenience p93 “page 122” -> page/122
 operating-manual/cw-convenience p93 “018 DISP INDI” -> menu/018
 operating-manual/cw-convenience p93 “017 DISP LVL IND” -> menu/017
+operating-manual/cw-convenience p93 “page 122” -> page/122
 operating-manual/contest-memory-keyer p94 “025 KEY CW MEM1” -> menu/025
 operating-manual/contest-memory-keyer p94 “026 KEY CW MEM2” -> menu/026
 operating-manual/contest-memory-keyer p94 “027 KEY CW MEM3” -> menu/027
@@ -153,12 +217,16 @@ operating-manual/contest-memory-keyer p97 “024 KEY CONTEST” -> menu/024
 operating-manual/fm-mode p98 “079 F3E MICGAIN” -> menu/079
 operating-manual/fm-mode p99 “081 F3E 28 RPT” -> menu/081
 operating-manual/fm-mode p99 “082 F3E 50 RPT” -> menu/082
+operating-manual/memory-regular p102 “page 105” -> page/105
 operating-manual/memory-groups p105 “036 GENE MEM GRP” -> menu/036
 operating-manual/alaska-emergency p106 “177 TGEN EMRGNCY” -> menu/177
 operating-manual/scanning-pms p107 “045 GENE SCN RSM” -> menu/045
+operating-manual/scanning-pms p107 “page 125” -> page/125
 operating-manual/scanning-pms p107 “044 GENE MIC SCN” -> menu/044
 operating-manual/scanning-pms p108 “045 GENE SCN RSM” -> menu/045
+operating-manual/scanning-pms p108 “page 125” -> page/125
 operating-manual/scanning-pms p108 “044 GENE MIC SCN” -> menu/044
+operating-manual/scanning-pms p109 “page 102” -> page/102
 operating-manual/packet-rtty p110 “069 DATA DATA IN” -> menu/069
 operating-manual/packet-rtty p110 “070 DATA DT GAIN” -> menu/070
 operating-manual/packet-rtty p110 “071 DATA DT OUT” -> menu/071
@@ -207,6 +275,7 @@ operating-manual/transverter p114 “173 TGEN ETX-GND” -> menu/173
 operating-manual/transverter p114 “040 GENE TRV 14M” -> menu/040
 operating-manual/transverter p114 “041 GENE TRV 28M” -> menu/041
 operating-manual/transverter p114 “042 GENE TRV 50M” -> menu/042
+operating-manual/transverter p115 “page 46” -> page/46
 operating-manual/menu-mode-using p116 “001 AGC FST DLY” -> menu/001
 operating-manual/menu-mode-using p116 “177 TGEN EMRGNCY” -> menu/177
 operating-manual/menu-mode-using p117 “001” -> menu/001

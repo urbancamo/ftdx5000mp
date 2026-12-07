@@ -4,7 +4,8 @@ import type { ManualSection } from '@ftdx5000/library';
 /** An entry before the record has found where it is mentioned. */
 export type CatalogueEntry = Omit<RefEntry, 'mentions'>;
 
-export interface Found { start: number; end: number; to: string; note?: string }
+/** `href` makes a direct link, which needs no entry. */
+export interface Found { start: number; end: number; to: string; note?: string; href?: string }
 export interface Skipped { text: string; reason: string }
 
 /** One kind of thing that can be linked. A new kind is a new Category; the record builder does not change. */

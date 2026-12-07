@@ -5,6 +5,13 @@
    "end": 140,
    "text": "045 GENE SCN RSM",
    "to": "menu/045"
+  },
+  {
+   "start": 326,
+   "end": 334,
+   "text": "page 125",
+   "to": "page/125",
+   "href": "/library/operating-manual/menu-groups-2#page-125"
   }
  ],
  "10:text": [
@@ -21,6 +28,13 @@
    "end": 121,
    "text": "045 GENE SCN RSM",
    "to": "menu/045"
+  },
+  {
+   "start": 307,
+   "end": 315,
+   "text": "page 125",
+   "to": "page/125",
+   "href": "/library/operating-manual/menu-groups-2#page-125"
   }
  ],
  "15:text": [
@@ -29,6 +43,15 @@
    "end": 203,
    "text": "044 GENE MIC SCN",
    "to": "menu/044"
+  }
+ ],
+ "18:items.0": [
+  {
+   "start": 184,
+   "end": 192,
+   "text": "page 102",
+   "to": "page/102",
+   "href": "/library/operating-manual/memory-regular#page-102"
   }
  ]
 }

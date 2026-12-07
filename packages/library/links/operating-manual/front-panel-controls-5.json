@@ -1,10 +1,35 @@
 {
+ "10:text": [
+  {
+   "start": 213,
+   "end": 221,
+   "text": "page 102",
+   "to": "page/102",
+   "href": "/library/operating-manual/memory-regular#page-102"
+  }
+ ],
+ "12:text": [
+  {
+   "start": 168,
+   "end": 176,
+   "text": "page 116",
+   "to": "page/116",
+   "href": "/library/operating-manual/menu-mode-using#page-116"
+  }
+ ],
  "18:text": [
   {
    "start": 272,
    "end": 285,
    "text": "018 DISP INDI",
    "to": "menu/018"
+  },
+  {
+   "start": 292,
+   "end": 300,
+   "text": "page 122",
+   "to": "page/122",
+   "href": "/library/operating-manual/menu-groups-1#page-122"
   }
  ],
  "21:text": [
@@ -13,6 +38,13 @@
    "end": 242,
    "text": "018 DISP INDI",
    "to": "menu/018"
+  },
+  {
+   "start": 249,
+   "end": 257,
+   "text": "page 122",
+   "to": "page/122",
+   "href": "/library/operating-manual/menu-groups-1#page-122"
   }
  ]
 }

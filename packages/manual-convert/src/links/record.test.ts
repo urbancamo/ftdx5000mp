@@ -2,6 +2,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { linkText, slotsOf, type Block } from '@ftdx5000/corpus';
 import { LIBRARY, type ManualSection } from '@ftdx5000/library';
 import { EXCEPTIONS } from './exceptions.ts';
+import { categoriesFor } from './categories.ts';
 import { menu } from './menu.ts';
 import { buildLinks, generatedFiles } from './record.ts';
 
@@ -15,7 +16,8 @@ const section = (slug: string, blocks: Block[]): ManualSection => ({
 const items = section('items', [heading('menu-143', '**143 TUN DIAL STP**'), p('Steps for “143 TUN DIAL STP”.')]);
 const spans = (build: ReturnType<typeof buildLinks>, id: string) => Object.values(build.sections[id] ?? {}).flat();
 
-const build = buildLinks(LIBRARY, [menu], EXCEPTIONS);
+const build = buildLinks(LIBRARY, categoriesFor(LIBRARY), EXCEPTIONS);
+const all = Object.values(build.sections).flatMap((s) => Object.values(s).flat());
 
 describe('the link record', () => {
   it('links the first mention under each heading only', () => {
@@ -66,13 +68,46 @@ describe('the link record', () => {
         const text = slotsOf(s.blocks[index]!).find((x) => x.slot === slot)!.text;
         for (const span of list) {
           expect(linkText(text).slice(span.start, span.end)).toBe(span.text);
-          expect(keys).toContain(span.to);
+          if (!span.href) expect(keys).toContain(span.to);
         }
       }
     }
     for (const e of build.entries) {
       expect(LIBRARY.find((s) => s.id === e.home.section)!.blocks.some((b) => b.type === 'heading' && b.id === e.home.anchor)).toBe(true);
     }
+  });
+
+  it('links every page reference, repeats included', () => {
+    expect(all.filter((s) => s.to.startsWith('page/'))).toHaveLength(69);
+    expect(all.filter((s) => s.to.startsWith('menu/'))).toHaveLength(402);
+  });
+
+  it('suppresses a page reference by exception, but will not redirect one', () => {
+    const text = section('text', [p('See page 122.')]);
+    const pages = categoriesFor(LIBRARY);
+    const quiet = buildLinks([items, text], pages, [{ section: text.id, text: 'page 122', action: 'suppress', reason: 'x' }]);
+    expect(quiet.sections).toEqual({});
+    expect(() => buildLinks([items, text], pages, [{ section: text.id, text: 'page 122', action: { to: 'menu/143' }, reason: 'x' }]))
+      .toThrow(/cannot redirect/);
+  });
+
+  it('agrees with where the menu items beside the references are described', () => {
+    // An independent check of the page destinations: a reference that follows a menu item names that item's page.
+    const home = new Map(build.entries.map((e) => [e.key, e.home.page]));
+    let checked = 0;
+    for (const [id, links] of Object.entries(build.sections)) {
+      const s = LIBRARY.find((x) => x.id === id)!;
+      for (const [at, list] of Object.entries(links)) {
+        const text = linkText(slotsOf(s.blocks[Number(at.split(':')[0])]!).find((x) => x.slot === at.split(':')[1])!.text);
+        for (const span of list.filter((x) => x.to.startsWith('page/'))) {
+          const before = menu.find(text, build.entries).found.filter((f) => f.end <= span.start && span.start - f.start <= 110);
+          if (!before.length) continue;
+          checked++;
+          expect(before.map((f) => home.get(f.to)), `${id} ${span.text}`).toContain(Number(span.to.split('/')[1]));
+        }
+      }
+    }
+    expect(checked).toBeGreaterThan(25);
   });
 
   it('refuses an exception that matches nothing', () => {

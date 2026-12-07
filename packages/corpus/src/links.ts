@@ -12,7 +12,8 @@ export interface RefFact { label: string; value: string; at: Place }
 export interface RefEntry { key: string; category: string; id: string; name: string; home: Place; facts: RefFact[]; mentions: Place[] }
 
 /** `start`/`end` index `linkText(source)`; `text` is that slice, kept to detect a stale record. */
-export interface LinkSpan { start: number; end: number; text: string; to: string; note?: string }
+/** A span with an `href` is a direct link: it goes there, and has no entry or summary. */
+export interface LinkSpan { start: number; end: number; text: string; to: string; note?: string; href?: string }
 
 /** One section's links, keyed `<block index>:<slot>`. */
 export type SectionLinks = Record<string, LinkSpan[]>;
