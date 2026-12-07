@@ -1,11 +1,11 @@
 # Handover / working memory
 
-Last updated 2026-12-07, after the `v0.4.0` release. It records state that is not in the code, the commits or the
+Last updated 2026-12-07, after the `v0.5.0` release. It records state that is not in the code, the commits or the
 ignored `work/` folders. Update it or delete it once it is out of date.
 
 ## Where things stand
 
-- Library, live in `v0.4.0`: operating manual, CAT reference, SM-5000 Station Monitor manual and the Technical
+- Library, live since `v0.4.0`: operating manual, CAT reference, SM-5000 Station Monitor manual and the Technical
   Supplement (introduction, specifications, alignment, parts lists, board drawings, and its PDF to download). Both
   Vertex Standard publications are credited as printed. The production index has 108 documents and its vector index is
   complete.
@@ -20,8 +20,10 @@ ignored `work/` folders. Update it or delete it once it is out of date.
 
 ## Hyperlinking (`docs/requirements/hyperlink/`)
 
-- Stage 1, menu items, is built on branch `hyperlinks`: not merged, pushed or released. Before release the owner reads a
-  sample of the links; then `pnpm release minor` from a clean `main` (no index sync: content is unchanged).
+- Stage 1, menu items, is live in `v0.5.0` (2026-12-07). The owner chose to release it; whether the sample in
+  `stage-1-sample.md` has been read is not recorded. Not tried on a real phone or with a real screen reader.
+- Left for later from the review: on a narrow screen the summary can cover its own word; an item page can show
+  "Loading…" indefinitely if its section fails to download; no automated test of the narrow layout.
 - Stages 2–9 (page references, controls, connectors, accessories, features, display indications, modes, parts) get a
   plan each, after the one before is accepted. Schematics are parked as a future feature.
 

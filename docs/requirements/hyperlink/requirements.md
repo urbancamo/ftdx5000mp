@@ -2,7 +2,7 @@
 
 Status: **approved by the owner on 2026-12-07**, including linking by name where the manual's numbers are wrong. The owner's brief is
 [`../convert-manual/hyperlink.md`](../convert-manual/hyperlink.md). The plan for stage 1 is [`plan.md`](plan.md).
-Stage 1 (menu items) is built on branch `hyperlinks`, awaiting the owner's read of a sample; not released.
+Stage 1 (menu items) was released in `v0.5.0` on 2026-12-07.
 
 ## Intent
 
