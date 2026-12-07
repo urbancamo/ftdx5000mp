@@ -110,14 +110,6 @@
    "to": "control/reset"
   }
  ],
- "14:items.3": [
-  {
-   "start": 47,
-   "end": 54,
-   "text": "[NOTCH]",
-   "to": "control/notch"
-  }
- ],
  "17:items.0": [
   {
    "start": 17,
@@ -138,14 +130,6 @@
    "end": 24,
    "text": "[RESET]",
    "to": "control/reset"
-  }
- ],
- "17:items.3": [
-  {
-   "start": 47,
-   "end": 54,
-   "text": "[NOTCH]",
-   "to": "control/notch"
   }
  ],
  "19:text": [

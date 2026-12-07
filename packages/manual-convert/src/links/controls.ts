@@ -168,6 +168,9 @@ const KIND = /^(?:\s*(?:\/|,|~|and|or)?\s*(?:\([^)]*\))?\[[^\]\n]*\])*\s*(?:mode
 function meaning(token: string, before: string, after: string, section: string): { id: string } | { reason: string } | undefined {
   // "[1] ~ [5]" is only ever the keypad's five keys; its two ends are often emboldened apart, so each links.
   if ((token === '1' && /^ ?~ ?\[5\]/.test(after)) || (token === '5' && /\[1\] ?~ ?$/.test(before))) return { id: 'fh-2-1-5' };
+  // A key on the microphone or the amplifier is not the transceiver's control of that name.
+  if (/microphone(?:’s)? $/.test(before) && token !== 'UP' && token !== 'DWN') return { reason: 'a microphone key' };
+  if (/^[^.]{0,20}\bon the VL-1000/.test(after)) return { reason: 'a key on the VL-1000' };
   const keypad = section === 'operating-manual/fh-2-switches' || /FH-2(?:’s)? $/.test(before);
   if (token === 'UP' || token === 'DWN') return { id: 'mic-up-dwn' };
   if (token === 'MEM') return { id: 'fh-2-mem' };

@@ -1,12 +1,6 @@
 {
  "1:text": [
   {
-   "start": 169,
-   "end": 171,
-   "text": "AM",
-   "to": "mode/am"
-  },
-  {
    "start": 262,
    "end": 265,
    "text": "PMS",

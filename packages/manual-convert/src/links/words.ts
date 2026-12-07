@@ -10,9 +10,9 @@ export const PROSE_ONLY = {
 
 const literal = (word: string) => word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
-/** `after` must follow the words for them to count; `before`, if it precedes them, rules them out. */
+/** `after` must follow the words for them to count; `before` or `notAfter`, if found beside them, rules them out. */
 export function named(
-  category: string, items: { id: string; words: string[] }[], when: { after?: RegExp; before?: RegExp } = {},
+  category: string, items: { id: string; words: string[] }[], when: { after?: RegExp; before?: RegExp; notAfter?: RegExp } = {},
 ): Category['find'] {
   const words = items.flatMap((item) => item.words.map((word) => ({ word, id: item.id })))
     .sort((a, b) => b.word.length - a.word.length);
@@ -24,7 +24,7 @@ export function named(
     for (const m of plain.matchAll(pattern)) {
       const end = m.index + m[0].length;
       const bracketed = plain.lastIndexOf('[', m.index) > plain.lastIndexOf(']', m.index);
-      if (bracketed || (when.after && !when.after.test(plain.slice(end))) || when.before?.test(plain.slice(0, m.index))) continue;
+      if (bracketed || (when.after && !when.after.test(plain.slice(end))) || when.before?.test(plain.slice(0, m.index)) || when.notAfter?.test(plain.slice(end))) continue;
       found.push({ start: m.index, end, to: `${category}/${idOf.get(m[0])}` });
     }
     return { found, skipped: [] };

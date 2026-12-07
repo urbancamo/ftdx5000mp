@@ -47,7 +47,9 @@ export function RefPage() {
         <section key={group.heading}>
           <h2>{group.heading}</h2>
           <dl className="facts">
-            {group.facts.map((f) => <div key={`${f.label} ${f.value}`}><dt>{f.label}</dt><dd>{f.value}</dd></div>)}
+            {group.facts.map((f) => (
+              <div key={`${f.label} ${f.value}`}><dt>{f.label === group.heading ? "Command" : f.label}</dt><dd>{f.value}</dd></div>
+            ))}
           </dl>
           {[...new Map(group.facts.map((f) => [`${f.at.section}#${f.at.anchor}`, f.at])).values()]
             .map((at) => <Citation key={`${at.section}#${at.anchor}`} at={at} />)}

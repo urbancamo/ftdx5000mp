@@ -86,12 +86,6 @@
  ],
  "14:text": [
   {
-   "start": 117,
-   "end": 124,
-   "text": "[SPEED]",
-   "to": "control/speed"
-  },
-  {
    "start": 251,
    "end": 264,
    "text": "018 DISP INDI",
@@ -128,12 +122,6 @@
   }
  ],
  "20:text": [
-  {
-   "start": 122,
-   "end": 129,
-   "text": "[SPEED]",
-   "to": "control/speed"
-  },
   {
    "start": 256,
    "end": 269,

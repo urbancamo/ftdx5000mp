@@ -152,12 +152,6 @@
  ],
  "31:text": [
   {
-   "start": 113,
-   "end": 119,
-   "text": "[PROC]",
-   "to": "control/proc-knob"
-  },
-  {
    "start": 246,
    "end": 259,
    "text": "018 DISP INDI",

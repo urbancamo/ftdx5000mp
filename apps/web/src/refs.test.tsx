@@ -278,6 +278,8 @@ describe("other kinds of thing", () => {
     await waitFor(() => expect(screen.getByRole("heading", { name: "CAT command" })).toBeInTheDocument(), { timeout: 5000 });
     const cat = screen.getByRole("heading", { name: "CAT command" }).closest("section")!;
     expect(cat).toHaveTextContent("EX MENU, P1 = 143 (DIAL STEP)");
+    // The heading says what it is; the row does not say it again.
+    expect(cat.textContent!.match(/CAT command/g)).toHaveLength(1);
     expect(cat.querySelector(".citation a")).toHaveAttribute("href", "/library/cat-reference/command-tables-eu-ex#ex");
     expect(screen.getByRole("heading", { name: "In the menu list" }).closest("section")).not.toHaveTextContent("EX MENU");
     expect(container.querySelector("h1")).toHaveTextContent("Menu item 143: TUN DIAL STP");

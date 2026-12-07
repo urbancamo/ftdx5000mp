@@ -3,31 +3,31 @@
 Run `VITE_CONVEX_URL=http://127.0.0.1:1 pnpm exec vite --port 5198` in `apps/web`, or use the live site. About twenty of
 each kind, spread evenly; the whole list is in `packages/library/links/report.txt`.
 
-## control (474 links)
+## control (467 links)
 
 | In | Words | Leads to |
 |---|---|---|
 | [before-you-begin p7](http://localhost:5198/library/operating-manual/before-you-begin#page-7) | Press the front panel **[POWER]** switch to turn the transceive | [control/power](http://localhost:5198/ref/control/power) |
-| [front-panel-controls-4 p22](http://localhost:5198/library/operating-manual/front-panel-controls-4#page-22) | **[ANT 1-4]** switch | [control/ant-1-4](http://localhost:5198/ref/control/ant-1-4) |
-| [front-panel-controls-6 p26](http://localhost:5198/library/operating-manual/front-panel-controls-6#page-26) | ns located below of this display. The (VFO-A)**[SELECT]** knob located below this windo | [control/select](http://localhost:5198/ref/control/select) |
-| [front-panel-controls-7 p29](http://localhost:5198/library/operating-manual/front-panel-controls-7#page-29) | VFO-B receiver IF DSP filter with the (VFO-B)**[SELECT]** knob. When the bandwidth is s | [control/select](http://localhost:5198/ref/control/select) |
-| [rear-panel p35](http://localhost:5198/library/operating-manual/rear-panel#page-35) |  switch on before turning on the front panel **[POWER]** button. If this switch is not | [control/power](http://localhost:5198/ref/control/power) |
-| [basic-operation p40](http://localhost:5198/library/operating-manual/basic-operation#page-40) | Rotate the (VFO-A)**[SELECT]** knob to select Menu item “012 | [control/select](http://localhost:5198/ref/control/select) |
-| [playback-my-bands-band-stack p45](http://localhost:5198/library/operating-manual/playback-my-bands-band-stack#page-45) | Press and hold in the FH-2’s **[P/B]** key for two seconds to initia | [control/fh-2-pb](http://localhost:5198/ref/control/fh-2-pb) |
-| [rotator-frequency-navigation p49](http://localhost:5198/library/operating-manual/rotator-frequency-navigation#page-49) | e VFO-A frequency in 100 kHz step. Press the **[▲(UP)]** or [▼(DOWN)] button. | [control/down-up](http://localhost:5198/ref/control/down-up) |
-| [vrf-roofing-filters p54](http://localhost:5198/library/operating-manual/vrf-roofing-filters#page-54) |  current Amateur band by pressing the (VFO-B)**[RESET]** button. | [control/reset](http://localhost:5198/ref/control/reset) |
-| [contour-shift-width p61](http://localhost:5198/library/operating-manual/contour-shift-width#page-61) | vary according to the operating mode and the **[NAR]** button setting: | [control/nar](http://localhost:5198/ref/control/nar) |
-| [notch-dnr-dnf-nar-nb p65](http://localhost:5198/library/operating-manual/notch-dnr-dnf-nar-nb#page-65) | Press the **[B]** button (the button glows oran | [control/a-b-select](http://localhost:5198/ref/control/a-b-select) |
-| [ssb-am-transmission p70](http://localhost:5198/library/operating-manual/ssb-am-transmission#page-70) | hone in a normal voice level, and adjust the **[MIC]** (gain) knob so that the ALC v | [control/mic](http://localhost:5198/ref/control/mic) |
-| [ssb-bandwidth-class-a p77](http://localhost:5198/library/operating-manual/ssb-bandwidth-class-a#page-77) | ressing the [MONI] button then adjusting the **[MONI]** knob for a comfortable listen | [control/moni-knob](http://localhost:5198/ref/control/moni-knob) |
-| [split-operation p82](http://localhost:5198/library/operating-manual/split-operation#page-82) | lear the Clarifier offset, briefly press the **[CLEAR]** button. | [control/clear](http://localhost:5198/ref/control/clear) |
-| [cw-straight-key p87](http://localhost:5198/library/operating-manual/cw-straight-key#page-87) | If you reduce power using the **[RF PWR]** knob, the ALC meter reading w | [control/rf-pwr](http://localhost:5198/ref/control/rf-pwr) |
-| [cw-convenience p93](http://localhost:5198/library/operating-manual/cw-convenience#page-93) | Press the **[BK-IN]** button to enable CW transmiss | [control/bk-in](http://localhost:5198/ref/control/bk-in) |
-| [contest-memory-keyer p96](http://localhost:5198/library/operating-manual/contest-memory-keyer#page-96) |  may set the cursor position with the (VFO-A)**[SELECT]** knob, and then choose the let | [control/select](http://localhost:5198/ref/control/select) |
-| [memory-qmb p101](http://localhost:5198/library/operating-manual/memory-qmb#page-101) | Press the blue **[RCL]** button briefly. The current Q | [control/rcl](http://localhost:5198/ref/control/rcl) |
-| [memory-groups p105](http://localhost:5198/library/operating-manual/memory-groups#page-105) | Rotate the **[CLAR(VFO-B)]** knob to select the desired Me | [control/clar-vfo-b](http://localhost:5198/ref/control/clar-vfo-b) |
-| [psk-afsk-data p112](http://localhost:5198/library/operating-manual/psk-afsk-data#page-112) | Press and hold in the **[BAND/MCH]** button for two seconds. The b | [control/band-mch](http://localhost:5198/ref/control/band-mch) |
-| [menu-groups-2 p125](http://localhost:5198/library/operating-manual/menu-groups-2#page-125) | unter to the antenna jack; adjust the (VFO-B)**[SELECT]** knob so that the frequency co | [control/select](http://localhost:5198/ref/control/select) |
+| [front-panel-controls-4 p22](http://localhost:5198/library/operating-manual/front-panel-controls-4#page-22) | **[R.FLT]** switch | [control/r-flt](http://localhost:5198/ref/control/r-flt) |
+| [front-panel-controls-6 p27](http://localhost:5198/library/operating-manual/front-panel-controls-6#page-27) | quency of the contour filter with the (VFO-A)**[SELECT]** knob. When the contour filter | [control/select](http://localhost:5198/ref/control/select) |
+| [display-indications p30](http://localhost:5198/library/operating-manual/display-indications#page-30) | el selected for operation by the front panel **[ATT]** button. | [control/att](http://localhost:5198/ref/control/att) |
+| [basic-operation p37](http://localhost:5198/library/operating-manual/basic-operation#page-37) | ialized. To do this, be sure the front panel **[POWER]** switch is turned off, then se | [control/power](http://localhost:5198/ref/control/power) |
+| [basic-operation p41](http://localhost:5198/library/operating-manual/basic-operation#page-41) | Press and hold in the **[BAND/MCH]** button for two seconds. The b | [control/band-mch](http://localhost:5198/ref/control/band-mch) |
+| [playback-my-bands-band-stack p46](http://localhost:5198/library/operating-manual/playback-my-bands-band-stack#page-46) | Press the **[MENU]** button to engage the Menu mod | [control/menu](http://localhost:5198/ref/control/menu) |
+| [rotator-frequency-navigation p49](http://localhost:5198/library/operating-manual/rotator-frequency-navigation#page-49) | ncy in the same increments as the microphone **[UP]**/[DWN] switches. Press the [◄] | [control/mic-up-dwn](http://localhost:5198/ref/control/mic-up-dwn) |
+| [vrf-roofing-filters p56](http://localhost:5198/library/operating-manual/vrf-roofing-filters#page-56) | Move the **[R.FLT]** knob up and down to set the d | [control/r-flt](http://localhost:5198/ref/control/r-flt) |
+| [notch-dnr-dnf-nar-nb p63](http://localhost:5198/library/operating-manual/notch-dnr-dnf-nar-nb#page-63) | Press the (VFO-A)**[NOTCH]** button. The (VFO-A)[NOTCH] bu | [control/notch](http://localhost:5198/ref/control/notch) |
+| [notch-dnr-dnf-nar-nb p66](http://localhost:5198/library/operating-manual/notch-dnr-dnf-nar-nb#page-66) | Press the **[NB]** button briefly to reduce shor | [control/nb-switch](http://localhost:5198/ref/control/nb-switch) |
+| [mic-equalizer-speech-processor p74](http://localhost:5198/library/operating-manual/mic-equalizer-speech-processor#page-74) |  the speech processor is disabled, press the **[PROC]** button until the “MIC EQ” ico | [control/proc-switch](http://localhost:5198/ref/control/proc-switch) |
+| [voice-memory-vox-monitor p80](http://localhost:5198/library/operating-manual/voice-memory-vox-monitor#page-80) | Be sure that the front panel **[MOX]** and [VOX] buttons are both “O | [control/mox](http://localhost:5198/ref/control/mox) |
+| [split-operation p83](http://localhost:5198/library/operating-manual/split-operation#page-83) | utton (located above and to the right of the **[CLAR(VFO-B)]** knob) to engage Split operati | [control/clar-vfo-b](http://localhost:5198/ref/control/clar-vfo-b) |
+| [cw-electronic-keyer p88](http://localhost:5198/library/operating-manual/cw-electronic-keyer#page-88) | r in accordance with your keying. Adjust the **[MONI]** knob for a comfortable listen | [control/moni-knob](http://localhost:5198/ref/control/moni-knob) |
+| [contest-memory-keyer p94](http://localhost:5198/library/operating-manual/contest-memory-keyer#page-94) | ternal Electronic Keyer “on” by pressing the **[KEYER]** button briefly, if necessary. | [control/keyer](http://localhost:5198/ref/control/keyer) |
+| [contest-memory-keyer p97](http://localhost:5198/library/operating-manual/contest-memory-keyer#page-97) | Press the **[MENU]** button briefly, to enter the  | [control/menu](http://localhost:5198/ref/control/menu) |
+| [memory-regular p102](http://localhost:5198/library/operating-manual/memory-regular#page-102) |  (described on page 105), press and hold the **[CLAR/GRP]** button for two seconds (the b | [control/clar-grp](http://localhost:5198/ref/control/clar-grp) |
+| [scanning-pms p107](http://localhost:5198/library/operating-manual/scanning-pms#page-107) | Rotate the (VFO-A)**[SQL]** knob so that the background n | [control/sql](http://localhost:5198/ref/control/sql) |
+| [transverter p114](http://localhost:5198/library/operating-manual/transverter#page-114) | Rotate the (VFO-A)**[SELECT]** knob to select the Menu item  | [control/select](http://localhost:5198/ref/control/select) |
+| [menu-groups-5 p133](http://localhost:5198/library/operating-manual/menu-groups-5#page-133) | Select whether the Main Tuning Dial knob and **[CLAR(VFO-B)]** knob shall be “Enabled” or “D | [control/clar-vfo-b](http://localhost:5198/ref/control/clar-vfo-b) |
 
 ## connector (42 links)
 
@@ -110,7 +110,7 @@ each kind, spread evenly; the whole list is in `packages/library/links/report.tx
 | [menu-groups-1 p123](http://localhost:5198/library/operating-manual/menu-groups-1#page-123) | TEXT: You may enter the CW message from the **FH-2**’s keypad. | [accessory/fh-2](http://localhost:5198/ref/accessory/fh-2) |
 | [menu-groups-1 p123](http://localhost:5198/library/operating-manual/menu-groups-1#page-123) | TEXT: You may enter the CW message from the **FH-2**’s keypad. | [accessory/fh-2](http://localhost:5198/ref/accessory/fh-2) |
 
-## feature (136 links)
+## feature (135 links)
 
 | In | Words | Leads to |
 |---|---|---|
@@ -127,18 +127,18 @@ each kind, spread evenly; the whole list is in `packages/library/links/report.tx
 | [basic-operation p38](http://localhost:5198/library/operating-manual/basic-operation#page-38) | Press the (VFO-B)[RX] button to engage **Dual Reception** (using the VFO-B receiver in  | [feature/dual-receive](http://localhost:5198/ref/feature/dual-receive) |
 | [receiver-front-end p50](http://localhost:5198/library/operating-manual/receiver-front-end#page-50) | The DSP’s **Digital Noise Reduction** (DNR) feature utilizes sixtee | [feature/dnr](http://localhost:5198/ref/feature/dnr) |
 | [vrf-roofing-filters p54](http://localhost:5198/library/operating-manual/vrf-roofing-filters#page-54) | Press the (VFO-B)[RX] button to engage **Dual Receive** operation. The button will gl | [feature/dual-receive](http://localhost:5198/ref/feature/dual-receive) |
-| [agc-mute-audio-filter p69](http://localhost:5198/library/operating-manual/agc-mute-audio-filter#page-69) | There may be occasions during **Dual Receive** operation when you want to si | [feature/dual-receive](http://localhost:5198/ref/feature/dual-receive) |
-| [ssb-bandwidth-class-a p77](http://localhost:5198/library/operating-manual/ssb-bandwidth-class-a#page-77) | conjunction with judicious adjustment of the **Parametric Microphone Equalizer** (see next chapter) can provid | [feature/mic-equalizer](http://localhost:5198/ref/feature/mic-equalizer) |
-| [cw-straight-key p86](http://localhost:5198/library/operating-manual/cw-straight-key#page-86) |  [CW] button once more, you will engage the “**CW Reverse**” mode (see page 92). Normally | [feature/cw-reverse](http://localhost:5198/ref/feature/cw-reverse) |
-| [cw-convenience p93](http://localhost:5198/library/operating-manual/cw-convenience#page-93) | d. This is the functional equivalent to the “**VOX** Delay” adjustment used on voi | [feature/vox](http://localhost:5198/ref/feature/vox) |
-| [memory-qmb p100](http://localhost:5198/library/operating-manual/memory-qmb#page-100) | **IPO** status | [feature/ipo](http://localhost:5198/ref/feature/ipo) |
-| [memory-qmb p101](http://localhost:5198/library/operating-manual/memory-qmb#page-101) | ugh “C-5.”) independent from the regular and **PMS** memories. These can quickly s | [feature/pms](http://localhost:5198/ref/feature/pms) |
-| [scanning-pms p108](http://localhost:5198/library/operating-manual/scanning-pms#page-108) | During **Memory Group** operation, only the channels  | [feature/memory-groups](http://localhost:5198/ref/feature/memory-groups) |
-| [menu-groups-1 p122](http://localhost:5198/library/operating-manual/menu-groups-1#page-122) | CH) / SPED (SPEED) / CDLY (CW DELAY) / VDLY (**VOX** DEALAY) / RPWR (RF POWER) / M | [feature/vox](http://localhost:5198/ref/feature/vox) |
-| [menu-groups-2 p125](http://localhost:5198/library/operating-manual/menu-groups-2#page-125) | F: Disables the μ-TUNE system. Activates the **VRF** feature on the 14 MHz and low | [feature/vrf](http://localhost:5198/ref/feature/vrf) |
-| [menu-groups-4 p131](http://localhost:5198/library/operating-manual/menu-groups-4#page-131) | Function: Selects the Bandwidth of the **Audio Peak Filter**. Available Values: S.NARROW/N | [feature/apf](http://localhost:5198/ref/feature/apf) |
+| [ssb-am-transmission p71](http://localhost:5198/library/operating-manual/ssb-am-transmission#page-71) | Voice characteristics, microphone qualities, **parametric equalizer** and compression settings affe | [feature/mic-equalizer](http://localhost:5198/ref/feature/mic-equalizer) |
+| [voice-memory-vox-monitor p81](http://localhost:5198/library/operating-manual/voice-memory-vox-monitor#page-81) | r. Additionally, this feedback can cause the **VOX** system to hang up in a loop,  | [feature/vox](http://localhost:5198/ref/feature/vox) |
+| [cw-straight-key p86](http://localhost:5198/library/operating-manual/cw-straight-key#page-86) | A BK-IN”, you may change this setup for full **break-in** (QSK) operation, whereby the  | [feature/break-in](http://localhost:5198/ref/feature/break-in) |
+| [contest-memory-keyer p94](http://localhost:5198/library/operating-manual/contest-memory-keyer#page-94) | Turn the internal **Electronic Keyer** “on” by pressing the [KEYER]  | [feature/keyer](http://localhost:5198/ref/feature/keyer) |
+| [memory-qmb p100](http://localhost:5198/library/operating-manual/memory-qmb#page-100) | **VRF** status | [feature/vrf](http://localhost:5198/ref/feature/vrf) |
+| [memory-regular p102](http://localhost:5198/library/operating-manual/memory-regular#page-102) |  Memories may be grouped into as many as six **Memory Groups**. Additionally, you get nine p | [feature/memory-groups](http://localhost:5198/ref/feature/memory-groups) |
+| [psk-afsk-data p113](http://localhost:5198/library/operating-manual/psk-afsk-data#page-113) | o “DATA”, the transceiver will operate in a “**VOX**” mode, and it is not necessar | [feature/vox](http://localhost:5198/ref/feature/vox) |
+| [menu-groups-1 p122](http://localhost:5198/library/operating-manual/menu-groups-1#page-122) | nction: Sets the audio output level from the **voice memory**. Available Values: 0 ~ 100 De | [feature/voice-memory](http://localhost:5198/ref/feature/voice-memory) |
+| [menu-groups-3 p127](http://localhost:5198/library/operating-manual/menu-groups-3#page-127) | Function: Sets the CW “**break-in**” mode. Available Values: SEMI | [feature/break-in](http://localhost:5198/ref/feature/break-in) |
+| [menu-groups-4 p131](http://localhost:5198/library/operating-manual/menu-groups-4#page-131) | Function: Adjusts the gain of the **Contour** filter. Available Values: –40 | [feature/contour](http://localhost:5198/ref/feature/contour) |
 
-## mode (97 links)
+## mode (96 links)
 
 | In | Words | Leads to |
 |---|---|---|
@@ -160,10 +160,9 @@ each kind, spread evenly; the whole list is in `packages/library/links/report.tx
 | [voice-memory-vox-monitor p80](http://localhost:5198/library/operating-manual/voice-memory-vox-monitor#page-80) | Select the **LSB**, USB, AM, or FM mode using th | [mode/ssb](http://localhost:5198/ref/mode/ssb) |
 | [split-operation p83](http://localhost:5198/library/operating-manual/split-operation#page-83) |  set different operating modes (for example, **LSB** and USB) on the two VFOs used | [mode/ssb](http://localhost:5198/ref/mode/ssb) |
 | [contest-memory-keyer p94](http://localhost:5198/library/operating-manual/contest-memory-keyer#page-94) | X5000 in capable of the automatic sending of **CW** messages (as you might do in  | [mode/cw](http://localhost:5198/ref/mode/cw) |
-| [scanning-pms p107](http://localhost:5198/library/operating-manual/scanning-pms#page-107) | will slow down (but does not stop). • In the **FM**/AM modes, the transceiver pau | [mode/fm](http://localhost:5198/ref/mode/fm) |
-| [packet-rtty p111](http://localhost:5198/library/operating-manual/packet-rtty#page-111) | ress the [RTTY] button briefly, to enter the **RTTY** mode. One press of the [RTTY] | [mode/rtty](http://localhost:5198/ref/mode/rtty) |
-| [menu-groups-2 p125](http://localhost:5198/library/operating-manual/menu-groups-2#page-125) | the lower side of the RX audio filter in the **AM** mode. Available Values: OFF / | [mode/am](http://localhost:5198/ref/mode/am) |
-| [menu-groups-3 p127](http://localhost:5198/library/operating-manual/menu-groups-3#page-127) | ny offset added. When changing modes between **SSB** and CW, the frequency display | [mode/ssb](http://localhost:5198/ref/mode/ssb) |
-| [menu-groups-4 p130](http://localhost:5198/library/operating-manual/menu-groups-4#page-130) | : Adjusts the receiver carrier point for the **LSB** mode. Available Values: –200  | [mode/ssb](http://localhost:5198/ref/mode/ssb) |
-| [menu-groups-5 p133](http://localhost:5198/library/operating-manual/menu-groups-5#page-133) | e Tuning Dial knob’s tuning speed except the **FM** and FM-PKT modes. Available V | [mode/fm](http://localhost:5198/ref/mode/fm) |
-| [menu-groups-6 p136](http://localhost:5198/library/operating-manual/menu-groups-6#page-136) | [RF PWR] knob is enabled in all modes except **SSB**. In this configuration, the S | [mode/ssb](http://localhost:5198/ref/mode/ssb) |
+| [scanning-pms p107](http://localhost:5198/library/operating-manual/scanning-pms#page-107) | l slow down (but does not stop). • In the FM/**AM** modes, the transceiver pauses | [mode/am](http://localhost:5198/ref/mode/am) |
+| [psk-afsk-data p112](http://localhost:5198/library/operating-manual/psk-afsk-data#page-112) | itted frequencies in the 5 MHz band, and the **USB** mode, are automatically selec | [mode/ssb](http://localhost:5198/ref/mode/ssb) |
+| [menu-groups-2 p126](http://localhost:5198/library/operating-manual/menu-groups-2#page-126) | the lower side of the RX audio filter in the **CW** mode. Available Values: OFF / | [mode/cw](http://localhost:5198/ref/mode/cw) |
+| [menu-groups-3 p127](http://localhost:5198/library/operating-manual/menu-groups-3#page-127) | elects the data input path to be used in the **PKT** mode. Available Values: DATA  | [mode/packet](http://localhost:5198/ref/mode/packet) |
+| [menu-groups-4 p131](http://localhost:5198/library/operating-manual/menu-groups-4#page-131) | nd characteristics of the DSP filter for the **CW** mode on the HF band. Availabl | [mode/cw](http://localhost:5198/ref/mode/cw) |
+| [menu-groups-5 p133](http://localhost:5198/library/operating-manual/menu-groups-5#page-133) | /disabling of the “Fine” tuning speed in the **CW**, RTTY, and PKT-SSB modes. Ava | [mode/cw](http://localhost:5198/ref/mode/cw) |

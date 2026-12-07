@@ -70,6 +70,19 @@ describe('connectors, accessories and indications', () => {
   });
 });
 
+describe('names that mean something else', () => {
+  it('leaves a microphone’s or another unit’s key alone', () => {
+    expect(find('control', 'when the microphone [FAST] key is pressed')).toEqual([]);
+    expect(find('control', 'pressing the [F SET] or [TUNE] key on the VL-1000')).toEqual([]);
+    expect(find('control', 'the microphone’s [UP] key')).toEqual([['[UP]', 'control/mic-up-dwn']]);
+  });
+
+  it('is not a mode in a broadcast band or in “CW TUNE”', () => {
+    expect(find('mode', 'for AM BC stations')).toEqual([]);
+    expect(find('mode', 'the default “CW TUNE” selection')).toEqual([]);
+  });
+});
+
 describe('features and modes', () => {
   it('finds features by name', () => {
     expect(find('feature', 'The AGC and the Speech Processor').map((f) => f[1])).toEqual(['feature/agc', 'feature/speech-processor']);

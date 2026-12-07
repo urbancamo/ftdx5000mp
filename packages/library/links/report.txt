@@ -31,7 +31,6 @@ operating-manual/installation-connections p12 “Electronic Keyer” -> feature/
 operating-manual/installation-connections p12 “KEY” -> connector/key
 operating-manual/installation-connections p12 “057 A1A F-TYPE” -> menu/057
 operating-manual/installation-connections p12 “059 A1A R-TYPE” -> menu/059
-operating-manual/installation-connections p13 “[TUNE]” -> control/tune
 operating-manual/installation-connections p14 “173 TGEN ETX-GND” -> menu/173
 operating-manual/front-panel-controls-1 p16 “[MAIN POWER]” -> control/main-power
 operating-manual/front-panel-controls-1 p16 “page 35” -> page/35
@@ -95,13 +94,11 @@ operating-manual/front-panel-controls-3 p21 “[KEYER]” -> control/keyer
 operating-manual/front-panel-controls-3 p21 “018 DISP INDI” -> menu/018
 operating-manual/front-panel-controls-3 p21 “017 DISP LVL IND” -> menu/017
 operating-manual/front-panel-controls-3 p21 “page 122” -> page/122
-operating-manual/front-panel-controls-3 p21 “[SPEED]” -> control/speed
 operating-manual/front-panel-controls-3 p21 “018 DISP INDI” -> menu/018
 operating-manual/front-panel-controls-3 p21 “017 DISP LVL IND” -> menu/017
 operating-manual/front-panel-controls-3 p21 “page 122” -> page/122
 operating-manual/front-panel-controls-3 p21 “[VOX]” -> control/vox-switch
 operating-manual/front-panel-controls-3 p21 “VOX” -> feature/vox
-operating-manual/front-panel-controls-3 p21 “[SPEED]” -> control/speed
 operating-manual/front-panel-controls-3 p21 “018 DISP INDI” -> menu/018
 operating-manual/front-panel-controls-3 p21 “017 DISP LVL IND” -> menu/017
 operating-manual/front-panel-controls-3 p21 “page 122” -> page/122
@@ -178,7 +175,6 @@ operating-manual/front-panel-controls-6 p27 “[CLAR/GRP]” -> control/clar-grp
 operating-manual/front-panel-controls-6 p27 “[A/B]” -> control/a-b
 operating-manual/front-panel-controls-6 p27 “[RX CLAR/FAST]” -> control/rx-clar
 operating-manual/front-panel-controls-6 p27 “[TX CLAR/LOCK]” -> control/tx-clar
-operating-manual/front-panel-controls-6 p27 “[RX CLAR/FAST]” -> control/rx-clar
 operating-manual/front-panel-controls-7 p28 “notch filter” -> feature/if-notch
 operating-manual/front-panel-controls-7 p28 “[SELECT]” -> control/select
 operating-manual/front-panel-controls-7 p28 “[SELECT]” -> control/select
@@ -492,11 +488,9 @@ operating-manual/notch-dnr-dnf-nar-nb p64 “[DNR]” -> control/dnr
 operating-manual/notch-dnr-dnf-nar-nb p64 “[DNR]” -> control/dnr
 operating-manual/notch-dnr-dnf-nar-nb p64 “[SELECT]” -> control/select
 operating-manual/notch-dnr-dnf-nar-nb p64 “[RESET]” -> control/reset
-operating-manual/notch-dnr-dnf-nar-nb p64 “[NOTCH]” -> control/notch
 operating-manual/notch-dnr-dnf-nar-nb p64 “[DNR]” -> control/dnr
 operating-manual/notch-dnr-dnf-nar-nb p64 “[SELECT]” -> control/select
 operating-manual/notch-dnr-dnf-nar-nb p64 “[RESET]” -> control/reset
-operating-manual/notch-dnr-dnf-nar-nb p64 “[NOTCH]” -> control/notch
 operating-manual/notch-dnr-dnf-nar-nb p64 “019 DISP SELECT” -> menu/019
 operating-manual/notch-dnr-dnf-nar-nb p64 “page 122” -> page/122
 operating-manual/notch-dnr-dnf-nar-nb p64 “notch filter” -> feature/if-notch
@@ -520,7 +514,6 @@ operating-manual/notch-dnr-dnf-nar-nb p66 “NB” -> indication/nb-w
 operating-manual/notch-dnr-dnf-nar-nb p66 “[NB]” -> control/nb-knob
 operating-manual/agc-mute-audio-filter p67 “[A]” -> control/a-b-select
 operating-manual/agc-mute-audio-filter p67 “[AGC]” -> control/agc
-operating-manual/agc-mute-audio-filter p67 “ATT” -> feature/att
 operating-manual/agc-mute-audio-filter p67 “[B]” -> control/a-b-select
 operating-manual/agc-mute-audio-filter p67 “[AGC]” -> control/agc
 operating-manual/agc-mute-audio-filter p67 “002 AGC FST HLD” -> menu/002
@@ -785,7 +778,6 @@ operating-manual/cw-convenience p93 “018 DISP INDI” -> menu/018
 operating-manual/cw-convenience p93 “017 DISP LVL IND” -> menu/017
 operating-manual/cw-convenience p93 “page 122” -> page/122
 operating-manual/cw-convenience p93 “[PITCH]” -> control/pitch
-operating-manual/cw-convenience p93 “[PROC]” -> control/proc-knob
 operating-manual/cw-convenience p93 “018 DISP INDI” -> menu/018
 operating-manual/cw-convenience p93 “017 DISP LVL IND” -> menu/017
 operating-manual/cw-convenience p93 “page 122” -> page/122
@@ -901,7 +893,6 @@ operating-manual/memory-regular p104 “[V/M]” -> control/v-m
 operating-manual/memory-regular p104 “M T” -> indication/mt
 operating-manual/memory-regular p104 “M R” -> indication/mr
 operating-manual/memory-regular p104 “Clarifier” -> feature/clarifier
-operating-manual/memory-groups p105 “AM” -> mode/am
 operating-manual/memory-groups p105 “PMS” -> feature/pms
 operating-manual/memory-groups p105 “[MENU]” -> control/menu
 operating-manual/memory-groups p105 “[SELECT]” -> control/select

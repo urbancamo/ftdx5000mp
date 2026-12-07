@@ -30,6 +30,12 @@ ignored `work/` folders. Update it or delete it once it is out of date.
 - Left for later from the stage 2 review (none new with stage 2): reloading a section opens it at the top; a mangled
   address such as `#%E0` breaks the section page; item pages (`/ref/…`) open at the top even on Back; a page reached by
   a link from far down a section can open part-way down instead of at the top (seen on the home page).
+- The manual sometimes names one control and means another (p. 21 `[SPEED]` under PITCH and DELAY, p. 64 `[NOTCH]` in
+  the DNR steps, and others); those are not linked (`exceptions.ts` says why). Worth attributed notes some day.
+- Left for later from the stages 3–8 review: the VFO-B DNF button is printed as “(VFO-A)” (check the PDF), so its page
+  looks duplicated; accessory pages other than FH-2 and MH-31B8 quote the whole options table; the SM-5000 page could
+  point to its own manual; `[RX ANT]` and `[SPLIT]` could also be paired with CAT `AN` and `QS`; a spelling shared by two
+  catalogue items would silently take the later one; packet's “LSB” links to the SSB mode.
 - Stage 9 (part references in the service manual) is not started. Schematics are parked as a future feature.
 
 ## Technical Supplement (plan in `docs/requirements/convert-manual/service-manual-plan.md`)

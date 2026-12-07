@@ -15,14 +15,6 @@
    "to": "control/agc"
   }
  ],
- "3:items.3": [
-  {
-   "start": 131,
-   "end": 134,
-   "text": "ATT",
-   "to": "feature/att"
-  }
- ],
  "6:items.0": [
   {
    "start": 10,

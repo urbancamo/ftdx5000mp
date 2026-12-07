@@ -44,8 +44,8 @@ jack, an accessory, later a part) can see what the library holds about it, and g
 | 8 | Modes (CW, FM, RTTY, …) | 750 | An overview of the mode |
 | 9 | Part references (service manual) | 150 | The part's details, board square and the procedures naming it |
 
-As built, links number: menu 402, page 69, controls 474, connectors 42, indications 43, accessories 46, features 136,
-modes 97 (about 2.4 per 100 words of running text). A control or other thing described twice (VFO-A and VFO-B, a
+As built, links number: menu 402, page 69, controls 467, connectors 42, indications 43, accessories 46, features 135,
+modes 96 (about 2.4 per 100 words of running text). A control or other thing described twice (VFO-A and VFO-B, a
 pinout) has one page showing each description.
 
 CAT commands are not links in the text. From stage 3, a gathered page for a control or menu item also lists the

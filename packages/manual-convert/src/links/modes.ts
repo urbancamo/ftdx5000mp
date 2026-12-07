@@ -22,5 +22,6 @@ const MODES: (Item & { words: string[] })[] = [
 ];
 
 export const modes: Category = {
-  id: 'mode', ...PROSE_ONLY, entries: (sections) => entriesOf('mode', MODES, sections), find: named('mode', MODES),
+  id: 'mode', ...PROSE_ONLY, entries: (sections) => entriesOf('mode', MODES, sections), // "AM BC stations" are a broadcast band, and "CW TUNE" is a setting of the Tuning Offset Indicator.
+  find: named('mode', MODES, { notAfter: /^ (?:BC\b|broadcast|TUNE)/ }),
 };

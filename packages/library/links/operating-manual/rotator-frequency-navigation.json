@@ -80,8 +80,8 @@
  ],
  "21:text": [
   {
-   "start": 120,
-   "end": 126,
+   "start": 235,
+   "end": 241,
    "text": "[FAST]",
    "to": "control/fast"
   }

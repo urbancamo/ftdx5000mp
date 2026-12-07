@@ -82,7 +82,8 @@ export function buildLinks(sections: ManualSection[], categories: Category[], ex
           if (f.start < after) continue; // overlaps an earlier match
           after = f.end;
           const words = plain.slice(f.start, f.end);
-          const exception = exceptions.find((x) => x.section === section.id && x.text === words);
+          const exception = exceptions.find((x) =>
+            x.section === section.id && x.text === words && (x.under === undefined || x.under === anchor));
           if (exception) used.add(exception);
           if (exception?.action === 'suppress') continue;
           const whole = runs.text.some(([a, b]) => f.start >= a && f.end <= b)

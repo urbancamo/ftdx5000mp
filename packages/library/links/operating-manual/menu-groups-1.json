@@ -61,10 +61,12 @@
    "end": 109,
    "text": "CLAR",
    "to": "feature/clarifier"
-  },
+  }
+ ],
+ "31:items.1": [
   {
-   "start": 112,
-   "end": 114,
+   "start": 27,
+   "end": 29,
    "text": "CW",
    "to": "mode/cw"
   }

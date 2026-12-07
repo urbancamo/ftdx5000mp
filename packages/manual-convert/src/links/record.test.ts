@@ -150,6 +150,33 @@ describe('the link record', () => {
     expect(b.skipped).toEqual(['operating-manual/icons p1 “X”: split by formatting']);
   });
 
+  it('narrows an exception to one heading', () => {
+    const text = section('text', [h2('a'), p('“143 TUN DIAL STP”'), h2('b'), p('“143 TUN DIAL STP”')]);
+    const b = buildLinks([items, text], [menu], [{ section: text.id, under: 'b', text: '143 TUN DIAL STP', action: 'suppress', reason: 'x' }]);
+    expect(Object.keys(b.sections[text.id]!)).toEqual(['1:text']);
+  });
+
+  it('does not follow the manual’s slips that name the wrong control', () => {
+    const under = (id: string, anchor: string) => {
+      const s = LIBRARY.find((x) => x.id === `operating-manual/${id}`)!;
+      const from = s.blocks.findIndex((x) => x.type === 'heading' && x.id === anchor);
+      let to = s.blocks.findIndex((x, i) => i > from && x.type === 'heading');
+      if (to < 0) to = s.blocks.length;
+      return Object.entries(build.sections[s.id] ?? {})
+        .filter(([k]) => Number(k.split(':')[0]) > from && Number(k.split(':')[0]) < to)
+        .flatMap(([, list]) => list.map((x) => x.to));
+    };
+    for (const [section, anchor, wrong] of [
+      ['front-panel-controls-3', 'pitch-knob', 'control/speed'], ['front-panel-controls-3', 'delay-knob', 'control/speed'],
+      ['cw-convenience', 'cw-pitch-adjustment', 'control/proc-knob'],
+      ['notch-dnr-dnf-nar-nb', 'vfo-a-dnr-operation', 'control/notch'], ['notch-dnr-dnf-nar-nb', 'vfo-b-dnr-operation', 'control/notch'],
+      ['front-panel-controls-6', 'vfo-b-dial-lock', 'control/rx-clar'],
+      ['agc-mute-audio-filter', 'vfo-a-agc-selection', 'feature/att'], ['agc-mute-audio-filter', 'vfo-b-agc-selection', 'feature/att'],
+    ] as const) expect(under(section, anchor), `${section}#${anchor}`).not.toContain(wrong);
+    // The same names elsewhere in those sections are right, and stay.
+    expect(under('notch-dnr-dnf-nar-nb', 'vfo-a-if-notch-operation')).toContain('control/notch');
+  });
+
   it('refuses an exception that matches nothing', () => {
     expect(() => buildLinks(LIBRARY, [menu], [{ section: 'operating-manual/transverter', text: 'no such', action: 'suppress', reason: 'x' }])).toThrow(/matches nothing/);
   });

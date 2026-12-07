@@ -185,12 +185,6 @@
    "end": 23,
    "text": "[TX CLAR/LOCK]",
    "to": "control/tx-clar"
-  },
-  {
-   "start": 131,
-   "end": 145,
-   "text": "[RX CLAR/FAST]",
-   "to": "control/rx-clar"
   }
  ]
 }
