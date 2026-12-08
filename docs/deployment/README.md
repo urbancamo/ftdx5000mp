@@ -1,7 +1,7 @@
 # Deployment
 
 The site is a static SPA on **Vercel** with its backend on **Convex**, set up as in sorcerers-cave. **Status: live** at
-https://ftdx5000mp.vercel.app (`v0.12.0`, 2026-12-08, added the groups.io community threads; before it, the operating manual, CAT reference, station monitor manual and
+https://ftdx5000mp.vercel.app (`v0.12.1`, 2026-12-08; `v0.12.0` that day added the groups.io community threads; before it, the operating manual, CAT reference, station monitor manual and
 Technical Supplement, with the parts lists, the Technical Supplement's PDF, and links in the operating and station monitor manuals and the Technical Supplement, headings included, from menu
 items, page references, controls, connectors, indications, accessories, features and modes; zooming of parts drawings and service manual figures; a front-panel explorer with a highlight for every control;
 the service manual's exploded views, diagrams and parts layouts).
