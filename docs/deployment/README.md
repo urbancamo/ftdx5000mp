@@ -1,7 +1,7 @@
 # Deployment
 
 The site is a static SPA on **Vercel** with its backend on **Convex**, set up as in sorcerers-cave. **Status: live** at
-https://ftdx5000mp.vercel.app (`v0.11.0`, 2026-12-07: the operating manual, CAT reference, station monitor manual and
+https://ftdx5000mp.vercel.app (`v0.12.0`, 2026-12-08, added the groups.io community threads; before it, the operating manual, CAT reference, station monitor manual and
 Technical Supplement, with the parts lists, the Technical Supplement's PDF, and links in the operating and station monitor manuals and the Technical Supplement, headings included, from menu
 items, page references, controls, connectors, indications, accessories, features and modes; zooming of parts drawings and service manual figures; a front-panel explorer with a highlight for every control;
 the service manual's exploded views, diagrams and parts layouts).
@@ -73,6 +73,10 @@ so it is never printed:
 ```bash
 CONVEX_DEPLOY_KEY="$(sed -n 's/^ftdx5000mp-convex-deploy=//p' ../../.env | tr -d '"\r')" npx convex run ingest:syncLibrary
 ```
+
+Community threads are loaded separately, with the deploy key in the environment as above, from
+`packages/source-groupsio`: `node src/upload.ts --send` (`--prod` is not passed on, so without the key this loads dev).
+Remove a thread or an author with `npx convex run community:withdraw … --prod`.
 
 `syncLibrary` reports what it inserted, updated, left unchanged and removed (v0.4.0: 37 inserted, 71 unchanged). Then
 check the live site: a new section, search, a part (`Q1010`) and one Ask question with its cited sources.

@@ -1,6 +1,6 @@
 # Handover / working memory
 
-Last updated 2026-12-07, with the `v0.9.0` release. It records state that is not in the code, the commits or the
+Last updated 2026-12-08, with the `v0.12.0` release. It records state that is not in the code, the commits or the
 ignored `work/` folders. Update it or delete it once it is out of date.
 
 ## Where things stand
@@ -67,23 +67,20 @@ ignored `work/` folders. Update it or delete it once it is out of date.
 
 ## groups.io work (`packages/source-groupsio`, plan in `docs/requirements/groupsio/plan.md`)
 
-Phases 2, 4 (except the daily sync), 5 and 6 are on the local branch `groupsio-adapter`, not pushed or merged.
-**The dev deployment holds the threads (loaded 2026-12-07): 672 documents, about 6,300 chunks, all embedded.
-Production holds none.** `node src/documents.ts` rebuilds the ignored `work/full/documents.json` from the downloaded
-messages; `node src/upload.ts --send` loads it into dev. Its last step (`embeddings:embedMissing`) can outlast the CLI
-("fetch failed"): the server carries on; wait, then run it again to confirm nothing is left.
+Live since `v0.12.0` (2026-12-08): 672 threads, 6,323 chunks, all embedded, in production. Summaries were regenerated
+that day from the corrected posts. The **dev** deployment still holds the older summaries (reload with
+`node src/upload.ts --send`). The new `work/full/results.json` and `documents.json` are only on the Mac.
 
-The trial showed faults in cleaning, now fixed: HTML that groups.io marks as plain text (827 messages), line breaks lost,
-and other people's call signs credited to the writer. The summaries were generated before these fixes, from the text with
-the faults, and have not been regenerated. Next: the owner's trial on dev, the daily sync, phase 7 (docs). The owner
-reported permission granted (2026-12-07); who, how and conditions still to be recorded in `docs/CATALOG.md`.
+Left to do:
 
-- Phase 1 pilot done, and the full run finished on 2026-12-07 (results of both in plan.md). Its output is in the ignored
-  `work/full/results.json` on the Mac.
-- The owner accepted triage's pre-filled answers without labelling (2026-12-07), so precision and recall are not
-  measured and `score.ts` has not been run. The review page and `score.ts` read `work/pilot.json`, on the Mac.
-- Next phases (plan.md "Order of work"): 2 adapter/mapping to corpus `Document`s, 3 triage/summary pipeline, 4 Convex
-  tables + daily sync cron + withdrawal, 5 retrieval weighting and Ask prompt, 6 `/community` web pages, 7 docs.
+- Record in `docs/CATALOG.md` who gave the group's permission, how and on what conditions; ask for its guidelines.
+- The daily sync is not built: production does not pick up new messages.
+- Three automated "Group Notification" messages are credited to that sender, though they carry a member's words
+  (threads 110953544, 117189929, 122590582). Withdrawing that member would not remove them.
+- The list's filters show "not-applicable" and "accessory" unformatted.
+- Seen once on the live site: Ask repeated points from a thread's generated caveats ("The thread notes…") with no
+  footnote.
+- Triage's precision and recall were never measured (the owner accepted its answers, 2026-12-07).
 
 ## Setting up a machine
 
