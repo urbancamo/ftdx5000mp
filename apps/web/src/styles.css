@@ -54,14 +54,17 @@ a { color: var(--link); }
 }
 .brand { font-weight: 700; letter-spacing: 0.02em; color: var(--text); text-decoration: none; white-space: nowrap; }
 .brand span { color: var(--accent); font-weight: 600; }
-.searchbox { flex: 1; max-width: 32rem; }
+.searchbox { flex: 1; min-width: 0; max-width: 32rem; }
 .searchbox input {
   width: 100%; padding: 0.4rem 0.75rem; border-radius: 0.5rem;
   border: 1px solid var(--border); background: var(--surface-2); color: var(--text);
 }
 .searchbox input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
-.toplinks a { color: var(--muted); text-decoration: none; white-space: nowrap; font-size: 0.9rem; }
-.toplinks a.active, .toplinks a:hover { color: var(--text); }
+/* Each link is outlined, so the row does not read as one sentence. */
+.toplinks { display: flex; gap: 0.4rem; margin-left: auto; }
+.toplinks a { padding: 0.25rem 0.65rem; border: 1px solid var(--border); border-radius: 0.4rem; background: var(--surface-2); color: var(--text); text-decoration: none; white-space: nowrap; font-size: 0.85rem; }
+.toplinks a:hover { border-color: var(--accent); color: var(--link); }
+.toplinks a.active { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 650; }
 .nav-toggle { display: none; padding: 0.3rem 0.6rem; border: 1px solid var(--border); border-radius: 0.4rem; background: var(--surface-2); color: var(--text); font-size: 0.85rem; }
 
 .body { display: flex; }
