@@ -20,6 +20,14 @@ const QUOTE_START = [
   /^Get Outlook for /i,
 ];
 
+/** Markup a mail client writes and a person typing plain text does not: line breaks and block elements with a close. */
+const HTML = /<br\s*\/?>|<\/(div|p|blockquote|span)>|<blockquote\b/i;
+
+/** A mail client's dated "On … wrote:" header, which long names and addresses wrap over several lines. */
+const DATED_ON = /^On (?:(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*,|\d{1,2}[ /.-])/;
+const wrappedHeader = (lines: string[], i: number): boolean =>
+  DATED_ON.test(lines[i]!.trim()) && lines.slice(i + 1, i + 4).some((l) => /(wrote|writes):\s*$/i.test(l));
+
 export interface CleanPost { text: string; callsign: string | null }
 
 /** An amateur call sign: a prefix of letters/digits with one digit, then a 1–3 letter suffix (G4ABC, K2YWE, NI5L, 2E0XYZ). */
@@ -34,35 +42,79 @@ export function findCallsign(...texts: string[]): string | null {
   return null;
 }
 
+/**
+ * The call sign in a closing line that is the writer signing off: the call sign alone, or after their own name, "73" or
+ * "de". Other people are mentioned near the end of posts too ("good catch, …"), and crediting one of them to the writer
+ * would be worse than showing none.
+ */
+function signOff(text: string, authorName: string): string | null {
+  const own = new Set(authorName.toUpperCase().split(/[^A-Z]+/).filter((w) => w.length > 1));
+  const closing = text.split('\n').map((l) => l.trim()).filter(Boolean).slice(-5).reverse();
+  for (const line of closing) {
+    const m = new RegExp(`^((?:(?:VY )?73(?:'?S)?[\\s,.!]*)?(?:DE\\s+)?)(?:([A-Z]+)[\\s,/–-]+(?:DE\\s+)?)?(${CALLSIGN.source})(?:/[A-Z0-9]+)?[\\s,.!]*(?:73(?:'?S)?[\\s.!]*)?$`).exec(line.toUpperCase());
+    if (!m || NOT_CALLSIGNS.test(m[3]!)) continue;
+    // A name before it must be the writer's own, unless "73" shows that this is a sign-off.
+    if (!m[2] || own.has(m[2]) || /73/.test(m[1]!)) return m[3]!;
+  }
+  return null;
+}
+
+/**
+ * Each member's call sign, settled over all their messages: the one most of them are signed with. A member whose
+ * messages disagree gets none.
+ */
+export function memberCallsigns(messages: { userId: number; callsign: string | null }[]): Map<number, string> {
+  const seen = new Map<number, Map<string, number>>();
+  for (const { userId, callsign } of messages) {
+    if (!callsign) continue;
+    const counts = seen.get(userId) ?? new Map<string, number>();
+    seen.set(userId, counts.set(callsign, (counts.get(callsign) ?? 0) + 1));
+  }
+  const out = new Map<number, string>();
+  for (const [userId, counts] of seen) {
+    const total = [...counts.values()].reduce((a, b) => a + b, 0);
+    const [callsign, n] = [...counts].sort((a, b) => b[1] - a[1])[0]!;
+    if (n * 2 > total) out.set(userId, callsign);
+  }
+  return out;
+}
+
+/** Stands for a line break while the parser tidies white space, which would otherwise turn a newline into a space. */
+const BREAK = '\u0001';
+
 function htmlText(root: HTMLElement): string {
-  for (const br of root.querySelectorAll('br')) br.replaceWith('\n');
-  return root.structuredText;
+  for (const br of root.querySelectorAll('br')) br.replaceWith(BREAK);
+  return root.structuredText.replace(new RegExp(`[ \\t]*\\n?${BREAK}\\n?[ \\t]*`, 'g'), '\n');
 }
 
 /** Plain text of one message, without quoted messages, signatures or the group's footer. */
 export function cleanMessage(body: string, isPlainText: boolean, authorName: string): CleanPost {
   let text: string;
   let signature = '';
-  if (isPlainText) {
+  // The flag cannot be trusted: groups.io marks many HTML messages as plain text.
+  const plain = isPlainText && !HTML.test(body);
+  if (plain) {
     text = body;
-    const sig = /\n-- ?\n([\s\S]*)$/.exec(text);
-    if (sig) { signature = sig[1]!; text = text.slice(0, sig.index); }
   } else {
     const root = parse(body, { blockTextElements: { script: false, style: false } });
-    for (const el of root.querySelectorAll(SIGNATURE_SELECTORS.join(','))) { signature += `\n${el.textContent}`; el.remove(); }
+    // Quotes go first: a signature inside one belongs to somebody else.
     for (const el of root.querySelectorAll(QUOTE_SELECTORS.join(','))) el.remove();
+    for (const el of root.querySelectorAll(SIGNATURE_SELECTORS.join(','))) { signature += `\n${el.textContent}`; el.remove(); }
     text = htmlText(root);
   }
   const kept: string[] = [];
-  for (const raw of decodeEntities(text).split('\n')) {
+  const lines = decodeEntities(text).split('\n');
+  for (const [i, raw] of lines.entries()) {
+    // A plain-text signature: everything below the "-- " line, unless quoted messages come first.
+    if (plain && /^-- ?$/.test(raw.replace(/\r$/, ''))) { signature += `\n${lines.slice(i + 1).join('\n')}`; break; }
     const line = raw.replace(/ /g, ' ').trimEnd();
-    if (QUOTE_START.some((r) => r.test(line.trim()))) break;
+    if (QUOTE_START.some((r) => r.test(line.trim())) || wrappedHeader(lines, i)) break;
     if (/^\s*>/.test(line)) continue;
     kept.push(line);
   }
   const out = kept.join('\n').replace(/\n{3,}/g, '\n\n').trim();
   // The call sign is looked for before anything is taken out; personal details never leave this function.
-  return { text: scrub(out), callsign: findCallsign(authorName, signature, out.slice(-300)) };
+  return { text: scrub(out), callsign: findCallsign(authorName, signature) ?? signOff(out, authorName) };
 }
 
 const EMAIL = /[\w.+-]+@[\w-]+(?:\.[\w-]+)+/g;

@@ -3,7 +3,7 @@ import { action, internalMutation, internalQuery, type ActionCtx } from "./_gene
 import { internal } from "./_generated/api";
 import { anthropicCall } from "./anthropic";
 import type { Doc, Id } from "./_generated/dataModel";
-import { buildRequest, fuse, parseAnswer, type AnswerSegment, type ModelCall, type Passage } from "./askCore";
+import { blend, buildRequest, fuse, parseAnswer, type AnswerSegment, type ModelCall, type Passage } from "./askCore";
 import { KEYWORD_CANDIDATES, MAX_QUESTION_CHARS, MIN_VECTOR_SCORE, RETRIEVE_CHUNKS, VECTOR_CANDIDATES } from "./askConfig";
 import { embedCostUsd, voyageEmbed, type EmbedCall } from "./voyage";
 import { rateLimiter } from "./rateLimits";
@@ -34,14 +34,20 @@ function toPassage(chunk: Doc<"chunks">, doc: Doc<"documents">): Passage {
     containerTitle: doc.containerTitle ?? null,
     containerUrl: doc.containerUrl ?? null,
     ...(doc.defersTo ? { defersTo: doc.defersTo } : {}),
+    ...(chunk.cite?.publishedAt ? { publishedAt: chunk.cite.publishedAt } : {}),
+    ...(doc.reliability ? { reliability: doc.reliability } : {}),
   };
 }
 
-/** Passages for a question, from the keyword index. */
+const side = v.union(v.literal("official"), v.literal("community"));
+
+/** Passages for a question from the keyword index, among official or community sources. Summaries are never sources. */
 export const retrieve = internalQuery({
-  args: { question: v.string() },
-  handler: async (ctx, { question }): Promise<Passage[]> =>
-    (await searchChunks(ctx, question, KEYWORD_CANDIDATES)).map(({ chunk, doc }) => toPassage(chunk, doc)),
+  args: { question: v.string(), authority: side },
+  handler: async (ctx, { question, authority }): Promise<Passage[]> =>
+    (await searchChunks(ctx, question, KEYWORD_CANDIDATES, { authority }))
+      .filter(({ chunk }) => !chunk.generated)
+      .map(({ chunk, doc }) => toPassage(chunk, doc)),
 });
 
 /** Passages for vector hits, in the order given (hits whose chunk has gone are dropped). */
@@ -53,7 +59,7 @@ export const hydrate = internalQuery({
       const e = await ctx.db.get("embeddings", id);
       const chunk = e && (await ctx.db.get("chunks", e.chunk));
       const doc = chunk && (await ctx.db.get("documents", chunk.documentId));
-      if (chunk && doc) out.push(toPassage(chunk, doc));
+      if (chunk && doc && !chunk.generated) out.push(toPassage(chunk, doc));
     }
     return out;
   },
@@ -97,22 +103,37 @@ export const ask = action({
 /**
  * Hybrid retrieval: vector search on the question's embedding plus keyword search, fused. Keyword search catches exact
  * tokens (menu numbers, control names); vectors catch questions worded differently from the manual. If embedding
- * fails, keyword results alone are used.
+ * fails, keyword results alone are used. Official and community sources are searched apart, so that the community's far
+ * greater bulk cannot crowd Yaesu's text out, and then blended.
  */
 async function retrievePassages(ctx: ActionCtx, question: string, embed: EmbedCall): Promise<{ passages: Passage[]; embedTokens: number }> {
-  const keyword: Passage[] = await ctx.runQuery(internal.ask.retrieve, { question });
-  let semantic: Passage[] = [];
+  let vector: number[] | undefined;
   let embedTokens = 0;
+  const failed = (err: unknown) => console.warn(`ask: vector retrieval failed, using keyword search only: ${err instanceof Error ? err.message : String(err)}`);
   try {
     const e = await embed([question], "query");
     embedTokens = e.tokens;
-    const hits = await ctx.vectorSearch("embeddings", "by_embedding", { vector: e.vectors[0]!, limit: VECTOR_CANDIDATES });
-    const ids: Id<"embeddings">[] = hits.filter((h) => h._score >= MIN_VECTOR_SCORE).map((h) => h._id);
-    semantic = await ctx.runQuery(internal.ask.hydrate, { ids });
+    vector = e.vectors[0]!;
   } catch (err) {
-    console.warn(`ask: vector retrieval failed, using keyword search only: ${err instanceof Error ? err.message : String(err)}`);
+    failed(err);
   }
-  return { passages: fuse([semantic, keyword], RETRIEVE_CHUNKS), embedTokens };
+  const among = async (authority: "official" | "community", n: number): Promise<Passage[]> => {
+    const keyword: Passage[] = await ctx.runQuery(internal.ask.retrieve, { question, authority });
+    let semantic: Passage[] = [];
+    if (vector) {
+      try {
+        const hits = await ctx.vectorSearch("embeddings", "by_embedding", { vector, limit: VECTOR_CANDIDATES, filter: (q) => q.eq("authority", authority) });
+        const ids: Id<"embeddings">[] = hits.filter((h) => h._score >= MIN_VECTOR_SCORE).map((h) => h._id);
+        semantic = await ctx.runQuery(internal.ask.hydrate, { ids });
+      } catch (err) {
+        failed(err);
+      }
+    }
+    return fuse([semantic, keyword], n);
+  };
+  const official = await among("official", RETRIEVE_CHUNKS);
+  const community = await among("community", KEYWORD_CANDIDATES);
+  return { passages: blend(official, community, RETRIEVE_CHUNKS), embedTokens };
 }
 
 /** The Ask flow with the model and embedding calls passed in (tests pass fakes). */

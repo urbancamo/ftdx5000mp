@@ -12,7 +12,7 @@ export const authority = v.union(v.literal("official"), v.literal("community"));
 /** How far a community document can be relied on (corpus Document.reliability). */
 export const reliability = v.object({ kind: v.string(), outcome: v.string(), agreeing: v.number(), caveats: v.array(v.string()) });
 /** Who wrote a chunk and where, when that is not the document's own author and link (a forum post). */
-export const chunkCite = v.object({ authorName: v.string(), url: v.string() });
+export const chunkCite = v.object({ authorName: v.string(), url: v.string(), publishedAt: v.optional(v.string()) });
 export const withdrawalKind = v.union(v.literal("document"), v.literal("author"));
 /** The document to prefer where two differ (corpus Document.defersTo). */
 export const defersTo = v.object({ title: v.string(), url: v.string() });
@@ -35,11 +35,19 @@ export default defineSchema({
     reliability: v.optional(reliability),
     /** Manual sections a community document is about. */
     relatesTo: v.optional(v.array(v.string())),
+    updatedAt: v.optional(v.string()),
     path: v.array(v.string()),
     pages: v.array(v.number()),
     defersTo: v.optional(defersTo),
     hash: v.string(), // of the source content, so an unchanged document is skipped on re-ingest
-  }).index("by_docId", ["docId"]),
+  })
+    .index("by_docId", ["docId"])
+    .index("by_authority", ["authority"]),
+
+  // Which manual sections each community document is about (Document.relatesTo), to find them from the section.
+  relations: defineTable({ sectionId: v.string(), documentId: v.id("documents") })
+    .index("by_sectionId", ["sectionId"])
+    .index("by_documentId", ["documentId"]),
 
   chunks: defineTable({
     documentId: v.id("documents"),
@@ -54,6 +62,8 @@ export default defineSchema({
     order: v.number(),
     cite: v.optional(chunkCite),
     authorId: v.optional(v.string()),
+    /** A summary written by a model (Chunk.generated). */
+    generated: v.optional(v.boolean()),
   })
     .index("by_documentId_and_order", ["documentId", "order"])
     .index("by_authorId", ["authorId"])

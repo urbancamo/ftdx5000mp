@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { Link } from "react-router";
 import { citationTitle, outlineOf, PUBLICATIONS } from "@ftdx5000/library/outline";
 
 export function AboutPage() {
@@ -19,6 +20,14 @@ export function AboutPage() {
           </li>
         ))}
       </ul>
+      <h2>Community</h2>
+      <p>
+        The <a href="https://groups.io/g/FTdx-5000" rel="noopener">FTdx-5000 group on groups.io</a> is where owners share
+        their experience, and the <Link to="/community">community pages</Link> draw on it with credit to each member. Each
+        thread is shown as a summary written by Claude and a short excerpt of each post, linked to the message; email
+        addresses and telephone numbers are removed. To have your posts or a thread removed,
+        {" "}<a href="https://github.com/urbancamo/ftdx5000mp/issues" rel="noopener">ask here</a>.
+      </p>
       <h2>Ask</h2>
       <p>
         Questions are answered by Claude, an AI model from Anthropic, using only passages retrieved from these sources. Each

@@ -10,6 +10,8 @@ import { RefPage } from "./pages/RefPage";
 import { SearchPage } from "./pages/SearchPage";
 import { AskPage } from "./pages/AskPage";
 import { AboutPage } from "./pages/AboutPage";
+import { CommunityPage } from "./pages/CommunityPage";
+import { ThreadPage } from "./pages/ThreadPage";
 import { NotFoundPage } from "./pages/NotFoundPage";
 
 export const routes: RouteObject[] = [
@@ -25,6 +27,8 @@ export const routes: RouteObject[] = [
       { path: "parts/:unit", element: <PartsUnitPage /> },
       { path: "parts/:unit/:ref", element: <PartPage /> },
       { path: "ref/:category/:id", element: <RefPage /> },
+      { path: "community", element: <CommunityPage /> },
+      { path: "community/*", element: <ThreadPage /> },
       { path: "search", element: <SearchPage /> },
       { path: "ask", element: <AskPage /> },
       { path: "about", element: <AboutPage /> },

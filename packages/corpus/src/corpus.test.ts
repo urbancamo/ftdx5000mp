@@ -93,3 +93,19 @@ describe('a heading with only a picture under it', () => {
     expect(chunkDocument(doc).map((c) => c.anchor)).toEqual(['b']);
   });
 });
+
+describe('generated text', () => {
+  it('marks a chunk that is wholly generated, so it is never taken for a source’s own words', () => {
+    const doc: Document = {
+      id: 'c/1', source: 'groupsio', authority: 'community', collection: 'c', path: [],
+      attribution: { author: { name: 'Ann' }, url: 'u', title: 'T' },
+      blocks: [
+        { type: 'heading', level: 2, id: 'summary', text: 'Summary' },
+        { type: 'note', tone: 'note', label: 'Summary (generated)', text: 'S', generated: true },
+        { type: 'heading', level: 2, id: 'msg-1', text: 'Ann' },
+        { type: 'quote', text: 'Q', cite: { author: { name: 'Ann' }, url: 'u1', title: 'T' } },
+      ],
+    };
+    expect(chunkDocument(doc).map((c) => c.generated)).toEqual([true, undefined]);
+  });
+});

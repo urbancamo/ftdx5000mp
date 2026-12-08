@@ -43,7 +43,7 @@ async function fetchAll(): Promise<Thread[]> {
   return threads.filter((t) => t.posts.length);
 }
 
-async function runBatch(client: Anthropic, id: string | undefined, make: () => Anthropic.Messages.BatchCreateParams.Request[], remember: (id: string) => void) {
+export async function runBatch(client: Anthropic, id: string | undefined, make: () => Anthropic.Messages.BatchCreateParams.Request[], remember: (id: string) => void) {
   if (!id) {
     const requests = make();
     const b = await client.messages.batches.create({ requests });

@@ -30,6 +30,7 @@ export function chunkDocument(doc: Document, { maxChars = 1500 }: ChunkOptions =
       const pages = [...new Set(pending.flatMap((b) => (b.page === undefined ? [] : [b.page])))].sort((a, b) => a - b);
       const first = pending[0]?.type === 'quote' ? pending[0].cite : undefined;
       const cite = first && pending.every((b) => b.type === 'quote' && b.cite?.url === first.url) ? first : undefined;
+      const generated = pending.every((b) => b.type === 'note' && b.generated);
       chunks.push({
         id: `${doc.id}#${chunks.length}`,
         documentId: doc.id,
@@ -38,6 +39,7 @@ export function chunkDocument(doc: Document, { maxChars = 1500 }: ChunkOptions =
         ...(stack.length ? { anchor: stack.at(-1)!.id } : {}),
         ...(pages.length ? { pages } : {}),
         ...(cite ? { cite } : {}),
+        ...(generated ? { generated: true as const } : {}),
       });
     }
     pending = [];

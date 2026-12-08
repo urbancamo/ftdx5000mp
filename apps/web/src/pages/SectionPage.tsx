@@ -3,6 +3,7 @@ import { Link, Navigate, useLocation, useParams } from "react-router";
 import type { Block } from "@ftdx5000/corpus";
 import { citationTitle, infoById, outlineOf, publicationById, shortTitle } from "@ftdx5000/library/outline";
 import { BlockView } from "../library/Blocks";
+import { CommunityNotes } from "../library/CommunityNotes";
 import { pageRange } from "../library/citation";
 import { linksOfBlock, useSectionLinks } from "../library/useLinks";
 import { useReadingPosition } from "../library/useReadingPosition";
@@ -50,6 +51,7 @@ export function SectionPage() {
           <BlockView block={b} base={base} links={linksOfBlock(links, j)} id={tableId(section.blocks, j)} box={b.type === "figure" ? section.figures[b.src]?.box : undefined} />
         </Fragment>
       )) : <p className="muted" aria-busy="true">Loading…</p>}
+      <CommunityNotes sectionId={info.id} />
       <footer className="attribution">
         <p>
           Source: <a href={info.attribution.author.url} rel="noopener">{info.attribution.author.name}</a>, {citationTitle(pub)}, {pageRange(info.pages)}.

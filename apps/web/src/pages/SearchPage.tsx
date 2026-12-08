@@ -13,11 +13,13 @@ export function SearchPage() {
   const [params] = useSearchParams();
   const q = (params.get("q") ?? "").trim();
   const within = publicationById(params.get("in") ?? "")?.id;
-  const hits = useQuery(api.search.search, q.length >= 2 ? { q, limit: 20, ...(within ? { collection: within } : {}) } : "skip");
+  const community = params.get("in") === "community";
+  const hits = useQuery(api.search.search, q.length >= 2 ? { q, limit: 20, ...(within ? { collection: within } : community ? { community } : {}) } : "skip");
   useEffect(() => { document.title = q ? `“${q}” · Search` : "Search · FTDX5000MP Information Repository"; }, [q]);
+  const chosen = community ? "community" : within;
   const chip = (id: string | undefined, label: string) => (
-    <Link key={id ?? "all"} to={`/search?q=${encodeURIComponent(q)}${id ? `&in=${id}` : ""}`} className={`chip${within === id ? " active" : ""}`}
-      aria-current={within === id ? "true" : undefined}>{label}</Link>
+    <Link key={id ?? "all"} to={`/search?q=${encodeURIComponent(q)}${id ? `&in=${id}` : ""}`} className={`chip${chosen === id ? " active" : ""}`}
+      aria-current={chosen === id ? "true" : undefined}>{label}</Link>
   );
   return (
     <article className="prose search">
@@ -26,6 +28,7 @@ export function SearchPage() {
         <nav className="chips" aria-label="Search within">
           {chip(undefined, "Everything")}
           {PUBLICATIONS.map((p) => chip(p.id, p.shortTitle))}
+          {chip("community", "Community")}
         </nav>
       )}
       <PartHits q={q} />
@@ -58,10 +61,10 @@ export function SearchResults({ q, hits }: { q: string; hits: SearchHit[] }) {
       <ol className="results">
         {hits.map((h) => (
           <li key={h.chunkId}>
-            <Link to={`${h.url}${h.anchor ? `#${h.anchor}` : ""}`} className="result-title">
-              {h.heading.slice(1).join(" › ") || afterDash(h.heading[0] ?? h.title)}
-            </Link>
-            <div className="result-section">{afterDash(h.heading[0] ?? h.title)}</div>
+            <HitTitle hit={h} />
+            <div className="result-section">
+              {h.threadUrl ? <Link to={h.threadUrl}>{h.title}</Link> : afterDash(h.heading[0] ?? h.title)}
+            </div>
             <p className="snippet">{h.snippet}</p>
             <cite>
               {h.authorName}, {workTitle(h)}{h.pages.length ? `, ${pageRange(h.pages)}` : ""}
@@ -73,4 +76,13 @@ export function SearchResults({ q, hits }: { q: string; hits: SearchHit[] }) {
       </ol>
     </>
   );
+}
+
+/** A member's post is read at its source (a third-party link); everything else is a page of ours. */
+function HitTitle({ hit: h }: { hit: SearchHit }) {
+  const label = h.heading.slice(1).join(" › ") || afterDash(h.heading[0] ?? h.title);
+  const href = `${h.url}${h.anchor ? `#${h.anchor}` : ""}`;
+  return h.url.startsWith("/")
+    ? <Link to={href} className="result-title">{label}</Link>
+    : <a href={href} className="result-title" rel="noopener nofollow">{label}</a>;
 }

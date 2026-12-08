@@ -22,6 +22,7 @@ const docArg = v.object({
   authorId: v.optional(v.string()),
   reliability: v.optional(reliability),
   relatesTo: v.optional(v.array(v.string())),
+  updatedAt: v.optional(v.string()),
   path: v.array(v.string()),
   pages: v.array(v.number()),
   defersTo: v.optional(defersTo),
@@ -35,6 +36,7 @@ const chunkArg = v.object({
   pages: v.array(v.number()),
   cite: v.optional(chunkCite),
   authorId: v.optional(v.string()),
+  generated: v.optional(v.boolean()),
 });
 
 /** Delete a chunk and its vector. */
@@ -43,7 +45,14 @@ async function deleteChunk(ctx: MutationCtx, id: Id<"chunks">): Promise<void> {
   await ctx.db.delete(id);
 }
 
+/** Replace the record of which sections a document is about. */
+async function relate(ctx: MutationCtx, documentId: Id<"documents">, sections: string[]): Promise<void> {
+  for await (const r of ctx.db.query("relations").withIndex("by_documentId", (q) => q.eq("documentId", documentId))) await ctx.db.delete(r._id);
+  for (const sectionId of new Set(sections)) await ctx.db.insert("relations", { sectionId, documentId });
+}
+
 export async function deleteDocument(ctx: MutationCtx, id: Id<"documents">): Promise<void> {
+  await relate(ctx, id, []);
   for await (const c of ctx.db.query("chunks").withIndex("by_documentId_and_order", (q) => q.eq("documentId", id))) await deleteChunk(ctx, c._id);
   await ctx.db.delete(id);
 }
@@ -61,7 +70,7 @@ export async function removeAuthor(ctx: MutationCtx, id: Id<"documents">, author
     else left.push(c);
   }
   const next = left[0];
-  if (!next) await ctx.db.delete(id);
+  if (!next) await deleteDocument(ctx, id);
   else if (doc.authorId === authorId) await ctx.db.patch("documents", id, { authorName: next.cite!.authorName, authorId: next.authorId, authorUrl: undefined });
 }
 
@@ -82,6 +91,7 @@ export function toRows(d: Document & { pages?: number[] }) {
       ...(author.id ? { authorId: author.id } : {}),
       ...(d.reliability ? { reliability: d.reliability } : {}),
       ...(d.relatesTo ? { relatesTo: d.relatesTo } : {}),
+      ...(d.attribution.updatedAt ? { updatedAt: d.attribution.updatedAt } : {}),
       path: d.path,
       pages: d.pages ?? [],
       ...(d.defersTo ? { defersTo: d.defersTo } : {}),
@@ -94,7 +104,8 @@ export function toRows(d: Document & { pages?: number[] }) {
       text: c.text,
       ...(c.anchor ? { anchor: c.anchor } : {}),
       pages: c.pages ?? [],
-      ...(c.cite ? { cite: { authorName: c.cite.author.name, url: c.cite.url } } : {}),
+      ...(c.cite ? { cite: { authorName: c.cite.author.name, url: c.cite.url, ...(c.cite.publishedAt ? { publishedAt: c.cite.publishedAt } : {}) } } : {}),
+      ...(c.generated ? { generated: true } : {}),
       ...(c.cite?.author.id ? { authorId: c.cite.author.id } : {}),
     })),
   };
@@ -138,6 +149,7 @@ export const upsertDocument = internalMutation({
     for (const [order, c] of chunks.entries()) {
       await ctx.db.insert("chunks", { ...c, documentId, order, source: row.source, authority: row.authority, collection: row.collection });
     }
+    await relate(ctx, documentId, row.relatesTo ?? []);
     return existing ? "updated" : "inserted";
   },
 });
@@ -151,10 +163,7 @@ export const removeMissing = internalMutation({
     for await (const d of ctx.db.query("documents")) {
       if (removed >= max) break;
       if (d.source !== source || keepSet.has(d.docId)) continue;
-      for await (const c of ctx.db.query("chunks").withIndex("by_documentId_and_order", (q) => q.eq("documentId", d._id))) {
-        await deleteChunk(ctx, c._id);
-      }
-      await ctx.db.delete(d._id);
+      await deleteDocument(ctx, d._id);
       removed++;
     }
     return removed;

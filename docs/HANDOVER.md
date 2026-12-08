@@ -67,11 +67,16 @@ ignored `work/` folders. Update it or delete it once it is out of date.
 
 ## groups.io work (`packages/source-groupsio`, plan in `docs/requirements/groupsio/plan.md`)
 
-Phases 2 and 4 (except the daily sync) are on the local branch `groupsio-adapter`, not pushed or merged:
-`node src/documents.ts` writes 673 documents (6,176 chunks) to the ignored `work/full/documents.json`;
-`node src/upload.ts` would load them (`--send`) and has not been run. Next: the daily sync, then phases 5 (ranking and the
-Ask prompt) and 6 (web pages). Do not load production before 5 and 6. The owner reported permission granted
-(2026-12-07); who, how and conditions still to be recorded in `docs/CATALOG.md`.
+Phases 2, 4 (except the daily sync), 5 and 6 are on the local branch `groupsio-adapter`, not pushed or merged.
+**The dev deployment holds the threads (loaded 2026-12-07): 672 documents, about 6,300 chunks, all embedded.
+Production holds none.** `node src/documents.ts` rebuilds the ignored `work/full/documents.json` from the downloaded
+messages; `node src/upload.ts --send` loads it into dev. Its last step (`embeddings:embedMissing`) can outlast the CLI
+("fetch failed"): the server carries on; wait, then run it again to confirm nothing is left.
+
+The trial showed faults in cleaning, now fixed: HTML that groups.io marks as plain text (827 messages), line breaks lost,
+and other people's call signs credited to the writer. The summaries were generated before these fixes, from the text with
+the faults, and have not been regenerated. Next: the owner's trial on dev, the daily sync, phase 7 (docs). The owner
+reported permission granted (2026-12-07); who, how and conditions still to be recorded in `docs/CATALOG.md`.
 
 - Phase 1 pilot done, and the full run finished on 2026-12-07 (results of both in plan.md). Its output is in the ignored
   `work/full/results.json` on the Mac.

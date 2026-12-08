@@ -273,3 +273,8 @@ a.zoomable { cursor: zoom-in; }
 .figure-viewer .figure-close { float: right; }
 .figure-viewer .drawing { clear: both; max-height: calc(100dvh - 6rem); }
 .figure-viewer .drawing-sheet img { border: 0; border-radius: 0; }
+
+/* Community threads: members' words, set apart from the library's. */
+.community blockquote { margin: 0.5rem 0; padding: 0.4rem 0.9rem; border-left: 3px solid var(--border); white-space: pre-line; }
+.community-notes { margin: 1.5rem 0; padding: 0.7rem 0.9rem; border: 1px solid var(--border); border-radius: 0.5rem; background: var(--surface); }
+.community-notes summary { cursor: pointer; font-weight: 600; }

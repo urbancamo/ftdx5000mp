@@ -43,7 +43,7 @@ export type Block = (
   | { type: 'list'; ordered: boolean; start?: number; items: Inline[] }
   /** A boxed aside. `label` keeps the source's own word ("Advice", "Note", "Important Note"); text, items or both. */
   /** `by` marks a note added to the source by someone else (an erratum): never the source's own words. */
-  | { type: 'note'; tone: 'note' | 'caution' | 'warning' | 'tip'; label?: string; text?: Inline; items?: Inline[]; by?: Attribution }
+  | { type: 'note'; tone: 'note' | 'caution' | 'warning' | 'tip'; label?: string; text?: Inline; items?: Inline[]; by?: Attribution; generated?: true }
   | { type: 'table'; caption?: Inline; header: Inline[]; rows: Inline[][]; footnotes?: Inline[] }
   | { type: 'figure'; src: string; alt: string; caption?: Inline }
   /** `literal`: the text is someone's own words to be shown as typed, with no inline markup read into it. */
@@ -90,4 +90,6 @@ export interface Chunk {
   pages?: number[];
   /** Whose words these are, when the whole chunk quotes one thing other than the document itself (a forum post). */
   cite?: Attribution;
+  /** Written by a model (a summary), not by any source: never cited as anyone's words. */
+  generated?: true;
 }

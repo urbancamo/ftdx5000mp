@@ -11,6 +11,9 @@ export const MAX_QUESTION_CHARS = 500;
 /** Passages retrieved per question. */
 export const RETRIEVE_CHUNKS = 8;
 
+/** Of those, how many community posts may take while there is official text to fill the rest. */
+export const COMMUNITY_SLOTS = 3;
+
 /** USD per million tokens, for recording cost. */
 export const PRICE_PER_MTOK: Record<string, { input: number; output: number }> = {
   "claude-opus-5-5": { input: 4, output: 20 },

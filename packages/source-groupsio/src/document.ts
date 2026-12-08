@@ -18,7 +18,7 @@ export function toDocument(thread: Thread, triage: Triage, summary?: Summary): D
   const cite = (p: Post): Attribution => ({ author: author(p), url: p.url, title: subject, container: CONTAINER, publishedAt: p.created });
   const said = summary ? scrub(summary.segments.map((s) => s.text).join('')).trim() : '';
   const blocks: Block[] = said
-    ? [{ type: 'heading', level: 2, id: 'summary', text: 'Summary' }, { type: 'note', tone: 'note', label: SUMMARY_LABEL, text: said }]
+    ? [{ type: 'heading', level: 2, id: 'summary', text: 'Summary' }, { type: 'note', tone: 'note', label: SUMMARY_LABEL, text: said, generated: true }]
     : [];
   for (const post of thread.posts) {
     blocks.push({ type: 'heading', level: 2, id: `msg-${post.msgNum}`, text: `${credit(post)}, ${day(post.created)}` });

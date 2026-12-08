@@ -13,6 +13,7 @@ export interface Summary { segments: SummarySegment[]; uncitedChars: number; tot
 
 const SYSTEM = `You summarise threads from the FTdx-5000 groups.io group (owners of the Yaesu FTDX5000 series transceiver) for a reference site.
 The posts are given as documents, followed by passages from Yaesu's own manuals. Use only what the documents say, and cite the post for every statement about what members said or did.
+Name each member exactly as the title of their post credits them: never add, change or work out a call sign for a member.
 Write plain text in exactly these labelled parts, each a sentence or a few short bullet points:
 **Problem:** what was asked or reported.
 **Suggestions:** what members suggested, naming them.
