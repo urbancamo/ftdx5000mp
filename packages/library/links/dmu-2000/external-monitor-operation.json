@@ -1,0 +1,36 @@
+{
+ "3:items.0": [
+  {
+   "start": 73,
+   "end": 78,
+   "text": "[ENT]",
+   "to": "control/band"
+  },
+  {
+   "start": 293,
+   "end": 301,
+   "text": "[1.8(1)]",
+   "to": "control/band"
+  },
+  {
+   "start": 433,
+   "end": 438,
+   "text": "[ENT]",
+   "to": "control/band"
+  },
+  {
+   "start": 655,
+   "end": 663,
+   "text": "[1.8(1)]",
+   "to": "control/band"
+  }
+ ],
+ "4:text": [
+  {
+   "start": 152,
+   "end": 157,
+   "text": "[ENT]",
+   "to": "control/band"
+  }
+ ]
+}

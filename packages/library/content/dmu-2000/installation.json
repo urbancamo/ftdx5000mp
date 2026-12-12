@@ -1,0 +1,350 @@
+{
+  "id": "dmu-2000/installation",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000/installation",
+    "title": "DMU-2000 Operating Manual — Installation and Connection",
+    "container": {
+      "title": "DMU-2000 Data Management Unit Operating Manual (EAE96X105)",
+      "url": "/library/dmu-2000"
+    }
+  },
+  "path": [],
+  "pages": [
+    1,
+    2,
+    3
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/ft2000-figure-1.png": {
+      "page": 1,
+      "box": [
+        324,
+        86,
+        553,
+        295
+      ]
+    },
+    "figures/ft2000-figure-2.png": {
+      "page": 1,
+      "box": [
+        348,
+        321,
+        530,
+        433
+      ]
+    },
+    "figures/ft2000-figure-3.png": {
+      "page": 1,
+      "box": [
+        348,
+        458,
+        530,
+        561
+      ]
+    },
+    "figures/ft2000-figure-4.png": {
+      "page": 1,
+      "box": [
+        89,
+        420,
+        293,
+        591
+      ]
+    },
+    "figures/ft2000-figure-5.png": {
+      "page": 1,
+      "box": [
+        139,
+        604,
+        554,
+        801
+      ]
+    },
+    "figures/ft950-figure-1.png": {
+      "page": 2,
+      "box": [
+        300,
+        86,
+        521,
+        264
+      ]
+    },
+    "figures/ft950-figure-2.png": {
+      "page": 2,
+      "box": [
+        319,
+        294,
+        506,
+        502
+      ]
+    },
+    "figures/ft950-figure-3.png": {
+      "page": 2,
+      "box": [
+        71,
+        534,
+        242,
+        737
+      ]
+    },
+    "figures/ft950-figure-4.png": {
+      "page": 2,
+      "box": [
+        314,
+        534,
+        502,
+        737
+      ]
+    },
+    "figures/ft950-figure-5.png": {
+      "page": 3,
+      "box": [
+        81,
+        86,
+        547,
+        341
+      ]
+    },
+    "figures/connection.png": {
+      "page": 3,
+      "box": [
+        77,
+        487,
+        545,
+        720
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "installation-and-connection",
+      "text": "Installation and Connection",
+      "page": 1
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "ft-2000-ft-2000d",
+      "text": "FT-2000/FT-2000D",
+      "page": 1
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Make certain that all cables are disconnected from the transceiver.",
+        "Referring to Figure 1, remove the three screws from each side of the transceiver, and three screws from the top edge of the rear panel. Slide the top cover toward the rear about 1/2 inch (1 cm), then remove the top cover.",
+        "Refer to Figure 2 for the mounting location for the SCOPE Unit. Locate the 14-pin plug taped on the chassis. Remove the tape and remove the 14-pin plug from the chassis.",
+        "Mount the SCOPE Unit using the supplied four screws (Figure 3).",
+        "Referring to Figure 4, plug the 14-pin plug which was removed from the chassis in the previous step into the J7002 connector on the SCOPE Unit.",
+        "Locate the Coaxial plugs (labeled Ⓖ and Ⓗ) installed in jacks (J4508 and J4507) on the RX-2 Unit. Unplug the Coaxial plug (Ⓖ) from the RX-2 Unit and plug it into J7003 on the SCOPE Unit. Unplug the Coaxial plug (Ⓗ) from the RX-2 Unit and plug it into J7001 on the SCOPE Unit (Figure 4).",
+        "Replace the top cover and its nine screws.",
+        "Connect the transceiver, Data Management Unit, after-market Display, and after-market Keyboard (if used) as shown in Figure 5."
+      ],
+      "page": 1
+    },
+    {
+      "type": "figure",
+      "src": "figures/ft2000-figure-1.png",
+      "alt": "FT-2000 seen from above, marking the three screws on each side and three on the rear edge that hold the top cover.",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "Figure 1",
+      "page": 1
+    },
+    {
+      "type": "figure",
+      "src": "figures/ft2000-figure-2.png",
+      "alt": "Side of the FT-2000 showing the SCOPE Unit Mounting Location and the 14-pin Plug.",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "Figure 2",
+      "page": 1
+    },
+    {
+      "type": "figure",
+      "src": "figures/ft2000-figure-3.png",
+      "alt": "Side of the FT-2000 with the SCOPE Unit mounted by four screws.",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "Figure 3",
+      "page": 1
+    },
+    {
+      "type": "figure",
+      "src": "figures/ft2000-figure-4.png",
+      "alt": "The SCOPE Unit beside the RX-2 Unit: Move the Coaxial plug Ⓗ and Move the Coaxial plug Ⓖ from the RX-2 Unit to the SCOPE Unit, and the 14-pin Plug fitted at the bottom of the SCOPE Unit.",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "Figure 4",
+      "page": 1
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "",
+      "text": "Keep an inch (2.5 cm) of space on either side of the **DMU-2000** to prevent overheating.",
+      "page": 1
+    },
+    {
+      "type": "figure",
+      "src": "figures/ft2000-figure-5.png",
+      "alt": "Connection diagram: FT-2000 rear panel and DMU-2000. Antenna and ~AC IN cords; the Supplied Connection Cable joins the DMU jack to the TRX jack; KEYBOARD and MONITOR connect to the DMU-2000.",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "Figure 5",
+      "page": 1
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "ft-950",
+      "text": "FT-950",
+      "page": 2
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Make certain that all cables are disconnected from the transceiver.",
+        "Referring to Figure 1, remove the 18 screws that attach the bottom case, then remove the bottom case.",
+        "Refer to Figure 2 for the mounting location of the SCOPE Unit. There is a disconnected 14-pin plug.",
+        "Mount the SCOPE Unit using the supplied four screws (Figure 3).",
+        "Referring to Figure 3, plug the 14-pin plug which was removed from the chassis in the previous step into connector J7002 on the SCOPE Unit.",
+        "Locate the Coaxial plug (labeled Ⓖ) installed in jack (J4006) on the LOCAL Unit. Unplug the Coaxial plug (Ⓖ) from the LOCAL Unit and plug it into J7003 on the SCOPE Unit. Similarly, locate the Coaxial plug (labeled Ⓗ) installed in jack (J1029) on the MAIN Unit. Unplug the Coaxial plug (Ⓗ) from the MAIN Unit and plug it into J7003 on the SCOPE Unit.",
+        "Referring to Figure 4, place the Coaxial cables into the slots of the chassis.",
+        "Replace the bottom case and its 18 screws.",
+        "Assemble the transceiver, Data Management Unit, after-market Display, and after-market Keyboard (if used) pursuant to Figure 5."
+      ],
+      "page": 2
+    },
+    {
+      "type": "figure",
+      "src": "figures/ft950-figure-1.png",
+      "alt": "FT-950 seen from below, with arrows marking the 18 screws of the bottom case.",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "Figure 1",
+      "page": 2
+    },
+    {
+      "type": "figure",
+      "src": "figures/ft950-figure-2.png",
+      "alt": "Inside the FT-950 from below, showing the 14-pin plug and the SCOPE Unit Mounting Location.",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "Figure 2",
+      "page": 2
+    },
+    {
+      "type": "figure",
+      "src": "figures/ft950-figure-3.png",
+      "alt": "Close view of the FT-950 SCOPE Unit: Move the Coaxial plug Ⓗ, Move the Coaxial plug Ⓖ, and Plug the 14-pin plug.",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "Figure 3",
+      "page": 2
+    },
+    {
+      "type": "figure",
+      "src": "figures/ft950-figure-4.png",
+      "alt": "Close view of the FT-950 SCOPE Unit: Place the Coaxial cables into the slots of the chassis.",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "Figure 4",
+      "page": 2
+    },
+    {
+      "type": "figure",
+      "src": "figures/ft950-figure-5.png",
+      "alt": "Connection diagram: FT-950 rear panel and DMU-2000. Antenna, DC IN and ~AC IN cords; Remove the rubber cap first, and then connect the plug; the Supplied Connection Cable joins the two DMU jacks, with More than one inch between the units; KEYBOARD and MONITOR connect to the DMU-2000.",
+      "page": 3
+    },
+    {
+      "type": "p",
+      "text": "Figure 5",
+      "page": 3
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "ftdx5000",
+      "text": "FTDX5000",
+      "page": 3
+    },
+    {
+      "type": "p",
+      "text": "The **FTDX5000** does not need any modifications. Connect the transceiver, Data Management Unit, after-market Display, and after-market Keyboard (if used) as shown in the following illustration.",
+      "page": 3
+    },
+    {
+      "type": "figure",
+      "src": "figures/connection.png",
+      "alt": "Connection diagram: the FTDX5000 rear panel and the DMU-2000 rear panel. The antenna and ~AC IN cords connect to the transceiver and a second ~AC IN cord to the DMU-2000. The Supplied Connection Cable joins the transceiver’s DMU jack to the DMU-2000’s TRX jack, with more than one inch between the two units. A keyboard (KEYBOARD) and a monitor (MONITOR) connect to the DMU-2000.",
+      "page": 3
+    }
+  ],
+  "accepted": [
+    "invented:g",
+    "invented:h",
+    "…coaxial plugs labeled [g and h] installed in jacks…",
+    "…the coaxial plug [g] from the rx2…",
+    "…the coaxial plug [h] from the rx2…",
+    "…coaxial plug labeled [g] installed in jack…",
+    "…the coaxial plug [g] from the local…",
+    "…coaxial plug labeled [h] installed in jack…",
+    "…the coaxial plug [h] from the main…",
+    "missing:1",
+    "missing:2",
+    "missing:in",
+    "missing:~ac",
+    "missing:dmu",
+    "missing:dc",
+    "missing:ant",
+    "missing:input",
+    "missing:13",
+    "missing:8",
+    "missing:v",
+    "missing:22",
+    "missing:gnd",
+    "missing:tune",
+    "missing:rot",
+    "missing:linear",
+    "missing:tuner",
+    "missing:ptt",
+    "missing:rec",
+    "missing:rem",
+    "missing:ext",
+    "missing:spkr",
+    "missing:cat",
+    "missing:key"
+  ]
+}

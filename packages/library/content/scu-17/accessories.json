@@ -1,0 +1,223 @@
+{
+  "id": "scu-17/accessories",
+  "source": "manual",
+  "authority": "official",
+  "collection": "scu-17",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/scu-17/accessories",
+    "title": "SCU-17 USB Interface Manual — Accessories",
+    "container": {
+      "title": "SCU-17 USB Interface Unit Instruction Manual (1801R-ES)",
+      "url": "/library/scu-17"
+    }
+  },
+  "path": [],
+  "pages": [
+    3
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/usb-cable.png": {
+      "page": 3,
+      "box": [
+        115,
+        62,
+        324,
+        79
+      ]
+    },
+    "figures/rs232c-cable.png": {
+      "page": 3,
+      "box": [
+        115,
+        117,
+        324,
+        143
+      ]
+    },
+    "figures/rs232c-pins.png": {
+      "page": 3,
+      "box": [
+        132,
+        153,
+        185,
+        198
+      ]
+    },
+    "figures/mdin6p-cable.png": {
+      "page": 3,
+      "box": [
+        115,
+        233,
+        324,
+        247
+      ]
+    },
+    "figures/mdin6p-pins.png": {
+      "page": 3,
+      "box": [
+        131,
+        257,
+        188,
+        301
+      ]
+    },
+    "figures/stereo-plugs.png": {
+      "page": 3,
+      "box": [
+        143,
+        336,
+        288,
+        402
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "accessories",
+      "text": "Accessories",
+      "page": 3
+    },
+    {
+      "type": "p",
+      "text": "USB cable (Type “A” male to Type “B” male) … 1 pc",
+      "page": 3
+    },
+    {
+      "type": "figure",
+      "src": "figures/usb-cable.png",
+      "alt": "Drawing of the supplied USB cable, with a Type A plug at one end and a Type B plug at the other.",
+      "page": 3
+    },
+    {
+      "type": "p",
+      "text": "RS-232C cable (female to female, Straight Type) … 1 pc",
+      "page": 3
+    },
+    {
+      "type": "figure",
+      "src": "figures/rs232c-cable.png",
+      "alt": "Drawing of the supplied RS-232C cable, with a 9-pin female connector at each end.",
+      "page": 3
+    },
+    {
+      "type": "figure",
+      "src": "figures/rs232c-pins.png",
+      "alt": "Face of the 9-pin connector with its pins numbered: ① to ⑤ along the top row, ⑥ to ⑨ along the bottom row, each from left to right.",
+      "page": 3
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "①",
+          "N/A"
+        ],
+        [
+          "②",
+          "SERIAL IN"
+        ],
+        [
+          "③",
+          "SERIAL OUT"
+        ],
+        [
+          "④",
+          "N/A"
+        ],
+        [
+          "⑤",
+          "GND"
+        ],
+        [
+          "⑥",
+          "N/A"
+        ],
+        [
+          "⑦",
+          "RTS"
+        ],
+        [
+          "⑧",
+          "CTS"
+        ],
+        [
+          "⑨",
+          "NC"
+        ]
+      ],
+      "page": 3
+    },
+    {
+      "type": "p",
+      "text": "Connection cable (MDIN6P - MDIN6P) … 1 pc",
+      "page": 3
+    },
+    {
+      "type": "figure",
+      "src": "figures/mdin6p-cable.png",
+      "alt": "Drawing of the supplied connection cable, with a 6-pin mini-DIN plug at each end.",
+      "page": 3
+    },
+    {
+      "type": "figure",
+      "src": "figures/mdin6p-pins.png",
+      "alt": "Face of the 6-pin mini-DIN connector with its pins numbered: ① and ② at the bottom (right and left), ③ and ④ at the middle (right and left), ⑤ and ⑥ at the top (right and left).",
+      "page": 3
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "①",
+          "DATA OUT"
+        ],
+        [
+          "②",
+          "GND"
+        ],
+        [
+          "③",
+          "DATA PTT"
+        ],
+        [
+          "④",
+          "FSK OUT"
+        ],
+        [
+          "⑤",
+          "DATA IN"
+        ],
+        [
+          "⑥",
+          "SQL IN"
+        ]
+      ],
+      "page": 3
+    },
+    {
+      "type": "p",
+      "text": "3.5 mm Stereo plug … 2 pcs",
+      "page": 3
+    },
+    {
+      "type": "figure",
+      "src": "figures/stereo-plugs.png",
+      "alt": "Wiring of the two 3.5 mm stereo plugs. PTT/FSK plug: GND on the sleeve, FSK on the ring, PTT on the tip. AUDIO plug: GND on the sleeve, OUT on the ring, IN on the tip.",
+      "page": 3
+    },
+    {
+      "type": "p",
+      "text": "Instruction manual",
+      "page": 3
+    }
+  ]
+}

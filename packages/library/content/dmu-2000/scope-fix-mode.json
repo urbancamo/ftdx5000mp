@@ -1,0 +1,152 @@
+{
+  "id": "dmu-2000/scope-fix-mode",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000/scope-fix-mode",
+    "title": "DMU-2000 Operating Manual — Using the FIX (Fixed) Mode",
+    "container": {
+      "title": "DMU-2000 Data Management Unit Operating Manual (EAE96X105)",
+      "url": "/library/dmu-2000"
+    }
+  },
+  "path": [
+    "Spectrum Scope"
+  ],
+  "pages": [
+    25
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/fix-screen.png": {
+      "page": 25,
+      "box": [
+        323,
+        158,
+        542,
+        326
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "using-the-fix-fixed-mode",
+      "text": "Using the FIX (Fixed) Mode",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "This feature is convenient when you want to monitor an entire amateur band.",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "The starting point, located at the left edge of the screen, can be set via the Menu. Even if the screen span (bandwidth) is changed, the start frequency will *not* be changed. By watching the screen, you can move your operation to frequencies where interesting activity appears on the display.",
+      "page": 25
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Use the **[KEY6(CTR/FIX)]** key to choose between the CTR mode and the FIX mode.\nSelect the FIX mode at this time.",
+        "Press the **[KEY2(SPAN)]** key repeatedly to set the Spectrum Scope Span (bandwidth). The available choices are as follows:\n***25 kHz ➔ 50 kHz ➔ 100 kHz ➔ 250 kHz ➔ 500 kHz ➔ 1000 kHz ➔ 2500 kHz ➔ 25 kHz*** ......",
+        "Press the **[KEY3(ATT)]** key repeatedly, to set the desired attenuation value. The attenuation will change as follows.\n***0 dB ➔ 10 dB ➔ 20 dB ➔ 0 dB*** ......",
+        "When you rotate the Main Tuning Dial knob, the Orange colored “`A`” will move to follow your receive frequency.\nIf the receive frequency is outside of the screen, the position of the operating frequency will be “shown” in the lower area of the display as “`<<<`” “`>>>`”, and “`RCV Freq is out of range`” will also be displayed.",
+        "When **TRCE MODE** is set to “`Average`” or “`Peak`” (See page 22), you may reset the screen display by pressing the **[KEY7(REFRESH)]** key.",
+        "Just as in the CTR mode, you can use the Marker. Please see page 22 for information on using the marker."
+      ],
+      "page": 25
+    },
+    {
+      "type": "figure",
+      "src": "figures/fix-screen.png",
+      "alt": "The Spectrum Scope in FIX mode, marking the [KEY2(SPAN)] Key, [KEY3(ATT)] Key, [F6(CTR/FIX)] Key and [KEY7(REFRESH)] Key.",
+      "page": 25
+    },
+    {
+      "type": "table",
+      "header": [
+        "Manual Reference",
+        "FT-950\nFTDX5000",
+        "FT-2000\nFT-2000D"
+      ],
+      "rows": [
+        [
+          "**[KEY1(xxx)]**",
+          "**[1.8(1)]**",
+          "**[F1(CH-1)]**"
+        ],
+        [
+          "**[KEY2(xxx)]**",
+          "**[3.5(2)]**",
+          "**[F2(CH-2)]**"
+        ],
+        [
+          "**[KEY3(xxx)]**",
+          "**[7(3)]**",
+          "**[F3(CH-3)]**"
+        ],
+        [
+          "**[KEY4(xxx)]**",
+          "**[10(4)]**",
+          "**[F4(CH-4)]**"
+        ],
+        [
+          "**[KEY5(xxx)]**",
+          "**[14(5)]**",
+          "**[F5(MEM)]**"
+        ],
+        [
+          "**[KEY6(xxx)]**",
+          "**[18(6)]**",
+          "**[F6(DEC)]**"
+        ],
+        [
+          "**[KEY7(xxx)]**",
+          "**[21(7)]**",
+          "**[F7(P.BACK)]**"
+        ],
+        [
+          "**[KEY8(xxx)]**",
+          "**[24.5(8)]**",
+          "**[DISPLAY]**"
+        ]
+      ],
+      "page": 25
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "setting-the-left-edge-frequency",
+      "text": "Setting the Left Edge Frequency for the FIX Mode",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "Press the **[MENU]** button briefly to enter the Menu mode. Select the menu item that you want to change by rotating the Main Tuning Dial knob (on the **FT-2000/D**, this will be one of the SCOPE MENU items from MENU “**107 SCP 1.8 FIX**” to MENU “**117 SCP 50.0 FIX**”. On the **FT-950**, this will be one of the SCOPE MENU items from MENU “**073 SCP 1.8 FIX**” to “**083 SCP 50.0 FIX**”). On the **FTDX5000**, rotate the (**VFO-A**)**[SELECT]** knob and select one of the SCOPE MENU items from MENU “**131 SCP 1.8 FIX**” to MENU “**141 SCP 50.0 FIX**”.",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "Then change the setting by rotating the **[SUB VFO-B]** knob on the **FT-2000/D**, or the **[CLAR/VFO-B]** knob on the **FT-950**, or the (**VFO-B**)**[SELECT]** knob on the **FTDX5000**.",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "When the menu changes are completed, press and hold in the **[MENU]** button for 2 seconds to save the change.",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "If you do not want to save the change(s), press the **[MENU]** button briefly. The radio will go back to its previous condition/situation.",
+      "page": 25
+    }
+  ]
+}

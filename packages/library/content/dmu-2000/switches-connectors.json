@@ -1,0 +1,357 @@
+{
+  "id": "dmu-2000/switches-connectors",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000/switches-connectors",
+    "title": "DMU-2000 Operating Manual — Switches and Connectors",
+    "container": {
+      "title": "DMU-2000 Data Management Unit Operating Manual (EAE96X105)",
+      "url": "/library/dmu-2000"
+    }
+  },
+  "path": [],
+  "pages": [
+    4,
+    5
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/front-and-rear.png": {
+      "page": 4,
+      "box": [
+        82,
+        82,
+        510,
+        299
+      ]
+    },
+    "figures/cf-card.png": {
+      "page": 4,
+      "box": [
+        82,
+        572,
+        250,
+        674
+      ]
+    },
+    "figures/com-pins.png": {
+      "page": 4,
+      "box": [
+        446,
+        628,
+        524,
+        686
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "switches-and-connectors",
+      "text": "Switches and Connectors",
+      "page": 4
+    },
+    {
+      "type": "figure",
+      "src": "figures/front-and-rear.png",
+      "alt": "Front panel of the DMU-2000 with callouts ① POWER switch and ② CF card slot, and rear panel with callouts ③ POWER, ④ FUSE (AC 250V T 3.15A), ⑤ ~AC IN (INPUT AC 100-240V~ 50-60 Hz 0.5-0.3 A), ⑥ TRX, ⑦ COM, ⑧ KEY BOARD, ⑨ and ⑩ AUDIO, ⑪ USB and ⑫ display jack.",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "power-switch",
+      "text": "① **POWER** Switch",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "Press this switch to turn the Data Management Unit on, Press this switch again to turn the Data Management Unit off. If the rear panel **POWER** switch is set to the “**O**” position, the front panel **POWER** switch will not function.",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "cf-card-slot",
+      "text": "② CF Card Slot",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "This slot accepts the supplied Compact Flash (CF) Card, which allows storage, transfer, and recall of transceiver configuration data and operator preferences, along with Log Book data, etc. When the CF Card is correctly inserted, the red LED by the CF Card slot will light up.",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "When you insert the CF card into the card slot, please insure that the white side (ridge side) of the CF card is up. If the CF card is inserted incorrectly, the **DMU-2000** may be damaged.",
+      "page": 4
+    },
+    {
+      "type": "figure",
+      "src": "figures/cf-card.png",
+      "alt": "Inserting the CF card into the slot on the front of the DMU-2000, with the card’s Notch and Ridge marked.",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "To remove the card out from slot, press the small push-button at the right hand side of the slot.",
+      "page": 4
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Advice",
+      "text": "If you get the “**CF CARD IS NOT READY**” error message on the after-market monitor, check the position of the CF Card in the slot for proper alignment.",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "main-power-switch",
+      "text": "③ Main **POWER** Switch",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "This is the main power On (**I**)/Off (**O**) switch of the Data Management Unit. Always turn this switch on before turning on the front panel **[POWER]** button.",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "If the rear switch is not turned On, the front panel **[POWER]** switch will not function.",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "fuse",
+      "text": "④ **FUSE**",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "This holder requires a T 3.15-A fuse. Always use the T 3.15 Amp fuse, whether operating on 100 - 120 VAC or 200 - 240 VAC.",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "ac-in-jack",
+      "text": "⑤ **~AC IN** Jack",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "Connect the supplied 3-wire AC line cord to this socket after ensuring that your AC mains voltage matches that on the label. See the Installation section for instructions on how to change the internal switching power supply AC mains voltage, if necessary.",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "trx-jack",
+      "text": "⑥ **TRX** Jack",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "Connect this 8-pin MINI-DIN jack to the **DMU** jack on the transceiver rear panel, using the supplied control cable.",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "com-jack",
+      "text": "⑦ **COM** Jack",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "Connect a after-market GPS receiver capable of supplying NMEA data to this jack. The data line connects to Pin 2, and the ground shield connects to Pin 5.",
+      "page": 4
+    },
+    {
+      "type": "figure",
+      "src": "figures/com-pins.png",
+      "alt": "The COM jack: Pin 2 is GPS DATA IN and Pin 5 is GND.",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "When you connect the GPS receiver to this jack, the “Rotator” page on the after-market monitor will automatically include a Great Circle map centered on your location. The **DMU-2000** can support the RMC Data Sentences from the GPS receiver.",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "key-board-jack",
+      "text": "⑧ **KEY BOARD** Jack",
+      "page": 5
+    },
+    {
+      "type": "p",
+      "text": "Connect your keyboard (not supplied) to one of these jacks in accordance with your keyboard type (“USB” or “PS/2”). Use the keyboard to input logbook data, and to input your location when setting up the World Clock.",
+      "page": 5
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "audio-out-jack",
+      "text": "⑨ **AUDIO OUT** Jack",
+      "page": 5
+    },
+    {
+      "type": "p",
+      "text": "This jack is for future expansion of the Data Management Unit’s capabilities, but at this time it is not supported.",
+      "page": 5
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "audio-in-jack",
+      "text": "⑩ **AUDIO IN** Jack",
+      "page": 5
+    },
+    {
+      "type": "p",
+      "text": "This jack is audio signal input for the Audio Scope display of the **DMU-2000**.",
+      "page": 5
+    },
+    {
+      "type": "p",
+      "text": "You can observe the audio wave of a signal provided by external equipment connected to this jack.",
+      "page": 5
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "usb-jack",
+      "text": "⑪ **USB** Jack",
+      "page": 5
+    },
+    {
+      "type": "p",
+      "text": "This jack supports the USB 1.1 protocol, for connection of a USB keyboard.",
+      "page": 5
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "Other types of USB-related accessories (other than a keyboard) are not supported by this jack, and must not be connected here.",
+      "page": 5
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "display-jack",
+      "text": "⑫ **DISPLAY** Jack",
+      "page": 5
+    },
+    {
+      "type": "p",
+      "text": "Connect an external monitor (not supplied) to this jack.",
+      "page": 5
+    },
+    {
+      "type": "p",
+      "text": "When you store the data onto the CF card, please use the CF card that is included with the **DMU-2000** package. If you want to use a CF card other than the one supplied by YEASU, you may need to format the card on a Windows PC by using the FAT16 or FAT32 option.",
+      "page": 5
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "specifications",
+      "text": "Specifications",
+      "page": 5
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "**Supply Voltage**:",
+          "100 VAC ~ 240 VAC, 50 ~ 60 Hz (Universal)"
+        ],
+        [
+          "**Power Consumption** (Approx.):",
+          "50 VA"
+        ],
+        [
+          "**Dimensions** (WxHxD):",
+          "3.9” x 5.3” x 13.8” (100 x 135 x 350 mm)"
+        ],
+        [
+          "**Weight** (Approx.):",
+          "5.9 lbs (2.7 kg)"
+        ]
+      ],
+      "page": 5
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "packaging-list",
+      "text": "Packaging List",
+      "page": 5
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "DMU-2000",
+          "1 pc",
+          ""
+        ],
+        [
+          "SCOPE Unit",
+          "1 pc",
+          ""
+        ],
+        [
+          "CF Card",
+          "1 pc",
+          "Q9000855 (128 MB)"
+        ],
+        [
+          "AC Power Cord",
+          "1 pc",
+          "T9017882: USA\nT9013285: Europe\nT9013283A: Australia"
+        ],
+        [
+          "Connection Cable",
+          "1 pc",
+          "T9101560"
+        ],
+        [
+          "Spare Fuse",
+          "1 pc",
+          "Q00000096 (3.15A)"
+        ],
+        [
+          "Screws",
+          "4 pcs",
+          "U03306002 (ASM3X6NI)"
+        ],
+        [
+          "Operation Manual",
+          "1 pc",
+          ""
+        ],
+        [
+          "Warranty Card",
+          "1 pc",
+          ""
+        ]
+      ],
+      "page": 5
+    }
+  ]
+}

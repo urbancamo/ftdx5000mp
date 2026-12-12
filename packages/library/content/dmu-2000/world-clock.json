@@ -1,0 +1,176 @@
+{
+  "id": "dmu-2000/world-clock",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000/world-clock",
+    "title": "DMU-2000 Operating Manual — About the World Clock",
+    "container": {
+      "title": "DMU-2000 Data Management Unit Operating Manual (EAE96X105)",
+      "url": "/library/dmu-2000"
+    }
+  },
+  "path": [
+    "How to Use the World Clock"
+  ],
+  "pages": [
+    14
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/world-map-keys.png": {
+      "page": 14,
+      "box": [
+        140,
+        318,
+        509,
+        575
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "how-to-use-the-world-clock",
+      "text": "How to Use the World Clock",
+      "page": 14
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "about-the-world-clock",
+      "text": "About the World Clock",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "The World Clock displays the time in various countries.",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "The day/night areas are also indicated on the map, including the Grey Line near the terminator. The difference between the daylight areas in the Southern and Northern Hemispheres is displayed correctly, and is updated in real time. For DX hunting, this can be a very important and convenient tool for specific long distance HF QSOs, for example, you can target the time the other station might have access to, say, the 80-meter band, enabling you to complete a QSO. In addition, an alarm is provided which beeps with respect to a designated area at a designated time, and the auto-off timer can also be matched to any desired area you stipulate.",
+      "page": 14
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "When you turn on the Data Management Unit for the first time after your purchase, please set the Local Time (the place where you operate this radio), and confirm this setting. If this is not done, the various operations of the World Clock and Great Circle Map will not function correctly. Regarding the setting of the Local Time, See the “PLEASE READ THIS FIRST” information.",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "If the “World Map” screen does not initially appear, press the **[KEY8(DISPLAY)]** key to switch the Function key operations to the “Page Select Keys,” then press the **[KEY1(MAP)]** key briefly momentarily to display the “World Map” screen. Next, press the **[KEY8(DISPLAY)]** key again to toggle the Function key operation to the “Function Keys.”",
+      "page": 14
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "world-map-function-keys",
+      "text": "Explanation of the Function Keys on the World Map Screen",
+      "page": 14
+    },
+    {
+      "type": "figure",
+      "src": "figures/world-map-keys.png",
+      "alt": "The World Time screen with its tabs (SET, FORMAT, CITY, LIST, TIMER, MAP, DISPLAY) lined up with the FT-2000/D Keys, FT-950 Keys and FTDX5000 Keys that work them, numbered ① to ⑦.",
+      "page": 14
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key1-set",
+      "text": "① [KEY1(SET)] Key",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "Selects the LOCAL TIME-1 setup screen.",
+      "page": 14
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key2-format",
+      "text": "② [KEY2(FORMAT)] Key",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "Selects 12-hour or 24-hour time format.",
+      "page": 14
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key3-city",
+      "text": "③ [KEY3(CITY)] Key",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "Selects the World Map for City selection.",
+      "page": 14
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key4-list",
+      "text": "④ [KEY4(LIST)] Key",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "Displays the City setup list.",
+      "page": 14
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key5-timer",
+      "text": "⑤ [KEY5(TIMER)] Key",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "Selects the TIMER setup screen.",
+      "page": 14
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key7-map",
+      "text": "⑥ [KEY7(MAP)] Key",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "This lets you select between the World Map regular screen and the map that includes Daylight/Darkness display.",
+      "page": 14
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key8-display",
+      "text": "⑦ [KEY8(DISPLAY)] Key",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "Press this key briefly to toggle the Function key operations between the “Page Select Keys” and the “Function Keys.”",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "Press and hold in this key to disable the DMU-2000 Function keys, and return the Key button controls to the **FT-2000/D**, **FT-950**, or **FTDX5000** operations.",
+      "page": 14
+    }
+  ]
+}

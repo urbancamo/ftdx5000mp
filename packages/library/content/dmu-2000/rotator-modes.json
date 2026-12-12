@@ -1,0 +1,439 @@
+{
+  "id": "dmu-2000/rotator-modes",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000/rotator-modes",
+    "title": "DMU-2000 Operating Manual — Rotator Manual, Preset and Memory Modes",
+    "container": {
+      "title": "DMU-2000 Data Management Unit Operating Manual (EAE96X105)",
+      "url": "/library/dmu-2000"
+    }
+  },
+  "path": [
+    "Great Circle Map / Rotator Control Function"
+  ],
+  "pages": [
+    44,
+    45,
+    46
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/manual-compass.png": {
+      "page": 44,
+      "box": [
+        310,
+        149,
+        512,
+        272
+      ]
+    },
+    "figures/manual-map.png": {
+      "page": 44,
+      "box": [
+        310,
+        313,
+        512,
+        436
+      ]
+    },
+    "figures/preset-compass.png": {
+      "page": 45,
+      "box": [
+        338,
+        138,
+        540,
+        260
+      ]
+    },
+    "figures/preset-map.png": {
+      "page": 45,
+      "box": [
+        338,
+        285,
+        540,
+        408
+      ]
+    },
+    "figures/memory-compass.png": {
+      "page": 46,
+      "box": [
+        310,
+        149,
+        512,
+        272
+      ]
+    },
+    "figures/memory-map.png": {
+      "page": 46,
+      "box": [
+        310,
+        297,
+        512,
+        419
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "manual-mode",
+      "text": "MANUAL Mode",
+      "page": 44
+    },
+    {
+      "type": "p",
+      "text": "It is possible to operate/control the rotator manually. If the other station’s location has been entered, the location of the other station and yours will be connected with a line on the Great Circle Map, and you can rotate the antenna manually to the heading of the other station.",
+      "page": 44
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "manual-operation",
+      "text": "Manual Operation",
+      "page": 44
+    },
+    {
+      "type": "p",
+      "text": "Use the **[KEY2(CCW)]** key to rotate the antenna counterclockwise, or the **[KEY3(CCW)]** key to rotate the antenna clockwise.",
+      "page": 44
+    },
+    {
+      "type": "figure",
+      "src": "figures/manual-compass.png",
+      "alt": "“Regular Compass” Display: DIRECTION and SPEED dials, with MODE MEMORY.",
+      "page": 44
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "manual-operation-great-circle-map",
+      "text": "Manual Operation (Using the Great Circle Map)",
+      "page": 44
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[KEY4(MODE)]** key, as necessary, to select the “**PRESET**” or “**MANUAL**” mode. The mode is indicated in the middle of the Display.",
+        "Press the **[KEY7(MAP)]** key to display the Great Circle Map on the screen. If you know the approximate location of the country of the other station, rotate your antenna in the appropriate direction while observing the indication on the Great Circle Map.",
+        "If you want to display a station on the Great Circle Map, start by pressing the **[KEY1(ZONE)]** key; the World Map’s zones will be displayed.\nSelect the Zone of the other station using the **[KEY1(▼)]**, **[KEY2(▲)]**, **[KEY3(◀)]**, and **[KEY4(▶)]** keys, then press the **[KEY7(SELECT)]** key briefly. The list of the countries in the selected Zone will be shown.\nSelect the country name of the other station by pressing the **[KEY1(▼)]**, **[KEY2(▲)]**, **[KEY3(◀)]**, and **[KEY4(▶)]** keys, then press the **[KEY7(SELECT)]** key momentarily.\nNow, the list of the city names within the selected country will appear, and you will need to select one of the city names by pressing the **[KEY1(▼)]**, **[KEY2(▲)]**, **[KEY3(◀)]**, and **[KEY4(▶)]** keys. Now press the **[KEY7(SELECT)]** key.\n***Note***; in some countries, there may be only one city in the country; select that one city anyway.",
+        "Press the **[KEY8(EXIT)]** key. Automatically the screen will revert to the Great Circle Map, and the location of the other station will plotted on the map, connected by a line to your location via the short path.",
+        "Use the **[KEY2(CCW)]** and **[KEY3(CW)]** keys to rotate your antenna system to the direction just plotted on the Display."
+      ],
+      "page": 44
+    },
+    {
+      "type": "figure",
+      "src": "figures/manual-map.png",
+      "alt": "“Great Circle Map” Display with MODE MANUAL.",
+      "page": 44
+    },
+    {
+      "type": "table",
+      "header": [
+        "Manual Reference",
+        "FT-950\nFTDX5000",
+        "FT-2000\nFT-2000D"
+      ],
+      "rows": [
+        [
+          "**[KEY1(xxx)]**",
+          "**[1.8(1)]**",
+          "**[F1(CH-1)]**"
+        ],
+        [
+          "**[KEY2(xxx)]**",
+          "**[3.5(2)]**",
+          "**[F2(CH-2)]**"
+        ],
+        [
+          "**[KEY3(xxx)]**",
+          "**[7(3)]**",
+          "**[F3(CH-3)]**"
+        ],
+        [
+          "**[KEY4(xxx)]**",
+          "**[10(4)]**",
+          "**[F4(CH-4)]**"
+        ],
+        [
+          "**[KEY5(xxx)]**",
+          "**[14(5)]**",
+          "**[F5(MEM)]**"
+        ],
+        [
+          "**[KEY6(xxx)]**",
+          "**[18(6)]**",
+          "**[F6(DEC)]**"
+        ],
+        [
+          "**[KEY7(xxx)]**",
+          "**[21(7)]**",
+          "**[F7(P.BACK)]**"
+        ],
+        [
+          "**[KEY8(xxx)]**",
+          "**[24.5(8)]**",
+          "**[DISPLAY]**"
+        ]
+      ],
+      "page": 44
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "preset-mode",
+      "text": "PRESET Mode",
+      "page": 45
+    },
+    {
+      "type": "p",
+      "text": "The Preset mode lets you set the desired heading of the rotator in advance, so you can automatically rotate your Yaesu rotator to the designated heading. Use of a Yaesu Rotator (**G-800DXA**, **G-1000DXA**, or **G-2800DXA**) requires the connection of the optional T9101556 cable to the connector located on the back of the transceiver.",
+      "page": 45
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[KEY4(MODE)]** key, as necessary, to select the “**PRESET**” mode.",
+        "Press the **[KEY7(MAP)]** key, if necessary, to bring up the Great Circle Map screen.",
+        "Press the **[KEY2(CCW)]** or **[KEY3(CW)]** key to set the Preset pointer to the heading of the other station's location.",
+        "Press the **[KEY5(START)]** key to engage hands-free rotation to the beam heading you just set up in the previous step.\nYou may stop the rotation manually by pressing the **[KEY5(START)]** key again."
+      ],
+      "page": 45
+    },
+    {
+      "type": "table",
+      "header": [
+        "Manual Reference",
+        "FT-950\nFTDX5000",
+        "FT-2000\nFT-2000D"
+      ],
+      "rows": [
+        [
+          "**[KEY1(xxx)]**",
+          "**[1.8(1)]**",
+          "**[F1(CH-1)]**"
+        ],
+        [
+          "**[KEY2(xxx)]**",
+          "**[3.5(2)]**",
+          "**[F2(CH-2)]**"
+        ],
+        [
+          "**[KEY3(xxx)]**",
+          "**[7(3)]**",
+          "**[F3(CH-3)]**"
+        ],
+        [
+          "**[KEY4(xxx)]**",
+          "**[10(4)]**",
+          "**[F4(CH-4)]**"
+        ],
+        [
+          "**[KEY5(xxx)]**",
+          "**[14(5)]**",
+          "**[F5(MEM)]**"
+        ],
+        [
+          "**[KEY6(xxx)]**",
+          "**[18(6)]**",
+          "**[F6(DEC)]**"
+        ],
+        [
+          "**[KEY7(xxx)]**",
+          "**[21(7)]**",
+          "**[F7(P.BACK)]**"
+        ],
+        [
+          "**[KEY8(xxx)]**",
+          "**[24.5(8)]**",
+          "**[DISPLAY]**"
+        ]
+      ],
+      "page": 45
+    },
+    {
+      "type": "figure",
+      "src": "figures/preset-compass.png",
+      "alt": "“Regular Compass” Display with MODE PRESET.",
+      "page": 45
+    },
+    {
+      "type": "figure",
+      "src": "figures/preset-map.png",
+      "alt": "“Great Circle Map” Display with MODE PRESET.",
+      "page": 45
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "memory-mode",
+      "text": "MEMORY Mode",
+      "page": 46
+    },
+    {
+      "type": "p",
+      "text": "It is possible to rotate the antenna automatically to headings, which you store into memory in advance. Use of a Yaesu Rotator (**G-800DXA**, **G-1000DXA**, or **G-2800DXA**) requires the connection of the optional T9101556 cable to the connector located on the back of the transceiver.",
+      "page": 46
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "programming-beam-headings",
+      "text": "Programming Beam Headings into Memory",
+      "page": 46
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[KEY4(MODE)]** key, as necessary, to select the “**PRESET**” or “**MANUAL**” mode.",
+        "Use the techniques learned previously to rotate the antenna to the desired beam heading.",
+        "Now press the **[KEY4(MODE)]** key to select the “**MEMORY**” mode.",
+        "Select the desired memory channel register by using the **[KEY2(▼)]** key and **[KEY3(▲)]** keys, then press the **[KEY6(MW)]** key to memorize the programmed beam heading."
+      ],
+      "page": 46
+    },
+    {
+      "type": "figure",
+      "src": "figures/memory-compass.png",
+      "alt": "“Regular Compass” Display with MODE MEMORY and MEMORY registers 1 to 9.",
+      "page": 46
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Advice",
+      "text": "The maximum number of beam-heading memories which can be stored is 9.",
+      "page": 46
+    },
+    {
+      "type": "p",
+      "text": "If you have connected your after-market keyboard to the **DMU-2000**, you can append a name (tag) to the memory channel (maximum: 6 characters). It is often convenient to enter the callsign of a station, or perhaps a label such as “Europe” for easy reference. The method of entering the name tag into a memory is described below.",
+      "page": 46
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Use the **[KEY2(▼)]** key and **[KEY3(▲)]** keys to select the rotator memory register onto which you wish to append a name tag.",
+        "Press the keyboard’s **[ENTER]** key; the cursor on the screen will blink.",
+        "Use your keyboard to enter the name tag; a maximum of six characters may be utilized."
+      ],
+      "page": 46
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "memory-recall",
+      "text": "Memory Recall",
+      "page": 46
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Use the **[KEY2(▼)]** key and **[KEY3(▲)]** keys to select the desired location from the rotator memory list.",
+        "When you briefly press the **[KEY5(MR/ERASE)]** key, the rotator will turn to the memorized beam heading."
+      ],
+      "page": 46
+    },
+    {
+      "type": "figure",
+      "src": "figures/memory-map.png",
+      "alt": "“Great Circle Map” Display with MODE MEMORY.",
+      "page": 46
+    },
+    {
+      "type": "table",
+      "header": [
+        "Manual Reference",
+        "FT-950\nFTDX5000",
+        "FT-2000\nFT-2000D"
+      ],
+      "rows": [
+        [
+          "**[KEY1(xxx)]**",
+          "**[1.8(1)]**",
+          "**[F1(CH-1)]**"
+        ],
+        [
+          "**[KEY2(xxx)]**",
+          "**[3.5(2)]**",
+          "**[F2(CH-2)]**"
+        ],
+        [
+          "**[KEY3(xxx)]**",
+          "**[7(3)]**",
+          "**[F3(CH-3)]**"
+        ],
+        [
+          "**[KEY4(xxx)]**",
+          "**[10(4)]**",
+          "**[F4(CH-4)]**"
+        ],
+        [
+          "**[KEY5(xxx)]**",
+          "**[14(5)]**",
+          "**[F5(MEM)]**"
+        ],
+        [
+          "**[KEY6(xxx)]**",
+          "**[18(6)]**",
+          "**[F6(DEC)]**"
+        ],
+        [
+          "**[KEY7(xxx)]**",
+          "**[21(7)]**",
+          "**[F7(P.BACK)]**"
+        ],
+        [
+          "**[KEY8(xxx)]**",
+          "**[24.5(8)]**",
+          "**[DISPLAY]**"
+        ]
+      ],
+      "page": 46
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "erasing-memory",
+      "text": "Erasing Memory",
+      "page": 46
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Use the **[KEY2(▼)]** key and **[KEY3(▲)]** keys to select the rotator memory you wish to erase.",
+        "Press the **[KEY5(MR/ERASE)]** key for 2 seconds to erase the memory’s data."
+      ],
+      "page": 46
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "Once erased, memory data cannot be restored!",
+      "page": 46
+    }
+  ],
+  "accepted": [
+    "missing:great",
+    "missing:circle",
+    "missing:map",
+    "missing:rotator",
+    "missing:control",
+    "missing:function"
+  ]
+}

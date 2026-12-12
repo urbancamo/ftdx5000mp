@@ -96,6 +96,49 @@ export const SM_SECTIONS: SectionSpec[] = [
   { slug: 'options-reset-specifications', title: 'Supplied Option, Resetting the Microprocessor and Specifications', path: [], printed: [8, 8] },
 ];
 
+// SCU-17 USB Interface Unit (printed pp. 1–32, English then Japanese). Only what applies to the FTDX5000: the wiring
+// pages for other transceivers (pp. 5–9, 12–14) and the Japanese pages (18–32) are left out.
+export const SCU17_SECTIONS: SectionSpec[] = [
+  { slug: 'introduction', title: 'Introduction', path: [], printed: [1, 1] },
+  { slug: 'driver-installation', title: 'Virtual COM Port Driver Installation', path: [], printed: [2, 2] },
+  { slug: 'accessories', title: 'Accessories', path: [], printed: [3, 3] },
+  { slug: 'controls-connections', title: 'Controls & Connections', path: [], printed: [4, 4] },
+  { slug: 'system-setup-ftdx5000', title: 'System Setup: FTDX5000 Series', path: ['System Setup'], printed: [10, 11] },
+  { slug: 'ptt-fsk-attenuator', title: 'PTT/FSK Control and Attenuator Setting', path: [], printed: [15, 15] },
+  { slug: 'specifications', title: 'Specifications', path: [], printed: [16, 16] },
+  { slug: 'notices', title: 'Note', path: [], printed: [17, 17] },
+];
+
+// The DMU-2000 serves the FT-2000, FT-950 and FTDX5000, and all of it is included.
+export const DMU_SECTIONS: SectionSpec[] = [
+  { slug: 'installation', title: 'Installation and Connection', path: [], printed: [1, 3] },
+  { slug: 'switches-connectors', title: 'Switches and Connectors', path: [], printed: [4, 5] },
+  { slug: 'please-read-first', title: 'Please Read This First', path: [], printed: [6, 9] },
+  { slug: 'external-monitor-operation', title: 'About DMU-2000 Data Management Unit Operation', path: ['Before Using an External Monitor'], printed: [10, 11] },
+  { slug: 'monitor-display', title: 'About the Monitor Display', path: ['Before Using an External Monitor'], printed: [12, 13] },
+  { slug: 'world-clock', title: 'About the World Clock', path: ['How to Use the World Clock'], printed: [14, 14] },
+  { slug: 'local-time-format', title: 'SET (LOCAL-TIME1) and FORMAT (TIME FORMAT) Setup', path: ['How to Use the World Clock'], printed: [15, 15] },
+  { slug: 'city-selection', title: 'City Selection', path: ['How to Use the World Clock'], printed: [16, 16] },
+  { slug: 'world-clock-options', title: 'Miscellaneous World Clock Setup Options', path: ['How to Use the World Clock'], printed: [17, 17] },
+  { slug: 'off-timer-alarm', title: 'OFF Timer and Alarm Setup', path: ['How to Use the World Clock'], printed: [18, 18] },
+  { slug: 'spectrum-scope', title: 'About the Spectrum Scope', path: ['Spectrum Scope'], printed: [20, 21] },
+  { slug: 'scope-ctr-mode', title: 'Using the CTR (Center) Display Mode', path: ['Spectrum Scope'], printed: [22, 23] },
+  { slug: 'scope-lbws', title: 'Using the LBWS (Limited Band Width Sweep) Function', path: ['Spectrum Scope'], printed: [24, 24] },
+  { slug: 'scope-fix-mode', title: 'Using the FIX (Fixed) Mode', path: ['Spectrum Scope'], printed: [25, 25] },
+  { slug: 'audio-scope', title: 'About the Audio Scope and Oscilloscope', path: ['Audio Scope and Oscilloscope'], printed: [26, 27] },
+  { slug: 'oscilloscope', title: 'Using the Oscilloscope', path: ['Audio Scope and Oscilloscope'], printed: [28, 28] },
+  { slug: 'log-book', title: 'About the Log Book', path: ['Log Book Function'], printed: [30, 31] },
+  { slug: 'log-book-config', title: 'CONFIG Setting', path: ['Log Book Function'], printed: [32, 33] },
+  { slug: 'log-book-entries', title: 'Log Book Data Input, Check and Editing', path: ['Log Book Function'], printed: [34, 35] },
+  { slug: 'log-book-files', title: 'Saving and Loading Log Data, Summary Check', path: ['Log Book Function'], printed: [36, 37] },
+  { slug: 'temperature-swr', title: 'About the Temperature/SWR Indication', path: ['Temperature / SWR Indication'], printed: [38, 39] },
+  { slug: 'swept-swr', title: 'Swept SWR Display', path: ['Temperature / SWR Indication'], printed: [40, 41] },
+  { slug: 'great-circle-map', title: 'About the Great Circle Map/Rotator Control Function', path: ['Great Circle Map / Rotator Control Function'], printed: [42, 43] },
+  { slug: 'rotator-modes', title: 'Manual, Preset and Memory Modes', path: ['Great Circle Map / Rotator Control Function'], printed: [44, 46] },
+  { slug: 'memory-channel-list', title: 'Using the Memory Channel List', path: ['Using the Memory Channel List'], printed: [47, 49] },
+  { slug: 'menu-mode', title: 'Using the MENU Mode', path: ['Using the MENU Mode'], printed: [50, 52] },
+];
+
 // The Technical Supplement's text sections; its parts lists are converted by parts.ts. Its pages are cited by PDF page.
 export const TS_SECTIONS: SectionSpec[] = [
   { slug: 'introduction', title: 'Introduction', path: [], printed: [1, 1] },

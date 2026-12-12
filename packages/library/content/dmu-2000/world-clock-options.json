@@ -1,0 +1,137 @@
+{
+  "id": "dmu-2000/world-clock-options",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000/world-clock-options",
+    "title": "DMU-2000 Operating Manual — Miscellaneous World Clock Setup Options",
+    "container": {
+      "title": "DMU-2000 Data Management Unit Operating Manual (EAE96X105)",
+      "url": "/library/dmu-2000"
+    }
+  },
+  "path": [
+    "How to Use the World Clock"
+  ],
+  "pages": [
+    17
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/city-list-screens.png": {
+      "page": 17,
+      "box": [
+        331,
+        108,
+        547,
+        408
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "miscellaneous-world-clock-setup-options",
+      "text": "Miscellaneous World Clock Setup Options",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "It is possible to change the order of the selected city times, as well as the display color, etc.",
+      "page": 17
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "On the World Map Screen, press the **[KEY4(LIST)]** key to select the “City Name List” screen.",
+        "If you want to change the order of the city times shown across the center of the Display screen, press the **[KEY1(▼)]** or **[KEY2(▲)]** keys to move the cursor to the city name you want to reposition of. When the **[KEY6(DOWN)]** key is pressed, the city is moved down in the list. If you need to move it further, repeat as necessary.",
+        "If you want to change other settings of a city, select the city name by pressing the **[KEY1(▼)]** or **[KEY2(▲)]** keys to highlight the city, then press the **[KEY7(SELECT)]** key briefly. Now the screen will change to the city setup screen, where the following settings can be made: “**DAYLIGHT SAVING TIME**” (to select Summer time), “**DISPLAY MAP**” (display or not display city names on the World Clock screen), and “**HIGHLIGHT**” (select yellow or white highlighting for the indicated cities).",
+        "If you want to delete a city from the World Clock screen, move the cursor to the city name by pressing the **[KEY1(▼)]** or **[KEY2(▲)]** key, then press the **[KEY4(DEL)]** key.",
+        "When finished, press and hold in **[KEY7(SELECT)]** for 2 seconds to exit."
+      ],
+      "page": 17
+    },
+    {
+      "type": "figure",
+      "src": "figures/city-list-screens.png",
+      "alt": "The World Time screen, then after [F4(LIST)] Key the city list (3 Cities / Choice list) with tabs ▼ ▲ DEL UP DOWN SELECT DISPLAY. The first two are the “SELECT” Keys; [F4(DELETE)] Key deletes.",
+      "page": 17
+    },
+    {
+      "type": "table",
+      "header": [
+        "Manual Reference",
+        "FT-950\nFTDX5000",
+        "FT-2000\nFT-2000D"
+      ],
+      "rows": [
+        [
+          "**[KEY1(xxx)]**",
+          "**[1.8(1)]**",
+          "**[F1(CH-1)]**"
+        ],
+        [
+          "**[KEY2(xxx)]**",
+          "**[3.5(2)]**",
+          "**[F2(CH-2)]**"
+        ],
+        [
+          "**[KEY3(xxx)]**",
+          "**[7(3)]**",
+          "**[F3(CH-3)]**"
+        ],
+        [
+          "**[KEY4(xxx)]**",
+          "**[10(4)]**",
+          "**[F4(CH-4)]**"
+        ],
+        [
+          "**[KEY5(xxx)]**",
+          "**[14(5)]**",
+          "**[F5(MEM)]**"
+        ],
+        [
+          "**[KEY6(xxx)]**",
+          "**[18(6)]**",
+          "**[F6(DEC)]**"
+        ],
+        [
+          "**[KEY7(xxx)]**",
+          "**[21(7)]**",
+          "**[F7(P.BACK)]**"
+        ],
+        [
+          "**[KEY8(xxx)]**",
+          "**[24.5(8)]**",
+          "**[DISPLAY]**"
+        ]
+      ],
+      "page": 17
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Advice",
+      "text": "On the “**DISPLAY MAP**” setting, if the city name indication is selected, the city name will be displayed on the World Map. When “NO” is selected, the city name will not be displayed on the map, the city name and the current time will only be shown in the center of the Display screen.",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "For the “**HIGHLIGHT**” setting (city name: highlighted or not highlighted), if “Highlight” (YES) is selected, the city name on the world map will be shown in yellow font color. If “NOT Highlighted” (NO) is selected, the city name will be indicated in white.",
+      "page": 17
+    }
+  ],
+  "accepted": [
+    "missing:how",
+    "missing:to",
+    "missing:use",
+    "missing:clock"
+  ]
+}

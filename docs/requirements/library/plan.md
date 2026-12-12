@@ -35,6 +35,32 @@
 - Drawings are figures; their printed labels are listed in the alt text, and the numbered panel callouts are
   `transcribed`. Printed step numbering is kept, including the LBWS procedure's missing step 3.
 
+## SCU-17 USB Interface manual
+
+- `scu-17` (1801R-ES, added 2026-12-12). The booklet serves many transceivers and repeats itself in Japanese; the
+  owner chose the English pages that apply to the FTDX5000: printed pp. 1–4, 10–11 and 15–17, in eight hand-authored
+  sections (PDF page = printed page + 2). `verify` is clean; one accepted finding (the page title and section heading
+  "Introduction" are both printed).
+- Drawings are figures. Alt text is not indexed, so settings and pin assignments that exist only in a drawing (switch
+  S1001, jumper J1006, the PACKET and RTTY jacks) are also given as `transcribed` tables, which need a check by eye.
+- Linked (`LINKED`) sparingly: its page reference, the RTTY and PSK modes, and the transceiver's PACKET and RTTY jacks
+  at the head of the two pin tables. Its "USB" and "attenuator" are its own, suppressed in `links/exceptions.ts`.
+- Headings with only a drawing under them (the SCU-21 wiring, the panel drawings) are indexed by their headings: the
+  chunker was changed for this on 2026-12-12, which also added one heading of the operating manual and two of the
+  SM-5000 manual.
+
+## DMU-2000 manual
+
+- `dmu-2000` (EAE96X105, added 2026-12-12). One booklet for the FT-2000, FT-950 and FTDX5000. The radios are woven
+  through the text, so all 52 numbered pages are converted, the other radios' installation included (owner's decision).
+  Pp. 19 and 29 are blank "Note" pages. 26 hand-authored sections; PDF page = printed page + 2.
+- `verify` is clean. Accepted findings are chapter banners repeated on continuation pages, drawing labels, and text-layer
+  artefacts of letter-spaced and side-by-side lines.
+- The key reference table ([KEY1] to [KEY8] on each radio) is printed on most pages and kept each time.
+- Linked, with many exceptions (`links/exceptions.ts`): the unit's own [POWER] and scope attenuators, the FT-950 and
+  FT-2000 menu items and knobs, and "USB" the keyboard bus are not the transceiver's.
+- The PDF is marked `copy:no` and is not offered for download.
+
 ## Backend
 
 - `documents` gain `collection`, `containerTitle`, `containerUrl`; `chunks` and `embeddings` gain `collection`, added to

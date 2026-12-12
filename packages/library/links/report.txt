@@ -2430,6 +2430,261 @@ station-monitor/audio-and-display-settings p7 “[C.S]” -> control/c-s
 station-monitor/audio-and-display-settings p7 “[SELECT]” -> control/select
 station-monitor/audio-and-display-settings p7 “[DIM]” -> control/dim
 station-monitor/audio-and-display-settings p7 “011 DISP DIM ELCD” -> menu/011
+scu-17/introduction p1 “RTTY” -> mode/rtty
+scu-17/introduction p1 “PSK” -> mode/psk
+scu-17/controls-connections p4 “page 15” -> page/15
+scu-17/system-setup-ftdx5000 p11 “PACKET” -> connector/packet
+scu-17/system-setup-ftdx5000 p11 “RTTY” -> connector/rtty
+dmu-2000/please-read-first p6 “[1.8(1)]” -> control/band
+dmu-2000/please-read-first p6 “[1.8(1)]” -> control/band
+dmu-2000/please-read-first p6 “[1.8(1)]” -> control/band
+dmu-2000/please-read-first p6 “[3.5(2)]” -> control/band
+dmu-2000/please-read-first p6 “[7(3)]” -> control/band
+dmu-2000/please-read-first p6 “[10(4)]” -> control/band
+dmu-2000/please-read-first p6 “[14(5)]” -> control/band
+dmu-2000/please-read-first p6 “[18(6)]” -> control/band
+dmu-2000/please-read-first p6 “[21(7)]” -> control/band
+dmu-2000/please-read-first p7 “[ENT]” -> control/band
+dmu-2000/please-read-first p7 “[1.8(1)]” -> control/band
+dmu-2000/please-read-first p8 “[1.8(1)]” -> control/band
+dmu-2000/please-read-first p8 “[3.5(2)]” -> control/band
+dmu-2000/please-read-first p8 “[7(3)]” -> control/band
+dmu-2000/please-read-first p8 “[10(4)]” -> control/band
+dmu-2000/please-read-first p8 “[14(5)]” -> control/band
+dmu-2000/please-read-first p8 “[18(6)]” -> control/band
+dmu-2000/please-read-first p8 “[21(7)]” -> control/band
+dmu-2000/external-monitor-operation p10 “[ENT]” -> control/band
+dmu-2000/external-monitor-operation p10 “[1.8(1)]” -> control/band
+dmu-2000/external-monitor-operation p10 “[ENT]” -> control/band
+dmu-2000/external-monitor-operation p10 “[1.8(1)]” -> control/band
+dmu-2000/external-monitor-operation p10 “[ENT]” -> control/band
+dmu-2000/monitor-display p12 “Clarifier” -> feature/clarifier
+dmu-2000/monitor-display p12 “Clarifier” -> feature/clarifier
+dmu-2000/monitor-display p12 “VRF” -> feature/vrf
+dmu-2000/monitor-display p12 “IF Shift” -> feature/if-shift
+dmu-2000/local-time-format p15 “Page 6” -> page/6
+dmu-2000/local-time-format p15 “[1.8(1)]” -> control/band
+dmu-2000/local-time-format p15 “[3.5(2)]” -> control/band
+dmu-2000/local-time-format p15 “[7(3)]” -> control/band
+dmu-2000/local-time-format p15 “[10(4)]” -> control/band
+dmu-2000/local-time-format p15 “[14(5)]” -> control/band
+dmu-2000/local-time-format p15 “[18(6)]” -> control/band
+dmu-2000/local-time-format p15 “[21(7)]” -> control/band
+dmu-2000/city-selection p16 “[1.8(1)]” -> control/band
+dmu-2000/city-selection p16 “[3.5(2)]” -> control/band
+dmu-2000/city-selection p16 “[7(3)]” -> control/band
+dmu-2000/city-selection p16 “[10(4)]” -> control/band
+dmu-2000/city-selection p16 “[14(5)]” -> control/band
+dmu-2000/city-selection p16 “[18(6)]” -> control/band
+dmu-2000/city-selection p16 “[21(7)]” -> control/band
+dmu-2000/world-clock-options p17 “[1.8(1)]” -> control/band
+dmu-2000/world-clock-options p17 “[3.5(2)]” -> control/band
+dmu-2000/world-clock-options p17 “[7(3)]” -> control/band
+dmu-2000/world-clock-options p17 “[10(4)]” -> control/band
+dmu-2000/world-clock-options p17 “[14(5)]” -> control/band
+dmu-2000/world-clock-options p17 “[18(6)]” -> control/band
+dmu-2000/world-clock-options p17 “[21(7)]” -> control/band
+dmu-2000/off-timer-alarm p18 “[1.8(1)]” -> control/band
+dmu-2000/off-timer-alarm p18 “[3.5(2)]” -> control/band
+dmu-2000/off-timer-alarm p18 “[7(3)]” -> control/band
+dmu-2000/off-timer-alarm p18 “[10(4)]” -> control/band
+dmu-2000/off-timer-alarm p18 “[14(5)]” -> control/band
+dmu-2000/off-timer-alarm p18 “[18(6)]” -> control/band
+dmu-2000/off-timer-alarm p18 “[21(7)]” -> control/band
+dmu-2000/spectrum-scope p21 “[MENU]” -> control/menu
+dmu-2000/spectrum-scope p21 “[SELECT]” -> control/select
+dmu-2000/spectrum-scope p21 “131 SCP 1.8 FIX” -> menu/132 (The manual prints 131; the item with this name is 132 (site note).)
+dmu-2000/spectrum-scope p21 “141 SCP 50.0 FIX” -> menu/142 (The manual prints 141; the item with this name is 142 (site note).)
+dmu-2000/spectrum-scope p21 “[SELECT]” -> control/select
+dmu-2000/spectrum-scope p21 “[MENU]” -> control/menu
+dmu-2000/spectrum-scope p21 “[MENU]” -> control/menu
+dmu-2000/scope-ctr-mode p22 “[1.8(1)]” -> control/band
+dmu-2000/scope-ctr-mode p22 “[3.5(2)]” -> control/band
+dmu-2000/scope-ctr-mode p22 “[7(3)]” -> control/band
+dmu-2000/scope-ctr-mode p22 “[10(4)]” -> control/band
+dmu-2000/scope-ctr-mode p22 “[14(5)]” -> control/band
+dmu-2000/scope-ctr-mode p22 “[18(6)]” -> control/band
+dmu-2000/scope-ctr-mode p22 “[21(7)]” -> control/band
+dmu-2000/scope-ctr-mode p23 “[1.8(1)]” -> control/band
+dmu-2000/scope-ctr-mode p23 “[3.5(2)]” -> control/band
+dmu-2000/scope-ctr-mode p23 “[7(3)]” -> control/band
+dmu-2000/scope-ctr-mode p23 “[10(4)]” -> control/band
+dmu-2000/scope-ctr-mode p23 “[14(5)]” -> control/band
+dmu-2000/scope-ctr-mode p23 “[18(6)]” -> control/band
+dmu-2000/scope-ctr-mode p23 “[21(7)]” -> control/band
+dmu-2000/scope-ctr-mode p23 “QMB” -> feature/qmb
+dmu-2000/scope-ctr-mode p23 “QMB” -> feature/qmb
+dmu-2000/scope-ctr-mode p23 “016 DISP QMB MKR” -> menu/016
+dmu-2000/scope-lbws p24 “[1.8(1)]” -> control/band
+dmu-2000/scope-lbws p24 “[3.5(2)]” -> control/band
+dmu-2000/scope-lbws p24 “[7(3)]” -> control/band
+dmu-2000/scope-lbws p24 “[10(4)]” -> control/band
+dmu-2000/scope-lbws p24 “[14(5)]” -> control/band
+dmu-2000/scope-lbws p24 “[18(6)]” -> control/band
+dmu-2000/scope-lbws p24 “[21(7)]” -> control/band
+dmu-2000/scope-fix-mode p25 “page 22” -> page/22
+dmu-2000/scope-fix-mode p25 “page 22” -> page/22
+dmu-2000/scope-fix-mode p25 “[1.8(1)]” -> control/band
+dmu-2000/scope-fix-mode p25 “[3.5(2)]” -> control/band
+dmu-2000/scope-fix-mode p25 “[7(3)]” -> control/band
+dmu-2000/scope-fix-mode p25 “[10(4)]” -> control/band
+dmu-2000/scope-fix-mode p25 “[14(5)]” -> control/band
+dmu-2000/scope-fix-mode p25 “[18(6)]” -> control/band
+dmu-2000/scope-fix-mode p25 “[21(7)]” -> control/band
+dmu-2000/scope-fix-mode p25 “[MENU]” -> control/menu
+dmu-2000/scope-fix-mode p25 “[SELECT]” -> control/select
+dmu-2000/scope-fix-mode p25 “131 SCP 1.8 FIX” -> menu/132 (The manual prints 131; the item with this name is 132 (site note).)
+dmu-2000/scope-fix-mode p25 “141 SCP 50.0 FIX” -> menu/142 (The manual prints 141; the item with this name is 142 (site note).)
+dmu-2000/scope-fix-mode p25 “[SELECT]” -> control/select
+dmu-2000/scope-fix-mode p25 “[MENU]” -> control/menu
+dmu-2000/scope-fix-mode p25 “[MENU]” -> control/menu
+dmu-2000/audio-scope p27 “Speech Processor” -> feature/speech-processor
+dmu-2000/audio-scope p27 “Parametric Microphone Equalizer” -> feature/mic-equalizer
+dmu-2000/audio-scope p27 “[1.8(1)]” -> control/band
+dmu-2000/audio-scope p27 “[3.5(2)]” -> control/band
+dmu-2000/audio-scope p27 “[7(3)]” -> control/band
+dmu-2000/audio-scope p27 “[10(4)]” -> control/band
+dmu-2000/audio-scope p27 “[14(5)]” -> control/band
+dmu-2000/audio-scope p27 “[18(6)]” -> control/band
+dmu-2000/audio-scope p27 “[21(7)]” -> control/band
+dmu-2000/audio-scope p27 “CONTOUR” -> feature/contour
+dmu-2000/audio-scope p27 “IF Notch” -> feature/if-notch
+dmu-2000/audio-scope p27 “WIDTH” -> feature/width
+dmu-2000/oscilloscope p28 “CW” -> mode/cw
+dmu-2000/oscilloscope p28 “[1.8(1)]” -> control/band
+dmu-2000/oscilloscope p28 “[3.5(2)]” -> control/band
+dmu-2000/oscilloscope p28 “[7(3)]” -> control/band
+dmu-2000/oscilloscope p28 “[10(4)]” -> control/band
+dmu-2000/oscilloscope p28 “[14(5)]” -> control/band
+dmu-2000/oscilloscope p28 “[18(6)]” -> control/band
+dmu-2000/oscilloscope p28 “[21(7)]” -> control/band
+dmu-2000/oscilloscope p28 “[MONI]” -> control/moni-switch
+dmu-2000/log-book-config p32 “page 31” -> page/31
+dmu-2000/log-book-config p32 “[1.8(1)]” -> control/band
+dmu-2000/log-book-config p32 “[3.5(2)]” -> control/band
+dmu-2000/log-book-config p32 “[7(3)]” -> control/band
+dmu-2000/log-book-config p32 “[10(4)]” -> control/band
+dmu-2000/log-book-config p32 “[14(5)]” -> control/band
+dmu-2000/log-book-config p32 “[18(6)]” -> control/band
+dmu-2000/log-book-config p32 “[21(7)]” -> control/band
+dmu-2000/log-book-config p33 “page 34” -> page/34
+dmu-2000/log-book-config p33 “CW” -> mode/cw
+dmu-2000/log-book-entries p34 “page 31” -> page/31
+dmu-2000/log-book-entries p35 “page 31” -> page/31
+dmu-2000/log-book-entries p35 “[1.8(1)]” -> control/band
+dmu-2000/log-book-entries p35 “[3.5(2)]” -> control/band
+dmu-2000/log-book-entries p35 “[7(3)]” -> control/band
+dmu-2000/log-book-entries p35 “[10(4)]” -> control/band
+dmu-2000/log-book-entries p35 “[14(5)]” -> control/band
+dmu-2000/log-book-entries p35 “[18(6)]” -> control/band
+dmu-2000/log-book-entries p35 “[21(7)]” -> control/band
+dmu-2000/log-book-entries p35 “page 31” -> page/31
+dmu-2000/log-book-entries p35 “page 31” -> page/31
+dmu-2000/log-book-entries p35 “page 31” -> page/31
+dmu-2000/log-book-entries p35 “page 34” -> page/34
+dmu-2000/log-book-files p36 “page 31” -> page/31
+dmu-2000/log-book-files p36 “page 31” -> page/31
+dmu-2000/log-book-files p36 “[1.8(1)]” -> control/band
+dmu-2000/log-book-files p36 “[3.5(2)]” -> control/band
+dmu-2000/log-book-files p36 “[7(3)]” -> control/band
+dmu-2000/log-book-files p36 “[10(4)]” -> control/band
+dmu-2000/log-book-files p36 “[14(5)]” -> control/band
+dmu-2000/log-book-files p36 “[18(6)]” -> control/band
+dmu-2000/log-book-files p36 “[21(7)]” -> control/band
+dmu-2000/log-book-files p37 “page 31” -> page/31
+dmu-2000/log-book-files p37 “page 31” -> page/31
+dmu-2000/log-book-files p37 “[1.8(1)]” -> control/band
+dmu-2000/log-book-files p37 “[3.5(2)]” -> control/band
+dmu-2000/log-book-files p37 “[7(3)]” -> control/band
+dmu-2000/log-book-files p37 “[10(4)]” -> control/band
+dmu-2000/log-book-files p37 “[14(5)]” -> control/band
+dmu-2000/log-book-files p37 “[18(6)]” -> control/band
+dmu-2000/log-book-files p37 “[21(7)]” -> control/band
+dmu-2000/temperature-swr p39 “169 TGEN BIAS” -> menu/170 (The manual prints 169; the item with this name is 170 (site note).)
+dmu-2000/swept-swr p40 “antenna tuner” -> feature/antenna-tuner
+dmu-2000/swept-swr p40 “[RF PWR]” -> control/rf-pwr
+dmu-2000/swept-swr p40 “[1.8(1)]” -> control/band
+dmu-2000/swept-swr p40 “[3.5(2)]” -> control/band
+dmu-2000/swept-swr p40 “[7(3)]” -> control/band
+dmu-2000/swept-swr p40 “[10(4)]” -> control/band
+dmu-2000/swept-swr p40 “[14(5)]” -> control/band
+dmu-2000/swept-swr p40 “[18(6)]” -> control/band
+dmu-2000/swept-swr p40 “[21(7)]” -> control/band
+dmu-2000/swept-swr p41 “[1.8(1)]” -> control/band
+dmu-2000/swept-swr p41 “[3.5(2)]” -> control/band
+dmu-2000/swept-swr p41 “[7(3)]” -> control/band
+dmu-2000/swept-swr p41 “[10(4)]” -> control/band
+dmu-2000/swept-swr p41 “[14(5)]” -> control/band
+dmu-2000/swept-swr p41 “[18(6)]” -> control/band
+dmu-2000/swept-swr p41 “[21(7)]” -> control/band
+dmu-2000/great-circle-map p43 “014 DISP RTR STU” -> menu/014
+dmu-2000/rotator-modes p44 “[1.8(1)]” -> control/band
+dmu-2000/rotator-modes p44 “[3.5(2)]” -> control/band
+dmu-2000/rotator-modes p44 “[7(3)]” -> control/band
+dmu-2000/rotator-modes p44 “[10(4)]” -> control/band
+dmu-2000/rotator-modes p44 “[14(5)]” -> control/band
+dmu-2000/rotator-modes p44 “[18(6)]” -> control/band
+dmu-2000/rotator-modes p44 “[21(7)]” -> control/band
+dmu-2000/rotator-modes p45 “[1.8(1)]” -> control/band
+dmu-2000/rotator-modes p45 “[3.5(2)]” -> control/band
+dmu-2000/rotator-modes p45 “[7(3)]” -> control/band
+dmu-2000/rotator-modes p45 “[10(4)]” -> control/band
+dmu-2000/rotator-modes p45 “[14(5)]” -> control/band
+dmu-2000/rotator-modes p45 “[18(6)]” -> control/band
+dmu-2000/rotator-modes p45 “[21(7)]” -> control/band
+dmu-2000/rotator-modes p46 “[1.8(1)]” -> control/band
+dmu-2000/rotator-modes p46 “[3.5(2)]” -> control/band
+dmu-2000/rotator-modes p46 “[7(3)]” -> control/band
+dmu-2000/rotator-modes p46 “[10(4)]” -> control/band
+dmu-2000/rotator-modes p46 “[14(5)]” -> control/band
+dmu-2000/rotator-modes p46 “[18(6)]” -> control/band
+dmu-2000/rotator-modes p46 “[21(7)]” -> control/band
+dmu-2000/memory-channel-list p48 “[1.8(1)]” -> control/band
+dmu-2000/memory-channel-list p48 “[3.5(2)]” -> control/band
+dmu-2000/memory-channel-list p48 “[7(3)]” -> control/band
+dmu-2000/memory-channel-list p48 “[10(4)]” -> control/band
+dmu-2000/memory-channel-list p48 “[14(5)]” -> control/band
+dmu-2000/memory-channel-list p48 “[18(6)]” -> control/band
+dmu-2000/memory-channel-list p48 “[21(7)]” -> control/band
+dmu-2000/memory-channel-list p49 “[1.8(1)]” -> control/band
+dmu-2000/memory-channel-list p49 “[3.5(2)]” -> control/band
+dmu-2000/memory-channel-list p49 “[7(3)]” -> control/band
+dmu-2000/memory-channel-list p49 “[10(4)]” -> control/band
+dmu-2000/memory-channel-list p49 “[14(5)]” -> control/band
+dmu-2000/memory-channel-list p49 “[18(6)]” -> control/band
+dmu-2000/memory-channel-list p49 “[21(7)]” -> control/band
+dmu-2000/menu-mode p50 “[ENT]” -> control/band
+dmu-2000/menu-mode p50 “[MENU]” -> control/menu
+dmu-2000/menu-mode p50 “[MENU]” -> control/menu
+dmu-2000/menu-mode p50 “[SELECT]” -> control/select
+dmu-2000/menu-mode p50 “[SELECT]” -> control/select
+dmu-2000/menu-mode p50 “[SELECT]” -> control/select
+dmu-2000/menu-mode p50 “[SELECT]” -> control/select
+dmu-2000/menu-mode p50 “[MENU]” -> control/menu
+dmu-2000/menu-mode p50 “[MENU]” -> control/menu
+dmu-2000/menu-mode p51 “[MENU]” -> control/menu
+dmu-2000/menu-mode p51 “[SELECT]” -> control/select
+dmu-2000/menu-mode p51 “[SELECT]” -> control/select
+dmu-2000/menu-mode p51 “[MENU]” -> control/menu
+dmu-2000/menu-mode p51 “[MENU]” -> control/menu
+dmu-2000/menu-mode p51 “[1.8(1)]” -> control/band
+dmu-2000/menu-mode p51 “[3.5(2)]” -> control/band
+dmu-2000/menu-mode p51 “[7(3)]” -> control/band
+dmu-2000/menu-mode p51 “[10(4)]” -> control/band
+dmu-2000/menu-mode p51 “[14(5)]” -> control/band
+dmu-2000/menu-mode p51 “[18(6)]” -> control/band
+dmu-2000/menu-mode p51 “[21(7)]” -> control/band
+dmu-2000/menu-mode p51 “[POWER]” -> control/power
+dmu-2000/menu-mode p51 “[MENU]” -> control/menu
+dmu-2000/menu-mode p51 “[POWER]” -> control/power
+dmu-2000/menu-mode p51 “[MENU]” -> control/menu
+dmu-2000/menu-mode p52 “[1.8(1)]” -> control/band
+dmu-2000/menu-mode p52 “[3.5(2)]” -> control/band
+dmu-2000/menu-mode p52 “[7(3)]” -> control/band
+dmu-2000/menu-mode p52 “[10(4)]” -> control/band
+dmu-2000/menu-mode p52 “[14(5)]” -> control/band
+dmu-2000/menu-mode p52 “[18(6)]” -> control/band
+dmu-2000/menu-mode p52 “[21(7)]” -> control/band
 technical-supplement/alignment-preparation p17 “DMU-2000” -> accessory/dmu-2000
 technical-supplement/alignment-preparation p17 “ANT 1” -> connector/ant
 technical-supplement/alignment-meters p18 “[1(1.8)]” -> control/band

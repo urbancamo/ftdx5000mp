@@ -1,0 +1,130 @@
+{
+  "id": "dmu-2000/scope-lbws",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000/scope-lbws",
+    "title": "DMU-2000 Operating Manual — Using the LBWS (Limited Band Width Sweep) Function",
+    "container": {
+      "title": "DMU-2000 Data Management Unit Operating Manual (EAE96X105)",
+      "url": "/library/dmu-2000"
+    }
+  },
+  "path": [
+    "Spectrum Scope"
+  ],
+  "pages": [
+    24
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/lbws-screens.png": {
+      "page": 24,
+      "box": [
+        310,
+        166,
+        516,
+        468
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "using-the-lbws-function",
+      "text": "Using the LBWS (Limited Band Width Sweep) Function",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "LBWS (Limited Band Width Sweep) is a function that sweeps a limited *segment* of the Spectrum Scope span without *changing* the span (bandwidth). As the sweep segment becomes narrower, the speed becomes faster, and the accuracy and resolution become enhanced.",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "The bandwidth can be set to 50 %, 30 %, or 10 % of the full span. The sweep speed will increase as follows:\n50 %: about 2 times faster, 30 %: about 3 times faster, 10 %: about 10 times faster",
+      "page": 24
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "By pressing the **[KEY6(CTR/FIX)]** key repeatedly, the CTR mode and the FIX mode will be toggled alternately.",
+        "Press the **[KEY2(SPAN)]** key repeatedly, to choose the bandwidth span to be shown on the Spectrum Scope. The bandwidth span choices are:\n***25 kHz ➔ 50 kHz ➔ 100 kHz ➔ 250 kHz ➔ 500 kHz ➔ 1000 kHz ➔ 2500 kHz ➔ 25 kHz*** ......",
+        "Press the **[KEY3(ATT)]** key repeatedly, to choose the desired attenuation value. The attenuation will change as follows:\n***0 dB ➔ 10 dB ➔ 20 dB ➔ 0 dB*** ......",
+        "By pressing the **[KEY7(LBWS)]** key repeatedly, the LBWS (Limited Band Width Sweep) segment width will change as follows.\n***NORMAL ➔ LBWS-1 (50%) ➔ LBWS-2 (30%) ➔ LBWS-3 (10%) ➔ NORMAL*** ......"
+      ],
+      "page": 24
+    },
+    {
+      "type": "figure",
+      "src": "figures/lbws-screens.png",
+      "alt": "Two Spectrum Scope screens: a full sweep after [KEY6(CTR/FIX)] Key, then after [KEY7(LBWS)] Key only the central segment being swept.",
+      "page": 24
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Advice",
+      "text": "The LBWS feature can not be used in the FIX mode. The LBWS is only available in the CTR mode.",
+      "page": 24
+    },
+    {
+      "type": "table",
+      "header": [
+        "Manual Reference",
+        "FT-950\nFTDX5000",
+        "FT-2000\nFT-2000D"
+      ],
+      "rows": [
+        [
+          "**[KEY1(xxx)]**",
+          "**[1.8(1)]**",
+          "**[F1(CH-1)]**"
+        ],
+        [
+          "**[KEY2(xxx)]**",
+          "**[3.5(2)]**",
+          "**[F2(CH-2)]**"
+        ],
+        [
+          "**[KEY3(xxx)]**",
+          "**[7(3)]**",
+          "**[F3(CH-3)]**"
+        ],
+        [
+          "**[KEY4(xxx)]**",
+          "**[10(4)]**",
+          "**[F4(CH-4)]**"
+        ],
+        [
+          "**[KEY5(xxx)]**",
+          "**[14(5)]**",
+          "**[F5(MEM)]**"
+        ],
+        [
+          "**[KEY6(xxx)]**",
+          "**[18(6)]**",
+          "**[F6(DEC)]**"
+        ],
+        [
+          "**[KEY7(xxx)]**",
+          "**[21(7)]**",
+          "**[F7(P.BACK)]**"
+        ],
+        [
+          "**[KEY8(xxx)]**",
+          "**[24.5(8)]**",
+          "**[DISPLAY]**"
+        ]
+      ],
+      "page": 24
+    }
+  ]
+}

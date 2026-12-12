@@ -1,0 +1,466 @@
+{
+  "id": "dmu-2000/menu-mode",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000/menu-mode",
+    "title": "DMU-2000 Operating Manual — Using the MENU Mode",
+    "container": {
+      "title": "DMU-2000 Data Management Unit Operating Manual (EAE96X105)",
+      "url": "/library/dmu-2000"
+    }
+  },
+  "path": [
+    "Using the MENU Mode"
+  ],
+  "pages": [
+    50,
+    51,
+    52
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/menu-mode-keys.png": {
+      "page": 50,
+      "box": [
+        140,
+        159,
+        509,
+        415
+      ]
+    },
+    "figures/menu-page.png": {
+      "page": 51,
+      "box": [
+        338,
+        109,
+        540,
+        230
+      ]
+    },
+    "figures/menu-reset-panels.png": {
+      "page": 51,
+      "box": [
+        305,
+        419,
+        540,
+        792
+      ]
+    },
+    "figures/menu-save-icon.png": {
+      "page": 52,
+      "box": [
+        121,
+        172,
+        204,
+        193
+      ]
+    },
+    "figures/menu-save-screens.png": {
+      "page": 52,
+      "box": [
+        310,
+        123,
+        516,
+        421
+      ]
+    },
+    "figures/menu-load-icon.png": {
+      "page": 52,
+      "box": [
+        121,
+        532,
+        204,
+        553
+      ]
+    },
+    "figures/menu-load-screens.png": {
+      "page": 52,
+      "box": [
+        310,
+        481,
+        516,
+        779
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "using-the-menu-mode",
+      "text": "Using the Menu Mode",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "The **DMU-2000** can display the Menu Mode List of the transceiver on the display. Press and hold in the **FT-2000**’s **[DISPLAY]** key (or the **[ENT]** key of the **FT-950** or **FTDX5000**) for more than two seconds, white letters will appear in the tabs at the bottom of the screen to indicate various functions. Then, press the **[MENU]** button briefly to bring up the Menu Mode Screen. Press the **[MENU]** button again to close the Menu Mode Screen.",
+      "page": 50
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-mode-function-keys",
+      "text": "Explanation of the Function Keys on the Menu Mode Screen",
+      "page": 50
+    },
+    {
+      "type": "figure",
+      "src": "figures/menu-mode-keys.png",
+      "alt": "The Menu Setting screen (SETTING MODE, MEM CARD, FILE NAME, FUNCTION, SETTING; tabs LOAD, SAVE, ◀, ▶, ▼, ▲) lined up with the FT-2000/D Keys, FT-950 Keys and FTDX5000 Keys that work them, numbered ① to ⑥.",
+      "page": 50
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key2-load",
+      "text": "① [KEY2(LOAD)] Key",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "Press this key to download previously-used Menu settings from the CF card to the transceiver.",
+      "page": 50
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key3-save",
+      "text": "② [KEY3(SAVE)] Key",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "Press this key to save the current Menu settings to the CF card.",
+      "page": 50
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key4-left",
+      "text": "③ [KEY4(◀)] Key",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "Use this key to select the configuration value of the menu item. The value may also be changed by rotating the **FT-2000/D**’s **[SUB VFO-B]** knob (or **FT-950**’s **[CLAR/VFO-B]** knob or **FTDX5000**’s (**VFO-B**)**[SELECT]** knob).",
+      "page": 50
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key5-right",
+      "text": "④ [KEY5(▶)] Key",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "Use this key to select the configuration value of the menu item. The value may also be changed by rotating the **FT-2000/D**’s **[SUB VFO-B]** knob (or **FT-950**’s **[CLAR/VFO-B]** knob or **FTDX5000**’s (**VFO-B**)**[SELECT]** knob).",
+      "page": 50
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key6-down",
+      "text": "⑤ [KEY6(▼)] Key",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "This is the “down” key for scrolling through the menu mode list. The items also can be selected by rotating the Main Tuning Dial knob of the **FT-2000/D** and **FT-950**, or the (**VFO-B**)**[SELECT]** knob of the **FTDX5000**.",
+      "page": 50
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key7-up",
+      "text": "⑥ [KEY7(▲)] Key",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "This is the “up” key for scrolling through the menu mode list. The items also can be selected by rotating the Main Tuning Dial knob of the **FT-2000/D** and **FT-950**, or the (**VFO-B**)**[SELECT]** knob of the **FTDX5000**.",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "When you have completed making all changes to the menu setting(s), ***press the*** **[MENU]** ***button for 2 seconds to lock in the changes.*** If you do not want to keep the changes, press the **[MENU]** button only briefly; the radio will return to the previous menu status that was in use before you made the changes.",
+      "page": 50
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-mode-configuration-changes",
+      "text": "Menu Mode Configuration Changes",
+      "page": 51
+    },
+    {
+      "type": "p",
+      "text": "When you want to change a menu mode setting, follow the procedure described below.",
+      "page": 51
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[MENU]** button briefly.\nThe monitor will display the Menu page. Included on this page will be the Menu Group, Menu Item Name, Menu Item Number, and the current status (setting) for each Menu item.",
+        "Use the **[KEY6(▼)]**/**[KEY7(▲)]** keys or Main Tuning Dial (for **FT-2000/D** and **FT-950**, or (**VFO-B**)**[SELECT]** knob for **FTDX5000**), to select the Menu item you wish to work on.",
+        "Use the the **[KEY4(◀)]**/**[KEY5(▶)]** keys or **[SUB VFO-B]** knob (for **FT-2000/D**, **[CLAR/VFO-B]** knob for **FT-950**, or (**VFO-B**)**[SELECT]** knob for **FTDX5000**), to change the setting of the selected Menu item.",
+        "Press and hold the **[MENU]** button for 2 seconds to save (within the transceiver) the new setting; the menu screen will close, and you will then return to the screen that was in use before entering the menu mode.\nIf you press the **[MENU]** button briefly to exit, the new settings will not be saved, and you will exit from the menu mode without retaining the new configuration."
+      ],
+      "page": 51
+    },
+    {
+      "type": "figure",
+      "src": "figures/menu-page.png",
+      "alt": "“Menu” Page screen: MENU SETTING, AGC, FUNCTION and SETTING.",
+      "page": 51
+    },
+    {
+      "type": "table",
+      "header": [
+        "Manual Reference",
+        "FT-950\nFTDX5000",
+        "FT-2000\nFT-2000D"
+      ],
+      "rows": [
+        [
+          "**[KEY1(xxx)]**",
+          "**[1.8(1)]**",
+          "**[F1(CH-1)]**"
+        ],
+        [
+          "**[KEY2(xxx)]**",
+          "**[3.5(2)]**",
+          "**[F2(CH-2)]**"
+        ],
+        [
+          "**[KEY3(xxx)]**",
+          "**[7(3)]**",
+          "**[F3(CH-3)]**"
+        ],
+        [
+          "**[KEY4(xxx)]**",
+          "**[10(4)]**",
+          "**[F4(CH-4)]**"
+        ],
+        [
+          "**[KEY5(xxx)]**",
+          "**[14(5)]**",
+          "**[F5(MEM)]**"
+        ],
+        [
+          "**[KEY6(xxx)]**",
+          "**[18(6)]**",
+          "**[F6(DEC)]**"
+        ],
+        [
+          "**[KEY7(xxx)]**",
+          "**[21(7)]**",
+          "**[F7(P.BACK)]**"
+        ],
+        [
+          "**[KEY8(xxx)]**",
+          "**[24.5(8)]**",
+          "**[DISPLAY]**"
+        ]
+      ],
+      "page": 51
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "menu-mode-reset",
+      "text": "Menu Mode Reset",
+      "page": 51
+    },
+    {
+      "type": "p",
+      "text": "It is possible to reset (only) the Menu mode settings back to their factory default. Do this if you want to clear all settings out, and start fresh with the original values.",
+      "page": 51
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Turn the front panel **[POWER]** switch off.",
+        "Press and hold in the **[MENU]** button, and while holding it in, press the **[POWER]** switch to turn the transceiver back on. Now, release the **[MENU]** button."
+      ],
+      "page": 51
+    },
+    {
+      "type": "figure",
+      "src": "figures/menu-reset-panels.png",
+      "alt": "Front panels of the FT-2000/D, FT-950 and FTDX5000, each marking the [POWER] Switch and the [MENU] Button.",
+      "page": 51
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "saving-menu-configuration-data",
+      "text": "Saving Menu Configuration Data",
+      "page": 52
+    },
+    {
+      "type": "p",
+      "text": "You may save the current Menu configuration data to the CF card, for archive purposes or for quickly changing extensive transceiver settings for different operating applications.",
+      "page": 52
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[KEY3(SAVE)]** key to open the Save window. If there are multiple file names already stored, select the desired file by pressing the **[KEY6(▼)]** and **[KEY7(▲)]** keys."
+      ],
+      "page": 52
+    },
+    {
+      "type": "figure",
+      "src": "figures/menu-save-icon.png",
+      "alt": "The save icon: a notepad, a left-pointing arrow and a memory card.",
+      "page": 52
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "If you want to over-write the file name, go to step 3.\nIf you do not want to over-write the data on an existing file name, and want to save the data in a new file: press the **[KEY4(FILE)]** key; now enter the desired file name from your keyboard (the file extension will be “.mep” for Menu data).",
+        "Press the **[KEY3(GO)]** key to save the data onto the CF card.\nIf you wish to cancel the saving of the data, press the **[KEY2(CANCEL)]** key."
+      ],
+      "start": 2,
+      "page": 52
+    },
+    {
+      "type": "figure",
+      "src": "figures/menu-save-screens.png",
+      "alt": "Two Menu Setting screens: the [KEY3(SAVE)] Key, then the [KEY3(GO)] Key with the tabs CANCEL, GO and FILE.",
+      "page": 52
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Advice",
+      "text": "When the ERROR message “**CF CARD IS NOT READY**” appears on the display, please confirm that the CF card is inserted correctly into its slot.",
+      "page": 52
+    },
+    {
+      "type": "p",
+      "text": "When the memory data is saved to the CF card under a previously-used file name, the old/previous data will be over-written and the old data erased.",
+      "page": 52
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "loading-menu-data",
+      "text": "Loading Menu Data",
+      "page": 52
+    },
+    {
+      "type": "p",
+      "text": "Loading Menu Data from the CF Card",
+      "page": 52
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[KEY2(LOAD)]** key to open the “Load” window. If there are several file names stored, select the desired file by pressing the **[KEY6(▼)]** and **[KEY7(▲)]** keys."
+      ],
+      "page": 52
+    },
+    {
+      "type": "figure",
+      "src": "figures/menu-load-icon.png",
+      "alt": "The load icon: a notepad, a right-pointing arrow and a memory card.",
+      "page": 52
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[KEY3(GO)]** key to download the Menu configuration from the CF card to the radio.\nTo cancel the download, press the **[KEY2(CANCEL)]** key."
+      ],
+      "start": 2,
+      "page": 52
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Advice",
+      "text": "When the ERROR message “**CF CARD IS NOT READY**” appears on the display, please confirm that the CF card is inserted correctly into the card reader slot.",
+      "page": 52
+    },
+    {
+      "type": "figure",
+      "src": "figures/menu-load-screens.png",
+      "alt": "Two Menu Setting screens: the [KEY2(LOAD)] Key, then the [KEY3(GO)] Key with the tabs CANCEL and GO.",
+      "page": 52
+    },
+    {
+      "type": "p",
+      "text": "When the Menu data is loaded from the CF card to the Menu on the transceiver, the old/previous menu data will be over-written, and the old data erased.",
+      "page": 52
+    },
+    {
+      "type": "table",
+      "header": [
+        "Manual Reference",
+        "FT-950\nFTDX5000",
+        "FT-2000\nFT-2000D"
+      ],
+      "rows": [
+        [
+          "**[KEY1(xxx)]**",
+          "**[1.8(1)]**",
+          "**[F1(CH-1)]**"
+        ],
+        [
+          "**[KEY2(xxx)]**",
+          "**[3.5(2)]**",
+          "**[F2(CH-2)]**"
+        ],
+        [
+          "**[KEY3(xxx)]**",
+          "**[7(3)]**",
+          "**[F3(CH-3)]**"
+        ],
+        [
+          "**[KEY4(xxx)]**",
+          "**[10(4)]**",
+          "**[F4(CH-4)]**"
+        ],
+        [
+          "**[KEY5(xxx)]**",
+          "**[14(5)]**",
+          "**[F5(MEM)]**"
+        ],
+        [
+          "**[KEY6(xxx)]**",
+          "**[18(6)]**",
+          "**[F6(DEC)]**"
+        ],
+        [
+          "**[KEY7(xxx)]**",
+          "**[21(7)]**",
+          "**[F7(P.BACK)]**"
+        ],
+        [
+          "**[KEY8(xxx)]**",
+          "**[24.5(8)]**",
+          "**[DISPLAY]**"
+        ]
+      ],
+      "page": 52
+    }
+  ],
+  "accepted": [
+    "missing:button",
+    "missing:power",
+    "missing:switch"
+  ]
+}

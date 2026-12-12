@@ -1,0 +1,80 @@
+{
+  "id": "scu-17/notices",
+  "source": "manual",
+  "authority": "official",
+  "collection": "scu-17",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/scu-17/notices",
+    "title": "SCU-17 USB Interface Manual — Note",
+    "container": {
+      "title": "SCU-17 USB Interface Unit Instruction Manual (1801R-ES)",
+      "url": "/library/scu-17"
+    }
+  },
+  "path": [],
+  "pages": [
+    17
+  ],
+  "reviewed": false,
+  "figures": {},
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "note",
+      "text": "Note",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "This device complies with part 15 of the FCC Rules. Operation is subject to the following two conditions; (1) this device may not cause harmful interference, and (2) this device must accept any interference including interference that may cause undesired operation.",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation. This equipment generates, uses and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation.",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one or more of the following measures:",
+      "page": 17
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Increase the separation between the equipment and receiver.",
+        "Connect the equipment into an outlet on a circuit different from that to which the receiver is connected.",
+        "Consult the dealer or an experienced radio/TV technician for help."
+      ],
+      "page": 17
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "disposal-of-equipment",
+      "text": "Disposal of Electrical and Electronic Equipment",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "Products with the symbol (crossed-out wheeled bin) cannot be disposed of as household waste.",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "Electronic and Electrical Equipment should be recycled at a facility capable of handling these items and their waste by products.",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "Please contact a local equipment supplier representative or service center for information about the waste collection system in your country.",
+      "page": 17
+    }
+  ]
+}

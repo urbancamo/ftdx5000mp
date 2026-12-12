@@ -1,0 +1,197 @@
+{
+  "id": "scu-17/system-setup-ftdx5000",
+  "source": "manual",
+  "authority": "official",
+  "collection": "scu-17",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/scu-17/system-setup-ftdx5000",
+    "title": "SCU-17 USB Interface Manual — System Setup: FTDX5000 Series",
+    "container": {
+      "title": "SCU-17 USB Interface Unit Instruction Manual (1801R-ES)",
+      "url": "/library/scu-17"
+    }
+  },
+  "path": [
+    "System Setup"
+  ],
+  "pages": [
+    10,
+    11
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/connection-scu-21.png": {
+      "page": 10,
+      "box": [
+        22,
+        70,
+        358,
+        308
+      ]
+    },
+    "figures/connection-ct-39.png": {
+      "page": 11,
+      "box": [
+        41,
+        70,
+        358,
+        305
+      ]
+    },
+    "figures/packet-rtty-pins.png": {
+      "page": 11,
+      "box": [
+        67,
+        437,
+        379,
+        551
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "system-setup",
+      "text": "System Setup",
+      "page": 10
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "ftdx5000-series-scu-21",
+      "text": "FTDX5000 Series / SCU-21",
+      "page": 10
+    },
+    {
+      "type": "figure",
+      "src": "figures/connection-scu-21.png",
+      "alt": "Connection diagram, SCU-17 and FTDX5000 Series rear panel. The Supplied RS-232C Cable joins the SCU-17 CAT/RS-232C jack to the transceiver’s CAT jack; the Connection Cable \"SCU-21\" (option) joins the SCU-17 DATA jack to the PACKET and RTTY jacks; the Supplied USB Cable joins the SCU-17 to a computer’s USB port.",
+      "page": 10
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "ftdx5000-series-ct-39-a",
+      "text": "FTDX5000 Series / CT-39/A",
+      "page": 11
+    },
+    {
+      "type": "figure",
+      "src": "figures/connection-ct-39.png",
+      "alt": "Connection diagram, SCU-17 and FTDX5000 Series rear panel. The Supplied RS-232C Cable joins the SCU-17 CAT/RS-232C jack to the transceiver’s CAT jack; the Packet Interface Cable \"CT-39/A\" (option) joins the SCU-17 DATA jack, by separate wires, to the PACKET and RTTY jacks; the Supplied USB Cable joins the SCU-17 to a computer’s USB port.",
+      "page": 11
+    },
+    {
+      "type": "table",
+      "header": [
+        "SCU-17 DATA Jack Pin #",
+        "CT-39",
+        "CT-39A"
+      ],
+      "rows": [
+        [
+          "#1",
+          "Black",
+          "Brown"
+        ],
+        [
+          "#2",
+          "Brown",
+          "Red"
+        ],
+        [
+          "#3",
+          "Red",
+          "Orange"
+        ],
+        [
+          "#4",
+          "Orange*",
+          "Yellow"
+        ],
+        [
+          "#5",
+          "Yellow",
+          "Green"
+        ],
+        [
+          "#6",
+          "Green",
+          "Blue"
+        ],
+        [
+          "Shell",
+          "Shield (BLK)",
+          ""
+        ]
+      ],
+      "footnotes": [
+        "* : The CT-39 orange wire may be white"
+      ],
+      "page": 11
+    },
+    {
+      "type": "figure",
+      "src": "figures/packet-rtty-pins.png",
+      "alt": "Pin assignments of the transceiver’s PACKET and RTTY jacks (as viewed from rear panel), giving for each contact the signal and the SCU-17 DATA jack pin number. PACKET: DATA IN (Pin #5), SQL IN (Pin #6), DATA OUT (Pin #1), DATA PTT (Pin #3), GND (Pin #2). RTTY: DATA IN (Pin #5), DATA PTT (Pin #3), FSK OUT (Pin #4), GND (Pin #2).",
+      "page": 11
+    },
+    {
+      "type": "table",
+      "header": [
+        "PACKET"
+      ],
+      "rows": [
+        [
+          "DATA IN (Pin #5)"
+        ],
+        [
+          "SQL IN (Pin #6)"
+        ],
+        [
+          "DATA OUT (Pin #1)"
+        ],
+        [
+          "DATA PTT (Pin #3)"
+        ],
+        [
+          "GND (Pin #2)"
+        ]
+      ],
+      "transcribed": true,
+      "page": 11
+    },
+    {
+      "type": "table",
+      "header": [
+        "RTTY"
+      ],
+      "rows": [
+        [
+          "DATA IN (Pin #5)"
+        ],
+        [
+          "DATA PTT (Pin #3)"
+        ],
+        [
+          "FSK OUT (Pin #4)"
+        ],
+        [
+          "GND (Pin #2)"
+        ]
+      ],
+      "transcribed": true,
+      "page": 11
+    },
+    {
+      "type": "p",
+      "text": "(as viewed from rear panel)",
+      "page": 11
+    }
+  ]
+}

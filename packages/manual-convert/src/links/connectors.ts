@@ -1,5 +1,7 @@
 // Jacks, connectors and terminals: a name is only taken as one when one of those words follows it. "RCA jack" and the
 // like name a kind of plug, not a place on the radio, and are not listed. "PACKET PTT" is a pin, not the PTT jack.
+import type { Block } from '@ftdx5000/corpus';
+import type { ManualSection } from '@ftdx5000/library';
 import { entriesOf, type Item } from './catalogue.ts';
 import { named } from './words.ts';
 import type { Category } from './types.ts';
@@ -61,4 +63,13 @@ const CONNECTORS: (Item & { words: string[] })[] = [
 
 const find = named('connector', CONNECTORS, { after: /^[”"]?\s+(?:jacks?|connectors?|terminals?)\b/i, before: /PACKET $/ });
 
-export const connectors: Category = { id: 'connector', entries: (sections) => entriesOf('connector', CONNECTORS, sections), find };
+// The SCU-17 manual's two tables of the transceiver's jacks are headed by the bare name, which the rule above cannot take.
+const PIN_TABLES: Record<string, string> = { PACKET: 'connector/packet', RTTY: 'connector/rtty' };
+
+function fixed(section: ManualSection, block: Block): { slot: string; to: string }[] {
+  if (section.id !== 'scu-17/system-setup-ftdx5000' || block.type !== 'table') return [];
+  const to = PIN_TABLES[block.header[0] ?? ''];
+  return to ? [{ slot: 'header.0', to }] : [];
+}
+
+export const connectors: Category = { id: 'connector', entries: (sections) => entriesOf('connector', CONNECTORS, sections), find, fixed };

@@ -17,6 +17,7 @@ All PDFs and images in `docs/assets/` are stored with Git LFS.
 | `sm5000` | SM-5000 Station Monitor Operating Manual | Vertex Standard Co., Ltd. (Yaesu) | EAG02X104 (V2-1) | © 2011 | 8 | [`SM-5000_OM_ENG_EAG02X104_V2-1.pdf`](assets/SM-5000_OM_ENG_EAG02X104_V2-1.pdf) |
 | `ts` | FTDX5000 Series Technical Supplement (service manual) | Vertex Standard Co., Ltd. (Yaesu) | EH036H90C | © 2011 | 282 | [`yaesu_ftdx5000_sm.pdf`](assets/yaesu_ftdx5000_sm.pdf) |
 | `scu17` | SCU-17 USB Interface Unit Instruction Manual | Yaesu Musen Co., Ltd. | EAK21X704, 1801R-ES | 2018 | 36 | [`SCU-17_EAK21X704_1801R-ES.pdf`](assets/SCU-17_EAK21X704_1801R-ES.pdf) |
+| `dmu2000` | DMU-2000 Data Management Unit Operating Manual | Vertex Standard Co., Ltd. | EAE96X105 | © 2010 | 56 | [`DMU-2000_USA_EXP_OM_ENG_EAE96X105.pdf`](assets/DMU-2000_USA_EXP_OM_ENG_EAE96X105.pdf) |
 | `brochure` | FTDX5000 Series brochure (“The Answer …”) | Yaesu / Vertex Standard Co., Ltd. | — | 2010 (file date) | 16 | [`FTDX5000 Brochure.pdf`](assets/FTDX5000%20Brochure.pdf) |
 | `photo-front` | FTDX5000 with SM-5000, front view (photograph) | Unknown, probably a Yaesu press image | — | 2009-12-03 (EXIF) | — | [`FTDX5000Front_Detail2.JPG`](assets/FTDX5000Front_Detail2.JPG) |
 
@@ -58,10 +59,22 @@ copying** (`pdfinfo`: `copy:no`), and the repository is public: the owner decide
 and what was converted from it. No tool's restriction override is used.
 Attribution: *Vertex Standard Co., Ltd., FTDX5000 Series Technical Supplement (EH036H90C), p. N.*
 
-**`scu17` — SCU-17 USB Interface Unit manual.** *Status: planned.* USB interface used for CAT control and
-digital-mode audio with the FTDX5000; covers driver installation and connection. Text layer present. It covers several
-transceivers; only the generic and FTDX5000-relevant parts should be used.
+**`scu17` — SCU-17 USB Interface Unit manual.** *Status: in use: the FTDX5000-relevant English pages converted
+(`packages/library/content/scu-17`), awaiting human review. Owner's decision to convert, 2026-12-12.* USB interface used
+for CAT control and digital-mode audio with the FTDX5000. Text layer present; PDF page = printed page + 2. Converted:
+printed pp. 1–4, 10–11 and 15–17. Left out (owner's choice): pp. 5–9 and 12–14 (wiring for other transceivers) and
+pp. 18–32 (the Japanese text). Back cover: “Copyright 2018 YAESU MUSEN CO., LTD. All rights reserved. No portion of
+this manual may be reproduced without the permission of YAESU MUSEN CO., LTD.” The PDF is not offered for download.
 Attribution: *Yaesu Musen Co., Ltd., SCU-17 USB Interface Unit Instruction Manual (1801R-ES), p. N.*
+
+**`dmu2000` — DMU-2000 Data Management Unit manual.** *Status: in use: converted
+(`packages/library/content/dmu-2000`), awaiting human review. Owner's decision to convert, 2026-12-12.* The unit and
+external monitor shared by the FT-2000, FT-950 and FTDX5000; the text covers all three. Text layer present; PDF page =
+printed page + 2. Converted: all 52 numbered pages, including installation in the FT-2000 and FT-950 (owner's choice). Pp. 19 and 29 are blank “Note” pages and have no section. **The PDF is marked as not allowing copying** (`pdfinfo`: `copy:no`) and the repository is
+public. Back cover: “Copyright 2010 VERTEX STANDARD CO., LTD. All rights reserved. No portion of this manual may be
+reproduced without the permission of VERTEX STANDARD CO., LTD.” No tool's restriction override is used. The PDF is not
+offered for download.
+Attribution: *Vertex Standard Co., Ltd., DMU-2000 Data Management Unit Operating Manual (EAE96X105), p. N.*
 
 **`brochure` — Product brochure.** *Status: reference only (for now).* Marketing material from the Vertex Standard era:
 feature overview, rear panel layout, specifications and options list. **No text layer** (text is outlined in the

@@ -1,0 +1,70 @@
+{
+  "id": "scu-17/introduction",
+  "source": "manual",
+  "authority": "official",
+  "collection": "scu-17",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/scu-17/introduction",
+    "title": "SCU-17 USB Interface Manual — Introduction",
+    "container": {
+      "title": "SCU-17 USB Interface Unit Instruction Manual (1801R-ES)",
+      "url": "/library/scu-17"
+    }
+  },
+  "path": [],
+  "pages": [
+    1
+  ],
+  "reviewed": false,
+  "figures": {},
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "introduction",
+      "text": "Introduction",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "The SCU-17 interface unit may be used for CAT control of the transceiver with a computer via a USB connection; and for communications using SSTV, RTTY and PSK digital modes.",
+      "page": 1
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "YAESU does not produce CAT, SSTV, RTTY and PSK System operating software, due to the wide variety of personal computers, operating systems, and applications in use today.",
+      "page": 1
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "The SCU-17 provides CAT communication through the USB terminal when a PC does not have an RS-232C connection.",
+        "The SCU-17 is equipped with a USB audio system device, so the TX and RX audio system signals are accessible to the SCU-17 through the USB cable. Therefore, the supplied USB cable is the only connection needed between the SCU-17 and PC.",
+        "The SCU-17 is equipped with a two-channel USB serial device and enables the various transmission modes and the CAT communication simultaneously.",
+        "The SCU-17 operates from the USB bus power; you do not need to prepare an external power supply.",
+        "For RF isolation, the SCU-17 is designed with photo relays for the PTT/FSK terminals. AF transformers are used in the AUDIO IN/OUT lines to provide excellent ground isolation.",
+        "The SCU-17 is equipped with the TX and RX audio controls on the front panel, for convenient level adjustment.",
+        "LED indicators on the SCU-17 front panel monitor the PTT and FSK control. The operating conditions may be quickly confirmed.",
+        "When using the SCU-17 to perform TX control, the transceiver may switch to transmit mode when the computer is started."
+      ],
+      "page": 1
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "Safety Precautions (Be Sure to Read)",
+      "text": "Be sure to read the safety precautions of Operating Manual of the compatible transceiver to use this product safely.",
+      "page": 1
+    }
+  ],
+  "accepted": [
+    "missing:introduction"
+  ]
+}

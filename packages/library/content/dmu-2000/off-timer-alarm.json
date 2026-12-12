@@ -1,0 +1,140 @@
+{
+  "id": "dmu-2000/off-timer-alarm",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000/off-timer-alarm",
+    "title": "DMU-2000 Operating Manual — OFF Timer and Alarm Setup",
+    "container": {
+      "title": "DMU-2000 Data Management Unit Operating Manual (EAE96X105)",
+      "url": "/library/dmu-2000"
+    }
+  },
+  "path": [
+    "How to Use the World Clock"
+  ],
+  "pages": [
+    18
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/off-timer-screens.png": {
+      "page": 18,
+      "box": [
+        310,
+        159,
+        513,
+        449
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "off-timer-and-alarm-setup",
+      "text": "OFF Timer and Alarm Setup",
+      "page": 18
+    },
+    {
+      "type": "p",
+      "text": "It is easy to set the OFF Timer and Alarm times.",
+      "page": 18
+    },
+    {
+      "type": "p",
+      "text": "The OFF TIMER countdown intervals of 120/90/60/30/15 minutes, and OFF, can be selected.\nFor the ALARM setting: choose either LOCAL-TIME1 or LOCAL-TIME2, set the alarm time, set the Alarm ON or OFF, and/or set CYCLE to sound the alarm one time only or every day.",
+      "page": 18
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "On the World Map screen, press the **[KEY5(TIMER)]** key to move to the OFF TIMER and ALARM setup screen.",
+        "Use the **[KEY1(▼)]**, **[KEY2(▲)]**, **[KEY3(◀)]**, **[KEY4(▶)]** keys to move the cursor to the desired setup item; the selected item will be highlighted.\n**OFF TIMER** setup:\n120/90/60/30/15 minutes, and OFF\n**ALARM** setup:\n*(When setting up the Alarm, be sure to set the OFF TIMER setting to OFF!)*\nTIME ZONE (LOCAL TIME-1/LOCAL TIME-2)\nALARM TIME\nALARM ON/OFF\nCYCLE (ONCE/DAILY)",
+        "Press and hold in **[KEY7(SELECT)]** for 2 seconds to close and exit."
+      ],
+      "page": 18
+    },
+    {
+      "type": "figure",
+      "src": "figures/off-timer-screens.png",
+      "alt": "The World Time screen, then after [KEY5(TIMER)] Key the “OFF Timer and Alarm Setup” Screen: OFF TIMER SETTING (120, 90, 60, 30, 15 minutes, OFF) and ALARM SETTING (TIME ZONE, ALARM TIME, ON/OFF, CYCLE).",
+      "page": 18
+    },
+    {
+      "type": "table",
+      "header": [
+        "Manual Reference",
+        "FT-950\nFTDX5000",
+        "FT-2000\nFT-2000D"
+      ],
+      "rows": [
+        [
+          "**[KEY1(xxx)]**",
+          "**[1.8(1)]**",
+          "**[F1(CH-1)]**"
+        ],
+        [
+          "**[KEY2(xxx)]**",
+          "**[3.5(2)]**",
+          "**[F2(CH-2)]**"
+        ],
+        [
+          "**[KEY3(xxx)]**",
+          "**[7(3)]**",
+          "**[F3(CH-3)]**"
+        ],
+        [
+          "**[KEY4(xxx)]**",
+          "**[10(4)]**",
+          "**[F4(CH-4)]**"
+        ],
+        [
+          "**[KEY5(xxx)]**",
+          "**[14(5)]**",
+          "**[F5(MEM)]**"
+        ],
+        [
+          "**[KEY6(xxx)]**",
+          "**[18(6)]**",
+          "**[F6(DEC)]**"
+        ],
+        [
+          "**[KEY7(xxx)]**",
+          "**[21(7)]**",
+          "**[F7(P.BACK)]**"
+        ],
+        [
+          "**[KEY8(xxx)]**",
+          "**[24.5(8)]**",
+          "**[DISPLAY]**"
+        ]
+      ],
+      "page": 18
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Advice",
+      "text": "When the OFF timer is engaged (power is shut off), the condition of the radio is the same as if the power switch on the front panel has been turned off. The Main power (circuit breaker) is not turned off.",
+      "page": 18
+    },
+    {
+      "type": "p",
+      "text": "The Alarm will ring for around 60 seconds. If you want to stop the alarm, press any of the keys located on the front panel.",
+      "page": 18
+    }
+  ],
+  "accepted": [
+    "missing:how",
+    "missing:to",
+    "missing:use",
+    "missing:clock"
+  ]
+}

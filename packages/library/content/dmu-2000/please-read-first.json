@@ -1,0 +1,623 @@
+{
+  "id": "dmu-2000/please-read-first",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000/please-read-first",
+    "title": "DMU-2000 Operating Manual — Please Read This First",
+    "container": {
+      "title": "DMU-2000 Data Management Unit Operating Manual (EAE96X105)",
+      "url": "/library/dmu-2000"
+    }
+  },
+  "path": [],
+  "pages": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/power-switches.png": {
+      "page": 6,
+      "box": [
+        479,
+        235,
+        526,
+        300
+      ]
+    },
+    "figures/world-map.png": {
+      "page": 7,
+      "box": [
+        87,
+        227,
+        295,
+        354
+      ]
+    },
+    "figures/local-time-1.png": {
+      "page": 7,
+      "box": [
+        90,
+        438,
+        293,
+        560
+      ]
+    },
+    "figures/lon-lat.png": {
+      "page": 7,
+      "box": [
+        343,
+        356,
+        546,
+        478
+      ]
+    },
+    "figures/gps.png": {
+      "page": 8,
+      "box": [
+        60,
+        156,
+        262,
+        277
+      ]
+    },
+    "figures/city-name.png": {
+      "page": 8,
+      "box": [
+        60,
+        398,
+        262,
+        521
+      ]
+    },
+    "figures/date.png": {
+      "page": 8,
+      "box": [
+        317,
+        161,
+        519,
+        283
+      ]
+    },
+    "figures/time.png": {
+      "page": 8,
+      "box": [
+        317,
+        438,
+        519,
+        560
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "please-read-this-first",
+      "text": "Please Read This First",
+      "page": 6
+    },
+    {
+      "type": "p",
+      "text": "When turning on the transceiver for the first time, please set the local time as soon as possible. If this is not done, the various functions of the World Clock and Great Circle Map will not operate correctly.",
+      "page": 6
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "If you wish to add a city to the City List that was programmed at the factory, you will need to supply your own USB or PS/2 Keyboard. If you utilize one of the pre-loaded cities, a keyboard is not necessary.",
+      "page": 6
+    },
+    {
+      "type": "p",
+      "text": "You may also set up the local time for other locations, without a keyboard, using the cities that have been pre-loaded at the factory.",
+      "page": 6
+    },
+    {
+      "type": "p",
+      "text": "Please note, there are four power switches that must be turned on for the **DMU-2000** to operate. They are (1) rear main power switch of the transceiver, (2) front actual power switch of the transceiver, (3) rear main power switch of the Data Management Unit, and (4) front panel power switch of the Data Management Unit. The Data Management Unit must be turned on before pressing the power switch on the front panel of the transceiver.",
+      "page": 6
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "turning-the-transceiver-on",
+      "text": "1. Turning the Transceiver On",
+      "page": 6
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**FT-2000** (100 W version)\nPress the main **[POWER]** switch on the right side of the rear panel, so that the “**I**” side of the switch is pressed downward, then press the front panel **[POWER]** switch in for two seconds to turn the transceiver on.",
+        "**FT-2000D** (200 W version)\nPress the main **[POWER]** switch on the front panel of the **FP-2000**, so that the “**I**” side of the switch is pressed downward, then press the front panel **[POWER]** switch in for two seconds to turn the transceiver on.",
+        "**FT-950**\nTurn on the external DC power suppley, and then press the front panel **[POWER]** switch in for two seconds to turn the transceiver on.",
+        "**FTDX5000**\nPress the main **[POWER]** switch on the right side of the rear panel, so that the “**I**” side of the switch is pressed downward, then press the front panel **[POWER]** switch in for two seconds to turn the transceiver on."
+      ],
+      "page": 6
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "turning-the-dmu-2000-on",
+      "text": "2. Turning the DMU-2000 On",
+      "page": 6
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "To turn the Data Management Unit on, first press the main **[POWER]** switch (so that the “**I**” side is pressed downward) on the rear panel, then press the front panel **[POWER]** switch to turn the Data Management Unit on."
+      ],
+      "page": 6
+    },
+    {
+      "type": "figure",
+      "src": "figures/power-switches.png",
+      "alt": "The rear panel main power switch, and the front panel POWER button marked ON and OFF.",
+      "page": 6
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "The opening screen will appear on the after-market monitor and the self-check function of the Data Management Unit CPU will begin. When the Data Management Unit is turned on for the first time, it takes about 50 seconds (for self- checking) until the Data Management Unit becomes ready to use; however, the next time you turn it on, it will take around 10 seconds until the Data Management Unit is ready for full operation.",
+      "page": 6
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "In the discussion to follow, reference will be made to various “Function” keys (for example, **[KEY1(MAP)]**). This nomenclature refers to the **[F1(CH-1)]** ~ **[DISPLAY]** keys located along the bottom left edge of the front panel of the **FT-2000/D** or **[1.8(1)]** ~ **[24.5(8)]** keys of the **FT-950/FTDX5000** band key. The exact function of each key will depend upon the “Page” of the display being viewed on the monitor; therefore, when using the World Map page, **[KEY1(MAP)]** represents the pressing of the **FT-2000/D**’s **[F1(CH-1)]** key (or the **[1.8(1)]** key of the **FT-950/FTDX5000**), with “MAP” being the function appearing in the “KEY1” position at the bottom edge of the monitor screen.",
+      "page": 6
+    },
+    {
+      "type": "table",
+      "header": [
+        "Manual Reference",
+        "FT-950\nFTDX5000",
+        "FT-2000\nFT-2000D"
+      ],
+      "rows": [
+        [
+          "**[KEY1(xxx)]**",
+          "**[1.8(1)]**",
+          "**[F1(CH-1)]**"
+        ],
+        [
+          "**[KEY2(xxx)]**",
+          "**[3.5(2)]**",
+          "**[F2(CH-2)]**"
+        ],
+        [
+          "**[KEY3(xxx)]**",
+          "**[7(3)]**",
+          "**[F3(CH-3)]**"
+        ],
+        [
+          "**[KEY4(xxx)]**",
+          "**[10(4)]**",
+          "**[F4(CH-4)]**"
+        ],
+        [
+          "**[KEY5(xxx)]**",
+          "**[14(5)]**",
+          "**[F5(MEM)]**"
+        ],
+        [
+          "**[KEY6(xxx)]**",
+          "**[18(6)]**",
+          "**[F6(DEC)]**"
+        ],
+        [
+          "**[KEY7(xxx)]**",
+          "**[21(7)]**",
+          "**[F7(P.BACK)]**"
+        ],
+        [
+          "**[KEY8(xxx)]**",
+          "**[24.5(8)]**",
+          "**[DISPLAY]**"
+        ]
+      ],
+      "page": 6
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "local-time-setup",
+      "text": "3. Local Time Setup",
+      "page": 7
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press and hold in the **FT-2000**’s **[DISPLAY]** key (or the **[ENT]** key of the **FT-950** or **FTDX5000**) for more than two seconds, white letters will appear in the tabs at the bottom of the screen to indicate various functions, and the **FT-2000**’s **[F1(CH-1)]** ~ **[F7(P.BACK)]** & **[DISPLAY]** keys (or the **[1.8(1)]** ~ **[24.5(8)]** keys of the **FT-950** or **FTDX5000**) will act as “Function” keys.",
+        "A World Map should be displayed on the monitor. If the World Map does not appear, press the **[KEY1(MAP)]** key to get the World Map to display on the monitor."
+      ],
+      "page": 7
+    },
+    {
+      "type": "figure",
+      "src": "figures/world-map.png",
+      "alt": "Monitor screen with the Main (VFO-A) and Sub (VFO-B) fields, date and time above a WORLD TIME map marking TOKYO. Function tabs below: MAP, RF SCOPE, AF SCOPE, LOG BOOK, SWR, ROTATOR, MCH LIST, DISPLAY.",
+      "page": 7
+    },
+    {
+      "type": "p",
+      "text": "Function Tabs",
+      "page": 7
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press the **[KEY8(DISPLAY)]** key to change the action of the “Function” keys, then press the **[KEY1(SET)]** key; the monitor should now show “**LOCAL TIME-1**;” this setting has been pre-set for Japanese time at the factory."
+      ],
+      "page": 7
+    },
+    {
+      "type": "figure",
+      "src": "figures/local-time-1.png",
+      "alt": "Monitor screen with the Main (VFO-A) and Sub (VFO-B) fields, date and time above the LOCAL TIME-1 SETTING screen: ZONE, COUNTRY, CITY, OFFSET, DATE, TIME, DST ON/OFF. Tabs ▼ ▲ ◀ ▶ LON/LAT SELECT DISPLAY.",
+      "page": 7
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "changing-the-location",
+      "text": "4. Changing the Location",
+      "page": 7
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "using-the-world-map",
+      "text": "(1) Using the World Map",
+      "page": 7
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Choose (highlight) the “**ZONE**” using the **[KEY1(▼)]** ~ **[KEY4(▶)]** keys, then press the **[KEY7(SELECT)]** key.",
+        "The name of the country associated with the highlighted Time Zone may now be selected using the **[KEY1(▼)]** ~ **[KEY4(▶)]** keys. Press the **[KEY7(SELECT)]** key when you have made your selection.",
+        "You may now select one of the displayed cities in the same way. When you have made your choice, press the **[KEY7(SELECT)]** key."
+      ],
+      "page": 7
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Advice",
+      "text": "Depending on the country, there may be only one city (or no cities) listed. In these instances, to modify the setting, please first select a city name on the list, even if you do not see the city you want; you may modify the city name later.",
+      "page": 7
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "using-the-longitude-latitude-data",
+      "text": "(2) Using the Longitude/Latitude Data",
+      "page": 7
+    },
+    {
+      "type": "p",
+      "text": "If you know the Longitude/Latitude of the your location, you may set the location from the Longitude/Latitude data.",
+      "page": 7
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press the **[KEY6(LON/LAT)]** key. The display changes as follows."
+      ],
+      "page": 7
+    },
+    {
+      "type": "figure",
+      "src": "figures/lon-lat.png",
+      "alt": "Monitor screen with the Main (VFO-A) and Sub (VFO-B) fields, date and time above the LOCAL TIME-1 SETTING screen with LON., LAT., CITY, OFFSET, DATE, TIME and DST. Tabs ▼ ▲ ◀ ▶ GPS SELECT DISPLAY.",
+      "page": 7
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press the **[KEY7(SELECT)]** key, then enter the Longitude using the **[KEY1(▼)]** ~ **[KEY4(▶)]** keys. Use the **[KEY3(◀)]** and **[KEY4(▶)]** keys to navigate to each column, then use the **[KEY1(▼)]** and **[KEY2(▲)]** keys to select the desired numbers in each column."
+      ],
+      "page": 7
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "The Longitude data is input in decimal form. The seconds may also be input in sexagenary form. For example, if you want to input 138 degree 28 minutes 15 seconds,",
+      "page": 7
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Input “13828.00” by using **[KEY1(▼)]** ~ **[KEY4(▶)]** keys.",
+        "Press **[KEY4(▶)]** key and move the cursor to the right side of the column.",
+        "Input “15.”",
+        "Press **[KEY7(SELECT)]** key, and the numeric (second) will be converted to the decimal number and the Longitude input is completed."
+      ],
+      "page": 7
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "When entry is complete, press the **[KEY7(SELECT)]** key again.",
+        "Choose (highlight) “**LAT**” using the **[KEY1(▼)]** ~ **[KEY4(▶)]** keys, then press the **[KEY7(SELECT)]** key.",
+        "Enter the Latitude in the same manner as described above.",
+        "When entry is complete, press the **[KEY7(SELECT)]** key again."
+      ],
+      "page": 7
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "using-the-gps-receiver",
+      "text": "(3) Using the GPS Receiver",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "text": "If you connect the GPS receiver (not supplied) to the COM jack on the rear panel, your location (Longitude/Latitude) is set automatically.",
+      "page": 8
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press the **[KEY6(LON/LAT)]** key. The display will indicate the Longitude/Latitude of your location.",
+        "Press the **[KEY6(GPS)]** key to re-read the GPS data."
+      ],
+      "page": 8
+    },
+    {
+      "type": "figure",
+      "src": "figures/gps.png",
+      "alt": "Monitor screen with the Main (VFO-A) and Sub (VFO-B) fields, date and time above the LOCAL TIME-1 SETTING screen showing LON. and LAT., with the GPS tab.",
+      "page": 8
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "changing-the-city-name",
+      "text": "5. Changing the City Name",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "text": "***(To manually enter a city name, connect a PS/2 or USB Keyboard (not supplied). If you do not wish to enter a new city name, please skip to step (6) below).***",
+      "page": 8
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Use the **[KEY1(▼)]** and **[KEY2(▲)]** keys to highlight the “**CITY**,” then press the **[KEY7(SELECT)]** key. Enter the name of the desired city from your keyboard."
+      ],
+      "page": 8
+    },
+    {
+      "type": "figure",
+      "src": "figures/city-name.png",
+      "alt": "Monitor screen with the Main (VFO-A) and Sub (VFO-B) fields, date and time above the LOCAL TIME-1 SETTING screen with the CITY field highlighted.",
+      "page": 8
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "When you have completed your input, press the **[KEY7(SELECT)]** key once more."
+      ],
+      "page": 8
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "Important Note",
+      "text": "When a full reset is performed on the transceiver, the **DMU-2000**’s data will also be reset, if the **DMU-2000**’s **[POWER]** switch is also on.",
+      "page": 8
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "correcting-the-date",
+      "text": "6. Correcting the Date",
+      "page": 8
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Use the **[KEY1(▼)]** and **[KEY2(▲)]** keys to highlight “**DATE**,” then press the **[KEY7(SELECT)]** key.",
+        "Use the **[KEY3(◀)]** and **[KEY4(▶)]** keys to navigate to each column of the date, then use the **[KEY1(▼)]** and **[KEY2(▲)]** keys to select the desired numbers in each column. Repeat for each column, to complete the date."
+      ],
+      "page": 8
+    },
+    {
+      "type": "figure",
+      "src": "figures/date.png",
+      "alt": "Monitor screen with the Main (VFO-A) and Sub (VFO-B) fields, date and time above the LOCAL TIME-1 SETTING screen with the DATE year highlighted.",
+      "page": 8
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "When entry is complete, press the **[KEY7(SELECT)]** key."
+      ],
+      "page": 8
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "time-setting",
+      "text": "7. Time Setting",
+      "page": 8
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press the **[KEY1(▼)]** or **[KEY2(▲)]** key to highlight “**TIME**,” then press the **[KEY7(SELECT)]** key to enter the time entry mode.",
+        "Use the **[KEY3(◀)]** and **[KEY4(▶)]** keys to navigate to the desired column in the date, then use the **[KEY1(▼)]** and **[KEY2(▲)]** keys to select the desired number in each column. Time is entered in 24-hour format."
+      ],
+      "page": 8
+    },
+    {
+      "type": "figure",
+      "src": "figures/time.png",
+      "alt": "Monitor screen with the Main (VFO-A) and Sub (VFO-B) fields, date and time above the LOCAL TIME-1 SETTING screen with the TIME hour highlighted.",
+      "page": 8
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "When entry is complete, press the **[KEY7(SELECT)]** key."
+      ],
+      "page": 8
+    },
+    {
+      "type": "table",
+      "header": [
+        "Manual Reference",
+        "FT-950\nFTDX5000",
+        "FT-2000\nFT-2000D"
+      ],
+      "rows": [
+        [
+          "**[KEY1(xxx)]**",
+          "**[1.8(1)]**",
+          "**[F1(CH-1)]**"
+        ],
+        [
+          "**[KEY2(xxx)]**",
+          "**[3.5(2)]**",
+          "**[F2(CH-2)]**"
+        ],
+        [
+          "**[KEY3(xxx)]**",
+          "**[7(3)]**",
+          "**[F3(CH-3)]**"
+        ],
+        [
+          "**[KEY4(xxx)]**",
+          "**[10(4)]**",
+          "**[F4(CH-4)]**"
+        ],
+        [
+          "**[KEY5(xxx)]**",
+          "**[14(5)]**",
+          "**[F5(MEM)]**"
+        ],
+        [
+          "**[KEY6(xxx)]**",
+          "**[18(6)]**",
+          "**[F6(DEC)]**"
+        ],
+        [
+          "**[KEY7(xxx)]**",
+          "**[21(7)]**",
+          "**[F7(P.BACK)]**"
+        ],
+        [
+          "**[KEY8(xxx)]**",
+          "**[24.5(8)]**",
+          "**[DISPLAY]**"
+        ]
+      ],
+      "page": 8
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "setting-up-daylight-saving-time",
+      "text": "8. Setting up Daylight Saving Time",
+      "page": 9
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Once you have selected the city to be utilized, use the **[KEY1(▼)]** and **[KEY2(▲)]** keys to highlight “**DST**” (Daylight Saving Time).",
+        "Use the **[KEY3(◀)]** and **[KEY4(▶)]** keys to choose “**ON**” or “**OFF**.”"
+      ],
+      "page": 9
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "saving-and-closing",
+      "text": "9. Saving and Closing",
+      "page": 9
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "When you are satisfied with all of the above entries, press and hold in the **[KEY7(SELECT)]** key for two seconds to save all the new settings. The chosen city and time zone will appear on the World Map page."
+      ],
+      "page": 9
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "The **[KEY1(SET)]** key is only used when setting the city name and local time. If you make a mistake, press the **[KEY7(SELECT)]** key for 2 seconds to return to the World Map screen.",
+      "page": 9
+    }
+  ],
+  "accepted": [
+    "invented:the",
+    "invented:functions",
+    "invented:and",
+    "invented:3",
+    "invented:4",
+    "invented:ch1",
+    "invented:8",
+    "invented:5",
+    "invented:7",
+    "invented:6",
+    "invented:ft2000's",
+    "invented:9",
+    "…each key will [depend] upon the page…",
+    "…viewed on the [monitor] therefore when using…",
+    "…position at the [bottom] edge of the…",
+    "… [3] local time setup…",
+    "…to indicate various [functions and the ft2000's f1 ch1] ~ f7 p…",
+    "… [4] changing the location…",
+    "… [5] changing the city…",
+    "… [7] time setting…",
+    "… [8] setting up daylight…",
+    "… [9] saving and closing…",
+    "missing:i",
+    "missing:d",
+    "missing:funct",
+    "missing:o",
+    "missing:n",
+    "missing:s",
+    "missing:t",
+    "missing:h",
+    "missing:e",
+    "missing:f",
+    "missing:0",
+    "missing:c"
+  ]
+}

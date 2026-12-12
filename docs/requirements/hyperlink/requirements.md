@@ -18,6 +18,10 @@ jack, an accessory, later a part) can see what the library holds about it, and g
   (controls, menu items, features, accessories) links as in the operating manual, and its page references go to its own
   pages. It does not link the SM-5000 to itself or its own switches, and a jack links only where the text says it is the
   transceiver's, since the monitor has jacks of the same names. A reference page names the manual of such a mention.
+- The **SCU-17 manual's** text too (added at the owner's request, 2026-12-12): its page reference and what it names on
+  the transceiver. Its own jacks, indicators, USB and audio attenuator are not linked.
+- The **DMU-2000 manual's** text too (2026-12-12): what it names on the FTDX5000. The booklet also serves the FT-2000 and
+  FT-950, so their menu items and knobs are not linked, nor are the unit's own switches and attenuators.
 - The **Technical Supplement's** sections too (owner's request, 2026-12-07), mostly the alignment procedures'
   controls. Its alignment parameters, and names the transceiver has no control for ([FLT], [SUB(VFO-B)]), are not linked.
 - Names in headings link too (owner's request, 2026-12-07), including the heading of a thing's own description, so

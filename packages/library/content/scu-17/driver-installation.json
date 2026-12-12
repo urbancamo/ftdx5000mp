@@ -1,0 +1,62 @@
+{
+  "id": "scu-17/driver-installation",
+  "source": "manual",
+  "authority": "official",
+  "collection": "scu-17",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/scu-17/driver-installation",
+    "title": "SCU-17 USB Interface Manual — Virtual COM Port Driver Installation",
+    "container": {
+      "title": "SCU-17 USB Interface Unit Instruction Manual (1801R-ES)",
+      "url": "/library/scu-17"
+    }
+  },
+  "path": [],
+  "pages": [
+    2
+  ],
+  "reviewed": false,
+  "figures": {},
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "virtual-com-port-driver-installation",
+      "text": "Virtual COM port driver Installation",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "Install the virtual COM port driver on the personal computer before using the SCU-17 USB interface unit.",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "Please see the USB Driver (Virtual COM Port Driver) on the Yaesu Website for details refer to (http://www.yaesu.com/) in the FTDX1200 product files section.",
+      "page": 2
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "Note",
+      "text": "Do not connect the USB cable and SCU-17 to your personal computer until after the “virtual COM port driver” installation is completed, because an incorrect driver may be installed.",
+      "page": 2
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "For assistance with the software port configuration, refer to “How to Confirm the Installation, and the COM Port Number” in the “Virtual COM port Driver Installation Manual”.",
+        "For information on port configuration for commercial and free computer software, refer to the manual for the software being used.",
+        "When using the USB cable to supply TX and RX audio signals, set the Sound Card (input and output) settings to “USB Audio CODEC”.",
+        "When using the USB cable for computer TX control, the transceiver may switch to transmit mode when the computer is started, etc.",
+        "YAESU does not provide technical support for the use or operation of commercial or free computer software."
+      ],
+      "page": 2
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+ "6:text": [
+  {
+   "start": 15,
+   "end": 24,
+   "text": "Clarifier",
+   "to": "feature/clarifier"
+  }
+ ],
+ "7:text": [
+  {
+   "start": 83,
+   "end": 92,
+   "text": "Clarifier",
+   "to": "feature/clarifier"
+  }
+ ],
+ "9:text": [
+  {
+   "start": 56,
+   "end": 59,
+   "text": "VRF",
+   "to": "feature/vrf"
+  }
+ ],
+ "11:text": [
+  {
+   "start": 54,
+   "end": 62,
+   "text": "IF Shift",
+   "to": "feature/if-shift"
+  }
+ ]
+}
