@@ -1,0 +1,112 @@
+{
+ "4:items.0": [
+  {
+   "start": 29,
+   "end": 36,
+   "text": "page 31",
+   "to": "page/31",
+   "href": "/library/dmu-2000/log-book#page-31"
+  }
+ ],
+ "11:items.0": [
+  {
+   "start": 29,
+   "end": 36,
+   "text": "page 31",
+   "to": "page/31",
+   "href": "/library/dmu-2000/log-book#page-31"
+  }
+ ],
+ "13:rows.0.1": [
+  {
+   "start": 0,
+   "end": 8,
+   "text": "[1.8(1)]",
+   "to": "control/band"
+  }
+ ],
+ "13:rows.1.1": [
+  {
+   "start": 0,
+   "end": 8,
+   "text": "[3.5(2)]",
+   "to": "control/band"
+  }
+ ],
+ "13:rows.2.1": [
+  {
+   "start": 0,
+   "end": 6,
+   "text": "[7(3)]",
+   "to": "control/band"
+  }
+ ],
+ "13:rows.3.1": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "[10(4)]",
+   "to": "control/band"
+  }
+ ],
+ "13:rows.4.1": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "[14(5)]",
+   "to": "control/band"
+  }
+ ],
+ "13:rows.5.1": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "[18(6)]",
+   "to": "control/band"
+  }
+ ],
+ "13:rows.6.1": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "[21(7)]",
+   "to": "control/band"
+  }
+ ],
+ "14:text": [
+  {
+   "start": 423,
+   "end": 430,
+   "text": "page 31",
+   "to": "page/31",
+   "href": "/library/dmu-2000/log-book#page-31"
+  }
+ ],
+ "15:text": [
+  {
+   "start": 193,
+   "end": 200,
+   "text": "page 31",
+   "to": "page/31",
+   "href": "/library/dmu-2000/log-book#page-31"
+  }
+ ],
+ "18:items.0": [
+  {
+   "start": 25,
+   "end": 32,
+   "text": "page 31",
+   "to": "page/31",
+   "href": "/library/dmu-2000/log-book#page-31"
+  }
+ ],
+ "21:text": [
+  {
+   "start": 190,
+   "end": 197,
+   "text": "page 34",
+   "to": "page/34",
+   "href": "/library/dmu-2000/log-book-entries#page-34"
+  }
+ ]
+}

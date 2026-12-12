@@ -1,0 +1,153 @@
+{
+  "id": "dmu-2000/oscilloscope",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000/oscilloscope",
+    "title": "DMU-2000 Operating Manual — Using the Oscilloscope",
+    "container": {
+      "title": "DMU-2000 Data Management Unit Operating Manual (EAE96X105)",
+      "url": "/library/dmu-2000"
+    }
+  },
+  "path": [
+    "Audio Scope and Oscilloscope"
+  ],
+  "pages": [
+    28
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/oscilloscope-screen.png": {
+      "page": 28,
+      "box": [
+        310,
+        122,
+        526,
+        266
+      ]
+    },
+    "figures/oscilloscope-display.png": {
+      "page": 28,
+      "box": [
+        337,
+        276,
+        485,
+        370
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "using-the-oscilloscope",
+      "text": "Using the Oscilloscope",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "The RX waveform can be observed on voice and CW modes. The TX voice waveform can also be observed, allowing optimal adjustments of setup options, and filter settings.",
+      "page": 28
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[KEY6(LEVEL)]** key repeatedly, to set the level appropriate for the signal strength being monitored. Available values are:\n***0.3 V ➔ 0.1 V ➔ 1.0 V ➔ 0.3 V*** ......",
+        "Press the **[KEY7(SWEEP)]** key repeatedly, to set the desired sweep time. Available values are:\n***10 ms ➔ 30 ms ➔ 100 ms ➔ 300 ms ➔ 1 s ➔ 10 ms*** ......"
+      ],
+      "page": 28
+    },
+    {
+      "type": "figure",
+      "src": "figures/oscilloscope-screen.png",
+      "alt": "The Audio Scope / Oscillo Scope screen, marking the “LEVEL” Select and “SWEEP” Select tabs.",
+      "page": 28
+    },
+    {
+      "type": "figure",
+      "src": "figures/oscilloscope-display.png",
+      "alt": "Oscilloscope Display: an audio waveform.",
+      "page": 28
+    },
+    {
+      "type": "table",
+      "header": [
+        "Manual Reference",
+        "FT-950\nFTDX5000",
+        "FT-2000\nFT-2000D"
+      ],
+      "rows": [
+        [
+          "**[KEY1(xxx)]**",
+          "**[1.8(1)]**",
+          "**[F1(CH-1)]**"
+        ],
+        [
+          "**[KEY2(xxx)]**",
+          "**[3.5(2)]**",
+          "**[F2(CH-2)]**"
+        ],
+        [
+          "**[KEY3(xxx)]**",
+          "**[7(3)]**",
+          "**[F3(CH-3)]**"
+        ],
+        [
+          "**[KEY4(xxx)]**",
+          "**[10(4)]**",
+          "**[F4(CH-4)]**"
+        ],
+        [
+          "**[KEY5(xxx)]**",
+          "**[14(5)]**",
+          "**[F5(MEM)]**"
+        ],
+        [
+          "**[KEY6(xxx)]**",
+          "**[18(6)]**",
+          "**[F6(DEC)]**"
+        ],
+        [
+          "**[KEY7(xxx)]**",
+          "**[21(7)]**",
+          "**[F7(P.BACK)]**"
+        ],
+        [
+          "**[KEY8(xxx)]**",
+          "**[24.5(8)]**",
+          "**[DISPLAY]**"
+        ]
+      ],
+      "page": 28
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Advice",
+      "text": "To monitor the TX waveform, turn on the monitor feature by pressing the **[MONI]** button on the front panel of the transceiver.",
+      "page": 28
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "oscilloscope-specifications",
+      "text": "Oscilloscope Specifications",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "**Frequency Range**: 0 - 4 kHz\n**Sweep Speed**: 10/30/100/300/1000ms (adjustable)\n**Time Base Indication**: One frame: 10 divisions (20 gradations) “Sweep time / 20”\n500 μ/1.5 m/5 m/15 m/50 m/DIV\n**Signal Processing**: AC Level Detection Synchronizer function\n**Input Level**: 1 Vp-p Input (ADC Max. value)",
+      "page": 28
+    }
+  ],
+  "accepted": [
+    "missing:oscilloscope"
+  ]
+}

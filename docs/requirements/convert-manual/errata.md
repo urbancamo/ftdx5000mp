@@ -27,3 +27,17 @@ publishing a note.
 | 114 | Transverter Setup, step 2 | “151 TUNE MY BAND” | “151 TUN MY BAND” (as on p. 46 and in the menu table) |
 | 133–135 | Menu items 144, 152, 155, 158, 161, 164, 167 | Cross-references are one item number too low: e.g. 144 cites “142 TUN DIAL STP”; 152 cites “152 TAUD EQ1 LVL” and “153 TAUD EQ1 BW”. | 143 TUN DIAL STP; 153 TAUD EQ1 LVL and 154 TAUD EQ1 BW (and likewise for the others) |
 | 136 vs 106 | 177 TGEN EMRGNCY | Channel found between “P-1” and “01 (or 1-01)”; cites §97.401(c). | p. 106 says between “P-9U” and “01” and cites §97.401(d). |
+
+## DMU-2000 manual
+
+| Printed page | Section / block | As printed | Probably meant |
+|---|---|---|---|
+| 21, 25 | FIX mode setup | FTDX5000: MENU “131 SCP 1.8 FIX” to “141 SCP 50.0 FIX” | 132 to 142, as the operating manual numbers them |
+| 27 | Using the Audio Scope, step 3 | Attenuator settings “0.3 V ➔ 0.1 V ➔ 1.0 V ➔ 0.3 V” (the Level values) | 0 dB ➔ 10 dB ➔ 20 dB (p. 26) |
+| 33 | DATE FORMAT | March 28, 2005 shown as “2005/03/08” | 2005/03/28 |
+| 36 | Saving Log Data, step 2 | “[F5(SAVE/LOAD)]” | [KEY5(SAVE/LOAD)] |
+| 41 | Using the Marker | To clear the measured value “press the [KEY2(MARKER)] key” | [KEY5(ERASE)] (p. 38) |
+| 42 | Function key diagram | No ① under the first key | ① |
+| 44 | Manual Operation | “[KEY3(CCW)] key to rotate the antenna clockwise” | [KEY3(CW)] |
+| 48 | Saving Memory Data | “.mcl” extension “for Menu data” | for memory data |
+| 49 | Loading Memory Data, step 1 | The icon shown is the save (◀) one | the load (▶) icon |

@@ -1,0 +1,76 @@
+{
+  "id": "scu-17/specifications",
+  "source": "manual",
+  "authority": "official",
+  "collection": "scu-17",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/scu-17/specifications",
+    "title": "SCU-17 USB Interface Manual — Specifications",
+    "container": {
+      "title": "SCU-17 USB Interface Unit Instruction Manual (1801R-ES)",
+      "url": "/library/scu-17"
+    }
+  },
+  "path": [],
+  "pages": [
+    16
+  ],
+  "reviewed": false,
+  "figures": {},
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "specifications",
+      "text": "Specifications",
+      "page": 16
+    },
+    {
+      "type": "table",
+      "header": [],
+      "rows": [
+        [
+          "Supply Voltage:",
+          "DC 5.0 V ±5%, Negative Ground"
+        ],
+        [
+          "Current Consumption:",
+          "130 mA"
+        ],
+        [
+          "Data Jack:",
+          "PTT: Maximum output +25 V, 50 mA (open collector)\nFSK: Maximum output +25 V, 50 mA (open collector)\nDATA-IN: 100 mVrms @ 10 k Ohms\nDATA-OUT: 100 mVrms @ 600 Ohms"
+        ],
+        [
+          "FSK/PTT Jack:",
+          "PTT: Maximum output +30 V, 250 mA (open drain)\nFSK: Maximum output +30 V, 250 mA (open drain)"
+        ],
+        [
+          "AUDIO Jack:",
+          "AUDIO-IN: 100 mVrms @ 600 Ohms\nAUDIO-OUT: 100 mVrms @ 600 Ohms"
+        ],
+        [
+          "CAT/RS-232C Jack:",
+          "RS-232C voltage level"
+        ],
+        [
+          "USB Connector:",
+          "USB 1.1 or USB 2.0, USB bus power"
+        ],
+        [
+          "Case Size:",
+          "4.37” (W) x 1.0” (H) x 2.91” (D) (111 x 25.4 x 74.0 mm)"
+        ],
+        [
+          "Weight (approx.):",
+          "8.1 oz (230 g)"
+        ]
+      ],
+      "page": 16
+    }
+  ]
+}

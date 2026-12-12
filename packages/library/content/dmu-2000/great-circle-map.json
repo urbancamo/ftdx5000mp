@@ -1,0 +1,252 @@
+{
+  "id": "dmu-2000/great-circle-map",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000/great-circle-map",
+    "title": "DMU-2000 Operating Manual — About the Great Circle Map / Rotator Control Screen",
+    "container": {
+      "title": "DMU-2000 Data Management Unit Operating Manual (EAE96X105)",
+      "url": "/library/dmu-2000"
+    }
+  },
+  "path": [
+    "Great Circle Map / Rotator Control Function"
+  ],
+  "pages": [
+    42,
+    43
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/rotator-keys.png": {
+      "page": 42,
+      "box": [
+        140,
+        299,
+        509,
+        554
+      ]
+    },
+    "figures/mode-indicator.png": {
+      "page": 43,
+      "box": [
+        134,
+        257,
+        248,
+        335
+      ]
+    },
+    "figures/great-circle-map-display.png": {
+      "page": 43,
+      "box": [
+        168,
+        461,
+        455,
+        634
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "great-circle-map-rotator-control-function",
+      "text": "Great Circle Map / Rotator Control Function",
+      "page": 42
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "about-the-great-circle-map",
+      "text": "About the Great Circle Map / Rotator Control function Screen",
+      "page": 42
+    },
+    {
+      "type": "p",
+      "text": "In order to direct the antenna to the desired/opposite station, a Great Circle Map can be displayed on the screen. This Great Circle map will show your location at the center of the map, and you can easily recognize and confirm the direction your antenna should be pointed to work a station elsewhere in the world.",
+      "page": 42
+    },
+    {
+      "type": "p",
+      "text": "In addition, when a Yaesu Rotator (**G-800DXA**, **G-1000DXA**, or **G-2800DXA**) is connected to the transceiver, the transceiver can control the direction of the rotation, rotation speed, etc. on the display screen. In this case, the rotator has to be connected to the transceiver via the optional cable T9101556, available from your YAESU dealer.",
+      "page": 42
+    },
+    {
+      "type": "p",
+      "text": "If the “Rotator Control” screen does not initially appear, press the **[KEY8(DISPLAY)]** key to switch the Function key’s function to “Page Select Key,” then press the **[KEY6(ROTATOR)]** key briefly to display the “Rotator Control” screen. Next, press the **[KEY8(DISPLAY)]** key again to switch the Function key’s function to the “Function Key.”",
+      "page": 42
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "rotator-function-keys",
+      "text": "Explanation of the Function Keys on the Great Circle Map/Rotator Control Screen",
+      "page": 42
+    },
+    {
+      "type": "figure",
+      "src": "figures/rotator-keys.png",
+      "alt": "The Rotator Control screen (DIRECTION, SPEED, MEMORY, CONTROL; tabs ZONE, CCW, CW, MODE, SLOW, FAST, MAP, DISPLAY) lined up with the FT-2000/D Keys, FT-950 Keys and FTDX5000 Keys that work them, numbered ② to ⑧.",
+      "page": 42
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key1-zone",
+      "text": "① [KEY1(ZONE)] Key",
+      "page": 42
+    },
+    {
+      "type": "p",
+      "text": "This key moves you to a screen used for input of the location of the other station. When the country name and the city name are entered, your location and the other station’s location will be connected with a line and displayed on the Great Circle map (short path only). The location of the other station can be set when Rotator control is in the manual mode.\nPress the **[KEY4(MODE)]** key as needed to select the manual mode. The mode is indicated in the middle of the Display.",
+      "page": 42
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key2-ccw",
+      "text": "② [KEY2(CCW)] Key",
+      "page": 42
+    },
+    {
+      "type": "p",
+      "text": "When a Yaesu Rotator (**G-800DXA**, **G-1000DXA**, or **G-2800DXA**) is connected to the transceiver, press this key to rotate the antenna in the CCW (counter clockwise) direction.",
+      "page": 42
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key3-cw",
+      "text": "③ [KEY3(CW)] Key",
+      "page": 42
+    },
+    {
+      "type": "p",
+      "text": "When a Yaesu Rotator (**G-800DXA**, **G-1000DXA**, or **G-2800DXA**) is connected to the transceiver, press this key to rotate the antenna in the CW (clockwise) direction.",
+      "page": 42
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key4-mode",
+      "text": "④ [KEY4(MODE)] Key",
+      "page": 43
+    },
+    {
+      "type": "p",
+      "text": "By pressing this key, the rotation control mode can be selected. With every momentary press, the mode changes as shown below. The mode is indicated in the middle of the Display.",
+      "page": 43
+    },
+    {
+      "type": "p",
+      "text": "***MANUAL ➔ PRESET ➔ MEMORY ➔ MANUAL*** ......",
+      "page": 43
+    },
+    {
+      "type": "p",
+      "text": "***MANUAL***: CW/CCW control is performed manually.\n***PRESET***: Rotation to the “PRESET” direction is selected.\n***MEMORY***: Rotation to one of the stored rotation memories is selected.",
+      "page": 43
+    },
+    {
+      "type": "figure",
+      "src": "figures/mode-indicator.png",
+      "alt": "The CONTROL panel with MODE MANUAL ringed: the MODE Indicator.",
+      "page": 43
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key5-slow",
+      "text": "⑤ [KEY5(SLOW)] Key",
+      "page": 43
+    },
+    {
+      "type": "p",
+      "text": "Use this key to reduce the antenna rotation speed. Normally, you will use the “100 %” value; once 100 % is selected, you typically will not need to use this key.",
+      "page": 43
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key6-fast",
+      "text": "⑥ [KEY6(FAST)] Key",
+      "page": 43
+    },
+    {
+      "type": "p",
+      "text": "Use this key when you want to increase the antenna rotation speed. Normally, you will use the “100 %” value; once 100 % is selected, you typically will not need to use this key.",
+      "page": 43
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key7-map",
+      "text": "⑦ [KEY7(MAP)] Key",
+      "page": 43
+    },
+    {
+      "type": "p",
+      "text": "This key switches the Display between the Great Circle Map and the regular Rotator Control compass display.",
+      "page": 43
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Advice",
+      "text": "If the Great Circle display is utilized, you probably already know the approximate location of the other station on the map; so even if the country name and the city name are not entered into the radio, the Great Circle Map provides a convenient tool for rotating the antenna to the optimum heading.\nIf your own location is not indicated at the center of the Great Circle Map, please set the local time (which registers the location where the radio is operated). If this is not done, the various functions of the World clock and Great Circle Map will not function correctly. Regarding the setting of the Local time, please see the “PLEASE READ THIS FIRST” section.",
+      "page": 43
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key8-display",
+      "text": "⑧ [KEY8(DISPLAY)] Key",
+      "page": 43
+    },
+    {
+      "type": "p",
+      "text": "Press this key briefly to switch the Function key’s function between the “Page Select Key” and the “Function Key.”\nPress and hold in this key to disable the Function keys (except this key).",
+      "page": 43
+    },
+    {
+      "type": "figure",
+      "src": "figures/great-circle-map-display.png",
+      "alt": "“Great Circle Map” Display: the world centred on Tokyo, with DIRECTION, SPEED, CONTROL (MODE MANUAL, LONGITUDE, LATITUDE) and MEMORY 1 to 9.",
+      "page": 43
+    },
+    {
+      "type": "note",
+      "tone": "warning",
+      "label": "Important Note",
+      "text": "The following Menu Item must be set to match the starting point of your rotator control indicator needle. The default setting is zero (north). If your controller starting point is south, then the menu must be set to 180 degrees. If not set properly the **DMU-2000** display will not show the correct direction.",
+      "page": 43
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**FT-2000**: “`012 diSP RTR STU`” (see page 112 of the **FT-2000** Operation Manual)",
+        "**FT-2000D**: “`012 diSP RTR STU`” (see page 116 of the **FT-2000D** Operation Manual)",
+        "**FT-950**: “`011 DISP RTR STU`” (see page 109 of the **FT-950** Operation Manual)",
+        "**FTDX5000**: “`014 DISP RTR STU`” (see page 122 of the **FTDX5000** Operation Manual)"
+      ],
+      "page": 43
+    }
+  ],
+  "accepted": [
+    "…ft2000 operation manual [ft2000d] see page 116…",
+    "missing:great",
+    "missing:circle",
+    "missing:function",
+    "missing:of",
+    "missing:explanation",
+    "missing:keys",
+    "missing:012"
+  ]
+}

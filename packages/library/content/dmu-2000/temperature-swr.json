@@ -1,0 +1,218 @@
+{
+  "id": "dmu-2000/temperature-swr",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000/temperature-swr",
+    "title": "DMU-2000 Operating Manual — About the Temperature/SWR Indication",
+    "container": {
+      "title": "DMU-2000 Data Management Unit Operating Manual (EAE96X105)",
+      "url": "/library/dmu-2000"
+    }
+  },
+  "path": [
+    "Temperature / SWR Indication"
+  ],
+  "pages": [
+    38,
+    39
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/temperature-swr-keys.png": {
+      "page": 38,
+      "box": [
+        140,
+        236,
+        509,
+        492
+      ]
+    },
+    "figures/graphic-meters.png": {
+      "page": 39,
+      "box": [
+        155,
+        91,
+        468,
+        156
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "temperature-swr-indication",
+      "text": "Temperature / SWR Indication",
+      "page": 38
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "about-the-temperature-swr-indication",
+      "text": "About the Temperature/SWR Indication",
+      "page": 38
+    },
+    {
+      "type": "p",
+      "text": "It is possible to display the VDD (TX Final Amplifier) voltage, bias voltage, the temperature of the heat sink of the final devices, and the (swept) SWR characteristics/performance of the antenna connected, all on the same Display screen.",
+      "page": 38
+    },
+    {
+      "type": "p",
+      "text": "If the “Temperature/SWR” screen does not initially appear, press the **[KEY8(DISPLAY)]** key to switch the Function key’s function to “Page Select Key,” then press the **[KEY5(SWR)]** key briefly to display the “Temperature/SWR” screen. Next, press the **[KEY8(DISPLAY)]** key again to switch the Function key’s function to the “Function Key.”",
+      "page": 38
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "temperature-swr-function-keys",
+      "text": "Explanation of the Function Keys on the Temperature/SWR Indication Screen",
+      "page": 38
+    },
+    {
+      "type": "figure",
+      "src": "figures/temperature-swr-keys.png",
+      "alt": "The Temperature/SWR screen (VDD, BIAS, TEMP and SWR meters, SWR graph with TX F and MARKER lines; tabs MARKER, ◀, ▶, ERASE, SWR CK, DISPLAY) lined up with the FT-2000/D Keys, FT-950 Keys and FTDX5000 Keys that work them, numbered ① to ⑥.",
+      "page": 38
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key2-marker",
+      "text": "① [KEY2(MARKER)] Key",
+      "page": 38
+    },
+    {
+      "type": "p",
+      "text": "This key turns the marker on the SWR characteristic graph on and off.\nThe marker lets you identify quickly the frequency on which a particular SWR reading is being observed.",
+      "page": 38
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key3-left",
+      "text": "② [KEY3(◀)] Key",
+      "page": 38
+    },
+    {
+      "type": "p",
+      "text": "This key moves the marker cursor to the left.",
+      "page": 38
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key4-right",
+      "text": "③ [KEY4(▶)] Key",
+      "page": 38
+    },
+    {
+      "type": "p",
+      "text": "This key moves the marker cursor to the right.",
+      "page": 38
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key5-erase",
+      "text": "④ [KEY5(ERASE)] Key",
+      "page": 38
+    },
+    {
+      "type": "p",
+      "text": "Press this key when you want to clear the measured SWR at the marker’s current point.",
+      "page": 38
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key6-swr-ck",
+      "text": "⑤ [KEY6(SWR CK)] Key",
+      "page": 38
+    },
+    {
+      "type": "p",
+      "text": "To check the SWR on a particular frequency, rotate the Main Tuning Dial knob, and set the frequency to be measured. Now press the **[KEY6(SWR CK)]** key; the SWR will be measured and the result will be displayed on the screen.",
+      "page": 38
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key8-display",
+      "text": "⑥ [KEY8(DISPLAY)] Key",
+      "page": 38
+    },
+    {
+      "type": "p",
+      "text": "Press this key briefly to switch the Function key’s function between the “Page Select Key” and the “Function Key.”\nPress and hold in this key to disable the Function keys (except this key).",
+      "page": 38
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "graphic-meter-displays",
+      "text": "Graphic Meter Displays",
+      "page": 39
+    },
+    {
+      "type": "figure",
+      "src": "figures/graphic-meters.png",
+      "alt": "Graphic meters: ① VDD (0 to 50 V), ② BIAS (0 to 100 %), ③ TEMP (0 to 100 °C), ④ SWR (1.0, 1.5, 2.0, 3.0, ∞).",
+      "page": 39
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "vdd",
+      "text": "① VDD",
+      "page": 39
+    },
+    {
+      "type": "p",
+      "text": "The drain voltage of the final FETs is measured and displayed here.\nIn the **FT-2000** (100 W version) and **FT-950**, the measurement range is 0 ~ 18 V, and the proper voltage is around 13.8 V. On TX, if around 13.8 V is displayed, the transceiver is operating normally.\nIn the **FT-2000D** (200 W version) and **FTDX5000**, the measurement range is 0 ~ 60 V, and the proper voltage is around 50 V. On TX, if around 50 V is displayed, the transceiver is operating normally.",
+      "page": 39
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "bias",
+      "text": "② BIAS",
+      "page": 39
+    },
+    {
+      "type": "p",
+      "text": "While operating with the Class-A on the **FT-2000D** (200 W version) and **FTDX5000**, the bias is changed via the Menu item “**141 tGEN BIAS**” (**FT-2000D**) or “**169 TGEN BIAS**” (**FTDX5000**) from Class-A to Class-AB, this indication can be used to observe the current setting. The indication is 0 ~ 100 % and “0 %” means Class-AB, while “100 %” means Class-A.\nEven if the Bias is varied, the RF output will not change (up to the 75 Watts of maximum power under Class-A), and you can change the bias safely even when you are using a linear amplifier.\nIn the **FT-2000** (100 W version) and **FT-950**, this indicator always shows “0 %.”",
+      "page": 39
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "temp",
+      "text": "③ TEMP",
+      "page": 39
+    },
+    {
+      "type": "p",
+      "text": "This indicates the temperature (measured) of the final amplifier FETs’ heat sink.\nThe measured temperature range of this meter is 0 ~ 100 °C, and above 80 °C is the “Red Zone” temperature range to be avoided, so as to ensure a safe operating temperature range. When the temperature rises above 80 °C, the fan speed will increase by a factor of four, providing a significant increase in air flow. The heat sink temperature may rise appreciably during Class-A operation on the **FT-2000D** (200 W version) and **FTDX5000**, especially if the ambient temperature is warm, and we recommend that you monitor the temperature during Class-A transmission, adjusting the Bias control downward (more toward Class-AB) if excessive heating is observed. A lower bias level will cause less heat to be dissipated, thus reducing the heat sink temperature.",
+      "page": 39
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "swr",
+      "text": "④ SWR",
+      "page": 39
+    },
+    {
+      "type": "p",
+      "text": "This displays the SWR characteristic of the amateur band that you are currently using, with points along the graph indicating the frequencies that have been measured.",
+      "page": 39
+    }
+  ]
+}

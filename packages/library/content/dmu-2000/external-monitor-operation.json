@@ -1,0 +1,191 @@
+{
+  "id": "dmu-2000/external-monitor-operation",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000/external-monitor-operation",
+    "title": "DMU-2000 Operating Manual — About DMU-2000 Data Management Unit Operation",
+    "container": {
+      "title": "DMU-2000 Data Management Unit Operating Manual (EAE96X105)",
+      "url": "/library/dmu-2000"
+    }
+  },
+  "path": [
+    "Before Using an External Monitor"
+  ],
+  "pages": [
+    10,
+    11
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/function-keys-ft2000.png": {
+      "page": 10,
+      "box": [
+        297,
+        156,
+        526,
+        281
+      ]
+    },
+    "figures/function-keys-ft950.png": {
+      "page": 10,
+      "box": [
+        297,
+        292,
+        526,
+        422
+      ]
+    },
+    "figures/function-keys-ftdx5000.png": {
+      "page": 10,
+      "box": [
+        297,
+        430,
+        526,
+        550
+      ]
+    },
+    "figures/function-tabs.png": {
+      "page": 10,
+      "box": [
+        140,
+        569,
+        509,
+        797
+      ]
+    },
+    "figures/display-pages.png": {
+      "page": 11,
+      "box": [
+        67,
+        82,
+        557,
+        792
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "before-using-an-external-monitor",
+      "text": "Before Using an External Monitor",
+      "page": 10
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "about-dmu-2000-operation",
+      "text": "About DMU-2000 Data Management Unit Operation",
+      "page": 10
+    },
+    {
+      "type": "p",
+      "text": "A number of informative and useful displays will appear on the after-market monitor, which is connected to the DISPLAY terminal on the **DMU-2000** rear panel. These include the World Clock, Spectrum Scope, Audio Scope and Oscilloscope, Log Book, Temperature and SWR indications, Rotator Control with a Great Circle Map, and Memory Channel List. These various “pages” may be selected by pressing the **[KEY1(MAP)]** ~ **[KEY7(MCH LIST)]** keys. Please see the illustrations below and on the next page for details.",
+      "page": 10
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press and hold in the **FT-2000**’s **[DISPLAY]** key (or **FT-950**’s or **FTDX5000**’s **[ENT]** key) for at least two seconds.\nWhite lettered tabs will appear at the bottom of the screen to indicate the various functions, and the **FT-2000**’s **[F1(CH-1)]** ~ **[F7(P.BACK)]** & **[DISPLAY]** keys (or **FT-950**’s or **FTDX5000**’s **[1.8(1)]** ~ **[24.5(8)]** keys) will act as the “Function” keys.\nIf you once more press and hold in the **[DISPLAY]** key (or **FT-950**’s or **FTDX5000**’s **[ENT]** key) for at least two seconds, the white-lettered tabs will disappear, and control of the various functions will be turned cut off; the **FT-2000**’s **[F1(CH-1)]** ~ **[F7(P.BACK)]** & **[DISPLAY]** keys (or **FT-950**’s or **FTDX5000**’s **[1.8(1)]** ~ **[24.5(8)]** keys) will control the transceiver functions and will no longer act as the **DMU-2000** “Function” keys.",
+        "Press any of the **[KEY1(MAP)]** ~ **[KEY7(MCH LIST)]** keys briefly, to bring up a new display page."
+      ],
+      "page": 10
+    },
+    {
+      "type": "p",
+      "text": "If you do not want to change the setting, or if you wish to suspend the setting procedure, press the **FT-2000**’s **[DISPLAY]** key (or **FT-950**’s or **FTDX5000**’s **[ENT]** key). Any changes you started will not be saved, and the screen will move forward to the next display.",
+      "page": 10
+    },
+    {
+      "type": "p",
+      "text": "The action of the function keys may vary on each screen. The functions are indicated at the bottom of the screen; please confirm the function displayed as you read along.",
+      "page": 10
+    },
+    {
+      "type": "figure",
+      "src": "figures/function-keys-ft2000.png",
+      "alt": "Front panel of the FT-2000/D, marking the Function Keys and the [DISPLAY] Key.",
+      "page": 10
+    },
+    {
+      "type": "figure",
+      "src": "figures/function-keys-ft950.png",
+      "alt": "Front panel of the FT-950, marking the Function Keys and the [ENT] Key.",
+      "page": 10
+    },
+    {
+      "type": "figure",
+      "src": "figures/function-keys-ftdx5000.png",
+      "alt": "Front panel of the FTDX5000, marking the Function Keys and the [ENT] Key.",
+      "page": 10
+    },
+    {
+      "type": "figure",
+      "src": "figures/function-tabs.png",
+      "alt": "The World Time screen with its Function Tabs (MAP, RF SCOPE, AF SCOPE, LOG BOOK, SWR, ROTATOR, MCH LIST, DISPLAY) lined up with the FT-2000/D Keys, FT-950 Keys and FTDX5000 Keys that work them.",
+      "page": 10
+    },
+    {
+      "type": "figure",
+      "src": "figures/display-pages.png",
+      "alt": "Diagram of the display pages: press and hold in the [DISPLAY] key (FT-2000) or [ENT] key (FT-950 and FTDX5000) to show the function tabs, and again to make the white-lettered tabs disappear. Each of the keys KEY1 to KEY7 leads to a screen: World Clock, Spectrum Scope, Audio Scope / Oscillo Scope, Log Book, SWR Monitor, Rotator Control, Memory Channel List.",
+      "page": 11
+    },
+    {
+      "type": "table",
+      "header": [
+        "Press",
+        "Screen"
+      ],
+      "rows": [
+        [
+          "the **[KEY1(MAP)]** key",
+          "“World Clock” Screen"
+        ],
+        [
+          "the **[KEY2(RF SCOPE)]** key",
+          "“Spectrum Scope” Screen"
+        ],
+        [
+          "the **[KEY3(AF SCOPE)]** key",
+          "“Audio Scope / Oscillo Scope” Screen"
+        ],
+        [
+          "the **[KEY4(LOG BOOK)]** key",
+          "“Log Book” Screen"
+        ],
+        [
+          "the **[KEY5(SWR)]** key",
+          "“SWR Monitor” Screen"
+        ],
+        [
+          "the **[KEY6(ROTATOR)]** key",
+          "“Rotator Control” Screen"
+        ],
+        [
+          "the **[KEY7(MCH LIST)]** key",
+          "“Memory Channel List” Screen"
+        ]
+      ],
+      "transcribed": true,
+      "page": 11
+    }
+  ],
+  "accepted": [
+    "missing:about",
+    "missing:dmu2000",
+    "missing:data",
+    "missing:management",
+    "missing:unit",
+    "missing:operation",
+    "missing:press"
+  ]
+}

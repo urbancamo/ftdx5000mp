@@ -1,0 +1,16 @@
+{
+ "1:text": [
+  {
+   "start": 146,
+   "end": 150,
+   "text": "RTTY",
+   "to": "mode/rtty"
+  },
+  {
+   "start": 155,
+   "end": 158,
+   "text": "PSK",
+   "to": "mode/psk"
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+{
+  "id": "dmu-2000/log-book-entries",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000/log-book-entries",
+    "title": "DMU-2000 Operating Manual — Log Book Data Input, Check and Editing",
+    "container": {
+      "title": "DMU-2000 Data Management Unit Operating Manual (EAE96X105)",
+      "url": "/library/dmu-2000"
+    }
+  },
+  "path": [
+    "Log Book Function"
+  ],
+  "pages": [
+    34,
+    35
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/callsign-repetition.png": {
+      "page": 34,
+      "box": [
+        310,
+        203,
+        512,
+        325
+      ]
+    },
+    "figures/check-mode.png": {
+      "page": 35,
+      "box": [
+        335,
+        121,
+        537,
+        244
+      ]
+    },
+    "figures/edit-mode.png": {
+      "page": 35,
+      "box": [
+        338,
+        549,
+        540,
+        671
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "log-book-data-input",
+      "text": "Log Book Data Input",
+      "page": 34
+    },
+    {
+      "type": "p",
+      "text": "Log data may be entered by the user. Depending on the user (CONFIG) setup for “LOGGING TYPE,” there are two logging modes: In the “CONTEST” mode, the operator just enters the callsign, signal report, and the REM (“remarks”) fields, and the Date/Time/Band/Mode are all entered automatically. In the “NORMAL” mode, additional information may be entered, such as the Country, City, and Name. Up to 500 stations may be stored into a file.",
+      "page": 34
+    },
+    {
+      "type": "p",
+      "text": "Please enter the log data in accordance with the example in the illustration.",
+      "page": 34
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Advice",
+      "text": "Before you start logging, we recommend that you perform the **CONFIG SETTING MODE** procedure within the User setup (CONFIG) protocol.",
+      "page": 34
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Referring to the Figure ① on page 31, use your keyboard to enter the callsign in the “**CALL**” field. Then press the keyboard’s **[ENTER]** key.",
+        "The callsign will be checked against the previous entries to see if it is a duplicate; if so, the “**CALLSIGN REPETITION CHECKLIST**” will open, listing this and any other duplicates. During the QSO, if you wish to delete the callsign and other information for this line, just press the keyboard’s **[ESC]** key.",
+        "Enter all desired data in accordance with the example in the picture. When finished, press the keyboard **[ENTER]** key."
+      ],
+      "page": 34
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "In order to ensure preservation of log data, be sure to Save the data frequently. It is always a good idea to maintain a paper archive copy of log data. Vertex Standard specifically disclaims responsibility for any liability arising from the loss of log data.",
+      "page": 34
+    },
+    {
+      "type": "figure",
+      "src": "figures/callsign-repetition.png",
+      "alt": "Callsign Repetition Check List screen, showing a previous entry for JA1YOE.",
+      "page": 34
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Advice",
+      "text": "When entering the Zone via the “**ITUZR**” field, pressing the key-board **[ENTER]** key will move you to the CQ Zone (**CQZR**); from there, use the key-board’s **[▶]** key to navigate back to the “**ITUZR**” field, if desired.",
+      "page": 34
+    },
+    {
+      "type": "p",
+      "text": "When doing input of the “**PREFIX**,” “**CQZR**” (or “**ITUZR**”), “**ENTITY**,” and “**QRA**” data, please set the “**LOGGING TYPE**” to “**NORMAL**” beforehand. This will allow you to move from column to column by pressing the key-board’s **[ENTER]** key. In addition, when (for example) entering the “**PREFIX**” and pressing the key-board’s **[ENTER]** key, the “**PREFIX SELECT LIST**” will appear, and the “**ENTITY**” and “**CQZR**” (or “**ITUZR**”) will automatically be entered.",
+      "page": 34
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "log-book-previous-qso-check",
+      "text": "Log Book Previous-QSO Check (CHECK)",
+      "page": 35
+    },
+    {
+      "type": "p",
+      "text": "It is possible to search the log for previous QSOs with a particular station. When a log entry of interest is found, you may edit the information on that line, if you like.",
+      "page": 35
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Referring to the Figure ① on page 31, enter the desired callsign into the “**CALL**” field.",
+        "Press the **[KEY4(CHECK)]** key to show a list of any previous QSOs with the specified station within the current log. Any previous QSOs will appear on a “**CHECK MODE**” list.",
+        "Use the **[KEY1(▼)]**, **[KEY2(▲)]**, **[KEY3(◀)]**, and **[KEY4(▶)]** keys to scroll through the data on the “**CHECK MODE**” list."
+      ],
+      "page": 35
+    },
+    {
+      "type": "figure",
+      "src": "figures/check-mode.png",
+      "alt": "“Check Mode” List screen, showing a previous QSO with JA1YOE.",
+      "page": 35
+    },
+    {
+      "type": "table",
+      "header": [
+        "Manual Reference",
+        "FT-950\nFTDX5000",
+        "FT-2000\nFT-2000D"
+      ],
+      "rows": [
+        [
+          "**[KEY1(xxx)]**",
+          "**[1.8(1)]**",
+          "**[F1(CH-1)]**"
+        ],
+        [
+          "**[KEY2(xxx)]**",
+          "**[3.5(2)]**",
+          "**[F2(CH-2)]**"
+        ],
+        [
+          "**[KEY3(xxx)]**",
+          "**[7(3)]**",
+          "**[F3(CH-3)]**"
+        ],
+        [
+          "**[KEY4(xxx)]**",
+          "**[10(4)]**",
+          "**[F4(CH-4)]**"
+        ],
+        [
+          "**[KEY5(xxx)]**",
+          "**[14(5)]**",
+          "**[F5(MEM)]**"
+        ],
+        [
+          "**[KEY6(xxx)]**",
+          "**[18(6)]**",
+          "**[F6(DEC)]**"
+        ],
+        [
+          "**[KEY7(xxx)]**",
+          "**[21(7)]**",
+          "**[F7(P.BACK)]**"
+        ],
+        [
+          "**[KEY8(xxx)]**",
+          "**[24.5(8)]**",
+          "**[DISPLAY]**"
+        ]
+      ],
+      "page": 35
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Quick Point",
+      "text": "In the Step 2 above, before doing a check for a duplicate QSO, a copy is made of the QSO record, and you may then do editing of that record. Use the **[KEY1(▼)]**, **[KEY2(▲)]**, **[KEY3(◀)]**, and **[KEY4(▶)]** keys to select an item from among “**CALL**,” “**RST**,” “**BAND**,” “**MODE**,” and “**REM**;” when you press the **[KEY5(ONLY THIS)]** key you’ll copy only that item. When you press the **[KEY7(EXIT)]** key, the display image changes to what you see on page 31; press the keyboard’s **[ENTER]** key to do a duplicate check, and press the **[ENTER]** key once more to return to the log input page and copy the data.",
+      "page": 35
+    },
+    {
+      "type": "p",
+      "text": "If you select a line of data using the **[KEY1(▼)]** and **[KEY2(▲)]** keys, pressing the **[KEY6(ALL SELECT)]** key followed by **[KEY7(ENTER)]** key will cause the display image to change to what you see on page 31, and you may now press the keyboard’s **[ENTER]** key to do a duplicate check. Press the **[ENTER]** key once more to return to the log input page and copy the data to that page (however, the “**NUMBER**,” “**RST**,” “**BAND**,” and “**MODE**” data will not be copied).",
+      "page": 35
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "editing-log-book-entries",
+      "text": "Editing Log Book Entries",
+      "page": 35
+    },
+    {
+      "type": "p",
+      "text": "Previously-entered log data may be edited later, if desired.",
+      "page": 35
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Referring to Figure ① on page 31, press the **[KEY2(▼)]** or **[KEY3(▲)]** key to select the log data to be edited, then press the **[KEY4(EDIT)]** key to open the “**EDIT MODE**” list.",
+        "Now you may use the arrow keys on your keyboard to move the highlighted area through the log.",
+        "Use the keyboard to change data within the currently highlighted area.",
+        "Press the **[KEY4(RECORD)]** key when you are finished editing, to save the entries you have worked on.\nIf you do not wish to save your changes, press the **[KEY5(UN-RECORD)]** key instead."
+      ],
+      "page": 35
+    },
+    {
+      "type": "figure",
+      "src": "figures/edit-mode.png",
+      "alt": "“Edit Mode” List screen: DATE TIME, CALL, PREFIX, NUMBER, RST, BAND, MODE, REM and other fields.",
+      "page": 35
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Advice",
+      "text": "Data may easily be deleted, if you make a mistake, enter duplicate data accidentally, etc.",
+      "page": 35
+    },
+    {
+      "type": "p",
+      "text": "To erase data, use steps 1 and 2 above to select the data to be erased. Then press the keyboard **[ESC]** key; the data will be deleted. Press **[KEY4(RECORD)]** to return to the screen depicted on page 34 and end this procedure.",
+      "page": 35
+    }
+  ],
+  "accepted": [
+    "missing:log",
+    "missing:book",
+    "missing:function"
+  ]
+}

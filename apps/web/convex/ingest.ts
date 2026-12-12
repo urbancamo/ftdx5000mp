@@ -1,7 +1,7 @@
 import { v } from "convex/values";
 import { internalAction, internalMutation, type MutationCtx } from "./_generated/server";
 import { internal } from "./_generated/api";
-import { chunkDocument, type Document } from "@ftdx5000/corpus";
+import { chunkDocument, DRAWING, type Document } from "@ftdx5000/corpus";
 import { LIBRARY } from "@ftdx5000/library";
 import { partsDocument } from "@ftdx5000/library/parts";
 import { PARTS_LISTS } from "@ftdx5000/library/parts-data";
@@ -77,6 +77,11 @@ export async function removeAuthor(ctx: MutationCtx, id: Id<"documents">, author
 /** A corpus document as the rows the corpus tables hold. */
 export function toRows(d: Document & { pages?: number[] }) {
   const { container, author, title, url } = d.attribution;
+  const chunks = chunkDocument(d);
+  // A drawing-only heading among words was not always given a chunk. Such a document is stored with an older hash though
+  // its content has not changed, so the headings go into the hash: it is reloaded once, and no other document is.
+  const drawn = chunks.filter((c) => c.text.endsWith(`\n${DRAWING}`)).map((c) => c.anchor);
+  const drawings = drawn.length && drawn.length < chunks.length ? drawn : undefined;
   return {
     doc: {
       docId: d.id,
@@ -96,9 +101,9 @@ export function toRows(d: Document & { pages?: number[] }) {
       pages: d.pages ?? [],
       ...(d.defersTo ? { defersTo: d.defersTo } : {}),
       // Keys that are undefined drop out of the JSON, so a document without them hashes as it always has.
-      hash: contentHash({ blocks: d.blocks, attribution: d.attribution, collection: d.collection, defersTo: d.defersTo, reliability: d.reliability, relatesTo: d.relatesTo }),
+      hash: contentHash({ blocks: d.blocks, attribution: d.attribution, collection: d.collection, defersTo: d.defersTo, reliability: d.reliability, relatesTo: d.relatesTo, drawings }),
     },
-    chunks: chunkDocument(d).map((c) => ({
+    chunks: chunks.map((c) => ({
       chunkId: c.id,
       heading: c.heading,
       text: c.text,

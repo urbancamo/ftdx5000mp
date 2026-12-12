@@ -1,0 +1,168 @@
+{
+  "id": "dmu-2000/city-selection",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000/city-selection",
+    "title": "DMU-2000 Operating Manual — City Selection",
+    "container": {
+      "title": "DMU-2000 Data Management Unit Operating Manual (EAE96X105)",
+      "url": "/library/dmu-2000"
+    }
+  },
+  "path": [
+    "How to Use the World Clock"
+  ],
+  "pages": [
+    16
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/city-screens.png": {
+      "page": 16,
+      "box": [
+        310,
+        196,
+        513,
+        652
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "city-selection",
+      "text": "City Selection",
+      "page": 16
+    },
+    {
+      "type": "p",
+      "text": "It is possible to enter up to 11 cities in the register. All cities in the register will be displayed on the World Clock screen.",
+      "page": 16
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Advice",
+      "text": "The order of the display of the cities can be changed later; for now, please just select one of the supplied city names.",
+      "page": 16
+    },
+    {
+      "type": "p",
+      "text": "There may only be one city shown in some countries; however, it is possible to add cities, if desired.",
+      "page": 16
+    },
+    {
+      "type": "p",
+      "text": "If you wish to add a city to the City List that was programmed at the factory, you will need to supply your own USB or PS/2 Keyboard. If you utilize one of the pre-loaded cities, a keyboard is not necessary.",
+      "page": 16
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[KEY3(CITY)]** key while the World Map is displayed, and the Display will show the “Area Selection” screen.",
+        "Use the **[KEY1(▼)]**, **[KEY2(▲)]**, **[KEY3(◀)]**, **[KEY4(▶)]** keys to select the continent in which the desired city is located.",
+        "Confirm that the desired area is highlighted, and press the **[KEY7(SELECT)]** key briefly. Now the country list for the selected continent will be displayed.",
+        "Use the **[KEY1(▼)]**, **[KEY2(▲)]**, **[KEY3(◀)]**, **[KEY4(▶)]** keys to select the desired country in this area.",
+        "Now press the **[KEY7(SELECT)]** key briefly, and you will see the list of the city names in the country selected.",
+        "Use the **[KEY1(▼)]**, **[KEY2(▲)]**, **[KEY3(◀)]**, **[KEY4(▶)]** keys to select the desired city. Even if the city displayed is the only one in the country, select it anyway.",
+        "When you have completed the above procedure, press the **[KEY7(SELECT)]** key briefly. The selected country name and the city name will be indicated. If you want to input a city name which is not in the list, press the **[KEY7(SELECT)]** key. After confirming that the city name is highlighted, enter the city name you want from your keyboard.",
+        "Use the **[KEY1(▼)]**, **[KEY2(▲)]**, **[KEY3(◀)]**, **[KEY4(▶)]** keys to set “**DAYLIGHT SAVING TIME** (Summer Time),” “**DISPLAY MAP**” (display or not display city names on the World Clock screen), and “**HIGHLIGHT**” (selects yellow or white highlighted indication for cities).",
+        "When finished, press and hold in the **[KEY7(SELECT)]** key for 2 seconds to exit."
+      ],
+      "page": 16
+    },
+    {
+      "type": "figure",
+      "src": "figures/city-screens.png",
+      "alt": "Three screens in turn, each confirmed with [KEY7(SELECT)] Key: the “Area Selection” Screen (a world map), the “Country Selection” Screen (a list of countries) and the “City Selection” Screen (COUNTRY, CITY, DAYLIGHT SAVING TIME, DISPLAY MAP, HIGHLIGHT).",
+      "page": 16
+    },
+    {
+      "type": "table",
+      "header": [
+        "Manual Reference",
+        "FT-950\nFTDX5000",
+        "FT-2000\nFT-2000D"
+      ],
+      "rows": [
+        [
+          "**[KEY1(xxx)]**",
+          "**[1.8(1)]**",
+          "**[F1(CH-1)]**"
+        ],
+        [
+          "**[KEY2(xxx)]**",
+          "**[3.5(2)]**",
+          "**[F2(CH-2)]**"
+        ],
+        [
+          "**[KEY3(xxx)]**",
+          "**[7(3)]**",
+          "**[F3(CH-3)]**"
+        ],
+        [
+          "**[KEY4(xxx)]**",
+          "**[10(4)]**",
+          "**[F4(CH-4)]**"
+        ],
+        [
+          "**[KEY5(xxx)]**",
+          "**[14(5)]**",
+          "**[F5(MEM)]**"
+        ],
+        [
+          "**[KEY6(xxx)]**",
+          "**[18(6)]**",
+          "**[F6(DEC)]**"
+        ],
+        [
+          "**[KEY7(xxx)]**",
+          "**[21(7)]**",
+          "**[F7(P.BACK)]**"
+        ],
+        [
+          "**[KEY8(xxx)]**",
+          "**[24.5(8)]**",
+          "**[DISPLAY]**"
+        ]
+      ],
+      "page": 16
+    }
+  ],
+  "accepted": [
+    "invented:press",
+    "invented:and",
+    "invented:when",
+    "invented:finished",
+    "invented:hold",
+    "…indication for cities [when finished press and hold in the] key7 select key…",
+    "missing:how",
+    "missing:to",
+    "missing:use",
+    "missing:clock",
+    "missing:select",
+    "missing:key",
+    "missing:key7",
+    "missing:w",
+    "missing:h",
+    "missing:e",
+    "missing:n",
+    "missing:f",
+    "missing:i",
+    "missing:s",
+    "missing:d",
+    "missing:p",
+    "missing:r",
+    "missing:o",
+    "missing:l",
+    "missing:t"
+  ]
+}

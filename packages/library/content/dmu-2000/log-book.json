@@ -1,0 +1,232 @@
+{
+  "id": "dmu-2000/log-book",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000/log-book",
+    "title": "DMU-2000 Operating Manual — About the Log Book",
+    "container": {
+      "title": "DMU-2000 Data Management Unit Operating Manual (EAE96X105)",
+      "url": "/library/dmu-2000"
+    }
+  },
+  "path": [
+    "Log Book Function"
+  ],
+  "pages": [
+    30,
+    31
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/log-book-keys.png": {
+      "page": 30,
+      "box": [
+        140,
+        219,
+        509,
+        478
+      ]
+    },
+    "figures/log-book-example.png": {
+      "page": 31,
+      "box": [
+        96,
+        96,
+        528,
+        790
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "log-book-function",
+      "text": "Log Book Function",
+      "page": 30
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "about-the-log-book",
+      "text": "About the Log Book",
+      "page": 30
+    },
+    {
+      "type": "p",
+      "text": "Using your keyboard (not supplied) connected to the Data Management Unit's rear-panel **KEYBOARD** jack (PS/2 or USB), you can create a Log Book within the DMU-2000, and display it on the your monitor. Date, time, frequency, and mode will be automatically stored, and you can save the log data to the Compact Flash card for archive purposes.",
+      "page": 30
+    },
+    {
+      "type": "p",
+      "text": "If the “Log Book” screen does not initially appear, press the **[KEY8(DISPLAY)]** key to toggle the Function key operations to “Page Select Keys,” then press the **[KEY4(LOGBOOK)]** key briefly to display the “Log Book” screen. Next, press the **[KEY8(DISPLAY)]** key again to toggle the Function key operations to the “Function Keys.”",
+      "page": 30
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "log-book-function-keys",
+      "text": "Explanation of the Function Keys on the Log Book Screen",
+      "page": 30
+    },
+    {
+      "type": "figure",
+      "src": "figures/log-book-keys.png",
+      "alt": "The Log Book screen (CALL, PREFIX, NUMBER, USER, LOG LIST; tabs FUNC, ▼, ▲, EDIT, SAVE/LOAD, DISPLAY) lined up with the FT-2000/D Keys, FT-950 Keys and FTDX5000 Keys that work them, numbered ① to ⑥.",
+      "page": 30
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key1-func",
+      "text": "① [KEY1(FUNC)] Key",
+      "page": 30
+    },
+    {
+      "type": "p",
+      "text": "You may use the “CHECK” function to check the log to see if a QSO has been made previously with the logged station, and you may also create a summary of QSOs by band and mode by pressing this key. The log may be viewed solely for the current operator, or for all operators registered into the Logbook and saved on the CF card.",
+      "page": 30
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key2-down",
+      "text": "② [KEY2(▼)] Key",
+      "page": 30
+    },
+    {
+      "type": "p",
+      "text": "Press this key to shift to the log line below the current one.",
+      "page": 30
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key3-up",
+      "text": "③ [KEY3(▲)] Key",
+      "page": 30
+    },
+    {
+      "type": "p",
+      "text": "Press this key to shift to the log line above the current one.",
+      "page": 30
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key4-edit",
+      "text": "④ [KEY4(EDIT)] Key",
+      "page": 30
+    },
+    {
+      "type": "p",
+      "text": "Press this key to enable editing of previously-stored log data.",
+      "page": 30
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key7-save-load",
+      "text": "⑤ [KEY7(SAVE/LOAD)] Key",
+      "page": 30
+    },
+    {
+      "type": "p",
+      "text": "Press this key to engage the screen that allows you to manage log data to be saved.",
+      "page": 30
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key8-display",
+      "text": "⑥ [KEY8(DISPLAY)] Key",
+      "page": 30
+    },
+    {
+      "type": "p",
+      "text": "Press this key briefly to switch the Function key operations between the “Page Select Keys” and the “Function Keys.”",
+      "page": 30
+    },
+    {
+      "type": "p",
+      "text": "Press and hold in this key to disable DMU-2000 control, and return the key buttons to control of the **FT-2000/D**, **FT-950**, or **FTDX5000** operations.",
+      "page": 30
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "log-book-example",
+      "text": "Log Book Example",
+      "page": 31
+    },
+    {
+      "type": "figure",
+      "src": "figures/log-book-example.png",
+      "alt": "Diagram of ten Log Book screens, numbered ① to ⑩, and the keys that lead between them.",
+      "page": 31
+    },
+    {
+      "type": "table",
+      "header": [
+        "From",
+        "Key",
+        "To"
+      ],
+      "rows": [
+        [
+          "①",
+          "**[KEY1(FUNC)]**",
+          "②"
+        ],
+        [
+          "①",
+          "**[KEY4(EDIT)]**",
+          "⑧ (Edit mode)"
+        ],
+        [
+          "①",
+          "**[KEY7(SAVE/LOAD)]**",
+          "⑦ (File mode)"
+        ],
+        [
+          "①",
+          "Enter key",
+          "⑤ (Callsign repetition check list)"
+        ],
+        [
+          "⑤",
+          "Enter key",
+          "⑥ (Log list)"
+        ],
+        [
+          "②",
+          "**[KEY4(CHECK)]**",
+          "③ (Check mode)"
+        ],
+        [
+          "②",
+          "**[KEY5(SUMMARY)]**",
+          "④ (Summary mode)"
+        ],
+        [
+          "②",
+          "**[KEY6(CONFIG)]**",
+          "⑨ (Config user select mode)"
+        ],
+        [
+          "⑨",
+          "**[KEY6(SETTING)]**",
+          "⑩ (Config setting mode)"
+        ]
+      ],
+      "transcribed": true,
+      "page": 31
+    }
+  ]
+}

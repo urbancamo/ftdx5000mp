@@ -1,7 +1,8 @@
 /// <reference types="vite/client" />
 import { convexTest } from "convex-test";
-import { vi } from "vitest";
+import { describe, vi } from "vitest";
 import schema from "./schema";
+import { contentHash, toRows } from "./ingest";
 import { api, internal } from "./_generated/api";
 
 const modules = import.meta.glob("./**/*.ts");
@@ -67,5 +68,21 @@ describe("corpus", () => {
   it("ignores queries shorter than two characters", async () => {
     const t = convexTest(schema, modules);
     expect(await t.query(api.search.search, { q: " a " })).toEqual([]);
+  });
+});
+
+describe("a change to how documents are cut into chunks", () => {
+  const section = (blocks: Parameters<typeof toRows>[0]["blocks"]): Parameters<typeof toRows>[0] => ({
+    id: "p/s", source: "manual", authority: "official", collection: "p", path: [],
+    attribution: { author: { name: "A" }, url: "/library/p/s", title: "T" }, blocks,
+  });
+  const drawing = [{ type: "heading", level: 2, id: "a", text: "A" }, { type: "figure", src: "figures/a.png", alt: "x" }] as const;
+  const words = [{ type: "heading", level: 2, id: "b", text: "B" }, { type: "p", text: "Words." }] as const;
+  const asStored = (d: Parameters<typeof toRows>[0]) => contentHash({ blocks: d.blocks, attribution: d.attribution, collection: d.collection });
+
+  it("reloads a document with a drawing-only heading among its words, and no other", () => {
+    const mixed = section([...drawing, ...words]);
+    expect(toRows(mixed).doc.hash).not.toBe(asStored(mixed));
+    for (const d of [section([...words]), section([...drawing])]) expect(toRows(d).doc.hash).toBe(asStored(d));
   });
 });

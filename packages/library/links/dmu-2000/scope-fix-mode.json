@@ -1,0 +1,128 @@
+{
+ "3:items.4": [
+  {
+   "start": 50,
+   "end": 57,
+   "text": "page 22",
+   "to": "page/22",
+   "href": "/library/dmu-2000/scope-ctr-mode#page-22"
+  }
+ ],
+ "3:items.5": [
+  {
+   "start": 60,
+   "end": 67,
+   "text": "page 22",
+   "to": "page/22",
+   "href": "/library/dmu-2000/scope-ctr-mode#page-22"
+  }
+ ],
+ "5:rows.0.1": [
+  {
+   "start": 0,
+   "end": 8,
+   "text": "[1.8(1)]",
+   "to": "control/band"
+  }
+ ],
+ "5:rows.1.1": [
+  {
+   "start": 0,
+   "end": 8,
+   "text": "[3.5(2)]",
+   "to": "control/band"
+  }
+ ],
+ "5:rows.2.1": [
+  {
+   "start": 0,
+   "end": 6,
+   "text": "[7(3)]",
+   "to": "control/band"
+  }
+ ],
+ "5:rows.3.1": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "[10(4)]",
+   "to": "control/band"
+  }
+ ],
+ "5:rows.4.1": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "[14(5)]",
+   "to": "control/band"
+  }
+ ],
+ "5:rows.5.1": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "[18(6)]",
+   "to": "control/band"
+  }
+ ],
+ "5:rows.6.1": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "[21(7)]",
+   "to": "control/band"
+  }
+ ],
+ "7:text": [
+  {
+   "start": 10,
+   "end": 16,
+   "text": "[MENU]",
+   "to": "control/menu"
+  },
+  {
+   "start": 398,
+   "end": 406,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 462,
+   "end": 477,
+   "text": "131 SCP 1.8 FIX",
+   "to": "menu/132",
+   "note": "The manual prints 131; the item with this name is 132 (site note)."
+  },
+  {
+   "start": 488,
+   "end": 504,
+   "text": "141 SCP 50.0 FIX",
+   "to": "menu/142",
+   "note": "The manual prints 141; the item with this name is 142 (site note)."
+  }
+ ],
+ "8:text": [
+  {
+   "start": 129,
+   "end": 137,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "9:text": [
+  {
+   "start": 59,
+   "end": 65,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
+ "10:text": [
+  {
+   "start": 52,
+   "end": 58,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ]
+}

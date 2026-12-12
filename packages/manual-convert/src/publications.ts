@@ -2,7 +2,7 @@
 // The publication itself (title, edition, publisher) is described in packages/library/src/publications.ts.
 import { publicationById, type Publication } from '@ftdx5000/library/publications';
 import { openPdf, type Pdf, type PdfInfo } from './pdf.ts';
-import { CAT_SECTIONS, OM_SECTIONS, SM_SECTIONS, TS_SECTIONS, type SectionSpec } from './sections.ts';
+import { CAT_SECTIONS, OM_SECTIONS, SCU17_SECTIONS, DMU_SECTIONS, SM_SECTIONS, TS_SECTIONS, type SectionSpec } from './sections.ts';
 
 export interface PdfPublication extends PdfInfo {
   id: string;
@@ -36,6 +36,29 @@ export const PDF_PUBLICATIONS: PdfPublication[] = [
     furniture: [/^\s*-\d+-\s*$/],
     runningHeader: false,
     sections: SM_SECTIONS,
+  },
+  {
+    // One booklet for many transceivers, English then Japanese: only the pages that apply to the FTDX5000 are sections.
+    id: 'scu-17',
+    pdf: 'SCU-17_EAK21X704_1801R-ES.pdf',
+    printedOffset: 2,
+    furniture: [/^\s*(\d+\s+)?SCU-17 USB I\s?nterface U\s?nit(\s+\d+)?\s*$/i, /^\s*\d{1,2}\s*$/],
+    runningHeader: false,
+    sections: SCU17_SECTIONS,
+  },
+  {
+    id: 'dmu-2000',
+    pdf: 'DMU-2000_USA_EXP_OM_ENG_EAE96X105.pdf',
+    printedOffset: 2,
+    furniture: [/^\s*(Page \d+\s+)?DMU-2000 D\s?ATA M\s?ANAGEMENT U\s?NIT(\s+Page \d+)?\s*$/i, /^\s*Page \d+\s*$/],
+    // The first line of a page is its chapter banner, which the chapter's first section keeps as its heading.
+    runningHeader: false,
+    // Its symbol font: key arrows, the box bullet, the circled callout numbers, and the arrows drawn between screens.
+    symbols: {
+      '\uf070': '▲', '\uf071': '▼', '\uf072': '❒', '\uf073': '▽', '\uf074': '◀', '\uf075': '▶', '\uf0e0': '➔', '\uf0e9': ' ', '\uf0f2': ' ',
+      '\uf081': '①', '\uf082': '②', '\uf083': '③', '\uf084': '④', '\uf085': '⑤', '\uf086': '⑥', '\uf087': '⑦', '\uf088': '⑧', '\uf089': '⑨', '\uf08a': '⑩',
+    },
+    sections: DMU_SECTIONS,
   },
   {
     // Parts lists are converted by parts.ts and drawings by layouts.ts; these are the text sections.

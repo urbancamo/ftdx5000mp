@@ -1,0 +1,286 @@
+{
+  "id": "dmu-2000/monitor-display",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000/monitor-display",
+    "title": "DMU-2000 Operating Manual — About the Monitor Display",
+    "container": {
+      "title": "DMU-2000 Data Management Unit Operating Manual (EAE96X105)",
+      "url": "/library/dmu-2000"
+    }
+  },
+  "path": [
+    "Before Using an External Monitor"
+  ],
+  "pages": [
+    12,
+    13
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/display-fields.png": {
+      "page": 12,
+      "box": [
+        82,
+        111,
+        500,
+        384
+      ]
+    },
+    "figures/display-fields-2.png": {
+      "page": 13,
+      "box": [
+        109,
+        111,
+        514,
+        384
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "about-the-monitor-display",
+      "text": "About the Monitor Display",
+      "page": 12
+    },
+    {
+      "type": "figure",
+      "src": "figures/display-fields.png",
+      "alt": "The monitor screen with callouts Ⓐ to Ⓙ over the Main (VFO-A) and Sub (VFO-B) fields at the top and the date and time at the top right.",
+      "page": 12
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "main-and-sub-fields",
+      "text": "Ⓐ Main (VFO-A) & Sub (VFO-B) Fields",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "These areas of the Display contain information about the status of the Main (VFO-A) and Sub (VFO-B) VFOs.",
+      "page": 12
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "mode-fields",
+      "text": "Ⓑ MODE Fields",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "These fields indicate the operating mode in use on the above VFOs.",
+      "page": 12
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "tx-clarifier-antenna-fields",
+      "text": "Ⓒ TX Frequency/Clarifier/Antenna Selection Fields",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "These notations advise which VFO is being used for transmission, the status of the Clarifier, and a notation of which antenna has been selected on that VFO.",
+      "page": 12
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "filter-fields",
+      "text": "Ⓓ Filter Fields",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "These fields note the offset status for the μ-Tuning or VRF filters, as well as the Roofing filter selection, for each VFO.",
+      "page": 12
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "filter-shift-fields",
+      "text": "Ⓔ Filter Shift Fields",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "These fields graphically depict the positions of the “IF Shift” DSP and RX filter for the Main and Sub VFO.",
+      "page": 12
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "bandwidth-fields",
+      "text": "Ⓕ Bandwidth Fields",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "This field indicates the net receiver bandwidths currently set for the Main (VFO-A) and Sub (VFO-B).",
+      "page": 12
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "date-field",
+      "text": "Ⓖ Date Field",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "The current date is displayed here.",
+      "page": 12
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "local-time-1-field",
+      "text": "Ⓗ Local Time-1 Field",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "The current time at your location (Local Time-1) is displayed here.",
+      "page": 12
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "gps-field",
+      "text": "Ⓘ GPS Field",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "If you have connected an after-market GPS unit (one providing NMEA location data) to the rear panel of the transceiver, The white “`GPS`” icon will appear here. When your location is displayed on a World Map with the GPS data, the base color of the “`GPS`” Icon turns yellow.",
+      "page": 12
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "local-time-2-field",
+      "text": "Ⓙ Local Time-2 Field",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "The Local Time-2 time, as programmed, will appear here.",
+      "page": 12
+    },
+    {
+      "type": "figure",
+      "src": "figures/display-fields-2.png",
+      "alt": "The monitor screen with callouts Ⓛ, Ⓜ, Ⓝ, Ⓚ and Ⓞ.",
+      "page": 13
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "timer-field",
+      "text": "Ⓚ Timer Field",
+      "page": 13
+    },
+    {
+      "type": "p",
+      "text": "When the On Timer is enabled, “**TIMER**” will appear here; when the Alarm is enabled, “**ALARM**” will appear in this field.",
+      "page": 13
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "local-time-1-field-map",
+      "text": "Ⓛ Local Time-1 Field",
+      "page": 13
+    },
+    {
+      "type": "p",
+      "text": "The current time at your location (Local Time-1) is displayed here.",
+      "page": 13
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "local-time-2-field-map",
+      "text": "Ⓜ Local Time-2 Field",
+      "page": 13
+    },
+    {
+      "type": "p",
+      "text": "The Local Time-2 time, as programmed, will appear here.",
+      "page": 13
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "world-time-field",
+      "text": "Ⓝ World Time Field",
+      "page": 13
+    },
+    {
+      "type": "p",
+      "text": "This area shows the current time at the city selected on the World Map display.",
+      "page": 13
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "display-pages",
+      "text": "Ⓞ Display Pages",
+      "page": 13
+    },
+    {
+      "type": "p",
+      "text": "Individual pages are provided for a wide variety of information and command options. Included are the World Clock page, Spectrum Scope page, Audio Scope and Oscilloscope page, Log Book page, Temperature and SWR indications page, Rotator Control with a Great Circle Map page, Memory Channel List page, and the Menu page.",
+      "page": 13
+    }
+  ],
+  "accepted": [
+    "invented:a",
+    "invented:b",
+    "invented:c",
+    "invented:d",
+    "invented:e",
+    "invented:f",
+    "invented:g",
+    "invented:h",
+    "invented:i",
+    "invented:j",
+    "invented:k",
+    "invented:l",
+    "invented:m",
+    "invented:n",
+    "invented:o",
+    "… [a] main vfoa sub…",
+    "… [b] mode fields…",
+    "… [c] tx frequency clarifier…",
+    "… [d] filter fields…",
+    "… [e] filter shift fields…",
+    "… [f] bandwidth fields…",
+    "… [g] date field…",
+    "… [h] local time1 field…",
+    "… [i] gps field…",
+    "… [j] local time2 field…",
+    "… [k] timer field…",
+    "… [l] local time1 field…",
+    "… [m] local time2 field…",
+    "… [n] world time field…",
+    "… [o] display pages…",
+    "missing:before",
+    "missing:using",
+    "missing:an",
+    "missing:external",
+    "missing:monitor",
+    "missing:about",
+    "missing:display"
+  ]
+}

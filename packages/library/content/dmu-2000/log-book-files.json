@@ -1,0 +1,376 @@
+{
+  "id": "dmu-2000/log-book-files",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000/log-book-files",
+    "title": "DMU-2000 Operating Manual — Saving, Loading and Summary Check",
+    "container": {
+      "title": "DMU-2000 Data Management Unit Operating Manual (EAE96X105)",
+      "url": "/library/dmu-2000"
+    }
+  },
+  "path": [
+    "Log Book Function"
+  ],
+  "pages": [
+    36,
+    37
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/save-icon.png": {
+      "page": 36,
+      "box": [
+        121,
+        170,
+        204,
+        207
+      ]
+    },
+    "figures/save-mode.png": {
+      "page": 36,
+      "box": [
+        310,
+        109,
+        512,
+        232
+      ]
+    },
+    "figures/load-icon.png": {
+      "page": 36,
+      "box": [
+        121,
+        556,
+        204,
+        593
+      ]
+    },
+    "figures/load-mode.png": {
+      "page": 36,
+      "box": [
+        310,
+        495,
+        512,
+        617
+      ]
+    },
+    "figures/summary-mode.png": {
+      "page": 37,
+      "box": [
+        338,
+        109,
+        540,
+        232
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "saving-log-data",
+      "text": "Saving Log Data",
+      "page": 36
+    },
+    {
+      "type": "p",
+      "text": "Log data can be saved to the supplied Compact Flash (CF) card.",
+      "page": 36
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Referring to Figure ① on page 31, press the **[KEY7(SAVE/LOAD)]** key to move to the Save/Load page.",
+        "Press the **[F5(SAVE/LOAD)]** key to choose the “Save” protocol."
+      ],
+      "page": 36
+    },
+    {
+      "type": "figure",
+      "src": "figures/save-icon.png",
+      "alt": "The SAVE icon: a notepad, a left-pointing arrow and a memory card.",
+      "page": 36
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Input the desired FILE NAME, and press the **[KEY6(GO)]** key to save the data in the CF card."
+      ],
+      "start": 3,
+      "page": 36
+    },
+    {
+      "type": "figure",
+      "src": "figures/save-mode.png",
+      "alt": "“Save/Load” Mode screen: FILE NAME and the list of files and dates.",
+      "page": 36
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "Be sure not to delete the file “extension” to the file name, when entering the file name. If the extension is missing, it will not be possible to load log data.",
+      "page": 36
+    },
+    {
+      "type": "p",
+      "text": "If the ERROR message “**CF CARD IS NOT READY**” appears on the display, please confirm that the CF card is inserted correctly into its slot.",
+      "page": 36
+    },
+    {
+      "type": "p",
+      "text": "Please note: When memory data is saved to the CF card, any file with the same name as the current file will be revised (overwritten), and the previous data will be deleted.",
+      "page": 36
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Advice",
+      "text": "The user configuration protocol (CONFIG) allows you to specify the file format that is used for saving log data. The available formats are:",
+      "page": 36
+    },
+    {
+      "type": "p",
+      "text": "ADIF (International Log Format) ............ **adi**\nCSV (Cursor-Limited Values) ............ **csv**\nTXT (Tab-Limited Values) ............ **txt**\nCABRILLO (International Log Format) ..... **cabrillolog**",
+      "page": 36
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "loading-log-data",
+      "text": "Loading Log Data (LOAD)",
+      "page": 36
+    },
+    {
+      "type": "p",
+      "text": "You may load log data from a CF card into your **DMU-2000** (for example, an archive copy, or a log from a different **DMU-2000** or **FT DX 9000** Series Transceiver). Before starting, be sure the CF card containing the log data has been inserted into the CF Card Slot.",
+      "page": 36
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Referring to Figure ① on page 31, press the **[KEY7(SAVE/LOAD)]** key to engage the Save/Load mode.",
+        "Press the **[KEY5(SAVE/LOAD)]** key to engage the LOAD protocol."
+      ],
+      "page": 36
+    },
+    {
+      "type": "figure",
+      "src": "figures/load-icon.png",
+      "alt": "The LOAD icon: a notepad, a right-pointing arrow and a memory card.",
+      "page": 36
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Use the **[KEY1(▼)]** and **[KEY2(▲)]** keys to select the file you wish to upload to the transceiver, then press the **[KEY6(GO)]** key to load the file."
+      ],
+      "start": 3,
+      "page": 36
+    },
+    {
+      "type": "table",
+      "header": [
+        "Manual Reference",
+        "FT-950\nFTDX5000",
+        "FT-2000\nFT-2000D"
+      ],
+      "rows": [
+        [
+          "**[KEY1(xxx)]**",
+          "**[1.8(1)]**",
+          "**[F1(CH-1)]**"
+        ],
+        [
+          "**[KEY2(xxx)]**",
+          "**[3.5(2)]**",
+          "**[F2(CH-2)]**"
+        ],
+        [
+          "**[KEY3(xxx)]**",
+          "**[7(3)]**",
+          "**[F3(CH-3)]**"
+        ],
+        [
+          "**[KEY4(xxx)]**",
+          "**[10(4)]**",
+          "**[F4(CH-4)]**"
+        ],
+        [
+          "**[KEY5(xxx)]**",
+          "**[14(5)]**",
+          "**[F5(MEM)]**"
+        ],
+        [
+          "**[KEY6(xxx)]**",
+          "**[18(6)]**",
+          "**[F6(DEC)]**"
+        ],
+        [
+          "**[KEY7(xxx)]**",
+          "**[21(7)]**",
+          "**[F7(P.BACK)]**"
+        ],
+        [
+          "**[KEY8(xxx)]**",
+          "**[24.5(8)]**",
+          "**[DISPLAY]**"
+        ]
+      ],
+      "page": 36
+    },
+    {
+      "type": "figure",
+      "src": "figures/load-mode.png",
+      "alt": "“Save/Load” Mode screen with LOAD selected.",
+      "page": 36
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Advice",
+      "text": "When entering the file name, be sure not to delete the file “extension”. A missing extension will make it impossible to load log data.",
+      "page": 36
+    },
+    {
+      "type": "p",
+      "text": "If the ERROR message “**CF CARD IS NOT READY**” appears on the display, please confirm that the CF card is inserted correctly into its slot.",
+      "page": 36
+    },
+    {
+      "type": "p",
+      "text": "When memory data is loaded from the CF card, the current memories stored in the **DMU-2000** will be over-written, and the previous data is erased. We recommend that you save and download the current memory data to the CF card, if you want to use it again later.",
+      "page": 36
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "summary-check",
+      "text": "Summary Check",
+      "page": 37
+    },
+    {
+      "type": "p",
+      "text": "You may do a band-by band, a mode-by mode, or an “all log” summary of your log data.",
+      "page": 37
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "mode-based-summary-check",
+      "text": "Mode-based Summary Check",
+      "page": 37
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Referring to Figure ② on page 31, press the **[KEY5(SUMMARY)]** key to bring up the “**SUMMARY MODE**” page, and you may then press the **[KEY2(MODE-SEL)]** key and select the desired mode, using the keyboard’s arrow (**[◀]** or **[▶]**) keys.",
+        "When you press the **[KEY6(RUN)]** key, the summary list for the selected mode will be displayed.",
+        "Use the **[KEY4(▼)]** and **[KEY5(▲)]** keys to scroll through the summary list."
+      ],
+      "page": 37
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "operator-based-summary-check",
+      "text": "Operator-based Summary Check",
+      "page": 37
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Referring to Figure ② on page 31, press the **[KEY5(SUMMARY)]** key to display the “**SUMMARY MODE**” page, then press the **[KEY3(OP-SEL)]** key and then use the keyboard arrow (**[◀]** or **[▶]**) keys to select “**ALL-OP**” or “**CURRENT OP**” as desired.\n**ALL-OP**: All log data from all the registered operators will be displayed.\n**CURRENT OP**: Only the log data from the current operator will be displayed.",
+        "Press the **[KEY6(RUN)]** key to display the summary list for the selected operator, or all operators.",
+        "Use the **[KEY4(▼)]** and **[KEY5(▲)]** keys to scroll through the summary list."
+      ],
+      "page": 37
+    },
+    {
+      "type": "table",
+      "header": [
+        "Manual Reference",
+        "FT-950\nFTDX5000",
+        "FT-2000\nFT-2000D"
+      ],
+      "rows": [
+        [
+          "**[KEY1(xxx)]**",
+          "**[1.8(1)]**",
+          "**[F1(CH-1)]**"
+        ],
+        [
+          "**[KEY2(xxx)]**",
+          "**[3.5(2)]**",
+          "**[F2(CH-2)]**"
+        ],
+        [
+          "**[KEY3(xxx)]**",
+          "**[7(3)]**",
+          "**[F3(CH-3)]**"
+        ],
+        [
+          "**[KEY4(xxx)]**",
+          "**[10(4)]**",
+          "**[F4(CH-4)]**"
+        ],
+        [
+          "**[KEY5(xxx)]**",
+          "**[14(5)]**",
+          "**[F5(MEM)]**"
+        ],
+        [
+          "**[KEY6(xxx)]**",
+          "**[18(6)]**",
+          "**[F6(DEC)]**"
+        ],
+        [
+          "**[KEY7(xxx)]**",
+          "**[21(7)]**",
+          "**[F7(P.BACK)]**"
+        ],
+        [
+          "**[KEY8(xxx)]**",
+          "**[24.5(8)]**",
+          "**[DISPLAY]**"
+        ]
+      ],
+      "page": 37
+    },
+    {
+      "type": "figure",
+      "src": "figures/summary-mode.png",
+      "alt": "“Summary Mode” Page screen: MODE, OPERATOR and a table of PREFIX against 160m to 6m.",
+      "page": 37
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Note",
+      "text": "The Summary Check function requires that “NORMAL” be selected as the “Log Type” before you start, and only logs containing the PREFIX may be used for this function.",
+      "page": 37
+    },
+    {
+      "type": "p",
+      "text": "Files saved in either “.CSV” or “.TXT” formats are capable of letting you perform the “Summary Check” function.",
+      "page": 37
+    }
+  ],
+  "accepted": [
+    "missing:log",
+    "missing:book",
+    "missing:function"
+  ]
+}

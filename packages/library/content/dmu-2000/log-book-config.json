@@ -1,0 +1,257 @@
+{
+  "id": "dmu-2000/log-book-config",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000/log-book-config",
+    "title": "DMU-2000 Operating Manual — CONFIG Setting",
+    "container": {
+      "title": "DMU-2000 Data Management Unit Operating Manual (EAE96X105)",
+      "url": "/library/dmu-2000"
+    }
+  },
+  "path": [
+    "Log Book Function"
+  ],
+  "pages": [
+    32,
+    33
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/config-user-select.png": {
+      "page": 32,
+      "box": [
+        310,
+        137,
+        513,
+        274
+      ]
+    },
+    "figures/config-setting-mode.png": {
+      "page": 32,
+      "box": [
+        310,
+        284,
+        513,
+        421
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "config-setting",
+      "text": "CONFIG Setting",
+      "page": 32
+    },
+    {
+      "type": "p",
+      "text": "Up to five users may be registered into the Logbook. For use in a contest or otherwise, the settings for each operator may be stored for later recall when that operator signs on. The operator's name and callsign identification may be entered into the NAME column.",
+      "page": 32
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Referring to Figure ① on page 31, press the **[KEY6(CONFIG)]** key to engage the “**CONFIG USER SELECT MODE**,” then the **[F1(▼)]** / **[F2(▲)]** keys to utilize the “**SELECT USER**” function.",
+        "When you want to register a new user, or change the name of an existing user, press the **[KEY5(NAME EDIT)]** key and input the call sign and/or other information.",
+        "Press the **[KEY5(NAME EDIT)]** key again.",
+        "Press the **[KEY6(SETTING)]** key to engage the “**CONFIG SETTING MODE**,” then use the keyboard’s arrow keys to navigate to the needed fields.\nPlease see the discussion on the next page for details of the “**CONFIG SETTING MODE**” mode.",
+        "Press the **[KEY5(RECORD)]** key to register.\nIf you want to un-do the registration, press **[KEY6(UN-RECORD)]** key."
+      ],
+      "page": 32
+    },
+    {
+      "type": "figure",
+      "src": "figures/config-user-select.png",
+      "alt": "Config User Select Mode screen: SELECT USER, USER 1 to USER 5.",
+      "page": 32
+    },
+    {
+      "type": "figure",
+      "src": "figures/config-setting-mode.png",
+      "alt": "Config Setting Mode screen: LOGGING TYPE, LOGGING MODE, FILE FORMAT, RST INIT INPUT, NUMBER INIT, FIXED STRINGS, TIME FORMAT, DATE FORMAT.",
+      "page": 32
+    },
+    {
+      "type": "table",
+      "header": [
+        "Manual Reference",
+        "FT-950\nFTDX5000",
+        "FT-2000\nFT-2000D"
+      ],
+      "rows": [
+        [
+          "**[KEY1(xxx)]**",
+          "**[1.8(1)]**",
+          "**[F1(CH-1)]**"
+        ],
+        [
+          "**[KEY2(xxx)]**",
+          "**[3.5(2)]**",
+          "**[F2(CH-2)]**"
+        ],
+        [
+          "**[KEY3(xxx)]**",
+          "**[7(3)]**",
+          "**[F3(CH-3)]**"
+        ],
+        [
+          "**[KEY4(xxx)]**",
+          "**[10(4)]**",
+          "**[F4(CH-4)]**"
+        ],
+        [
+          "**[KEY5(xxx)]**",
+          "**[14(5)]**",
+          "**[F5(MEM)]**"
+        ],
+        [
+          "**[KEY6(xxx)]**",
+          "**[18(6)]**",
+          "**[F6(DEC)]**"
+        ],
+        [
+          "**[KEY7(xxx)]**",
+          "**[21(7)]**",
+          "**[F7(P.BACK)]**"
+        ],
+        [
+          "**[KEY8(xxx)]**",
+          "**[24.5(8)]**",
+          "**[DISPLAY]**"
+        ]
+      ],
+      "page": 32
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Advice",
+      "text": "If no identification entry is performed, the log will register you as “**USER1**.”",
+      "page": 32
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "config-setting-mode-setup",
+      "text": "CONFIG SETTING Mode Setup",
+      "page": 33
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "logging-type",
+      "text": "LOGGING TYPE (Setup of Log preferences)",
+      "page": 33
+    },
+    {
+      "type": "p",
+      "text": "**CONTEST**: This is a concise log format, with only the Callsign, RST, and REM (Remarks) being entered by the operator. The Date, Time, Band, and Mode will be automatically entered and saved.",
+      "page": 33
+    },
+    {
+      "type": "p",
+      "text": "**NORMAL**: Besides the above information from the Contest log format, you can enter the Country, City, Name, and other data.\nIn addition to the call sign, RST and REM, COUNTRY, CITY QRA, etc. data can be added.\nAll of the DATE, TIME, CBAND, CMODE are automatically saved; once again, the Date, Time, Band, and Mode will automatically be entered and saved.",
+      "page": 33
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "logging-mode",
+      "text": "LOGGING MODE (Logging Operational Mode)",
+      "page": 33
+    },
+    {
+      "type": "p",
+      "text": "**NEW CREATE**: Create a new Log Book.\n**CONTINUE**: Add data to current log book.\n**MEMORY CARD**: Download (read) log data from the CF Card (see page 34 for details).",
+      "page": 33
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "file-format",
+      "text": "FILE FORMAT (Set up the file format for the log data)",
+      "page": 33
+    },
+    {
+      "type": "p",
+      "text": "**ADIF**: A worldwide standard format for DX contest log data.\n**CSV**: Comma Separated Values format.\n**TXT**: Text format.\n**CABRILLO**: Worldwide standard format used for electronic submissions of Contest logs.",
+      "page": 33
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "rst-init-input",
+      "text": "RST INIT INPUT (RST Automatic Input)",
+      "page": 33
+    },
+    {
+      "type": "p",
+      "text": "**ON**: Automatic filling in of the RSTR and RSTS (RST Received/Sent) reports is enabled. Manual correction of individual log lines is, of course, possible.\n**OFF**: In CW mode, “599” will be automatically entered, and on other modes “59” will be automatically entered. You may correct these reports manually via the keyboard.",
+      "page": 33
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "number-init",
+      "text": "NUMBER INIT (Setting the Initial Sequential Number)",
+      "page": 33
+    },
+    {
+      "type": "p",
+      "text": "The initial Contest Number (or other sequential number to be assigned to each QSO) is entered here. The automatic entry and transmission of the Contest Number will dramatically reduce fatigue over many hours of operation.",
+      "page": 33
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "fixed-strings",
+      "text": "FIXED STRINGS (Contest Number/Multiplier Memo On/Off Setup)",
+      "page": 33
+    },
+    {
+      "type": "p",
+      "text": "**ON**: In a CW contest, this is the area used for enabling input of multiple “memo” columns of data that will be sent automatically, thus reducing fatigue.\n**OFF**: If there is no need for multiple “memo” input columns, set this to Off.",
+      "page": 33
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "time-format",
+      "text": "TIME FORMAT (Conversion of UTC or Local Time for Logbook Time)",
+      "page": 33
+    },
+    {
+      "type": "p",
+      "text": "When log entry is done in LOCAL (LOCAL TIME-1), the log will automatically convert the time to UTC.",
+      "page": 33
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "date-format",
+      "text": "DATE FORMAT (Setup of Date Format to be day/month/year or year/month/day)",
+      "page": 33
+    },
+    {
+      "type": "p",
+      "text": "The Logbook can be set up for two different formats. When set to DD/MM/YY, March 28, 2005 will be formatted as 28/03/05. If the format selected is YYYY/MM/DD, the same date will be formatted as 2005/03/08.",
+      "page": 33
+    }
+  ],
+  "accepted": [
+    "missing:log",
+    "missing:book",
+    "missing:function",
+    "missing:config",
+    "missing:setting"
+  ]
+}

@@ -23,6 +23,10 @@ export const LINKED: Record<string, { itself?: string }> = {
   'operating-manual': {},
   'technical-supplement': {},
   'station-monitor': { itself: 'accessory/sm-5000' },
+  // No catalogue entry: no other publication names the SCU-17, so it has nothing to gather. `itself` still holds its
+  // own jacks back.
+  'scu-17': { itself: 'accessory/scu-17' },
+  'dmu-2000': { itself: 'accessory/dmu-2000' },
 };
 const TRANSCEIVERS_JACK = /^ jacks? on the FTDX5000/;
 

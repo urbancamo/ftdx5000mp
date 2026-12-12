@@ -6,7 +6,8 @@ Project guidance for AI agents working in this repository.
 
 The **FTDX5000MP Information Repository**: information on the Yaesu **FTDX5000** series (FTDX5000, FTDX5000D,
 FTDX5000MP) HF transceiver. Yaesu's publications are converted into a **library** on the web site (today the operating
-manual, the CAT operation reference and the SM-5000 Station Monitor manual, each readable in full), with search across all of them and a public "Ask"
+manual, the CAT operation reference, the SM-5000 Station Monitor manual, the SCU-17 USB Interface manual (the pages
+that apply to the FTDX5000), the DMU-2000 Data Management Unit manual and the Technical Supplement), with search across all of them and a public "Ask"
 feature where Claude answers questions from a search index of that content, citing and hyperlinking every source.
 
 Requirements and plans: `docs/requirements/convert-manual/` (the manual conversion, search and Ask) and
@@ -44,7 +45,7 @@ A pnpm + Turborepo monorepo, the same framework as `~/code/sorcerers-cave`:
   `layouts` (from `manual-convert/src/parts.ts` and `layouts.ts`), types in `@ftdx5000/library/parts`, pages under
   `/parts`. Its exploded views and diagrams are ordinary sections of drawings (`manual-convert/src/diagrams.ts`).
   See `docs/requirements/convert-manual/service-manual-plan.md` (published with its PDF by the owner's decision, 2026-12-07).
-- Links from names in the operating manual's, SM-5000 manual's and Technical Supplement's text (the publications in `LINKED`, `links/record.ts`) (menu items, page references, controls, connectors, indications, accessories, features, modes;
+- Links from names in the operating manual's, SM-5000 manual's, SCU-17 manual's, DMU-2000 manual's and Technical Supplement's text (the publications in `LINKED`, `links/record.ts`) (menu items, page references, controls, connectors, indications, accessories, features, modes;
   `docs/requirements/hyperlink/`) are a record
   beside the content, never markup inside it: `manual-convert/src/links/` finds them (one `Category` per kind of thing,
   names, home headings, CAT pairings, spellings and exceptions by hand; a home heading that goes missing stops the build) and `build-links` writes `packages/library/links/` (read `report.txt` and its diff).
@@ -66,7 +67,7 @@ pnpm test          # all packages via turbo
 pnpm typecheck
 pnpm check         # typecheck + tests + verify every converted section; run before committing
 # conversion (packages/manual-convert; see docs/requirements/convert-manual/trial-report.md). Each command takes an
-# optional publication id (operating-manual, cat-reference, station-monitor) then slugs; with none it runs over every publication.
+# optional publication id (operating-manual, cat-reference, station-monitor, scu-17, dmu-2000, technical-supplement) then slugs; with none it runs over every publication.
 pnpm --filter @ftdx5000/manual-convert extract [pub] [slug…]   # page text + renders into work/<pub>/
 pnpm --filter @ftdx5000/manual-convert crop [pub] [slug…]      # cut figures from the PDF
 pnpm --filter @ftdx5000/manual-convert verify [pub] [slug…]    # check sections against the PDF text layer
@@ -98,7 +99,7 @@ manual text: it is a separate `Document`, optionally linked to manual sections v
 ### Manual fidelity
 
 `packages/library/content` is the source of truth for the site. Its wording must match the PDF; every block keeps its
-printed `page` (PDF page = printed page + the publication's `printedOffset`: 2 for the operating manual, 1 for the CAT reference, 0 for the station monitor manual). Once a section has been reviewed by a human it is marked reviewed and the pipeline must not overwrite it —
+printed `page` (PDF page = printed page + the publication's `printedOffset`: 2 for the operating manual, 1 for the CAT reference, 0 for the station monitor manual, 2 for the SCU-17 and DMU-2000 manuals). Once a section has been reviewed by a human it is marked reviewed and the pipeline must not overwrite it —
 re-running conversion produces a diff to inspect, not a silent replacement. Corrections and errata are added as
 attributed notes, not by changing Yaesu's text. Add no headings or captions the manual does not print. Content read
 from a drawing (pin labels, etc.) is marked `transcribed`. `verify` must report nothing invented or out of sequence

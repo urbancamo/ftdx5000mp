@@ -79,18 +79,38 @@ describe('a heading with only a picture under it', () => {
     }]);
   });
 
-  it('adds none to a document that has words of its own', () => {
-    const doc: Document = {
-      id: 'p/s', source: 'manual', authority: 'official', collection: 'p', path: [],
-      attribution: { author: { name: 'A' }, url: '/library/p/s', title: 'T' },
-      blocks: [
-        { type: 'heading', level: 2, id: 'a', text: 'A', page: 1 },
-        { type: 'figure', src: 'figures/a.png', alt: 'x', page: 1 },
-        { type: 'heading', level: 2, id: 'b', text: 'B', page: 1 },
-        { type: 'p', text: 'Words.', page: 1 },
-      ],
-    };
-    expect(chunkDocument(doc).map((c) => c.anchor)).toEqual(['b']);
+  const book = (blocks: Document['blocks']): Document => ({
+    id: 'p/s', source: 'manual', authority: 'official', collection: 'p', path: [],
+    attribution: { author: { name: 'A' }, url: '/library/p/s', title: 'T' }, blocks,
+  });
+
+  it('gets one among headings that have words, too', () => {
+    const chunks = chunkDocument(book([
+      { type: 'heading', level: 2, id: 'a', text: 'A', page: 1 },
+      { type: 'figure', src: 'figures/a.png', alt: 'x', page: 1 },
+      { type: 'heading', level: 2, id: 'b', text: 'B', page: 2 },
+      { type: 'p', text: 'Words.', page: 2 },
+    ]));
+    expect(chunks.map((c) => [c.anchor, c.pages, c.text])).toEqual([
+      ['a', [1], 'T › A\n[A drawing, with no text to quote.]'],
+      ['b', [2], 'T › B\nWords.'],
+    ]);
+  });
+
+  it('adds none for a picture beside words under the same heading, or above the first heading', () => {
+    const chunks = chunkDocument(book([
+      { type: 'figure', src: 'figures/top.png', alt: 'x', page: 1 },
+      { type: 'heading', level: 2, id: 'a', text: 'A', page: 1 },
+      { type: 'p', text: 'Words that fill a chunk.', page: 1 },
+      { type: 'figure', src: 'figures/a.png', alt: 'x', page: 1 },
+    ]), { maxChars: 10 });
+    expect(chunks.map((c) => c.text)).toEqual(['T › A\nWords that fill a chunk.']);
+    // A picture ahead of a block too long to share its chunk is still beside those words.
+    expect(chunkDocument(book([
+      { type: 'heading', level: 2, id: 'a', text: 'A', page: 1 },
+      { type: 'figure', src: 'figures/a.png', alt: 'x', page: 1 },
+      { type: 'p', text: 'Words that fill a chunk.', page: 1 },
+    ]), { maxChars: 10 }).map((c) => c.text)).toEqual(['T › A\nWords that fill a chunk.']);
   });
 });
 

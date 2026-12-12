@@ -59,4 +59,107 @@ export const EXCEPTIONS: Exception[] = [
     section: 'operating-manual/installation-connections', text: 'FM', action: 'suppress',
     reason: '“TV/FM antennas” means broadcast FM, not the transceiver’s mode.',
   },
+  // The SCU-17 manual: its own words that are also names on the transceiver.
+  ...['introduction', 'driver-installation', 'accessories', 'controls-connections'].map((slug): Exception => ({
+    section: `scu-17/${slug}`, text: 'USB', action: 'suppress',
+    reason: 'The computer’s USB (Universal Serial Bus), not the upper sideband mode.',
+  })),
+  ...([['controls-connections', 'attenuator'], ['ptt-fsk-attenuator', 'attenuator'], ['ptt-fsk-attenuator', 'Attenuator']] as const)
+    .map(([slug, text]): Exception => ({
+      section: `scu-17/${slug}`, text, action: 'suppress',
+      reason: 'The SCU-17’s own audio output attenuator, not the transceiver’s ATT.',
+    })),
+  // The DMU-2000 booklet serves three transceivers, and has switches and controls of its own.
+  {
+    section: 'dmu-2000/switches-connectors', text: 'USB', action: 'suppress',
+    reason: 'The keyboard’s bus, not the sideband mode.',
+  },
+  {
+    section: 'dmu-2000/please-read-first', text: 'USB', action: 'suppress',
+    reason: 'The keyboard’s bus, not the sideband mode.',
+  },
+  {
+    section: 'dmu-2000/city-selection', text: 'USB', action: 'suppress',
+    reason: 'The keyboard’s bus, not the sideband mode.',
+  },
+  {
+    section: 'dmu-2000/log-book', text: 'USB', action: 'suppress',
+    reason: 'The keyboard’s bus, not the sideband mode.',
+  },
+  {
+    section: 'dmu-2000/switches-connectors', text: '[POWER]', action: 'suppress',
+    reason: 'The DMU-2000’s own power button.',
+  },
+  {
+    section: 'dmu-2000/please-read-first', text: '[POWER]', action: 'suppress',
+    reason: 'Mixes the DMU-2000’s switches with those of four transceivers and the FP-2000.',
+  },
+  {
+    section: 'dmu-2000/spectrum-scope', text: '[CLAR/VFO-B]', action: 'suppress',
+    reason: 'The FT-950’s knob.',
+  },
+  {
+    section: 'dmu-2000/scope-fix-mode', text: '[CLAR/VFO-B]', action: 'suppress',
+    reason: 'The FT-950’s knob.',
+  },
+  {
+    section: 'dmu-2000/menu-mode', text: '[CLAR/VFO-B]', action: 'suppress',
+    reason: 'The FT-950’s knob.',
+  },
+  {
+    section: 'dmu-2000/spectrum-scope', text: '107 SCP 1.8 FIX', action: 'suppress',
+    reason: 'The FT-2000’s menu item.',
+  },
+  {
+    section: 'dmu-2000/spectrum-scope', text: '117 SCP 50.0 FIX', action: 'suppress',
+    reason: 'The FT-2000’s menu item.',
+  },
+  {
+    section: 'dmu-2000/spectrum-scope', text: '073 SCP 1.8 FIX', action: 'suppress',
+    reason: 'The FT-950’s menu item.',
+  },
+  {
+    section: 'dmu-2000/spectrum-scope', text: '083 SCP 50.0 FIX', action: 'suppress',
+    reason: 'The FT-950’s menu item.',
+  },
+  {
+    section: 'dmu-2000/scope-fix-mode', text: '107 SCP 1.8 FIX', action: 'suppress',
+    reason: 'The FT-2000’s menu item.',
+  },
+  {
+    section: 'dmu-2000/scope-fix-mode', text: '117 SCP 50.0 FIX', action: 'suppress',
+    reason: 'The FT-2000’s menu item.',
+  },
+  {
+    section: 'dmu-2000/scope-fix-mode', text: '073 SCP 1.8 FIX', action: 'suppress',
+    reason: 'The FT-950’s menu item.',
+  },
+  {
+    section: 'dmu-2000/scope-fix-mode', text: '083 SCP 50.0 FIX', action: 'suppress',
+    reason: 'The FT-950’s menu item.',
+  },
+  {
+    section: 'dmu-2000/scope-ctr-mode', text: '013 DISP QMB MKR', action: 'suppress',
+    reason: 'The FT-950’s menu item.',
+  },
+  {
+    section: 'dmu-2000/great-circle-map', text: '011 DISP RTR STU', action: 'suppress',
+    reason: 'The FT-950’s menu item.',
+  },
+  {
+    section: 'dmu-2000/great-circle-map', text: 'CW', action: 'suppress',
+    reason: 'Clockwise, not the mode.',
+  },
+  {
+    section: 'dmu-2000/spectrum-scope', text: 'Attenuator', action: 'suppress',
+    reason: 'The scope’s own attenuator, not ATT.',
+  },
+  {
+    section: 'dmu-2000/audio-scope', text: 'Attenuator', action: 'suppress',
+    reason: 'The audio scope’s own attenuator, not ATT.',
+  },
+  {
+    section: 'dmu-2000/audio-scope', text: 'attenuator', action: 'suppress',
+    reason: 'The audio scope’s own attenuator, not ATT.',
+  },
 ];

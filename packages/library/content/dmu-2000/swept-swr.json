@@ -1,0 +1,253 @@
+{
+  "id": "dmu-2000/swept-swr",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000/swept-swr",
+    "title": "DMU-2000 Operating Manual — Swept SWR Display and Marker",
+    "container": {
+      "title": "DMU-2000 Data Management Unit Operating Manual (EAE96X105)",
+      "url": "/library/dmu-2000"
+    }
+  },
+  "path": [
+    "Temperature / SWR Indication"
+  ],
+  "pages": [
+    40,
+    41
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/swept-swr-graph.png": {
+      "page": 40,
+      "box": [
+        126,
+        115,
+        440,
+        232
+      ]
+    },
+    "figures/swr-marker.png": {
+      "page": 41,
+      "box": [
+        338,
+        123,
+        540,
+        246
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "swept-swr-display",
+      "text": "Swept SWR Display",
+      "page": 40
+    },
+    {
+      "type": "p",
+      "text": "It is possible to show the SWR characteristics and antenna performance on a graph by measuring the SWR at various points across an amateur band.",
+      "page": 40
+    },
+    {
+      "type": "figure",
+      "src": "figures/swept-swr-graph.png",
+      "alt": "Swept SWR graph from 14.000 to 14.500 MHz, SWR 1.0 to ∞, with the TX F line; tabs MARKER, ◀, ▶, ERASE, SWR CK, DISPLAY.",
+      "page": 40
+    },
+    {
+      "type": "p",
+      "text": "In order to measure the SWR of the antenna system correctly, please turn off the antenna tuner before measuring the SWR.",
+      "page": 40
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Please confirm that the RF output is over 10 Watts. In order to measure the SWR correctly, 10 Watts of RF output will be required. The TX RF output may be adjusted using the **[RF PWR]** knob.",
+        "Please confirm that the test transmission will not cause QRM to other stations (be sure to ask if the frequency is clear, and identify in accordance with regulations). Then press the **[KEY6(SWR CK)]** key.",
+        "Perform the above procedure several times across the band, and the SWR measured at the various test frequencies will automatically be plotted on the chart, creating a performance characteristic graph for the current frequency range."
+      ],
+      "page": 40
+    },
+    {
+      "type": "table",
+      "header": [
+        "Manual Reference",
+        "FT-950\nFTDX5000",
+        "FT-2000\nFT-2000D"
+      ],
+      "rows": [
+        [
+          "**[KEY1(xxx)]**",
+          "**[1.8(1)]**",
+          "**[F1(CH-1)]**"
+        ],
+        [
+          "**[KEY2(xxx)]**",
+          "**[3.5(2)]**",
+          "**[F2(CH-2)]**"
+        ],
+        [
+          "**[KEY3(xxx)]**",
+          "**[7(3)]**",
+          "**[F3(CH-3)]**"
+        ],
+        [
+          "**[KEY4(xxx)]**",
+          "**[10(4)]**",
+          "**[F4(CH-4)]**"
+        ],
+        [
+          "**[KEY5(xxx)]**",
+          "**[14(5)]**",
+          "**[F5(MEM)]**"
+        ],
+        [
+          "**[KEY6(xxx)]**",
+          "**[18(6)]**",
+          "**[F6(DEC)]**"
+        ],
+        [
+          "**[KEY7(xxx)]**",
+          "**[21(7)]**",
+          "**[F7(P.BACK)]**"
+        ],
+        [
+          "**[KEY8(xxx)]**",
+          "**[24.5(8)]**",
+          "**[DISPLAY]**"
+        ]
+      ],
+      "page": 40
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Advice",
+      "text": "For the purposes of plotting the SWR across the band, the resolution of the graph is every 10 kHz on the 1.8 ~ 24 .9 MHz bands, and 100 kHz on the 28/50 MHz bands.",
+      "page": 40
+    },
+    {
+      "type": "p",
+      "text": "If a measurement is done on the same frequency as where a previous measurement was made, the old data will cleared and the new measurement data will replace it.",
+      "page": 40
+    },
+    {
+      "type": "p",
+      "text": "Always observe proper operating courtesy to others, and check to be sure the frequency is clear before performing any SWR measurements.",
+      "page": 40
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "using-the-marker-on-the-swr-graph",
+      "text": "Using the Marker on the SWR Graph",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "It is possible to read the measured SWR value by placing the marker onto the desired frequency (measurement test point) of the SWR graph.",
+      "page": 41
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Press the **[KEY2(MARKER)]** key to turn the marker function on; the marker cursor will be displayed.",
+        "Use the **[KEY3(◀)]** and **[KEY4(▶)]** keys to move the marker line and select the desired frequency for which you want to read the previously-measured SWR."
+      ],
+      "page": 41
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Advice",
+      "text": "Please use an antenna with the SWR below 1.5:1. If the SWR is over 1.5:1, the final protection circuit activates, and the RF output power may be reduced.",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "If the SWR is over 3.0 in the amateur band, there is a possibility that the coaxial cable or the antenna itself (antenna system) may have some problem. Please take the necessary corrective action so as to ensure optimum, safe performance in your station.",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "The antenna tuner in the radio can match the SWR between the transceiver and the antenna; however, keep in mind that this is not affecting the SWR at the antenna feedpoint itself. In cases of higher-than-desirable SWR, we recommend corrective action be taken at the antenna itself.",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "When you want to clear the measured SWR value at the marker test point, press the **[KEY2(MARKER)]** key.",
+      "page": 41
+    },
+    {
+      "type": "figure",
+      "src": "figures/swr-marker.png",
+      "alt": "Temperature/SWR screen with the MARKER line on the SWR graph.",
+      "page": 41
+    },
+    {
+      "type": "table",
+      "header": [
+        "Manual Reference",
+        "FT-950\nFTDX5000",
+        "FT-2000\nFT-2000D"
+      ],
+      "rows": [
+        [
+          "**[KEY1(xxx)]**",
+          "**[1.8(1)]**",
+          "**[F1(CH-1)]**"
+        ],
+        [
+          "**[KEY2(xxx)]**",
+          "**[3.5(2)]**",
+          "**[F2(CH-2)]**"
+        ],
+        [
+          "**[KEY3(xxx)]**",
+          "**[7(3)]**",
+          "**[F3(CH-3)]**"
+        ],
+        [
+          "**[KEY4(xxx)]**",
+          "**[10(4)]**",
+          "**[F4(CH-4)]**"
+        ],
+        [
+          "**[KEY5(xxx)]**",
+          "**[14(5)]**",
+          "**[F5(MEM)]**"
+        ],
+        [
+          "**[KEY6(xxx)]**",
+          "**[18(6)]**",
+          "**[F6(DEC)]**"
+        ],
+        [
+          "**[KEY7(xxx)]**",
+          "**[21(7)]**",
+          "**[F7(P.BACK)]**"
+        ],
+        [
+          "**[KEY8(xxx)]**",
+          "**[24.5(8)]**",
+          "**[DISPLAY]**"
+        ]
+      ],
+      "page": 41
+    }
+  ],
+  "accepted": [
+    "missing:temperature",
+    "missing:indication"
+  ]
+}

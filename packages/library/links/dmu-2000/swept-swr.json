@@ -1,0 +1,130 @@
+{
+ "3:text": [
+  {
+   "start": 81,
+   "end": 94,
+   "text": "antenna tuner",
+   "to": "feature/antenna-tuner"
+  }
+ ],
+ "4:items.0": [
+  {
+   "start": 174,
+   "end": 182,
+   "text": "[RF PWR]",
+   "to": "control/rf-pwr"
+  }
+ ],
+ "5:rows.0.1": [
+  {
+   "start": 0,
+   "end": 8,
+   "text": "[1.8(1)]",
+   "to": "control/band"
+  }
+ ],
+ "5:rows.1.1": [
+  {
+   "start": 0,
+   "end": 8,
+   "text": "[3.5(2)]",
+   "to": "control/band"
+  }
+ ],
+ "5:rows.2.1": [
+  {
+   "start": 0,
+   "end": 6,
+   "text": "[7(3)]",
+   "to": "control/band"
+  }
+ ],
+ "5:rows.3.1": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "[10(4)]",
+   "to": "control/band"
+  }
+ ],
+ "5:rows.4.1": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "[14(5)]",
+   "to": "control/band"
+  }
+ ],
+ "5:rows.5.1": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "[18(6)]",
+   "to": "control/band"
+  }
+ ],
+ "5:rows.6.1": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "[21(7)]",
+   "to": "control/band"
+  }
+ ],
+ "17:rows.0.1": [
+  {
+   "start": 0,
+   "end": 8,
+   "text": "[1.8(1)]",
+   "to": "control/band"
+  }
+ ],
+ "17:rows.1.1": [
+  {
+   "start": 0,
+   "end": 8,
+   "text": "[3.5(2)]",
+   "to": "control/band"
+  }
+ ],
+ "17:rows.2.1": [
+  {
+   "start": 0,
+   "end": 6,
+   "text": "[7(3)]",
+   "to": "control/band"
+  }
+ ],
+ "17:rows.3.1": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "[10(4)]",
+   "to": "control/band"
+  }
+ ],
+ "17:rows.4.1": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "[14(5)]",
+   "to": "control/band"
+  }
+ ],
+ "17:rows.5.1": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "[18(6)]",
+   "to": "control/band"
+  }
+ ],
+ "17:rows.6.1": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "[21(7)]",
+   "to": "control/band"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "7:header.0": [
+  {
+   "start": 0,
+   "end": 6,
+   "text": "PACKET",
+   "to": "connector/packet"
+  }
+ ],
+ "8:header.0": [
+  {
+   "start": 0,
+   "end": 4,
+   "text": "RTTY",
+   "to": "connector/rtty"
+  }
+ ]
+}

@@ -18,6 +18,21 @@ ignored `work/` folders. Update it or delete it once it is out of date.
   be given (recorded in `docs/CATALOG.md` and `docs/requirements/groupsio/requirements.md`). Record who agreed, when and
   any conditions there when it arrives; also ask them for the group's guidelines.
 
+## SCU-17 manual (2026-12-12)
+
+- Converted and loaded into **dev** only; committed on `scu-17-dmu-2000`, not released. Awaiting human review, the four `transcribed`
+  tables first.
+- The chunker now indexes a heading with only a drawing under it (six new chunks). Production needs `syncLibrary` after
+  the release for any of them.
+
+## DMU-2000 manual (2026-12-12)
+
+- Converted and loaded into **dev** only; committed on `scu-17-dmu-2000`, not released. Awaiting human review. Check by eye the
+  `transcribed` blocks in `external-monitor-operation` and `log-book` (p. 31, the screen diagram as a table), and the
+  figure crops.
+- Suspected printed errors are listed in `docs/requirements/convert-manual/errata.md`.
+- The key reference table repeats on most pages, so search snippets can be mostly key names.
+
 ## Hyperlinking (`docs/requirements/hyperlink/`)
 
 - Stage 1, menu items, is live in `v0.5.0` (2026-12-07). The owner chose to release it; whether the sample in

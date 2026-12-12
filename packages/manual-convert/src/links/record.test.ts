@@ -282,3 +282,84 @@ describe('links in the Technical Supplement', () => {
     expect(own.filter((s) => /^\[(FLT|SUB\(VFO-B\)|ANT 1\/2|MNU)\]$/.test(s.text))).toEqual([]);
   });
 });
+
+describe('links in the SCU-17 manual', () => {
+  const own = Object.entries(build.sections).filter(([id]) => id.startsWith('scu-17/'))
+    .flatMap(([id, s]) => Object.entries(s).flatMap(([slot, list]) => list.map((span) => ({ ...span, id, slot }))));
+
+  it('links its page reference, the modes it names and the transceiver’s two jacks, and nothing of its own', () => {
+    // Not “USB” (the bus, not the sideband mode), nor its audio output attenuator, nor its own jacks and indicators.
+    expect(own.map((s) => `${s.id.replace('scu-17/', '')} ${s.text} ${s.to}`).sort()).toEqual([
+      'controls-connections page 15 page/15',
+      'introduction PSK mode/psk',
+      'introduction RTTY mode/rtty',
+      'system-setup-ftdx5000 PACKET connector/packet',
+      'system-setup-ftdx5000 RTTY connector/rtty',
+    ]);
+    expect(own.find((s) => s.text === 'page 15')!.href).toBe('/library/scu-17/ptt-fsk-attenuator#page-15');
+  });
+});
+
+describe('links in the DMU-2000 manual', () => {
+  const own = Object.entries(build.sections).filter(([id]) => id.startsWith('dmu-2000/'))
+    .flatMap(([id, s]) => Object.entries(s).flatMap(([slot, list]) => list.map((span) => ({ ...span, id, slot }))));
+
+  it('sends its own page references to its own pages, and nothing to itself or to another manual’s page numbers', () => {
+    expect(own.find((s) => s.text === 'page 31')?.href).toBe('/library/dmu-2000/log-book#page-31');
+    // “see page 122 of the FTDX5000 Operation Manual” is not this booklet’s page 122.
+    expect(own.filter((s) => /^page (109|112|116|122)$/i.test(s.text))).toEqual([]);
+    expect(own.filter((s) => s.to === 'accessory/dmu-2000')).toEqual([]);
+  });
+
+  // The [KEY] tables, one on most pages, name the FTDX5000’s band keys: checked as a group, the rest one by one.
+  const bandKey = /^\[[\d.]+\([1-8]\)\]$/;
+
+  it('links the band keys in its key tables to the [BAND] keys', () => {
+    expect([...new Set(own.filter((s) => bandKey.test(s.text)).map((s) => s.to))]).toEqual(['control/band']);
+  });
+
+  it('links nothing of another radio’s or of its own switches and controls', () => {
+    const found = own.filter((s) => !bandKey.test(s.text))
+      .map((s) => `${s.id.replace('dmu-2000/', '')} ${s.text} ${s.to}`);
+    expect([...new Set(found)].sort()).toEqual([
+      'audio-scope CONTOUR feature/contour',
+      'audio-scope IF Notch feature/if-notch',
+      'audio-scope Parametric Microphone Equalizer feature/mic-equalizer',
+      'audio-scope Speech Processor feature/speech-processor',
+      'audio-scope WIDTH feature/width',
+      'external-monitor-operation [ENT] control/band',
+      'great-circle-map 014 DISP RTR STU menu/014',
+      'local-time-format Page 6 page/6',
+      'log-book-config CW mode/cw',
+      'log-book-config page 31 page/31',
+      'log-book-config page 34 page/34',
+      'log-book-entries page 31 page/31',
+      'log-book-entries page 34 page/34',
+      'log-book-files page 31 page/31',
+      'menu-mode [ENT] control/band',
+      'menu-mode [MENU] control/menu',
+      'menu-mode [POWER] control/power',
+      'menu-mode [SELECT] control/select',
+      'monitor-display Clarifier feature/clarifier',
+      'monitor-display IF Shift feature/if-shift',
+      'monitor-display VRF feature/vrf',
+      'oscilloscope CW mode/cw',
+      'oscilloscope [MONI] control/moni-switch',
+      'please-read-first [ENT] control/band',
+      'scope-ctr-mode 016 DISP QMB MKR menu/016',
+      'scope-ctr-mode QMB feature/qmb',
+      'scope-fix-mode 131 SCP 1.8 FIX menu/132',
+      'scope-fix-mode 141 SCP 50.0 FIX menu/142',
+      'scope-fix-mode [MENU] control/menu',
+      'scope-fix-mode [SELECT] control/select',
+      'scope-fix-mode page 22 page/22',
+      'spectrum-scope 131 SCP 1.8 FIX menu/132',
+      'spectrum-scope 141 SCP 50.0 FIX menu/142',
+      'spectrum-scope [MENU] control/menu',
+      'spectrum-scope [SELECT] control/select',
+      'swept-swr [RF PWR] control/rf-pwr',
+      'swept-swr antenna tuner feature/antenna-tuner',
+      'temperature-swr 169 TGEN BIAS menu/170',
+    ]);
+  });
+});

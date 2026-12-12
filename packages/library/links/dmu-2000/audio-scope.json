@@ -1,0 +1,92 @@
+{
+ "24:text": [
+  {
+   "start": 114,
+   "end": 130,
+   "text": "Speech Processor",
+   "to": "feature/speech-processor"
+  },
+  {
+   "start": 139,
+   "end": 170,
+   "text": "Parametric Microphone Equalizer",
+   "to": "feature/mic-equalizer"
+  }
+ ],
+ "30:rows.0.1": [
+  {
+   "start": 0,
+   "end": 8,
+   "text": "[1.8(1)]",
+   "to": "control/band"
+  }
+ ],
+ "30:rows.1.1": [
+  {
+   "start": 0,
+   "end": 8,
+   "text": "[3.5(2)]",
+   "to": "control/band"
+  }
+ ],
+ "30:rows.2.1": [
+  {
+   "start": 0,
+   "end": 6,
+   "text": "[7(3)]",
+   "to": "control/band"
+  }
+ ],
+ "30:rows.3.1": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "[10(4)]",
+   "to": "control/band"
+  }
+ ],
+ "30:rows.4.1": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "[14(5)]",
+   "to": "control/band"
+  }
+ ],
+ "30:rows.5.1": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "[18(6)]",
+   "to": "control/band"
+  }
+ ],
+ "30:rows.6.1": [
+  {
+   "start": 0,
+   "end": 7,
+   "text": "[21(7)]",
+   "to": "control/band"
+  }
+ ],
+ "31:text": [
+  {
+   "start": 70,
+   "end": 77,
+   "text": "CONTOUR",
+   "to": "feature/contour"
+  },
+  {
+   "start": 109,
+   "end": 117,
+   "text": "IF Notch",
+   "to": "feature/if-notch"
+  },
+  {
+   "start": 127,
+   "end": 132,
+   "text": "WIDTH",
+   "to": "feature/width"
+  }
+ ]
+}

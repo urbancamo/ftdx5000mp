@@ -1,0 +1,54 @@
+{
+ "33:text": [
+  {
+   "start": 10,
+   "end": 16,
+   "text": "[MENU]",
+   "to": "control/menu"
+  },
+  {
+   "start": 398,
+   "end": 406,
+   "text": "[SELECT]",
+   "to": "control/select"
+  },
+  {
+   "start": 462,
+   "end": 477,
+   "text": "131 SCP 1.8 FIX",
+   "to": "menu/132",
+   "note": "The manual prints 131; the item with this name is 132 (site note)."
+  },
+  {
+   "start": 488,
+   "end": 504,
+   "text": "141 SCP 50.0 FIX",
+   "to": "menu/142",
+   "note": "The manual prints 141; the item with this name is 142 (site note)."
+  }
+ ],
+ "34:text": [
+  {
+   "start": 129,
+   "end": 137,
+   "text": "[SELECT]",
+   "to": "control/select"
+  }
+ ],
+ "35:text": [
+  {
+   "start": 59,
+   "end": 65,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ],
+ "36:text": [
+  {
+   "start": 52,
+   "end": 58,
+   "text": "[MENU]",
+   "to": "control/menu"
+  }
+ ]
+}

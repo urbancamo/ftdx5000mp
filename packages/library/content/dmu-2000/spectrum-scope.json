@@ -1,0 +1,260 @@
+{
+  "id": "dmu-2000/spectrum-scope",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000/spectrum-scope",
+    "title": "DMU-2000 Operating Manual — About the Spectrum Scope",
+    "container": {
+      "title": "DMU-2000 Data Management Unit Operating Manual (EAE96X105)",
+      "url": "/library/dmu-2000"
+    }
+  },
+  "path": [
+    "Spectrum Scope"
+  ],
+  "pages": [
+    20,
+    21
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/scope-keys.png": {
+      "page": 20,
+      "box": [
+        140,
+        366,
+        509,
+        624
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "spectrum-scope",
+      "text": "Spectrum Scope",
+      "page": 20
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "about-the-spectrum-scope",
+      "text": "About the Spectrum Scope",
+      "page": 20
+    },
+    {
+      "type": "p",
+      "text": "This page displays the Spectrum Scope, which is convenient for monitoring band activity.",
+      "page": 20
+    },
+    {
+      "type": "p",
+      "text": "The entire screen will become a spectrum display, and Both strong and weak signals from the Main (VFO-A) band receiver are clearly shown.",
+      "page": 20
+    },
+    {
+      "type": "p",
+      "text": "The LBWS (Limited Band Width Sweep) function provides very high-speed signal detection over a limited band segment.\nThe CTR mode (your frequency is located at the center of the screen), permits monitoring signals close to your current frequency.\nThe FIX mode (the left band edge frequency is fixed) can also be engaged. These features have been carefully considered for their utility in actual Amateur Radio operation.",
+      "page": 20
+    },
+    {
+      "type": "p",
+      "text": "If the “Spectrum Scope” screen does not initially appear, press the **[DISPLAY]** key to toggle the Function key operations to “Page Select” mode. Then press the **[F2(RF SCOPE)]** key briefly to display the “Spectrum Scope” screen. Next, press the **[DISPLAY]** key again to toggle the Function key operations to “Function Keys.”",
+      "page": 20
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Quick Point",
+      "text": "The vertical axis of the Spectrum Scope is 10 dB per division.\nDuring transmission, the transmitter’s waveform will be displayed.",
+      "page": 20
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "spectrum-scope-function-keys",
+      "text": "Explanation of the Function Keys on the Spectrum Scope Screen",
+      "page": 20
+    },
+    {
+      "type": "p",
+      "text": "The operation of the individual function tabs will change, depending on the display page being viewed. Carefully inspect the function tabs as you change pages, to ensure you are performing the correct and desired function.",
+      "page": 20
+    },
+    {
+      "type": "figure",
+      "src": "figures/scope-keys.png",
+      "alt": "The Spectrum Scope screen (BAND SCOPE VFO-A; TRACE MODE, SPAN, ATT, MARKER; tabs FUNC, SPAN, ATT, CTR/FIX, LBWS, DISPLAY) lined up with the FT-2000/D Keys, FT-950 Keys and FTDX5000 Keys that work them, numbered ① to ⑥.",
+      "page": 20
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key1-func",
+      "text": "① [KEY1(FUNC)] Key",
+      "page": 20
+    },
+    {
+      "type": "p",
+      "text": "Moves you to the Spectrum Scope setup screen used for setup of the MKR (Marker) functions, etc.",
+      "page": 20
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Advice",
+      "text": "On this screen, the functions assigned to the function keys are changed. If you want to return to the previous screen, press the **[KEY7(EXIT)]** key.",
+      "page": 20
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key2-span",
+      "text": "② [KEY2(SPAN)] Key (Bandwidth)",
+      "page": 20
+    },
+    {
+      "type": "p",
+      "text": "Press this key repeatedly to choose the range of frequencies shown across the spectrum display.",
+      "page": 20
+    },
+    {
+      "type": "p",
+      "text": "***25 kHz ➔ 50 kHz ➔ 100 kHz ➔ 250 kHz ➔ 500 kHz ➔ 1000 kHz ➔ 2500 kHz ➔ 25 kHz*** ......",
+      "page": 20
+    },
+    {
+      "type": "p",
+      "text": "If the setting is toggled to 2500 kHz, and you press this key once more, the span returns to 25 kHz again. The current span is indicated below the SPAN indication, above the spectrum display.",
+      "page": 20
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key3-att",
+      "text": "③ [KEY3(ATT)] Key (Attenuator)",
+      "page": 21
+    },
+    {
+      "type": "p",
+      "text": "Press this key repeatedly to attenuate the displayed signal level as shown below. The noise level on the band will vary according to conditions of your antenna, the time of day, etc.; please select the appropriate value for current conditions.",
+      "page": 21
+    },
+    {
+      "type": "p",
+      "text": "***0 dB ➔ 10 dB ➔ 20 dB ➔ 0 dB*** ......",
+      "page": 21
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key6-ctr-fix",
+      "text": "④ [KEY6(CTR/FIX)] Key",
+      "page": 21
+    },
+    {
+      "type": "p",
+      "text": "Press this key to switch between the CTR mode and FIX mode.",
+      "page": 21
+    },
+    {
+      "type": "p",
+      "text": "In the CTR mode, the current operating frequency is displayed at the center of the screen. In the FIX mode, the frequency selected via the Menu is fixed at the left edge of the display.",
+      "page": 21
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Advice",
+      "text": "For ease of status recognition in either CTR or FIX mode, the current operating frequency is indicated on the screen by the Orange colored “`A`”.",
+      "page": 21
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key7-lbws",
+      "text": "⑤ [KEY7(LBWS)] Key",
+      "page": 21
+    },
+    {
+      "type": "p",
+      "text": "Press this key to activate the “Limited Band Width Sweep” (LBWS) function, which permits high-speed sweeping of a band segment.",
+      "page": 21
+    },
+    {
+      "type": "p",
+      "text": "As the bandwidth is set narrower, the sweep speed becomes faster, allowing the scope to capture signals with quicker resolution. The bandwidth can be set to 50 %, 30 %, or 10 % of the full span. The sweep speed becomes faster by the following amounts:\n50 %: about 2 times faster\n30 %: about 3 times faster\n10 %: about 10 times faster",
+      "page": 21
+    },
+    {
+      "type": "p",
+      "text": "***NORMAL ➔ LBWS-1 (50%) ➔ LBWS-2 (30%) ➔ LBWS-3 (10%) ➔ NORMAL*** ......",
+      "page": 21
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Advice",
+      "text": "When you enter the LBWS mode, the operation of the function keys below the Display change.\nIt is possible to move the position of the LBWS sweep by pressing the **[KEY5(◀)]** or the **[KEY6(▶)]** key.\nIf you want to return to the normal sweep operation, press the **[KEY7(LBWS)]** key as needed.\nNOTE: the LBWS can not be used in the FIX mode, it is only available in the CTR mode.",
+      "page": 21
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key8-display",
+      "text": "⑥ [KEY8(DISPLAY)] Key",
+      "page": 21
+    },
+    {
+      "type": "p",
+      "text": "Press this key briefly to switch the Function key operations between the “Page Select Keys” and the “Function Keys.”",
+      "page": 21
+    },
+    {
+      "type": "p",
+      "text": "Press and hold in this key to disable **DMU-2000** control, and return the key button control to the **FT-2000/D**, **FT-950**, or **FTDX5000** operations.",
+      "page": 21
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "fix-mode-setup",
+      "text": "FIX Mode Setup (Left Edge Frequency)",
+      "page": 21
+    },
+    {
+      "type": "p",
+      "text": "Press the **[MENU]** button briefly to enter the Menu mode. Select the menu item that you want to change by rotating the Main Tuning Dial knob (on the **FT-2000/D**, this will be one of the SCOPE MENU items from MENU “**107 SCP 1.8 FIX**” to MENU “**117 SCP 50.0 FIX**”. On the **FT-950**, this will be one of the SCOPE MENU items from MENU “**073 SCP 1.8 FIX**” to “**083 SCP 50.0 FIX**”). On the **FTDX5000**, rotate the (**VFO-A**)**[SELECT]** knob and select one of the SCOPE MENU items from MENU “**131 SCP 1.8 FIX**” to MENU “**141 SCP 50.0 FIX**”.",
+      "page": 21
+    },
+    {
+      "type": "p",
+      "text": "Then change the setting by rotating the **[SUB VFO-B]** knob on the **FT-2000/D**, or the **[CLAR/VFO-B]** knob on the **FT-950**, or the (**VFO-B**)**[SELECT]** knob on the **FTDX5000**.",
+      "page": 21
+    },
+    {
+      "type": "p",
+      "text": "When the menu changes are completed, press and hold in the **[MENU]** button for 2 seconds to save the change.",
+      "page": 21
+    },
+    {
+      "type": "p",
+      "text": "If you do not want to save the change(s), press the **[MENU]** button briefly. The radio will go back to its previous condition/situation.",
+      "page": 21
+    }
+  ],
+  "accepted": [
+    "missing:function",
+    "missing:of",
+    "missing:keys",
+    "missing:explanation",
+    "missing:on"
+  ]
+}

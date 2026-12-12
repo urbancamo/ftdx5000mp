@@ -1,0 +1,208 @@
+{
+  "id": "scu-17/controls-connections",
+  "source": "manual",
+  "authority": "official",
+  "collection": "scu-17",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/scu-17/controls-connections",
+    "title": "SCU-17 USB Interface Manual — Controls & Connections",
+    "container": {
+      "title": "SCU-17 USB Interface Unit Instruction Manual (1801R-ES)",
+      "url": "/library/scu-17"
+    }
+  },
+  "path": [],
+  "pages": [
+    4
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/front-panel.png": {
+      "page": 4,
+      "box": [
+        72,
+        66,
+        329,
+        162
+      ]
+    },
+    "figures/rear-panel.png": {
+      "page": 4,
+      "box": [
+        72,
+        193,
+        329,
+        286
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "controls-connections",
+      "text": "Controls & Connections",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "front-panel",
+      "text": "Front Panel",
+      "page": 4
+    },
+    {
+      "type": "figure",
+      "src": "figures/front-panel.png",
+      "alt": "Front panel of the SCU-17 with callouts: ① RX LEVEL knob and ② TX LEVEL knob (each MIN to MAX), ③ FSK indicator, ④ PTT indicator, ⑤ POWER indicator.",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "rear-panel",
+      "text": "Rear Panel",
+      "page": 4
+    },
+    {
+      "type": "figure",
+      "src": "figures/rear-panel.png",
+      "alt": "Rear panel of the SCU-17 with callouts: ⑥ USB connector (marked PC), then the jacks marked TRANSCEIVER: ⑦ CAT/RS-232C, ⑧ PTT/FSK, ⑨ DATA, ⑩ AUDIO IN/OUT.",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "rx-audio-level",
+      "text": "① RX audio level control knob",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "This knob adjusts the RX audio level.",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "tx-audio-level",
+      "text": "② TX audio level control knob",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "This knob adjusts the TX audio level.",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "fsk-indicator",
+      "text": "③ FSK Indicator",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "This indicator illuminates when the Mark frequency is shifted.",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "tx-indicator",
+      "text": "④ TX Indicator",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "This indicator illuminates during transmission.",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "power-indicator",
+      "text": "⑤ POWER Indicator",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "usb-connector",
+      "text": "⑥ USB Connector",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "Connect to a computer from this jack using the supplied USB cable.",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "cat-rs232c-jack",
+      "text": "⑦ CAT/RS-232C Jack",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "This 9-pin serial DB-9 jack allows CAT communication of the transceiver.",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "Connect a supplied RS-232C cable here and to the transceiver.",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "ptt-fsk-jack",
+      "text": "⑧ 3.5 mm stereo Jack (PTT/FSK)",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "This 3-conductor, 3.5 mm stereo jack is used for PTT/FSK. For RF isolation, these terminals are designed with photo relays.",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "data-jack",
+      "text": "⑨ DATA Jack",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "This 6-pin (MDIN6P) jack allows DATA communication of the transceiver.",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "audio-jack",
+      "text": "⑩ 3.5 mm stereo Jack (Audio IN/OUT)",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "This 3-conductor, 3.5 mm stereo jack is used for Audio IN/OUT. For RF isolation, AF transformers are used in the AUDIO IN/OUT lines.",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "This Jack is equipped with an attenuator that is applied to the audio output.",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "See page 15 for details about attenuation.",
+      "page": 4
+    }
+  ]
+}

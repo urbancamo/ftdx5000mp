@@ -1,0 +1,315 @@
+{
+  "id": "dmu-2000/audio-scope",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000/audio-scope",
+    "title": "DMU-2000 Operating Manual — About the Audio Scope and Oscilloscope",
+    "container": {
+      "title": "DMU-2000 Data Management Unit Operating Manual (EAE96X105)",
+      "url": "/library/dmu-2000"
+    }
+  },
+  "path": [
+    "Audio Scope and Oscilloscope"
+  ],
+  "pages": [
+    26,
+    27
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/audio-scope-keys.png": {
+      "page": 26,
+      "box": [
+        140,
+        247,
+        509,
+        506
+      ]
+    },
+    "figures/audio-scope-screen.png": {
+      "page": 27,
+      "box": [
+        323,
+        188,
+        541,
+        342
+      ]
+    },
+    "figures/spectrum-display.png": {
+      "page": 27,
+      "box": [
+        362,
+        351,
+        516,
+        468
+      ]
+    },
+    "figures/waterfall-display.png": {
+      "page": 27,
+      "box": [
+        362,
+        480,
+        516,
+        595
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "audio-scope-and-oscilloscope",
+      "text": "Audio Scope and Oscilloscope",
+      "page": 26
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "about-the-audio-scope-and-oscilloscope",
+      "text": "About the Audio Scope and Oscilloscope",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "The Audio Scope and the Oscilloscope displays are shown on the screen simultaneously.",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "With the Audio Scope, the horizontal line represents frequency, and you can use this function to view the frequency response within the RX or TX bandwidth. In the Oscilloscope mode, the horizontal line represents time, and you can view the RX signal waveform within the RX bandwidth. The TX waveform is shown during transmissions.",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "If the “Audio Scope / Oscilloscope” screen does not initially appear, press the **[KEY8(DISPLAY)]** key to switch the Function key operations to “Page Select Key,” then press the **[KEY3(AF SCOPE)]** key briefly to display the “Audio Scope / Oscilloscope” screen. Next, press the **[KEY8(DISPLAY)]** key again to switch the Function key operations to the “Function Keys.”",
+      "page": 26
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "audio-scope-function-keys",
+      "text": "Explanation of the Function Keys on the Audio Scope and Oscilloscope Screen",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "Here are the uses for the function keys when the Audio scope and Oscilloscope are displayed on the screen.",
+      "page": 26
+    },
+    {
+      "type": "figure",
+      "src": "figures/audio-scope-keys.png",
+      "alt": "The Audio Scope / Oscillo Scope screen (SCAN MODE, SOURCE, ATT, LEVEL, SWEEP TIME; tabs MODE, SOURCE, ATT, LEVEL, SWEEP, DISPLAY) lined up with the FT-2000/D Keys, FT-950 Keys and FTDX5000 Keys that work them, numbered ① to ⑥.",
+      "page": 26
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key2-mode",
+      "text": "① [KEY2(MODE)] Key",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "The SCAN MODE for the left-side Audio Scope can be changed. Pressing this key changes The Audio Scope mode as follows:\n***NORMAL ➔ WF-1 ➔ WF-2 ➔ NORMAL*** ......",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "“***WF-1***” and “***WF-2***” are “Waterfall” displays. The sweep time (speed) of “***WF-2***” is faster than that of “***WF-1***.”",
+      "page": 26
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key3-source",
+      "text": "② [KEY3(SOURCE)] Key",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "Pressing this key repeatedly changes the source for the audio to be viewed by the Audio Scope. The selections are:\n***VFO-A ➔ VFO-B ➔ EXT ➔ VFO-A*** ......",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "When “***EXT***” is selected, you can observe the audio wave form of a signal input provided by equipment connected to the **AUDIO IN** jack on the rear panel of the **DMU-2000**.",
+      "page": 26
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key4-att",
+      "text": "③ [KEY4(ATT)] Key (Attenuator)",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "This key permits adjustment of the Audio Scope attenuation. Set the appropriate value based on the received signal.\n***0 dB ➔ 10 dB ➔ 20 dB ➔ 0 dB*** ......",
+      "page": 26
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key6-level",
+      "text": "④ [KEY6(LEVEL)] Key",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "This key permits adjustment of the sensitivity of the Oscilloscope display at the right side of the screen. Adjust the level while viewing the screen, to optimize the setting according to the signal and noise conditions present. Available values are:\n***0.3 V ➔ 0.1 V ➔ 1.0 V ➔ 0.3 V*** ......",
+      "page": 26
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key7-sweep",
+      "text": "⑤ [KEY7(SWEEP)] Key",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "This key permits adjustment of the sweep time for the Oscilloscope. Adjust this setting while viewing the screen. Available sweep times are:\n***10 ms ➔ 30 ms ➔ 100 ms ➔ 300 ms ➔ 1 s ➔ 10 ms*** ......",
+      "page": 26
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "key8-display",
+      "text": "⑥ [KEY8(DISPLAY)] Key",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "Press this key briefly to toggle the Function key operations between the “Page Select Keys” and the “Function Keys.”",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "Press and hold in this key to disable **DMU-2000** control, and return the key buttons to control the **FT-2000/D**, **FT-950**, or **FTDX5000** operations.",
+      "page": 26
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "using-the-audio-scope",
+      "text": "Using the Audio Scope",
+      "page": 27
+    },
+    {
+      "type": "p",
+      "text": "The Audio Scope is particularly useful when making adjustments to the transmitter, especially when setting up the Speech Processor and the Parametric Microphone Equalizer.",
+      "page": 27
+    },
+    {
+      "type": "p",
+      "text": "On receive, you can observe the signal characteristics and quality of the incoming signal. The Waterfall display can be used for precise frequency alignment of incoming signals to correspond with filters used in your computer's sound card or modem. The sweep time (speed) of WF-2 is faster than WF-1, and you can choose the sweep most appropriate for your operating application.",
+      "page": 27
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "By pressing the **[KEY2(MODE)]** key repeatedly, the Audio Scope mode can be changed. The available selections are:\n***NORMAL ➔ WF-1 ➔ WF-2 ➔ NORMAL*** ......\n“***NORMAL***” is a regular spectrum display.\n“***WF-1***” and “***WF-2***” are Waterfall displays, with “***WF-2***” utilizing a faster sweep time.",
+        "Pressing the **[KEY3(SOURCE)]** key repeatedly, selects the source of the audio to be viewed on the Audio Scope. The selections are:\n***VFO-A ➔ VFO-B ➔ EXT ➔ VFO-A*** ......\n***Advice***: When “***EXT***” is selected, you can observe the audio wave form of a signal provided by external equipment connected to the **AUDIO IN** jack on the rear panel of the **DMU-2000**.",
+        "Press the **[KEY4(ATT)]** key repeatedly, to change the setting for the attenuator. The available settings are:\n***0.3 V ➔ 0.1 V ➔ 1.0 V ➔ 0.3 V*** ......"
+      ],
+      "page": 27
+    },
+    {
+      "type": "figure",
+      "src": "figures/audio-scope-screen.png",
+      "alt": "The Audio Scope screen, marking the [KEY2(MODE)] Key, [KEY3(SOURCE)] Key and [KEY4(ATT)] Key.",
+      "page": 27
+    },
+    {
+      "type": "figure",
+      "src": "figures/spectrum-display.png",
+      "alt": "Spectrum Display: the audio spectrum from 100 Hz to 4 kHz.",
+      "page": 27
+    },
+    {
+      "type": "figure",
+      "src": "figures/waterfall-display.png",
+      "alt": "Waterfall Display: a signal drawn as a vertical line on a 100 Hz to 4 kHz scale.",
+      "page": 27
+    },
+    {
+      "type": "table",
+      "header": [
+        "Manual Reference",
+        "FT-950\nFTDX5000",
+        "FT-2000\nFT-2000D"
+      ],
+      "rows": [
+        [
+          "**[KEY1(xxx)]**",
+          "**[1.8(1)]**",
+          "**[F1(CH-1)]**"
+        ],
+        [
+          "**[KEY2(xxx)]**",
+          "**[3.5(2)]**",
+          "**[F2(CH-2)]**"
+        ],
+        [
+          "**[KEY3(xxx)]**",
+          "**[7(3)]**",
+          "**[F3(CH-3)]**"
+        ],
+        [
+          "**[KEY4(xxx)]**",
+          "**[10(4)]**",
+          "**[F4(CH-4)]**"
+        ],
+        [
+          "**[KEY5(xxx)]**",
+          "**[14(5)]**",
+          "**[F5(MEM)]**"
+        ],
+        [
+          "**[KEY6(xxx)]**",
+          "**[18(6)]**",
+          "**[F6(DEC)]**"
+        ],
+        [
+          "**[KEY7(xxx)]**",
+          "**[21(7)]**",
+          "**[F7(P.BACK)]**"
+        ],
+        [
+          "**[KEY8(xxx)]**",
+          "**[24.5(8)]**",
+          "**[DISPLAY]**"
+        ]
+      ],
+      "page": 27
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Advice",
+      "text": "By using this feature, you can conveniently monitor the status of the CONTOUR filter, the performance of the IF Notch, and the WIDTH/SHIFT status.",
+      "page": 27
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "audio-scope-specifications",
+      "text": "Audio Scope Specifications",
+      "page": 27
+    },
+    {
+      "type": "p",
+      "text": "**Frequency Range**: 100 Hz - 4 kHz\n**Frequency Resolution**: 20 Hz (Approx.)\n**Display Range**: 80dB (Approx.)\n**Signal Processing**: FFT (Fast Fourier Transformation)\n**Input Level**: 1 Vp-p Input (ADC Max. value)\n**Attenuator**: @0 dB, top edge;\n@10 dB, 1 division of shift;\n@20 dB, 2 divisions of shift",
+      "page": 27
+    }
+  ]
+}
