@@ -1,6 +1,6 @@
 # Handover / working memory
 
-Last updated 2026-12-08, with the `v0.12.0` release. It records state that is not in the code, the commits or the
+Last updated 2026-12-12, with the `v0.13.0` release. It records state that is not in the code, the commits or the
 ignored `work/` folders. Update it or delete it once it is out of date.
 
 ## Where things stand
@@ -20,14 +20,13 @@ ignored `work/` folders. Update it or delete it once it is out of date.
 
 ## SCU-17 manual (2026-12-12)
 
-- Converted and loaded into **dev** only; committed to `main`, not released. Awaiting human review, the four `transcribed`
+- Live since `v0.13.0` (2026-12-12; owner: "release it", before review). Awaiting human review, the four `transcribed`
   tables first.
-- The chunker now indexes a heading with only a drawing under it (six new chunks). Production needs `syncLibrary` after
-  the release for any of them.
+- The chunker now indexes a heading with only a drawing under it (six new chunks).
 
 ## DMU-2000 manual (2026-12-12)
 
-- Converted and loaded into **dev** only; committed to `main`, not released. Awaiting human review. Check by eye the
+- Live since `v0.13.0` (2026-12-12; owner: "release it", before review). Awaiting human review. Check by eye the
   `transcribed` blocks in `external-monitor-operation` and `log-book` (p. 31, the screen diagram as a table), and the
   figure crops.
 - Suspected printed errors are listed in `docs/requirements/convert-manual/errata.md`.
