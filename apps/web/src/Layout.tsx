@@ -1,4 +1,4 @@
-import { useEffect, useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent, type MouseEvent } from "react";
 import { Link, NavLink, Outlet, useLocation, useNavigate, useSearchParams } from "react-router";
 import { chapters, outlineOf, PUBLICATIONS, shortTitle } from "@ftdx5000/library/outline";
 
@@ -46,18 +46,28 @@ function SearchBox() {
   );
 }
 
-/** Every publication; the one being read (from the URL) is expanded to its full contents. */
+/** Every publication; the one being read (from the URL) is expanded to its full contents, until its name is clicked. */
 export function TableOfContents() {
-  const { pathname } = useLocation();
+  const { pathname, key } = useLocation();
   const current = /^\/library\/([^/]+)/.exec(pathname)?.[1];
+  // Collapsing lasts until the next navigation, which includes clicking the name again (to its contents page).
+  const [collapsedAt, setCollapsedAt] = useState<string>();
+  const collapse = (e: MouseEvent) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey) return; // opening it in a new tab or window
+    e.preventDefault();
+    setCollapsedAt(key);
+  };
   return (
     <ol className="toc-list">
-      {PUBLICATIONS.map((p) => (
-        <li key={p.id} className="toc-pub">
-          <NavLink to={`/library/${p.id}`} end className="toc-pub-link">{p.shortTitle}</NavLink>
-          {current === p.id && <PublicationToc id={p.id} />}
-        </li>
-      ))}
+      {PUBLICATIONS.map((p) => {
+        const open = current === p.id && collapsedAt !== key;
+        return (
+          <li key={p.id} className="toc-pub">
+            <NavLink to={`/library/${p.id}`} end className="toc-pub-link" aria-expanded={open} onClick={open ? collapse : undefined}>{p.shortTitle}</NavLink>
+            {open && <PublicationToc id={p.id} />}
+          </li>
+        );
+      })}
     </ol>
   );
 }

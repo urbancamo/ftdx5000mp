@@ -99,6 +99,39 @@ describe("table of contents", () => {
     const sections = [...container.querySelectorAll(".toc-pub-contents a")].map((a) => a.getAttribute("href"));
     expect(sections).toEqual(LIBRARY.filter((s) => s.collection === "cat-reference").map((s) => s.attribution.url));
   });
+
+  const open = () => {
+    const router = createMemoryRouter([{ path: "*", element: <TableOfContents /> }], { initialEntries: ["/library/cat-reference/overview"] });
+    const { container } = render(<RouterProvider router={router} />);
+    const name = screen.getByRole("link", { name: publicationById("cat-reference")!.shortTitle });
+    const expanded = () => container.querySelector(".toc-pub-contents") !== null;
+    return { router, name, expanded };
+  };
+
+  it("collapses the expanded publication when its name is clicked, without leaving the page", () => {
+    const { router, name, expanded } = open();
+    expect(name).toHaveAttribute("aria-expanded", "true");
+    fireEvent.click(name);
+    expect(expanded()).toBe(false);
+    expect(name).toHaveAttribute("aria-expanded", "false");
+    expect(router.state.location.pathname).toBe("/library/cat-reference/overview");
+  });
+
+  it("expands it again on the next click, at the publication's contents page", async () => {
+    const { router, name, expanded } = open();
+    fireEvent.click(name);
+    fireEvent.click(name);
+    await waitFor(() => expect(expanded()).toBe(true));
+    expect(router.state.location.pathname).toBe("/library/cat-reference");
+    fireEvent.click(name);
+    expect(expanded()).toBe(false);
+  });
+
+  it("leaves a click that opens a new tab to the browser", () => {
+    const { name, expanded } = open();
+    fireEvent.click(name, { metaKey: true });
+    expect(expanded()).toBe(true);
+  });
 });
 
 describe("blocks", () => {
