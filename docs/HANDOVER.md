@@ -32,9 +32,9 @@ ignored `work/` folders. Update it or delete it once it is out of date.
 ## microHAM keyer manuals (2026-12-13)
 
 - micro KEYER III and microKEYER II, converted in full. **Awaiting human review** (50 sections, `reviewed: false`, so
-  they show the “not yet reviewed” badge). Not released; only the dev Convex deployment has them.
-- **Permission to publish:** the owner said they have microHAM's. Record who gave it, when, how and on what conditions
-  in `docs/CATALOG.md` before releasing.
+  they show the “not yet reviewed” badge).
+- **Permission to publish: pending** (owner, 2026-12-13, who decided to publish meanwhile). Record the answer in
+  `docs/CATALOG.md`; if refused, withdraw both manuals.
 - Ask retrieval weakness seen while testing: “On the microKEYER III, how do I connect a straight key?” said the passages
   did not cover it, though the MK III note on p. 48 does. The keyword half of the search returned unrelated DMU-2000
   passages for the whole question, which took places from the vector hits. It is not particular to these manuals.

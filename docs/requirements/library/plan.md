@@ -64,8 +64,8 @@
 ## microHAM keyer manuals
 
 - `micro-keyer-iii` (Version 1.2, 69 pages, 26 sections) and `micro-keyer-ii` (Version 8.0, 55 pages, 24 sections), added
-  2026-12-13: the first publications that are not Yaesu's. Full text (owner's choice); PDF page = printed page. The
-  owner stated they have microHAM's permission; the details are still to be recorded in `docs/CATALOG.md`.
+  2026-12-13: the first publications that are not Yaesu's. Full text (owner's choice); PDF page = printed page. microHAM's
+  permission is pending; the owner decided to publish meanwhile (`docs/CATALOG.md`).
 - They are `official` sources (a maker's own manual), so in Ask they compete with Yaesu's text for the same places. The
   system prompt says that a keyer's settings and jacks are the keyer's, not the transceiver's.
 - `verify` is clean. Accepted findings are pin and key numbers printed alone on a line, and side-by-side columns. Where a

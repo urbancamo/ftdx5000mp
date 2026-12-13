@@ -13,6 +13,11 @@ withdraw it, remove the publication, `Publication.pdf`, the asset and its lines 
 `apps/web/scripts/sync-figures.mjs`, then release and sync. The repository is public and keeps the files in its history
 until that is rewritten.
 
+**microHAM.** The micro KEYER III and microKEYER II manuals are © microHAM, whose permission is **pending**; publishing
+them meanwhile was the owner's decision (2026-12-13). To withdraw them, remove both from the two publication registries
+(with their section lists, content, links, `LINKED` entries and exceptions) and the PDFs from `docs/assets/`, then
+release and sync. The history keeps them until it is rewritten.
+
 ## How it works
 
 - `vercel.json` (repo root) installs with pnpm and builds with `npx convex deploy … --cmd 'pnpm turbo build --filter=web'`.

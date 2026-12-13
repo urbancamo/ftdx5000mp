@@ -78,11 +78,13 @@ reproduced without the permission of VERTEX STANDARD CO., LTD.” No tool's rest
 offered for download.
 Attribution: *Vertex Standard Co., Ltd., DMU-2000 Data Management Unit Operating Manual (EAE96X105), p. N.*
 
-**`mk3`, `mk2` — microHAM micro KEYER III and microKEYER II manuals.** *Status: in use: converted in full 2026-12-13 (MK III: 26 sections; MK II: 24), not yet reviewed, not yet released.* The first publications in the
+**`mk3`, `mk2` — microHAM micro KEYER III and microKEYER II manuals.** *Status: in use: converted in full 2026-12-13 (MK III: 26 sections; MK II: 24), not yet reviewed.* The first publications in the
 library that are not Yaesu's: station interfaces (CAT, FSK, CW, PTT and audio) made by microHAM, used with the FTDX5000
 and many other radios. Text layer present. Every page reads “microHAM © 2025 All rights reserved” (MK III) or “microHAM
-© 2016 All rights reserved” (MK II), and the repository is public. **Permission:** the owner stated on 2026-12-13 that
-they have microHAM's permission; who gave it, how and on what conditions is **not yet recorded**. Full text
+© 2016 All rights reserved” (MK II), and the repository is public. **Permission: pending.** microHAM's permission has not yet
+been confirmed. The owner decided on 2026-12-13 to publish meanwhile, in the public repository and on the live site.
+Record here who gave it, when, how and on what conditions when it arrives; if it is refused, withdraw both manuals
+(`docs/deployment/README.md`). Full text
 converted (owner's choice). The PDFs are not offered for download.
 Attribution: *microHAM, micro KEYER III manual (Version 1.2), p. N.* and *microHAM, microKEYER II manual (Version 8.0),
 p. N.*
