@@ -1,6 +1,6 @@
 # Handover / working memory
 
-Last updated 2026-12-13, with the `v0.13.1` release. It records state that is not in the code, the commits or the
+Last updated 2026-12-13, with the `v0.14.0` release. It records state that is not in the code, the commits or the
 ignored `work/` folders. Update it or delete it once it is out of date.
 
 ## Where things stand
@@ -32,7 +32,7 @@ ignored `work/` folders. Update it or delete it once it is out of date.
 ## microHAM keyer manuals (2026-12-13)
 
 - micro KEYER III and microKEYER II, converted in full. **Awaiting human review** (50 sections, `reviewed: false`, so
-  they show the “not yet reviewed” badge).
+  they show the “not yet reviewed” badge). Live since `v0.14.0`.
 - **Permission to publish: pending** (owner, 2026-12-13, who decided to publish meanwhile). Record the answer in
   `docs/CATALOG.md`; if refused, withdraw both manuals.
 - Ask retrieval weakness seen while testing: “On the microKEYER III, how do I connect a straight key?” said the passages
