@@ -1,7 +1,7 @@
 # Deployment
 
 The site is a static SPA on **Vercel** with its backend on **Convex**, set up as in sorcerers-cave. **Status: live** at
-https://ftdx5000mp.vercel.app (`v0.14.1`, 2026-12-13, put three microKEYER II headings on their own lines; `v0.14.0` that day added microHAM's micro KEYER III and microKEYER II manuals; `v0.13.1` that day marked the publications reviewed; `v0.13.0`, 2026-12-12, added the SCU-17 and DMU-2000 manuals; `v0.12.1`, 2026-12-08; `v0.12.0` that day added the groups.io community threads; before it, the operating manual, CAT reference, station monitor manual and
+https://ftdx5000mp.vercel.app (`v0.15.0`, 2026-12-13, added the VL-1000 operating manual, VP-1000 power supply sheet and VL-1000 Technical Supplement, with their PDFs and parts lists; `v0.14.1` that day put three microKEYER II headings on their own lines; `v0.14.0` that day added microHAM's micro KEYER III and microKEYER II manuals; `v0.13.1` that day marked the publications reviewed; `v0.13.0`, 2026-12-12, added the SCU-17 and DMU-2000 manuals; `v0.12.1`, 2026-12-08; `v0.12.0` that day added the groups.io community threads; before it, the operating manual, CAT reference, station monitor manual and
 Technical Supplement, with the parts lists, the Technical Supplement's PDF, and links in the operating and station monitor manuals and the Technical Supplement, headings included, from menu
 items, page references, controls, connectors, indications, accessories, features and modes; zooming of parts drawings and service manual figures; a front-panel explorer with a highlight for every control;
 the service manual's exploded views, diagrams and parts layouts).
@@ -12,6 +12,10 @@ the supplement and offering its PDF was the owner's decision (2026-12-07); see [
 withdraw it, remove the publication, `Publication.pdf`, the asset and its lines in `.vercelignore` and
 `apps/web/scripts/sync-figures.mjs`, then release and sync. The repository is public and keeps the files in its history
 until that is rewritten.
+
+**VL-1000.** The amplifier and power supply manuals and their service manual are Yaesu and Vertex Standard publications
+marked as not to be reproduced; publishing them and offering all three PDFs was the owner's decision (2026-12-13).
+Withdraw them the same way.
 
 **microHAM.** The micro KEYER III and microKEYER II manuals are © microHAM, whose permission is **pending**; publishing
 them meanwhile was the owner's decision (2026-12-13). To withdraw them, remove both from the two publication registries
