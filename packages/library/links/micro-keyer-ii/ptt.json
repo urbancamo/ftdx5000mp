@@ -1,5 +1,5 @@
 {
- "7:text": [
+ "8:text": [
   {
    "start": 69,
    "end": 71,
@@ -7,7 +7,7 @@
    "to": "mode/cw"
   }
  ],
- "14:text": [
+ "15:text": [
   {
    "start": 61,
    "end": 64,
@@ -27,7 +27,7 @@
    "to": "mode/fm"
   }
  ],
- "15:text": [
+ "16:text": [
   {
    "start": 0,
    "end": 2,
@@ -35,7 +35,7 @@
    "to": "mode/cw"
   }
  ],
- "16:text": [
+ "17:text": [
   {
    "start": 24,
    "end": 27,

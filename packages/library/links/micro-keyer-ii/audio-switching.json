@@ -1,5 +1,5 @@
 {
- "2:text": [
+ "3:text": [
   {
    "start": 176,
    "end": 179,
@@ -13,7 +13,7 @@
    "to": "mode/ssb"
   }
  ],
- "4:text": [
+ "5:text": [
   {
    "start": 96,
    "end": 98,
@@ -27,7 +27,7 @@
    "to": "mode/fm"
   }
  ],
- "8:text": [
+ "9:text": [
   {
    "start": 77,
    "end": 80,
@@ -35,7 +35,7 @@
    "to": "mode/packet"
   }
  ],
- "37:text": [
+ "38:text": [
   {
    "start": 3,
    "end": 5,

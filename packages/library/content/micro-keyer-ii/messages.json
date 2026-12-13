@@ -179,8 +179,15 @@
       "page": 37
     },
     {
+      "type": "heading",
+      "level": 3,
+      "id": "dvk-tab",
+      "text": "DVK TAB",
+      "page": 38
+    },
+    {
       "type": "p",
-      "text": "DVK TAB microKEYER II allows recording and playing an unlimited number of messages (limited only by the capacity of the computer hard drive) - nine voice messages per bank. Banks can be managed with Rename, Add and Remove buttons. **Rename** to rename the current bank, **Add** to create a new bank, and **Remove** to delete the current bank. Bank selection is provided by **Bank** box.",
+      "text": "microKEYER II allows recording and playing an unlimited number of messages (limited only by the capacity of the computer hard drive) - nine voice messages per bank. Banks can be managed with Rename, Add and Remove buttons. **Rename** to rename the current bank, **Add** to create a new bank, and **Remove** to delete the current bank. Bank selection is provided by **Bank** box.",
       "page": 38
     },
     {

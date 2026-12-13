@@ -92,8 +92,15 @@
       "page": 32
     },
     {
+      "type": "heading",
+      "level": 4,
+      "id": "ptt-outputs",
+      "text": "PTT OUTPUTS",
+      "page": 32
+    },
+    {
       "type": "p",
-      "text": "PTT OUTPUTS microKEYER II has four PTT outputs: PTT1, PTT2, PA PTT and LNA PTT. PTT1 and PTT2 are brought out to the DB37 Radio connector. PAPTT and LNAPTT are RCA jacks for connecting to external devices.",
+      "text": "microKEYER II has four PTT outputs: PTT1, PTT2, PA PTT and LNA PTT. PTT1 and PTT2 are brought out to the DB37 Radio connector. PAPTT and LNAPTT are RCA jacks for connecting to external devices.",
       "page": 32
     },
     {

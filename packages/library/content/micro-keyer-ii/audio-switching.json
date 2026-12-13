@@ -64,8 +64,15 @@
   },
   "blocks": [
     {
+      "type": "heading",
+      "level": 3,
+      "id": "audio-switching-tab",
+      "text": "AUDIO SWITCHING TAB",
+      "page": 29
+    },
+    {
       "type": "p",
-      "text": "AUDIO SWITCHING TAB microKEYER II uses an advanced, custom USB audio subsystem which allows Router to handle all of the audio routing. Microphone and receive audio are always connected to microHAM CODEC (the microKEYER II “sound card”).",
+      "text": "microKEYER II uses an advanced, custom USB audio subsystem which allows Router to handle all of the audio routing. Microphone and receive audio are always connected to microHAM CODEC (the microKEYER II “sound card”).",
       "page": 29
     },
     {
