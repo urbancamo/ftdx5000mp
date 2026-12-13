@@ -38,6 +38,9 @@ release and sync. The history keeps them until it is rewritten.
   would need LFS enabled in the Vercel project settings.
 - `.vercelignore` keeps `docs/` out of the upload except that PDF. A new download needs a line there and in
   `sync-figures.mjs`.
+- Vercel Web Analytics counts page views (`apps/web/src/main.tsx`). `analytics.ts` removes the query string first, so search
+  terms and Ask questions are not sent. It records nothing until Analytics is enabled in the Vercel project; its script and
+  requests are on the site's own domain (`/_vercel/insights/`), which the CSP allows.
 - Run `vercel` only through `pnpm release`: a bare `vercel` uploads whatever is in the folder, including uncommitted work.
 
 ## Deployments

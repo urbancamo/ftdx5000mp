@@ -19,6 +19,7 @@
     "@ftdx5000/corpus": "workspace:*",
     "@ftdx5000/library": "workspace:*",
     "@ftdx5000/source-groupsio": "workspace:*",
+    "@vercel/analytics": "^2.0.1",
     "convex": "^1.51.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
