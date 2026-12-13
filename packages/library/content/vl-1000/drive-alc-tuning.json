@@ -1,0 +1,223 @@
+{
+  "id": "vl-1000/drive-alc-tuning",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000/drive-alc-tuning",
+    "title": "VL-1000 Operating Manual — Drive Power, ALC Alignment and Antenna Matching",
+    "container": {
+      "title": "VL-1000 Operating Manual (E08971000)",
+      "url": "/library/vl-1000"
+    }
+  },
+  "path": [
+    "Operation"
+  ],
+  "pages": [
+    12,
+    13
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/alc-meter.png": {
+      "page": 12,
+      "box": [
+        319,
+        316,
+        531,
+        362
+      ]
+    },
+    "figures/tuning.png": {
+      "page": 13,
+      "box": [
+        88,
+        653,
+        297,
+        698
+      ]
+    },
+    "figures/tuning-complete.png": {
+      "page": 13,
+      "box": [
+        333,
+        168,
+        546,
+        215
+      ]
+    },
+    "figures/tuning-error.png": {
+      "page": 13,
+      "box": [
+        333,
+        342,
+        546,
+        389
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "operation",
+      "text": "Operation",
+      "page": 12
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "drive-power-check",
+      "text": "Drive Power Check",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "If this is first-time operation, or whenever using a different exciter (transceiver), perform this procedure to check peak exciter driving power.",
+      "page": 12
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Turn the VL-1000 POWER switch on by pressing the switch in.",
+        "Make sure that the OPERATE and TUNER switches on the VL-1000 are both off.",
+        "Connect a 100-watt dummy load to the ANT 1 jack on the VL-1000, if available. If a dummy load is not available, connect an antenna which presents a 50 Ω resistive load to the ANT 1 jack. Tune your exciter to a clear frequency.",
+        "Set the transceiver to the CW mode, and preset the DRIVE or RF PWR control on the transceiver fully clockwise (maximum).",
+        "Briefly key the transmitter, while watching the display of the VL-1000. If the (indicated) exciter power is above 100 watts, turn the ATT switch ON. ***Never press the ATT switch while transmitting.***"
+      ],
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "Drive power must be at least 50 watts for accurate SWR detection, and 70 to 80 watts for optimum tuner performance. Full power output will be obtained from the VL-1000 when the drive power is between 50 and 80 watts, depending on the band in use. When the VL-1000 power amplifier section is activated, ALC voltage is fed back from the amplifier to the transmitter, to reduce power output to this level. However, much higher drive power to the amplifier will cause the protective circuitry to disable the amplifier (to avoid damage to the input circuits). Therefore, when using an exciter delivering more than 100 Watts of drive power, the input attenuator should be used. With Yaesu transceivers, only the FT-1000/D series should require the use of the attenuator, as the FT-1000/D is capable of up to 200 Watts of output power.",
+      "page": 12
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "alc-alignment",
+      "text": "ALC Alignment",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "When this amplifier is used with Yaesu transceivers such as the FT-1000MP, FT-990, or FT-920, the ALC system normally will not require alignment. However, if it appears that full power is not being achieved due to excessive ALC action, you may align your VL-1000’s ALC system to that of your transceiver via this simple procedure:",
+      "page": 12
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Connect the transceiver to the INPUT 1 jack, and select “INPUT 1” via the front panel INPUT switch.",
+        "Set the RF output power to the HIGH power condition via the front panel LOW switch.",
+        "Press and hold in the INPUT switch for ½ second; this initiates the “ALC Alignment” mode."
+      ],
+      "page": 12
+    },
+    {
+      "type": "figure",
+      "src": "figures/alc-meter.png",
+      "alt": "ALC Alignment display: PWR, PEAK and AVG bar graphs, ID, ALC with LOW and HI, TRANSMIT, 1000 W, 300 W, SWR:1.5, 7 MHz.",
+      "page": 12
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Start with the transceiver’s DRIVE or RF PWR control fully counter-clockwise, then rotate the DRIVE or RF PWR control to the fully clockwise position while transmitting.",
+        "If the power output from the amplifier (as displayed on the AVG meter) does not reach 1000W because of the effect of the VL-1000’s ALC voltage at full exciter drive, keep the transceiver’s DRIVE or RF PWR control fully clockwise, then press and hold in the DISPLAY 2 key until the power output from the amplifier reaches 1000 Watts.",
+        "If, on the other hand, the ALC voltage from the VL-1000 does not cause the exciter drive to be controlled such that the power output from the amplifier limits at 1000 Watts, do the reverse procedure from that just described. First, reduce the drive from the exciter until the VL-1000’s power output is 1000 Watts. Next, press and hold in the DISPLAY 1 key until the output power from the amplifier is just reduced from the 1000 Watt level. Now set the transceiver’s DRIVE or RF PWR control fully clockwise, and press the DISPLAY 1 key (to increase ALC voltage/decrease power output) or DISPLAY 2 key (to decrease ALC voltage/increase power output) until the power output from the amplifier reaches 1000 Watts (these tuning procedures should be as short as possible)."
+      ],
+      "page": 12
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Return the input transceiver to the receive mode.",
+        "Press the LOW switch to select LOW power operation.",
+        "Again transmit a carrier at full drive power; press the DISPLAY 1 or the DISPLAY 2 key, as needed, until the power output from the amplifier reaches 500 Watts. Now return the exciter to the receive mode.",
+        "Press and hold in the INPUT switch for ½ second to exit the ALC Alignment mode.",
+        "You can align the ALC voltage of the transceiver that is connected to the INPUT 2 jack in the same way. First select “INPUT 2” via the front panel INPUT switch, then follow the same procedure as described above."
+      ],
+      "page": 13
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "initial-antenna-matching-procedure",
+      "text": "Initial Antenna Matching Procedure",
+      "page": 13
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Briefly key the transmitter, while watching the SWR indicator in the display of the VL-1000 (SWR calculation is automatic, so no full-scale presetting is necessary).",
+        "If the SWR is above 1.5:1, activate the Antenna Tuning Unit to retune the impedance presented by the antenna system, as follows;\n① Press the TUNER switch;\n② Press the TUNE switch;\n③ Transmit a carrier from the exciter in the CW or other continuous mode. Do not attempt to perform antenna tuning by whistling into the microphone in an SSB mode, as the drive power delivered to the antenna tuner’s microprocessor will not be consistent.",
+        "During antenna tuning, a special Antenna Tuning Meter display will be observed, showing the progress of the SWR reduction as well as showing a depiction of the relative positions of the two Variable Capacitors in the antenna tuner (VC-A and VC-B)."
+      ],
+      "page": 13
+    },
+    {
+      "type": "figure",
+      "src": "figures/tuning.png",
+      "alt": "Antenna Tuning Meter display while TUNING: VC-A, VC-B, SWR 1.0 to 5.0, 14 MHz.",
+      "page": 13
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "At the completion of the tuning process, “COMPLETE” will appear on the display. Once tuning has been successfully completed, the display will shift to the Graphical SWR Meter automatically. In this mode, both the “before tuning” (THRU) and “after tuning” (A/T) SWR conditions present at the VL-1000’s current antenna jack will be shown. As you move around the band, new antenna tuning settings will be recorded on the Graphical SWR Meter, giving you a clear picture of the tuning action of the VL-1000’s automatic antenna tuner."
+      ],
+      "page": 13
+    },
+    {
+      "type": "figure",
+      "src": "figures/tuning-complete.png",
+      "alt": "Display showing COMPLETE: VC-A, VC-B, SWR 1.0 to 5.0, 14 MHz.",
+      "page": 13
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "If “COMPLETE” does not appear, it means that an excessively-high SWR exists on the coaxial line; “ERROR” will appear on the display, and either “HI SWR” or “PROTECT” will come on to assist you in knowing the exact nature of the fault. If either of these warning messages should appear on the display, check the antenna, feedline, and antenna connection."
+      ],
+      "page": 13
+    },
+    {
+      "type": "figure",
+      "src": "figures/tuning-error.png",
+      "alt": "Display showing ERROR: VC-A, VC-B, SWR 1.0 to 5.0, 14 MHz.",
+      "page": 13
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "If “COMPLETE” appears after tuning, press the OPERATE switch. The VL-1000 is now ready for operation."
+      ],
+      "page": 13
+    },
+    {
+      "type": "p",
+      "text": "*Note:* During antenna tuning, the tuning carrier is passed through the power amplifier then fed to a 20dB power attenuator circuit to minimize interference to other operators; this power reduction takes place even if the OPERATE switch is on.",
+      "page": 13
+    }
+  ],
+  "accepted": [
+    "…as short as [possible] …",
+    "…at the [completion] of the tuning…",
+    "…of the tuning [process complete will appear on the display once tuning has been successfully completed] the display will…",
+    "…the display will [shift to the graphical swr meter automatically in this mode both the before tuning thru and after] tuning a t…",
+    "missing:r"
+  ]
+}

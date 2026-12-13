@@ -1,3 +1,4 @@
+import { boardSlug, unitOf } from "@ftdx5000/library/parts";
 import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { createMemoryRouter, RouterProvider } from "react-router";
 import { LIBRARY, PUBLICATIONS, citationTitle, publicationById, shortTitle } from "@ftdx5000/library";
@@ -346,13 +347,33 @@ describe("parts", () => {
   it("link each unit's list to its circuit diagram, which exists", async () => {
     const { PARTS_LISTS } = await import("@ftdx5000/library/parts-data");
     for (const l of PARTS_LISTS) {
-      const unit = l.id.replace("technical-supplement/parts-", "");
-      expect(LIBRARY.some((s) => s.id === `technical-supplement/circuit-${unit}`), unit).toBe(true);
+      for (const kind of ["circuit", "layout"]) {
+        const id = `${l.collection}/${kind}-${boardSlug(unitOf(l))}`;
+        expect(LIBRARY.some((s) => s.id === id), id).toBe(true);
+      }
     }
     const { container } = at("/parts/enc", <PartsUnitPage />, "parts/:unit");
     await loaded(container);
     expect(screen.getByRole("link", { name: "Circuit diagram" })).toHaveAttribute("href", "/library/technical-supplement/circuit-enc");
     expect(screen.getByRole("link", { name: "Parts layout" })).toHaveAttribute("href", "/library/technical-supplement/layout-enc");
+  });
+
+  it("keep the amplifier's boards apart from the transceiver's of the same name, with their own manual", async () => {
+    const { container } = at("/parts/vl-1000-cntl/C1001", <PartPage />, "parts/:unit/:ref");
+    await loaded(container);
+    expect(container.querySelector("h1")?.textContent).toBe("C1001 capacitor");
+    expect(container.querySelector(".drawing img")?.getAttribute("src")).toMatch(/^\/library\/vl-1000-supplement\/figures\/drawing-p0\d\d\.png$/);
+    expect(screen.getByRole("button", { name: "p. 25, lot 1" })).toBeInTheDocument();
+    expect(container.querySelector(".attribution")?.textContent).toContain("VL-1000 Technical Supplement (E08979100), parts list p. 31;");
+    expect(container.querySelector(".breadcrumb")?.textContent).toContain("VL-1000 CNTL Unit");
+  });
+
+  it("list the amplifier's boards under its own name", async () => {
+    const { container } = at("/parts", <PartsPage />, "parts");
+    await loaded(container);
+    expect(screen.getByRole("heading", { name: "VL-1000 board units" })).toBeInTheDocument();
+    expect(container.querySelector('a[href="/parts/vl-1000-cntl"]')).not.toBeNull();
+    expect([...container.querySelectorAll(".attribution")].map((a) => a.textContent).join()).toContain("VL-1000 Technical Supplement");
   });
 
   it("are offered above the search results for a reference", async () => {

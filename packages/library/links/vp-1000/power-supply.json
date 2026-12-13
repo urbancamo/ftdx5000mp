@@ -1,0 +1,22 @@
+{
+ "2:text": [
+  {
+   "start": 155,
+   "end": 157,
+   "text": "AM",
+   "to": "mode/am"
+  },
+  {
+   "start": 159,
+   "end": 161,
+   "text": "FM",
+   "to": "mode/fm"
+  },
+  {
+   "start": 166,
+   "end": 170,
+   "text": "RTTY",
+   "to": "mode/rtty"
+  }
+ ]
+}

@@ -1,0 +1,306 @@
+{
+  "id": "vl-1000-supplement/alignment",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000-supplement/alignment",
+    "title": "VL-1000 Technical Supplement — Alignment",
+    "container": {
+      "title": "VL-1000 Technical Supplement (E08979100)",
+      "url": "/library/vl-1000-supplement"
+    }
+  },
+  "path": [],
+  "pages": [
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/pa-unit.png": {
+      "page": 17,
+      "box": [
+        132,
+        434,
+        556,
+        756
+      ]
+    },
+    "figures/cntl-unit.png": {
+      "page": 18,
+      "box": [
+        100,
+        466,
+        516,
+        752
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "alignment",
+      "text": "Alignment",
+      "page": 15
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "introduction",
+      "text": "Introduction",
+      "page": 15
+    },
+    {
+      "type": "p",
+      "text": "The following procedures cover adjustments that are not normally required once the amplifier has left the factory. However, if damage occurs and some parts must be replaced, realignment may be required.",
+      "page": 15
+    },
+    {
+      "type": "p",
+      "text": "If a sudden problem occurs during otherwise normal operation, it is most likely due to component failure; realignment should, therefore, not be attempted unless normal amplifier operation is thoroughly understood, the cause of the malfunction has been clearly diagnosed to involve part failure, and the faulty component has been located and replaced.",
+      "page": 15
+    },
+    {
+      "type": "p",
+      "text": "We recommend that servicing be performed by authorized Yaesu service technicians, who are experienced with the circuitry and fully equipped for repair and alignment. If a fault is suspected, contact the dealer from whom you purchased the amplifier for instructions regarding repair. Authorized Yaesu service technicians will, at the completion of the repair process, perform a complete performance check to ensure compliance with all factory specifications.",
+      "page": 15
+    },
+    {
+      "type": "p",
+      "text": "Those who undertake any of the following alignment procedures are cautioned that they are doing so at their own risk. Problems caused by unauthorized attempts at realignment are not covered by the warranty covering this product. Also, Yaesu must necessarily reserve the right to change circuits and/or alignment procedures, in the interest of improved performance, without notifying owners.",
+      "page": 15
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "required-test-equipment",
+      "text": "Required Test Equipment",
+      "page": 15
+    },
+    {
+      "type": "p",
+      "text": "The following test equipment (and thorough familiarity with its correct use) is necessary for complete realignment. Correction of problems caused by misalignment resulting from unauthorized adjustments and/or made with improper test equipment is not covered by our warranty. Although most alignment procedures documented below do not require all of the listed test equipment at any one time, the interaction of some adjustments may require that more complex procedures must be accomplished later. Do not attempt to perform only a single step unless it clearly is isolated electrically from all other steps. It is better to have all test equipment ready from the beginning, and follow all of the steps in a section in the order they are presented.",
+      "page": 15
+    },
+    {
+      "type": "p",
+      "text": "The following test equipment is required:",
+      "page": 15
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "VP-1000 Matching Power Supply",
+        "FT-920 or other 100W transceiver",
+        "DC Ammeter",
+        "Control Cables",
+        "ALC (RCA-RCA) Cable",
+        "In-line Wattmeter (50 Ω, 2 kW)\n(Connect between Antenna Jack 1 and 50 Ω Dummy Load)",
+        "50 Ω Dummy Load (2 kW)\n(Connect to In-Line Wattmeter)",
+        "75 Ω Dummy Load (2 kW)\n(Connect to Antenna Jack 2)"
+      ],
+      "page": 15
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "preparation-precautions",
+      "text": "Preparation & Precautions",
+      "page": 15
+    },
+    {
+      "type": "p",
+      "text": "A 50 Ω Dummy Load and the in-line Wattmeter must be connected to Antenna Jack 1 during most all procedures (except for the *Reverse ALC Adjustment* procedure, which utilizes a 75 Ω Dummy Load, which can be connected to Antenna Jack 2). Correct alignment is not possible using an antenna. Except where specified otherwise, the exciting transceiver should be set to 14.2500 MHz, FM or (key-down) CW mode, and the VL-1000 controls should be preset as indicated:",
+      "page": 15
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**OPERATE** and **REMOTE** switches: both **ON**.",
+        "**DIM**, **LOW**, **ATT**, and **TUNER**: all **OFF**.",
+        "**DISPLAY SELECT**: **MULTI-METER 1**."
+      ],
+      "page": 15
+    },
+    {
+      "type": "p",
+      "text": "Read each step to determine if the same test equipment used in the previous step will be required. If not, remove the test equipment (except the Dummy Load and Wattmeter) before proceeding.",
+      "page": 16
+    },
+    {
+      "type": "p",
+      "text": "The in-line Wattmeter is not used for any specific alignment procedure. However, it is extremely useful for the purpose of verifying proper signal flow from the rear panel antenna jacks.",
+      "page": 16
+    },
+    {
+      "type": "p",
+      "text": "Correct alignment requires that the ambient temperature of the VL-1000, the exciter, and the test equipment all be the same, and that this temperature should be between 20° and 30° C (68° ~ 86° F). If any equipment is brought into the shop from an environment that is hotter or colder than this temperature range, it should be allowed time for thermal equalization before alignment is begun.",
+      "page": 16
+    },
+    {
+      "type": "p",
+      "text": "Amplifier alignment must only be performed with all circuit boards firmly in place. All voltages shown in alignment procedures are nominal (±10% tolerance).",
+      "page": 16
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "pa-unit-idling-current",
+      "text": "PA Unit Idling Current",
+      "page": 16
+    },
+    {
+      "type": "p",
+      "text": "The adjustment of the PA Idling Current must be performed twice, as there are two identical 500W PA Units in the VL-1000. When performing alignment steps, be certain that you confine your work to one PA Unit at a time.",
+      "page": 16
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "With the transceiver, power supply, and amplifier all turned off, connect all interconnection cables required for normal operation. Connect the DC Ammeter in the +48-Volt line between the VL-1000 and VP-1000.",
+        "With the front panel of the VL-1000 facing toward you, align the PA Unit on the left side of the amplifier (immediately behind the left fan) first; after completing this alignment, repeat the process on the right PA Unit, as instructed below.",
+        "Disconnect the wires connected to J5001 and J5007 of the right PA Unit, and move them safely out of the way.",
+        "Turn on the power supply, amplifier, and transceiver. Preset VR5001, VR5002, VR5003 and VR5004 on the left PA Unit fully counterclockwise. Key the transmitter in the SSB mode (with zero drive power), and adjust VR5003 for 210 mA, VR5004 for 400 mA,VR5001 for 610 mA, and VR5002 for 800 mA on the DC Ammeter. Try to make these adjustments in order, and as quickly as possible. When done, turn off the power supply, amplifier, and transceiver.",
+        "Now remove both +48V wires (one each from J5001 and J5007) from the left PA Unit.",
+        "The next steps will be performed on the right PA Unit.",
+        "Connect both +48V wires (one each to J5001 and J5007) on the right PA Unit. Turn on the power supply, amplifier, and transceiver. Preset VR5001, VR5002, VR5003 and VR5004 on the right PA Unit fully counterclockwise. Key the transmitter in the SSB mode (with zero drive power), and adjust VR5003 for 210 mA, VR5004 for 400 mA,VR5001 for 610 mA, and VR5002 for 800 mA on the DC Ammeter. Try to make these adjustments in order, and as quickly as possible.",
+        "Now connect both +48V wires (one each to J5001 and J5007) on the left PA Unit. All +48V wires should now be connected on both PA Units."
+      ],
+      "page": 16
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "forward-alc-adjustment-high-power",
+      "text": "Forward ALC Adjustment (High Power)",
+      "page": 17
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Tune the transceiver to 14.050 MHz, FM mode, and set the **DRIVE** or **RF PWR** control fully clockwise.",
+        "Press and hold in the **INPUT** switch on the front panel of the VL-1000 for ½ second. This initiates the “ALC Alignment” mode.",
+        "Start with the transceiver’s **DRIVE** or **RF PWR** control fully counter-clockwise, then rotate the **DRIVE** or **RF PWR** control to the fully clockwise position while transmitting.",
+        "If the power output from the amplifier (as displayed on the **AVG PWR** meter) does not reach 1000 W because of the effect of the VL-1000’s ALC voltage at full excited drive, keep the transceiver’s **DRIVE** or **RF PWR** control fully clockwise, then press and hold in the **DISPLAY 2** key until the power output from the amplifier reaches 1000 Watts.",
+        "If, on the other hand, the ALC voltage from the VL-1000 does not cause the exciter drive to be controlled such that the power output from the amplifier limits at 1000 Watts, reduce the setting of the **DRIVE** or **RF PWR** control to that the output power is 1000 Watts. Now press and hold in the **DISPLAY 2** key until you observe the amplifier output *just begin* to fall below 1000 Watts. At this point, advance the **DRIVE** or **RF PWR** control fully clockwise, and press/hold in the **DISPLAY 1** or **DISPLAY 2** key so as to achieve 1000 Watts of power output.",
+        "If the above adjustments are not successful, it is possible that the Forward ALC potentiometer, VR1001, is maladjusted. While transmitting, slowly rotate VR1001 in the direction that provides improved output control (either more or less ALC voltage, as observed on the transceiver’s ALC meter). When 1000 Watts of output power are obtained, the FT-920 transceiver’s ALC meter should have six bars illuminated. Other transceivers should show mid-scale indication on their ALC meter."
+      ],
+      "page": 17
+    },
+    {
+      "type": "figure",
+      "src": "figures/pa-unit.png",
+      "alt": "PA Unit Alignment Points: VR5003: Idling Current (610 mA), VR5004: Idling Current (800 mA), VR5001: Idling Current (610 mA), VR5002: Idling Current (800 mA), J5001: Remove this wire when adjusting the other PA Unit, J5007: Remove this wire when adjusting the other PA Unit.",
+      "page": 17
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Unkey the transmitter when adjustment is successful. Now press and hold in the **INPUT** switch on the VL-1000 front panel for ½ second to exit the ALC alignment mode.",
+        "If your VL-1000 is after prod. lot 002, key the transmitter with the **DRIVE** or **RF PWR** control fully clockwise, adjust VR2001 for 1000 Watts on the **AVG PWR** meter."
+      ],
+      "page": 18
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "forward-alc-adjustment-low-power",
+      "text": "Forward ALC Adjustment (Low Power)",
+      "page": 18
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "The transceiver should be left at 50.100 MHz in the FM mode, with the transceiver’s **DRIVE** or **RF PWR** control fully clockwise.",
+        "Press the **LOW** switch on the front panel of the VL-1000. Now press and hold in the **INPUT** switch for ½ second so as to enter the “ALC Alignment” mode once again.",
+        "Key the transmitter, and press the **DISPLAY 1** (to increase the power) or the **DISPLAY 2** key (to decrease the power) so as to achieve 500 Watts output power as displayed on the **AVG PWR** meter.",
+        "Return the transceiver to the receive mode. Press and hold in the **INPUT** switch for ½ second to exit the ALC Alignment mode."
+      ],
+      "page": 18
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "reverse-alc-adjustment",
+      "text": "Reverse ALC Adjustment",
+      "page": 18
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Press the **ANT** switch on the front panel to select **ANTENNA 2** (to which the 75 Ω dummy load is connected).",
+        "With the transceiver still set to 50.100 MHz in the FM mode, set the **DRIVE** or **RF PWR** control of the transceiver fully clockwise. If necessary, press the **LOW** switch to select *high power* operation.",
+        "Press and hold in the **INPUT** switch for ½ second to enter the “ALC Alignment” mode."
+      ],
+      "page": 18
+    },
+    {
+      "type": "figure",
+      "src": "figures/cntl-unit.png",
+      "alt": "CNTL Unit Alignment Points: VR1001: Forward ALC (High Power) (PO=1000 W on AVG PWR meter), VR1002: Reverse ALC (Slight power turn-down into 75Ω dummy load).",
+      "page": 18
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Key the transmitter, and adjust VR1002 such that the power output (as indicated on the **AVG PWR** meter) just begins to fall below 1000 Watts of power output. You may also watch the exciter’s ALC meter, and adjust VR1002 to the point where the ALC meter just begins to deflect beyond the point set in the “Forward ALC” section. This sets the threshold for SWR protection at 1.5:1 SWR.",
+        "Unkey the transmitter, and press and hold in the **INPUT** switch for ½ second to exit the ALC Alignment mode."
+      ],
+      "page": 19
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "antenna-tuner-variable-capacitor-alignment",
+      "text": "Antenna Tuner Variable Capacitor Alignment",
+      "page": 19
+    },
+    {
+      "type": "p",
+      "text": "If a new Antenna Tuner Unit must be installed, or if the tuning capacitors and/or motors must be replaced, the position of the capacitors on the motor shafts must be aligned. The procedure is automated, and follows this simple procedure. Start with the VL-1000 turned off.",
+      "page": 19
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Loosen the two screws affixing each variable capacitor to the motor shafts. Be sure that both variable capacitors rotate freely on the shaft.",
+        "With the amplifier off, press and hold in the **OPERATE** and **DIM** switches; while holding them in, turn the VL-1000 power on. Release the switches; the motors will rotate to a “Reset” position.",
+        "Only one screw on each motor shaft coupling will be easily accessible at this point; tighten these screws snugly.",
+        "With the **TUNER** switch set to *on*, switch the amplifier to the 10 MHz band by pressing the “10 MHz” band key on the transceiver.",
+        "The motors will now rotate approximately 90 degrees, allowing access to the remaining two shaft coupling screws (one on each shaft). Tighten these screws snugly. Capacitor alignment is now complete."
+      ],
+      "page": 19
+    }
+  ],
+  "accepted": [
+    "invented:not",
+    "invented:most",
+    "invented:by",
+    "invented:covered",
+    "invented:warranty",
+    "invented:our",
+    "invented:although",
+    "…test equipment is [not covered by our warranty although most alignment] procedures documented below…",
+    "…watts of output [power are obtained the ft920 transceiver's alc meter should have six bars illuminated other transceivers should show midscale indication on their alc meter] …",
+    "…affixing each variable [capacitor] to the motor…",
+    "missing:ment"
+  ]
+}

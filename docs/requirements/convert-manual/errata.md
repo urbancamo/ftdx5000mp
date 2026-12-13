@@ -66,3 +66,15 @@ publishing a note.
 | 44 | Audio levels, step 28 | “for and all modes” | for all modes |
 | 48 | Dimensions | “W 2325mm (9.125")” | 232 mm |
 | 55 | Appendix D | “Cables are Bridges are” | Cables and Bridges |
+
+## VL-1000 manual, VP-1000 sheet and VL-1000 Technical Supplement
+
+| Publication, printed page | Section / block | As printed | Probably meant |
+|---|---|---|---|
+| VL-1000, 7 | Front panel | “Grapfical” | Graphical |
+| VL-1000, 10 | Band changes | “50 Watts of less” | 50 Watts or less |
+| VL-1000, 16 | Specifications | “without nortice or oblogation” | notice or obligation |
+| VP-1000, p. 2 | Installation | “Circut Breaker” | Circuit Breaker |
+| Supplement, p. 15 | Alignment, preparation | “during most all procedures” | during almost all procedures |
+| Supplement, p. 17 | Forward ALC adjustment | “control to that the output power is 1000 Watts” | so that |
+| Supplement, pp. 16–17 | PA Unit idling current | The procedure sets VR5003 to 210 mA and VR5004 to 400 mA; the drawing “PA Unit Alignment Points” labels them 610 mA and 800 mA (the same as VR5001 and VR5002) | unclear: the meter reads the running total, so the procedure's 210, 400, 610, 800 mA may be the steps and the drawing wrong. Check with Yaesu or a bench before relying on either |

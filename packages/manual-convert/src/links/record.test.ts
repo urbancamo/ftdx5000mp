@@ -389,3 +389,14 @@ describe.each(['micro-keyer-ii', 'micro-keyer-iii'])('links in the %s manual', (
     expect(found).toEqual([...shared, ...more].sort());
   });
 });
+
+describe('the VL-1000 amplifier’s publications', () => {
+  const own = Object.entries(build.sections)
+    .filter(([id]) => /^(vl-1000|vp-1000|vl-1000-supplement)\//.test(id))
+    .flatMap(([id, links]) => Object.values(links).flat().filter((s) => !s.href).map((s) => ({ id, ...s })));
+
+  it('link only the operating modes, and the one mention of the transceiver’s antenna tuner', () => {
+    expect([...new Set(own.filter((s) => !s.to.startsWith('mode/')).map((s) => `${s.id} ${s.text} ${s.to}`))])
+      .toEqual(['vl-1000/band-changes antenna tuner feature/antenna-tuner']);
+  });
+});

@@ -8,6 +8,8 @@ export interface FigureSource {
   dpi?: number;
   /** Black on white: kept in sixteen shades of grey. */
   gray?: boolean;
+  /** Boxes painted white after cutting: body text that the figure's box cannot go round. In PDF points, as `box`. */
+  blank?: [number, number, number, number][];
 }
 
 /**

@@ -1,0 +1,132 @@
+{
+  "id": "vl-1000-supplement/exploded-view-vp-1000",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000-supplement/exploded-view-vp-1000",
+    "title": "VL-1000 Technical Supplement — VP-1000 Exploded View",
+    "container": {
+      "title": "VL-1000 Technical Supplement (E08979100)",
+      "url": "/library/vl-1000-supplement"
+    }
+  },
+  "path": [
+    "Mechanical Drawings"
+  ],
+  "pages": [
+    11,
+    12,
+    13,
+    14
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p011.png": {
+      "page": 11,
+      "box": [
+        30,
+        66,
+        1180,
+        750
+      ],
+      "dpi": 300,
+      "gray": true
+    },
+    "figures/drawing-p012.png": {
+      "page": 12,
+      "box": [
+        100,
+        100,
+        1186,
+        795
+      ],
+      "dpi": 300,
+      "gray": true
+    },
+    "figures/drawing-p013.png": {
+      "page": 13,
+      "box": [
+        40,
+        68,
+        600,
+        745
+      ],
+      "dpi": 300,
+      "gray": true
+    },
+    "figures/drawing-p014.png": {
+      "page": 14,
+      "box": [
+        20,
+        66,
+        580,
+        740
+      ],
+      "dpi": 300,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vp-1000-exploded-view-miscellaneous-parts",
+      "text": "VP-1000 Exploded View & Miscellaneous Parts",
+      "page": 11,
+      "transcribed": true
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p011.png",
+      "alt": "VL-1000 Technical Supplement drawing: VP-1000 Exploded View & Miscellaneous Parts",
+      "page": 11
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p012.png",
+      "alt": "VL-1000 Technical Supplement drawing: VP-1000 Exploded View & Miscellaneous Parts",
+      "page": 12
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "pcb1-unit",
+      "text": "PCB1-Unit",
+      "page": 13,
+      "transcribed": true
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p013.png",
+      "alt": "VL-1000 Technical Supplement drawing: VP-1000 Exploded View & Miscellaneous Parts, PCB1-Unit",
+      "page": 13
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vp-1000-exploded-view-miscellaneous",
+      "text": "VP-1000 Exploded View & Miscellaneous",
+      "page": 14,
+      "transcribed": true
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "pcb2-unit",
+      "text": "PCB2-Unit",
+      "page": 14,
+      "transcribed": true
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p014.png",
+      "alt": "VL-1000 Technical Supplement drawing: VP-1000 Exploded View & Miscellaneous, PCB2-Unit",
+      "page": 14
+    }
+  ]
+}

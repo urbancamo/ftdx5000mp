@@ -20,6 +20,9 @@ All PDFs and images in `docs/assets/` are stored with Git LFS.
 | `dmu2000` | DMU-2000 Data Management Unit Operating Manual | Vertex Standard Co., Ltd. | EAE96X105 | © 2010 | 56 | [`DMU-2000_USA_EXP_OM_ENG_EAE96X105.pdf`](assets/DMU-2000_USA_EXP_OM_ENG_EAE96X105.pdf) |
 | `mk3` | micro KEYER III manual | microHAM | Version 1.2 | © 2025 | 69 | [`MK3_English_Manual.pdf`](assets/MK3_English_Manual.pdf) |
 | `mk2` | microKEYER II manual | microHAM | Version 8.0 | © 2016 (1 March 2016) | 55 | [`MK2_English_Manual.pdf`](assets/MK2_English_Manual.pdf) |
+| `vl1000` | VL-1000 Linear Amplifier Operating Manual | Yaesu Musen Co., Ltd. | E08971000 (9708B-0K) | © 1997 | 18 | [`vl1000um.pdf`](assets/vl1000um.pdf) |
+| `vp1000` | VP-1000 AC Power Supply instruction sheet | Vertex Standard Co., Ltd. | E09101002 | none printed (file date 2006) | 2 (A3) | [`vp1000um.pdf`](assets/vp1000um.pdf) |
+| `vl1000sm` | VL-1000 Technical Supplement (service manual, includes VP-1000) | Vertex Standard Co., Ltd. | E08979100 | © 2004 | 132 | [`vl1000_vp1000sm.pdf`](assets/vl1000_vp1000sm.pdf) |
 | `brochure` | FTDX5000 Series brochure (“The Answer …”) | Yaesu / Vertex Standard Co., Ltd. | — | 2010 (file date) | 16 | [`FTDX5000 Brochure.pdf`](assets/FTDX5000%20Brochure.pdf) |
 | `photo-front` | FTDX5000 with SM-5000, front view (photograph) | Unknown, probably a Yaesu press image | — | 2009-12-03 (EXIF) | — | [`FTDX5000Front_Detail2.JPG`](assets/FTDX5000Front_Detail2.JPG) |
 
@@ -100,6 +103,31 @@ front-panel explorer (`apps/web/public/images/ftdx5000-front-*.jpg`, cropped and
 FTDX5000 with the SM-5000 on top. EXIF: Nikon D3, 2009-12-03, edited in Photoshop 7.0; no artist or copyright field.
 **Provenance still to confirm** (likely a Yaesu press image); the caption says so.
 Attribution: *believed to be a Yaesu product photograph (unconfirmed).*
+
+**`vl1000` — VL-1000 Linear Amplifier manual.** *Status: in use.* The solid-state 1 kW linear amplifier
+with its built-in antenna tuner. Text layer present (~6,000 words). PDF page 1 is the cover and PDF page N is printed
+page N − 1. Back cover: “Copyright 1997 Yaesu Musen Co., Ltd. All rights reserved. No portion of this manual may be
+reproduced without the permission of Yaesu Musen Co., Ltd.” Published, with the PDF offered for download, by the
+owner's decision (2026-12-13).
+Attribution: *Yaesu Musen Co., Ltd., VL-1000 Operating Manual (E08971000), p. N.*
+
+**`vp1000` — VP-1000 AC Power Supply sheet.** *Status: in use.* The VL-1000's power supply: specifications,
+supplied cables, installation, AC connections and circuit diagram, on two A3 pages (PDF pages are cited). Text layer
+present (~700 words). **The PDF is marked as not allowing copying** (`pdfinfo`: `copy:no`). It prints no copyright
+line, only Vertex Standard's addresses. Published, with the PDF offered for download, by the owner's decision
+(2026-12-13).
+Attribution: *Vertex Standard Co., Ltd., VP-1000 AC Power Supply (E09101002), p. N.*
+
+**`vl1000sm` — VL-1000 Technical Supplement.** *Status: in use.* The service manual for the VL-1000 and
+VP-1000: introduction, specifications, chip components, exploded views, alignment, block and interconnection diagrams,
+and per unit its circuit diagram, parts layout and parts list. Its page labels restart per chapter (“3–1”, “5A-9”), so
+PDF pages are cited. Text layer on pages 1–114 only; **pages 115–131 (the VP-1000 power supply units PB1 and PB2) are
+scans**, and the parts lists on pages 96, 98, 108 and 113 (ANT-SW, Connector, Jack and Filter units) are drawn as
+outlines with no text: all of these are shown as drawings, their rows not transcribed. Printed: “Copyright 2004 VERTEX STANDARD CO., LTD. All
+rights reserved. No portion of this manual may be reproduced without the permission of VERTEX STANDARD CO., LTD.” The
+PDF is marked as not allowing changes. Published, with the PDF offered for download, by the owner's decision
+(2026-12-13).
+Attribution: *Vertex Standard Co., Ltd., VL-1000 Technical Supplement (E08979100), p. N.*
 
 ## Online sources
 

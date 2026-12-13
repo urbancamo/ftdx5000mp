@@ -1,0 +1,196 @@
+{
+  "id": "vl-1000-supplement/layout-tuner",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000-supplement/layout-tuner",
+    "title": "VL-1000 Technical Supplement — Tuner Unit Parts Layout",
+    "container": {
+      "title": "VL-1000 Technical Supplement (E08979100)",
+      "url": "/library/vl-1000-supplement"
+    }
+  },
+  "path": [
+    "Parts Layouts"
+  ],
+  "pages": [
+    39,
+    40,
+    43,
+    44,
+    45,
+    46
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p039.png": {
+      "page": 39,
+      "box": [
+        171,
+        57,
+        1053,
+        752
+      ],
+      "blank": [
+        [
+          157.3659,
+          69.77,
+          206.5579,
+          87.896
+        ]
+      ],
+      "dpi": 220
+    },
+    "figures/drawing-p040.png": {
+      "page": 40,
+      "box": [
+        174,
+        79,
+        1022,
+        739
+      ],
+      "dpi": 220
+    },
+    "figures/drawing-p043.png": {
+      "page": 43,
+      "box": [
+        170,
+        57,
+        1053,
+        752
+      ],
+      "blank": [
+        [
+          157.3659,
+          69.77,
+          206.5579,
+          87.896
+        ]
+      ],
+      "dpi": 220
+    },
+    "figures/drawing-p044.png": {
+      "page": 44,
+      "box": [
+        172,
+        75,
+        1021,
+        739
+      ],
+      "dpi": 220
+    },
+    "figures/drawing-p045.png": {
+      "page": 45,
+      "box": [
+        169,
+        57,
+        1053,
+        752
+      ],
+      "blank": [
+        [
+          157.3659,
+          69.77,
+          206.5579,
+          87.896
+        ]
+      ],
+      "dpi": 220
+    },
+    "figures/drawing-p046.png": {
+      "page": 46,
+      "box": [
+        171,
+        75,
+        1023,
+        739
+      ],
+      "dpi": 220
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "tuner-unit",
+      "text": "Tuner Unit",
+      "page": 39
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout",
+      "text": "Parts Layout",
+      "page": 39
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p039.png",
+      "alt": "VL-1000 Technical Supplement drawing: Tuner Unit, Parts Layout",
+      "page": 39
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p040.png",
+      "alt": "VL-1000 Technical Supplement drawing: Tuner Unit, Parts Layout",
+      "page": 40
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "tuner-unit-lot-4",
+      "text": "Tuner Unit (Lot. 4~)",
+      "page": 43
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-2",
+      "text": "Parts Layout",
+      "page": 43
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p043.png",
+      "alt": "VL-1000 Technical Supplement drawing: Tuner Unit (Lot. 4~), Parts Layout",
+      "page": 43
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p044.png",
+      "alt": "VL-1000 Technical Supplement drawing: Tuner Unit (Lot. 4~), Parts Layout",
+      "page": 44
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "tuner-unit-lot-7",
+      "text": "Tuner Unit (Lot. 7~)",
+      "page": 45
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-3",
+      "text": "Parts Layout",
+      "page": 45
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p045.png",
+      "alt": "VL-1000 Technical Supplement drawing: Tuner Unit (Lot. 7~), Parts Layout",
+      "page": 45
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p046.png",
+      "alt": "VL-1000 Technical Supplement drawing: Tuner Unit (Lot. 7~), Parts Layout",
+      "page": 46
+    }
+  ]
+}

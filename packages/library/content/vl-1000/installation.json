@@ -1,0 +1,285 @@
+{
+  "id": "vl-1000/installation",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000/installation",
+    "title": "VL-1000 Operating Manual — Installation",
+    "container": {
+      "title": "VL-1000 Operating Manual (E08971000)",
+      "url": "/library/vl-1000"
+    }
+  },
+  "path": [
+    "Installation"
+  ],
+  "pages": [
+    2,
+    3,
+    4
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/ac-plugs.png": {
+      "page": 2,
+      "box": [
+        56,
+        684,
+        312,
+        788
+      ]
+    },
+    "figures/ac-cable.png": {
+      "page": 2,
+      "box": [
+        340,
+        652,
+        496,
+        790
+      ]
+    },
+    "figures/ft-920.png": {
+      "page": 3,
+      "box": [
+        82,
+        192,
+        548,
+        461
+      ],
+      "blank": [
+        [
+          82,
+          192,
+          300,
+          216
+        ]
+      ]
+    },
+    "figures/ft-1000mp.png": {
+      "page": 3,
+      "box": [
+        72,
+        492,
+        492,
+        784
+      ]
+    },
+    "figures/ptt-cable.png": {
+      "page": 4,
+      "box": [
+        330,
+        376,
+        516,
+        468
+      ]
+    },
+    "figures/remote-cable.png": {
+      "page": 4,
+      "box": [
+        330,
+        658,
+        516,
+        752
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "installation",
+      "text": "Installation",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "The proper, safe installation of the VL-1000 is not difficult to accomplish, using the guidelines to follow.",
+      "page": 2
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "Caution!",
+      "text": "Lethal AC and RF voltages are present within the cabinets of the VL-1000 Linear Amplifier and VP-1000 Power Supply. Use extreme caution when opening the cabinet(s) to perform any alignment or adjustment steps, and take particular care to inspect interconnection cables frequently to ensure that they are in good condition.\nIt is assumed that you possess technical knowledge and experience consistent with your possession of an amateur radio license; this knowledge and experience are important tools which will aid in the successful installation of this apparatus. Should you have any questions about the safe installation of this equipment, consult your Yaesu dealer or seek the assistance of a professional installer.",
+      "page": 2
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "ac-power-connections-using-vp-1000-power-supply",
+      "text": "AC Power Connections (using VP-1000 Power Supply)",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "The VL-1000 is usually operated from 220 Volt (nominal) AC power. With 220 Volt input to the VP-1000 Power Supply, full (1000 W) power output will be obtained from the VL-1000, while 117 Volt input to the VP-1000 is possible at the 500 Watt power output level.",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "The advanced switching-regulator power supply used in the matching VP-1000 Power Supply does not require any transformer rewiring, nor any changing of a switch position; the power supply will operate from either 220 or 117 Volt line voltages without configuration changes.",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "However, the AC power cable/plug configuration will be somewhat different, depending on the country in which you purchased your amplifier. In some countries, the VP-1000 is shipped with the standard 220 Volt connector appropriate for your location. In those areas where there are multiple 220 Volt connectors in common use, the VP-1000 is shipped without the power connector; one may be obtained at a local hardware or electrical supply store.",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "Pictorial diagrams of the common 220 and 117 Volt AC connectors in use are shown below. When wiring your own connector, be absolutely certain to observe the proper polarity on the pin connections. Consult with an electrician if you have any doubts about your wiring!",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "Be sure that your house wiring is capable of sufficient current capacity on the 220 Volt circuit to be used, especially if this circuit is shared with household appliances. It always is preferable to operate the VL-1000 from a dedicated 220 Volt circuit with its own circuit breaker.",
+      "page": 2
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "transceiver-or-exciter-interconnections",
+      "text": "Transceiver or Exciter Interconnections",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "The interface wiring to the transceiver or transmitter which drives the VL-1000 consists of:",
+      "page": 2
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "(A) A 50 Ω coaxial cable for carrying RF drive power from each exciter to the amplifier;",
+        "(B) A 2-conductor transmit/receive control cable which provides a closure to ground signal from the transceiver to the amplifier during transmission;",
+        "(C) A (supplied) 2-conductor ALC (Automatic Level Control) line, used to limit the drive level from the exciter to the amplifier; and",
+        "(D) When using a compatible Yaesu transceiver, a BAND DATA cable may be connected which provides automatic band change and T/R control (thus eliminating the need for cable (B) above), and +48 V DC supply voltage On/Off control (if the REMOTE switch on the rear panel of the VL-1000 is set to the ON position)."
+      ],
+      "page": 2
+    },
+    {
+      "type": "figure",
+      "src": "figures/ac-plugs.png",
+      "alt": "Pin colours of the AC plugs, viewed from plug prong side. USA Plug: Green, White, Black. UK Plug: Green/Yellow, Light Blue, Brown. European Plug: Green/Yellow, Brown, Light Blue. Australian Plug: Light Blue, Brown, Green/Yellow.",
+      "page": 2
+    },
+    {
+      "type": "figure",
+      "src": "figures/ac-cable.png",
+      "alt": "VP-1000 AC Cable wiring. U.S.A version: AC (neutral) White, AC (hot) Black, Ground Green. European version: AC (neutral) Light Blue, AC (hot) Brown, Ground Green/Yellow.",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "Typical installation diagrams are shown below. When two exciters are utilized, be certain that all the cables from exciter #1 are connected to the INPUT 1/PTT 1/ALC 1 jacks, and that all cables from exciter #2 are connected to the INPUT 2/PTT 2/ALC 2 jacks. When using a BAND DATA cable for interconnection, you do not need the PTT cable for the corresponding exciter, as the T/R control signal will be made via the BAND DATA cable.",
+      "page": 3
+    },
+    {
+      "type": "figure",
+      "src": "figures/ft-920.png",
+      "alt": "FT-920/VL-1000 installation diagram. FT-920 rear panel: ANTENNA “A”, DC 13.8V, BAND DATA, GND, PTT, EXT ALC. VL-1000 rear panel: ANT 1, ANT 2, ANT 3 to HF Dipole Antenna, HF Beam Antenna and 6m Yagi Antenna, INPUT 1, BAND DATA 1, BAND-DATA 2, ALC 1, GND, DC 48V IN, CONTROL. BAND DATA CABLE (T9101487A), CONTROL CABLE (T9101491), ALC CABLE (T9101296).",
+      "page": 3
+    },
+    {
+      "type": "figure",
+      "src": "figures/ft-1000mp.png",
+      "alt": "FT-1000MP/FT-650/VL-1000 installation diagram. FT-650: ANT, AC, GND. FT-1000MP: ANT A, ANT B, REMOTE, STBY, EXT ALC, BAND DATA, AC, GND. VL-1000: ANT 1, ANT 2, ANT 3 to HF Dipole Antenna, HF Beam Antenna and 6m Yagi Antenna, INPUT 1, INPUT 2, BAND-DATA 1, BAND-DATA 2, PTT 2, ALC 1, ALC 2, GND, DC 48V IN, CONTROL. BAND DATA CABLE (T9101487A), ALC CABLE (T9101296), CONTROL CABLE (As shown next page for detail).",
+      "page": 3
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "antenna-connections",
+      "text": "Antenna Connections",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "As many as four HF or 50 MHz antennas may be connected to the rear panel Antenna jacks, labeled ANT 1 ~ ANT 4. The antenna to be used on a particular band will be memorized once you make the selection manually via the front panel ANT switch. See the “Operation” section of this manual for more details.",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "alc-connections",
+      "text": "ALC Connections",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "The VL-1000 provides negative-going ALC, which provides a negative voltage to the exciter which begins to appear when sufficient drive power from the exciter is being received; the voltage becomes of greater (negative) magnitude if the drive is increased, so as to prevent overdrive of the amplifier. The voltage range provided from the VL-1000 is 0 to -10 Volts DC, and this is compatible with all Yaesu transceivers as well as many exciters of other manufacture. At 1000 Watts of output power, the typical voltage generated for use with Yaesu transceivers is about -4 V DC.",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "The ALC cable must be connected between the transceiver and VL-1000 to prevent overdrive of the amplifier, and especially to facilitate the proper operation of the protection circuitry if sudden antenna system problems should cause the SWR to rise to dangerous levels.",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "ptt-connections",
+      "text": "PTT Connections",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "These jacks, labeled PTT 1 and PTT 2, accept T/R control signals from your exciter. Grounding the center pin of one of these PTT jacks will cause the amplifier to be placed in the “Transmit” mode.",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "These jacks utilize a positive voltage (+5V DC) at very low current (10 mA maximum), so they are compatible with most open-collector NPN transistor amplifier control circuits in modern transceivers. Mechanical relays may also be used, so long as they are “floating” contacts that do not apply a voltage to the VL-1000’s PTT jacks. On Yaesu transceivers, use either the transistor or relay (Normally Open) connections labeled TX GND on the rear panel of the transceiver; do not, however, use the transceiver’s PTT jack, as it was designed for PTT input (via a footswitch, etc.), not for amplifier control.",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "automatic-amplifier-tune-up",
+      "text": "Automatic Amplifier Tune-Up",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "If you connect the supplied control cable between the transceiver’s PTT or REMOTE jack and the VL-1000’s BAND-DATA 2 jack, the transceiver will automatically transmit when you press the amplifier’s front panel F SET key (make sure that the MODE switch of the transceiver is set to CW, RTTY, or some other continuous mode, and set the DRIVE or RF PWR control fully clockwise, if you want to perform antenna tuning). To accomplish this function, pin 11 of the BAND-DATA 2 jack closes the transceiver’s PTT or REMOTE jack to ground, thus placing the transceiver in the transmit condition.",
+      "page": 4
+    },
+    {
+      "type": "figure",
+      "src": "figures/ptt-cable.png",
+      "alt": "Cable from PTT or REMOTE to BAND-DATA 2: Ground to Pin 9, Tip to Pin 11.",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "automatic-amplifier-tune-up-using-ft-1000mp-transceiver",
+      "text": "Automatic Amplifier Tune-Up using FT-1000MP Transceiver",
+      "page": 4
+    },
+    {
+      "type": "p",
+      "text": "When using the VL-1000 in conjunction with the FT-1000MP transceiver, the front panel F SET key may be used to initiate an automatic tuning procedure for the amplifier. In order to accomplish this, Menu Item 7-9 on the FT-1000MP must be set to “KEYER ” (which is its default value), and a control cable must be connected between the FT-1000MP’s REMOTE jack and the VL-1000’s BAND-DATA 2 jack. The required wiring for this cable is shown below.",
+      "page": 4
+    },
+    {
+      "type": "figure",
+      "src": "figures/remote-cable.png",
+      "alt": "Cable from REMOTE to BAND-DATA 2: Ground to Pin 9, Tip to Pin 10.",
+      "page": 4
+    }
+  ],
+  "accepted": [
+    "invented:transceiver",
+    "…a compatible yaesu [transceiver a band data cable may be connected which provides automatic band change and t r control thus eliminating the need for cable b above and 48 v dc supply voltage on off control if the remote switch on the rear panel of the vl1000 is set to the on position] …",
+    "… [typical installation diagrams are shown below when two exciters are utilized be certain that all the cables from exciter 1 are connected] to the input…",
+    "missing:transvp1000",
+    "missing:ceiver"
+  ]
+}

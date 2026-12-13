@@ -1,0 +1,166 @@
+{
+  "id": "vl-1000-supplement/parts-list-psu-pb2",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000-supplement/parts-list-psu-pb2",
+    "title": "VL-1000 Technical Supplement — Power Supply Unit PB2 Parts List",
+    "container": {
+      "title": "VL-1000 Technical Supplement (E08979100)",
+      "url": "/library/vl-1000-supplement"
+    }
+  },
+  "path": [
+    "Parts Lists"
+  ],
+  "pages": [
+    125,
+    126,
+    127,
+    128,
+    129
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p125.png": {
+      "page": 125,
+      "box": [
+        6,
+        9,
+        590,
+        778
+      ],
+      "dpi": 200,
+      "gray": true
+    },
+    "figures/drawing-p126.png": {
+      "page": 126,
+      "box": [
+        25,
+        28,
+        607,
+        780
+      ],
+      "dpi": 200,
+      "gray": true
+    },
+    "figures/drawing-p127.png": {
+      "page": 127,
+      "box": [
+        44,
+        34,
+        587,
+        786
+      ],
+      "dpi": 200,
+      "gray": true
+    },
+    "figures/drawing-p128.png": {
+      "page": 128,
+      "box": [
+        25,
+        31,
+        566,
+        785
+      ],
+      "dpi": 200,
+      "gray": true
+    },
+    "figures/drawing-p129.png": {
+      "page": 129,
+      "box": [
+        49,
+        32,
+        591,
+        782
+      ],
+      "dpi": 200,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "power-supply-unit-pb2-ac-power-supply-vp-1000",
+      "text": "Power Supply Unit PB2 (AC Power Supply VP-1000)",
+      "page": 125,
+      "transcribed": true
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-list",
+      "text": "Parts List",
+      "page": 125,
+      "transcribed": true
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p125.png",
+      "alt": "VL-1000 Technical Supplement drawing: Power Supply Unit PB2 (AC Power Supply VP-1000), Parts List",
+      "page": 125
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-list-2",
+      "text": "Parts List",
+      "page": 126,
+      "transcribed": true
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p126.png",
+      "alt": "VL-1000 Technical Supplement drawing: Power Supply Unit PB2 (AC Power Supply VP-1000), Parts List",
+      "page": 126
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-list-3",
+      "text": "Parts List",
+      "page": 127,
+      "transcribed": true
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p127.png",
+      "alt": "VL-1000 Technical Supplement drawing: Power Supply Unit PB2 (AC Power Supply VP-1000), Parts List",
+      "page": 127
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-list-4",
+      "text": "Parts List",
+      "page": 128,
+      "transcribed": true
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p128.png",
+      "alt": "VL-1000 Technical Supplement drawing: Power Supply Unit PB2 (AC Power Supply VP-1000), Parts List",
+      "page": 128
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-list-5",
+      "text": "Parts List",
+      "page": 129,
+      "transcribed": true
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p129.png",
+      "alt": "VL-1000 Technical Supplement drawing: Power Supply Unit PB2 (AC Power Supply VP-1000), Parts List",
+      "page": 129
+    }
+  ]
+}

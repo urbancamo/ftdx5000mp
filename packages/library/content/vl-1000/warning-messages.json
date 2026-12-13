@@ -1,0 +1,258 @@
+{
+  "id": "vl-1000/warning-messages",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000/warning-messages",
+    "title": "VL-1000 Operating Manual — WARNING Messages",
+    "container": {
+      "title": "VL-1000 Operating Manual (E08971000)",
+      "url": "/library/vl-1000"
+    }
+  },
+  "path": [],
+  "pages": [
+    15
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/warning-1001.png": {
+      "page": 15,
+      "box": [
+        325,
+        131,
+        548,
+        180
+      ]
+    },
+    "figures/warning-1002.png": {
+      "page": 15,
+      "box": [
+        325,
+        200,
+        548,
+        249
+      ]
+    },
+    "figures/warning-1003.png": {
+      "page": 15,
+      "box": [
+        325,
+        274,
+        548,
+        323
+      ]
+    },
+    "figures/warning-1004.png": {
+      "page": 15,
+      "box": [
+        325,
+        343,
+        548,
+        392
+      ]
+    },
+    "figures/warning-1005.png": {
+      "page": 15,
+      "box": [
+        325,
+        413,
+        548,
+        462
+      ]
+    },
+    "figures/warning-1006.png": {
+      "page": 15,
+      "box": [
+        325,
+        484,
+        548,
+        533
+      ]
+    },
+    "figures/warning-1007.png": {
+      "page": 15,
+      "box": [
+        325,
+        553,
+        548,
+        602
+      ]
+    },
+    "figures/warning-1008.png": {
+      "page": 15,
+      "box": [
+        325,
+        638,
+        548,
+        687
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "warning-messages",
+      "text": "WARNING Messages",
+      "page": 15
+    },
+    {
+      "type": "p",
+      "text": "If one of these messages should appear, a potentially serious situation is being experienced. Turn the amplifier off, correct the problem, then turn the amplifier back on. If the problem has, indeed, been corrected, full operation at the 1000 Watt power level should be restored.",
+      "page": 15
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "1001-protection-circuit-detects-excessive-pa",
+      "text": "#1001: PROTECTION CIRCUIT DETECTS EXCESSIVE PA",
+      "page": 15
+    },
+    {
+      "type": "p",
+      "text": "The Power amplifier heatsink is overheated. Reduce the drive power or shorten transmissions to cooling the heatsink.",
+      "page": 15
+    },
+    {
+      "type": "figure",
+      "src": "figures/warning-1001.png",
+      "alt": "WARNING! screen: PROTECTION CIRCUIT DETECTS EXCESSIVE PA, # 1001.",
+      "page": 15
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "1002-protection-circuit-detects-swr-3-1",
+      "text": "#1002: PROTECTION CIRCUIT DETECTS SWR > 3:1",
+      "page": 15
+    },
+    {
+      "type": "p",
+      "text": "The SWR is too high (above 3:1). Check the antenna, feedline, and coaxial cable connector(s).",
+      "page": 15
+    },
+    {
+      "type": "figure",
+      "src": "figures/warning-1002.png",
+      "alt": "WARNING! screen: PROTECTION CIRCUIT DETECTS SWR > 3:1, # 1002.",
+      "page": 15
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "1003-protection-circuit-detects-pa-unit-imbalance",
+      "text": "#1003: PROTECTION CIRCUIT DETECTS PA UNIT IMBALANCE",
+      "page": 15
+    },
+    {
+      "type": "p",
+      "text": "More than 50 watts of imbalance has occurred among the four sections of the power amplifier. A transistor or LPF Unit power combiner failure may be responsible.",
+      "page": 15
+    },
+    {
+      "type": "figure",
+      "src": "figures/warning-1003.png",
+      "alt": "WARNING! screen: PROTECTION CIRCUIT DETECTS PA UNIT IMBALANCE, # 1003.",
+      "page": 15
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "1004-protection-circuit-detects-excessive-drive-power",
+      "text": "#1004: PROTECTION CIRCUIT DETECTS EXCESSIVE DRIVE POWER",
+      "page": 15
+    },
+    {
+      "type": "p",
+      "text": "The recommended drive level from the exciter (transceiver) has been exceeded. Reduce the drive level or set the ATT switch to the ON position.",
+      "page": 15
+    },
+    {
+      "type": "figure",
+      "src": "figures/warning-1004.png",
+      "alt": "WARNING! screen: PROTECTION CIRCUIT DETECTS EXCESSIVE DRIVE POWER, # 1004.",
+      "page": 15
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "1005-protection-circuit-detects-excessive-pa-dc-voltage",
+      "text": "#1005: PROTECTION CIRCUIT DETECTS EXCESSIVE PA DC VOLTAGE",
+      "page": 15
+    },
+    {
+      "type": "p",
+      "text": "The recommended Drain Voltage of the final amplifier has been exceeded. Check the power supply voltage regulator and associated circuitry.",
+      "page": 15
+    },
+    {
+      "type": "figure",
+      "src": "figures/warning-1005.png",
+      "alt": "WARNING! screen: PROTECTION CIRCUIT DETECTS EXCESSIVE PA DC VOLTAGE, # 1005.",
+      "page": 15
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "1006-protection-circuit-detects-excessive-pa-current",
+      "text": "#1006: PROTECTION CIRCUIT DETECTS EXCESSIVE PA CURRENT",
+      "page": 15
+    },
+    {
+      "type": "p",
+      "text": "The recommended Drain Current of the final amplifier has been exceeded. Check the power FETs and associated circuitry.",
+      "page": 15
+    },
+    {
+      "type": "figure",
+      "src": "figures/warning-1006.png",
+      "alt": "WARNING! screen: PROTECTION CIRCUIT DETECTS EXCESSIVE PA CURRENT, # 1006.",
+      "page": 15
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "1007-protection-circuit-detects-power-supply-failure",
+      "text": "#1007: PROTECTION CIRCUIT DETECTS POWER SUPPLY FAILURE",
+      "page": 15
+    },
+    {
+      "type": "p",
+      "text": "The VP-1000 or its interconnection to the VL-1000 has failed. Check the cable connection from the VL-1000 and/or the VP-1000. This Warning only appears when using the Yaesu VP-1000 power supply unit.",
+      "page": 15
+    },
+    {
+      "type": "figure",
+      "src": "figures/warning-1007.png",
+      "alt": "WARNING! screen: PROTECTION CIRCUIT DETECTS POWER SUPPLY FAILURE, # 1007.",
+      "page": 15
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "1008-protection-circuit-detects-band-selection-error",
+      "text": "#1008: PROTECTION CIRCUIT DETECTS BAND SELECTION ERROR",
+      "page": 15
+    },
+    {
+      "type": "p",
+      "text": "The VL-1000 and the transceiver are set up with conflicting band selection, due to a logic error in the Band Data matrix, a failure in the BAND DATA cable, or similar problem. The VL-1000 is placed in the \"Thru\" mode automatically when this occurs.",
+      "page": 15
+    },
+    {
+      "type": "figure",
+      "src": "figures/warning-1008.png",
+      "alt": "WARNING! screen: PROTECTION CIRCUIT DETECTS BAND SELECTION ERROR, # 1008.",
+      "page": 15
+    }
+  ],
+  "accepted": [
+    "missing:r"
+  ]
+}

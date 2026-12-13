@@ -1,0 +1,298 @@
+{
+  "id": "vl-1000/front-panel",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000/front-panel",
+    "title": "VL-1000 Operating Manual — Front Panel Controls and Switches",
+    "container": {
+      "title": "VL-1000 Operating Manual (E08971000)",
+      "url": "/library/vl-1000"
+    }
+  },
+  "path": [],
+  "pages": [
+    6,
+    7
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/controls.png": {
+      "page": 6,
+      "box": [
+        55,
+        126,
+        528,
+        350
+      ]
+    },
+    "figures/display-sequence.png": {
+      "page": 7,
+      "box": [
+        82,
+        490,
+        292,
+        776
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "front-panel-controls-and-switches",
+      "text": "Front Panel Controls and Switches",
+      "page": 6
+    },
+    {
+      "type": "figure",
+      "src": "figures/controls.png",
+      "alt": "The VL-1000 front panel with its controls numbered 1 to 15, as described below.",
+      "page": 6
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "1-power-switch",
+      "text": "1. POWER Switch",
+      "page": 6
+    },
+    {
+      "type": "p",
+      "text": "This switch turns the VL-1000 on and off. When the amplifier is turned off, the INPUT 1 jack is connected directly to the ANT 1 jack. If using a Yaesu transceiver with a BAND DATA cable, the VL-1000 AC power will be remotely controlled by the *transceiver’s* power switch when the REMOTE switch on the rear panel of the VL-1000 is set to ON.",
+      "page": 6
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "2-operate-switch",
+      "text": "2. OPERATE Switch",
+      "page": 6
+    },
+    {
+      "type": "p",
+      "text": "Pressing this switch activates the power amplifier section of the VL-1000. When the power amplifier is activated, “OPERATE” will appear on the display. Press this switch again to turn off the power amplifier section.",
+      "page": 6
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "3-dim-switch",
+      "text": "3. DIM Switch",
+      "page": 6
+    },
+    {
+      "type": "p",
+      "text": "This switch selects the brightness level of the LCD display. In low-light situations, activating the Dimmer may reduce excess brightness in the display. For normal room lighting, however, the Dimmer should be set to OFF for best visibility.",
+      "page": 6
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "4-low-switch",
+      "text": "4. LOW Switch",
+      "page": 6
+    },
+    {
+      "type": "p",
+      "text": "This switch selects the RF output power. When in the LOW position, the RF output power will be reduced to (approximately) 500 watts PEP, and “LOW” will appear on the display.",
+      "page": 6
+    },
+    {
+      "type": "p",
+      "text": "*Note:* This switch should be set to the LOW position when operating from a 100 ~ 117 VAC power source.",
+      "page": 6
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "5-input-switch",
+      "text": "5. INPUT Switch",
+      "page": 6
+    },
+    {
+      "type": "p",
+      "text": "Press this switch to toggle between the exciters connected to the INPUT 1 and INPUT 2 connectors on the rear panel. The indicator “INPUT 1” or “INPUT 2” will appear on the display to indicate which exciter is in use.",
+      "page": 6
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "6-att-switch",
+      "text": "6. ATT Switch",
+      "page": 6
+    },
+    {
+      "type": "p",
+      "text": "This switch activates a 3 dB input RF power attenuator, to reduce excessive input power from the exciter. It should be on if exciter output exceeds 100 watts PEP, as is the case when using the FT-1000/D. The “ATT” indicator will appear on the display when this switch is on.",
+      "page": 6
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "7-ant-switch",
+      "text": "7. ANT Switch",
+      "page": 7
+    },
+    {
+      "type": "p",
+      "text": "This switch can be used for manual selection of up to four antennas. The antenna selection is stored in memory, so once selected and matched on a particular band, the same antenna will be reselected automatically when recalling that band. One of the indicators“ANT 1” to “ANT 4” will appear on the display to indicate which antenna is in use.",
+      "page": 7
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "8-display-1-switch",
+      "text": "8. DISPLAY 1 Switch",
+      "page": 7
+    },
+    {
+      "type": "p",
+      "text": "*Press and hold* this switch for ½ second to copy the current display into Display Memory #1. Press this switch *momentarily* to recall the Display Memory 1 data to the display. This switch is also used for alignment of the ALC system, if needed.",
+      "page": 7
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "9-display-2-switch",
+      "text": "9. DISPLAY 2 Switch",
+      "page": 7
+    },
+    {
+      "type": "p",
+      "text": "*Press and hold* this switch for ½ second to copy the current display into Display Memory #2. Press this switch *momentarily* to recall the Display Memory 2 data to the display. This switch is also used for alignment of the ALC system, if needed.",
+      "page": 7
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "10-display-select-switch",
+      "text": "10. DISPLAY SELECT Switch",
+      "page": 7
+    },
+    {
+      "type": "p",
+      "text": "This switch is used to select the display function, with the selections being provided in the following sequence:",
+      "page": 7
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Multi Meter 1",
+        "Multi Meter 2",
+        "PO Meter 1",
+        "PO Meter 2",
+        "Graphical SWR Meter",
+        "Multi Meter 1"
+      ],
+      "page": 7
+    },
+    {
+      "type": "figure",
+      "src": "figures/display-sequence.png",
+      "alt": "The LCD for each selection in turn, joined by arrows. Multi Meter 1 and 2: PWR, PEAK, AVG and ID bar graphs with TRANSMIT, power, SWR and frequency readings. PO Meter 1 and 2: OUTPUT POWER bar graphs. Graphical SWR Meter: SWR MONITOR / SPAN 1000 kHz with ANT 1, THRU and A/T.",
+      "page": 7
+    },
+    {
+      "type": "p",
+      "text": "When using the Grapfical SWR Meter display, *press and hold* this switch for ½ second to change the frequency span of the meter.",
+      "page": 7
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "11-tuner-switch",
+      "text": "11. TUNER Switch",
+      "page": 7
+    },
+    {
+      "type": "p",
+      "text": "Pressing this switch places the antenna tuner in the transmit signal path. When the antenna tuner is activated, the “TUNER” indicator appears on the display. Press this switch again to turn off the antenna tuner.",
+      "page": 7
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "12-tune-switch",
+      "text": "12. TUNE Switch",
+      "page": 7
+    },
+    {
+      "type": "p",
+      "text": "This switch activates the auto-tune system manually. Normally, when the operating band is changed, the tuner will automatically adjust itself for the same antenna selection and matching impedance which was set the last time that band was used. Press this switch to retune if you are on a different part of the band, or if the SWR is still too high after automatic tuning. Manual-restart with this switch can be used to “force” rematching of the impedance presented by the antenna system at any time.",
+      "page": 7
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "13-f-set-switch",
+      "text": "13. F SET Switch",
+      "page": 7
+    },
+    {
+      "type": "p",
+      "text": "Press this switch to activate the exciter and tune up the VL-1000 automatically when using the FT-1000MP (with the cable shown on page 4 connected between the BAND DATA 2 jack on the VL-1000 and REMOTE jack on the FT-1000MP).",
+      "page": 7
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "14-contrast-knob",
+      "text": "14. CONTRAST Knob",
+      "page": 7
+    },
+    {
+      "type": "p",
+      "text": "This knob used to adjust the LCD contrast.",
+      "page": 7
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "15-lcd-display",
+      "text": "15. LCD Display",
+      "page": 7
+    },
+    {
+      "type": "p",
+      "text": "The upper half of the display consists a 320 x 60 dot-matrix display showing operating status of the VL-1000, including the Graphical SWR meter. The lower half contains various icons representing enabled features.",
+      "page": 7
+    }
+  ],
+  "accepted": [
+    "invented:1",
+    "invented:2",
+    "invented:3",
+    "invented:4",
+    "invented:5",
+    "invented:6",
+    "invented:7",
+    "invented:8",
+    "invented:9",
+    "invented:10",
+    "invented:11",
+    "invented:12",
+    "invented:13",
+    "invented:14",
+    "invented:15",
+    "…2 [operate] switch…",
+    "…3 [dim] switch…",
+    "… [4] low switch…",
+    "… [5] input switch…",
+    "… [6] att switch…",
+    "… [7] ant switch…",
+    "… [8] display 1 switch…",
+    "… [9] display 2 switch…",
+    "… [10] display select switch…",
+    "… [11] tuner switch…",
+    "… [13] f set switch…",
+    "… [14] contrast knob…",
+    "… [15] lcd display…"
+  ]
+}

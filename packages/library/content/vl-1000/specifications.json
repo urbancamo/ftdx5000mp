@@ -1,0 +1,114 @@
+{
+  "id": "vl-1000/specifications",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000/specifications",
+    "title": "VL-1000 Operating Manual — Specifications",
+    "container": {
+      "title": "VL-1000 Operating Manual (E08971000)",
+      "url": "/library/vl-1000"
+    }
+  },
+  "path": [],
+  "pages": [
+    16
+  ],
+  "reviewed": false,
+  "figures": {},
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "specifications",
+      "text": "Specifications",
+      "page": 16
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "general",
+      "text": "General",
+      "page": 16
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Frequency Coverage: 160 ~ 6 Meter Amateur Bands\n(USA Version: 160 ~ 15, 6 Meter Amateur Bands)",
+        "Power Output: 1000 Watts @ 220V AC Input to VP-1000 Power Supply",
+        "Continuous Transmission Period: 100% @ 500 W for 1 hour",
+        "Case Size (WHD): 410 x 135 x 439 mm",
+        "Weight (Approx.): 21 kg",
+        "Supply Voltage: +48 VDC, +12 VDC, -12 VDC",
+        "Power Consumption (Max.): 48 A @ +48 VDC, 2.8 A @ +12 VDC, 0.1 A @ -12 VDC"
+      ],
+      "page": 16
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "linear-amplifier-section",
+      "text": "Linear Amplifier Section",
+      "page": 16
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Excitation Power: 50 ~ 80 Watts",
+        "ALC Voltage (output) Range: 0 to -10 V (Nominal -4V @ 1000 W output)",
+        "Spurious Radiation: less than -50 dB @ 160 ~ 10 Meter Amateur Bands\nless than -60 dB @ 6 Meter Amateur Band",
+        "Third-order IMD: less than -30 dB @ 1000 W PEP (Typical)",
+        "Input/Output Impedance: 50 Ω, unbalanced"
+      ],
+      "page": 16
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "automatic-antenna-tuner-section",
+      "text": "Automatic Antenna Tuner Section",
+      "page": 16
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Impedance Matching Range: 16 to 100 Ω, unbalanced @ 160 Meter Amateur Band\n16 to 150 Ω, unbalanced @ 80 ~ 10 Meter Amateur Bands\n25 to 100 Ω, unbalanced @ 6 Meter Amateur Band",
+        "Frequency Range: 160 ~ 6 Meter Amateur Bands",
+        "Matching Time: less than 10 seconds",
+        "Matched SWR: 1.5:1 or better",
+        "Tuning Memory Register: 240 channels"
+      ],
+      "page": 16
+    },
+    {
+      "type": "p",
+      "text": "*Specifications are subject to change, in the interest of technical improvement, without nortice or oblogation.*",
+      "page": 16
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "CAUTION!",
+      "text": "Changes or modifications to this device not expressly approved by Yaesu Musen could void the user’s authorization to operate this device.",
+      "page": 16
+    }
+  ],
+  "accepted": [
+    "…~ 80 watts [alc voltage output range] 0 to 10…",
+    "…1000 w output [spurious radiation] less than 50…",
+    "…meter amateur band [thirdorder imd] less than 30…",
+    "…w pep typical [input output impedance 50] unbalanced…",
+    "…meter amateur band [frequency range] 160 ~ 6…",
+    "…meter amateur bands [matching time] less than 10…",
+    "…than 10 seconds [matched swr] 1 5 1…",
+    "…1 or better [tuning memory register] 240 channels…"
+  ]
+}

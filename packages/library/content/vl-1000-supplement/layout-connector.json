@@ -1,0 +1,60 @@
+{
+  "id": "vl-1000-supplement/layout-connector",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000-supplement/layout-connector",
+    "title": "VL-1000 Technical Supplement — Connector Unit Parts Layout",
+    "container": {
+      "title": "VL-1000 Technical Supplement (E08979100)",
+      "url": "/library/vl-1000-supplement"
+    }
+  },
+  "path": [
+    "Parts Layouts"
+  ],
+  "pages": [
+    97
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p097.png": {
+      "page": 97,
+      "box": [
+        50,
+        69,
+        555,
+        752
+      ],
+      "dpi": 300,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "connector-unit",
+      "text": "Connector Unit",
+      "page": 97
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout",
+      "text": "Parts Layout",
+      "page": 97
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p097.png",
+      "alt": "VL-1000 Technical Supplement drawing: Connector Unit, Parts Layout",
+      "page": 97
+    }
+  ]
+}

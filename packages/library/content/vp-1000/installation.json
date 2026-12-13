@@ -1,0 +1,150 @@
+{
+  "id": "vp-1000/installation",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vp-1000",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vp-1000/installation",
+    "title": "VP-1000 AC Power Supply — Installation and Circuit Diagram",
+    "container": {
+      "title": "VP-1000 AC Power Supply (E09101002)",
+      "url": "/library/vp-1000"
+    }
+  },
+  "path": [],
+  "pages": [
+    2
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/connections.png": {
+      "page": 2,
+      "box": [
+        301,
+        157,
+        540,
+        398
+      ]
+    },
+    "figures/ac-plugs.png": {
+      "page": 2,
+      "box": [
+        56,
+        682,
+        374,
+        786
+      ]
+    },
+    "figures/ac-cable.png": {
+      "page": 2,
+      "box": [
+        398,
+        682,
+        542,
+        790
+      ]
+    },
+    "figures/circuit.png": {
+      "page": 2,
+      "box": [
+        650,
+        80,
+        1138,
+        636
+      ],
+      "dpi": 300,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "installation",
+      "text": "INSTALLATION",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "The power supply in the VP-1000 is capable of operation from 100 ~ 240 VAC at 50 or 60 Hz. If you have a choice between these two voltage ranges, use the higher voltage to minimize losses in the AC cable.",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "Connect the supplied **DC Power Cable** between the VP-1000 **OUTPUT** jack and the VL-1000 **DC 48V IN** jack, and connect the supplied **Control Cable** between the VP-1000 **CONTROL** socket and the VL-1000 **CONTROL** socket.",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "Turn the Circut Breaker on the VP-1000 rear panel **ON**, then turn the VP-1000 **MAIN** switch **ON** to activate the power supply. Always turn the VP-1000 Circut Breaker and **MAIN** switch on before turning on the VL-1000 POWER switch.",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "To assure long life of the components, a primary consideration in setting up the VP-1000 is providing for adequate ventilation around the cabinet. The cooling system of the VP-1000 must be free to draw cool air in at the bottom of the chassis, and to expel warm air out of the rear panel. Provide a few centimeters of space around each side of the VP-1000. Avoid heating vents and window locations that could expose the VP-1000 to excessive direct sunlight, especially in hot climates.",
+      "page": 2
+    },
+    {
+      "type": "figure",
+      "src": "figures/connections.png",
+      "alt": "VL-1000 and VP-1000 rear panels joined by their cables. The VP-1000’s OUTPUT and CONTROL connectors go to the VL-1000’s DC48V IN and CONTROL: Control Cable (T9101483), DC Power Cable (T9021199).",
+      "page": 2
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "ac-power-connections",
+      "text": "AC POWER CONNECTIONS",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "The VP-1000 Power Supply does not require any transformer re-wiring, nor any changing of a switch position; the power supply will operate from either 230 or 120 Volt line voltages without configuration changes.",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "However, the AC power cable/plug configuration *will* be somewhat different, depending on the country in which you purchased your power supply. In some countries, the VP-1000 is shipped with the standard 230 Volt connector appropriate for your location. In those areas where there are multiple 230 Volt connectors in common use, the VP-1000 is shipped *without* the power connector; one may be obtained at a local hardware or electrical supply store.",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "Pictorial diagrams of the common 230 and 120 Volt AC connectors in use are shown below. When wiring your own connector, be absolutely certain to observe the proper polarity on the pin connections. Consult with an electrician if you have any doubts about your wiring!",
+      "page": 2
+    },
+    {
+      "type": "p",
+      "text": "Be sure that your house wiring is capable of sufficient current capacity on the 230 Volt circuit to be used, especially if this circuit is shared with household appliances. It always is preferable to operate the VP-1000 from a dedicated 230 Volt circuit with its own circuit breaker.",
+      "page": 2
+    },
+    {
+      "type": "figure",
+      "src": "figures/ac-plugs.png",
+      "alt": "Pin colours of the AC plugs, viewed from plug prong side. USA PLUG: Green, White, Black. UK PLUG: Green/Yellow, Light Blue, Brown. European PLUG: Green/Yellow, Brown, Light Blue. Australian PLUG: Light Blue, Brown, Green/Yellow.",
+      "page": 2
+    },
+    {
+      "type": "figure",
+      "src": "figures/ac-cable.png",
+      "alt": "AC cable wiring. U.S.A. version: AC (neutral) White, AC (hot) Black, Ground Green. European version: AC (neutral) Light Blue, AC (hot) Brown, Ground Green/Yellow.",
+      "page": 2
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram",
+      "text": "CIRCUIT DIAGRAM",
+      "page": 2
+    },
+    {
+      "type": "figure",
+      "src": "figures/circuit.png",
+      "alt": "VP-1000 circuit diagram: POWER SUPPLY UNIT PB079 (Q7000258), FIL-UNIT, and FILTER-UNIT (BR001480A) with J1001, JP1001, JP1002, JP1003 and coils L1001 to L1009.",
+      "page": 2
+    }
+  ]
+}

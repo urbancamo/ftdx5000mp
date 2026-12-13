@@ -1,0 +1,18 @@
+{
+ "8:items.0": [
+  {
+   "start": 38,
+   "end": 40,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ],
+ "15:text": [
+  {
+   "start": 288,
+   "end": 301,
+   "text": "antenna tuner",
+   "to": "feature/antenna-tuner"
+  }
+ ]
+}

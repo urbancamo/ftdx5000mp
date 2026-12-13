@@ -1,0 +1,100 @@
+{
+  "id": "vl-1000-supplement/circuit-divider",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000-supplement/circuit-divider",
+    "title": "VL-1000 Technical Supplement — Divider Unit Circuit Diagram",
+    "container": {
+      "title": "VL-1000 Technical Supplement (E08979100)",
+      "url": "/library/vl-1000-supplement"
+    }
+  },
+  "path": [
+    "Circuit Diagrams"
+  ],
+  "pages": [
+    63,
+    67
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p063.png": {
+      "page": 63,
+      "box": [
+        108,
+        76,
+        550,
+        749
+      ],
+      "dpi": 300,
+      "gray": true
+    },
+    "figures/drawing-p067.png": {
+      "page": 67,
+      "box": [
+        109,
+        60,
+        549,
+        749
+      ],
+      "blank": [
+        [
+          102.3098,
+          58.73,
+          161.635,
+          76.856
+        ]
+      ],
+      "dpi": 300,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "divider-unit",
+      "text": "Divider Unit",
+      "page": 63
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram",
+      "text": "Circuit Diagram",
+      "page": 63
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p063.png",
+      "alt": "VL-1000 Technical Supplement drawing: Divider Unit, Circuit Diagram",
+      "page": 63
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "divider-unit-lot-3",
+      "text": "Divider Unit (Lot. 3~)",
+      "page": 67
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram-2",
+      "text": "Circuit Diagram",
+      "page": 67
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p067.png",
+      "alt": "VL-1000 Technical Supplement drawing: Divider Unit (Lot. 3~), Circuit Diagram",
+      "page": 67
+    }
+  ]
+}

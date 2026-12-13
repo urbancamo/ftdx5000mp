@@ -29,6 +29,15 @@ ignored `work/` folders. Update it or delete it once it is out of date.
 - Live since `v0.13.0` (2026-12-12; owner: "release it", before review). Reviewed by the owner 2026-12-13.
 - The chunker now indexes a heading with only a drawing under it (six new chunks).
 
+## VL-1000 amplifier manuals (2026-12-13)
+
+- VL-1000 operating manual, VP-1000 sheet and VL-1000 Technical Supplement, converted. **Awaiting human review**
+  (`reviewed: false`). Released by the owner's decision before review (2026-12-13).
+- Please check by eye: the drawings' crops, and that the four outlined parts lists and the power supply boards are
+  acceptable as pictures rather than searchable parts.
+- The supplement's alignment text and its “PA Unit Alignment Points” drawing give different currents for VR5003 and
+  VR5004 (`docs/requirements/convert-manual/errata.md`). Both are shown as printed.
+
 ## microHAM keyer manuals (2026-12-13)
 
 - micro KEYER III and microKEYER II, converted in full. **Awaiting human review** (50 sections, `reviewed: false`, so

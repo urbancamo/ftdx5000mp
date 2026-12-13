@@ -1,0 +1,92 @@
+{
+  "id": "vl-1000-supplement/circuit-pa",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000-supplement/circuit-pa",
+    "title": "VL-1000 Technical Supplement — PA Unit Circuit Diagram",
+    "container": {
+      "title": "VL-1000 Technical Supplement (E08979100)",
+      "url": "/library/vl-1000-supplement"
+    }
+  },
+  "path": [
+    "Circuit Diagrams"
+  ],
+  "pages": [
+    73,
+    77
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p073.png": {
+      "page": 73,
+      "box": [
+        57,
+        92,
+        584,
+        695
+      ],
+      "dpi": 300,
+      "gray": true
+    },
+    "figures/drawing-p077.png": {
+      "page": 77,
+      "box": [
+        55,
+        93,
+        582,
+        647
+      ],
+      "dpi": 300,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "pa-unit",
+      "text": "PA Unit",
+      "page": 73
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram",
+      "text": "Circuit Diagram",
+      "page": 73
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p073.png",
+      "alt": "VL-1000 Technical Supplement drawing: PA Unit, Circuit Diagram",
+      "page": 73
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "pa-unit-lot-5",
+      "text": "PA Unit (Lot. 5~)",
+      "page": 77
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram-2",
+      "text": "Circuit Diagram",
+      "page": 77
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p077.png",
+      "alt": "VL-1000 Technical Supplement drawing: PA Unit (Lot. 5~), Circuit Diagram",
+      "page": 77
+    }
+  ]
+}

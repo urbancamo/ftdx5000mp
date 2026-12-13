@@ -1,0 +1,92 @@
+{
+  "id": "vl-1000-supplement/circuit-tuner",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000-supplement/circuit-tuner",
+    "title": "VL-1000 Technical Supplement — Tuner Unit Circuit Diagram",
+    "container": {
+      "title": "VL-1000 Technical Supplement (E08979100)",
+      "url": "/library/vl-1000-supplement"
+    }
+  },
+  "path": [
+    "Circuit Diagrams"
+  ],
+  "pages": [
+    37,
+    41
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p037.png": {
+      "page": 37,
+      "box": [
+        164,
+        78,
+        1046,
+        748
+      ],
+      "dpi": 300,
+      "gray": true
+    },
+    "figures/drawing-p041.png": {
+      "page": 41,
+      "box": [
+        163,
+        78,
+        1044,
+        746
+      ],
+      "dpi": 300,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "tuner-unit",
+      "text": "Tuner Unit",
+      "page": 37
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram",
+      "text": "Circuit Diagram",
+      "page": 37
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p037.png",
+      "alt": "VL-1000 Technical Supplement drawing: Tuner Unit, Circuit Diagram",
+      "page": 37
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "tuner-unit-lot-4",
+      "text": "Tuner Unit (Lot. 4~)",
+      "page": 41
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram-2",
+      "text": "Circuit Diagram",
+      "page": 41
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p041.png",
+      "alt": "VL-1000 Technical Supplement drawing: Tuner Unit (Lot. 4~), Circuit Diagram",
+      "page": 41
+    }
+  ]
+}

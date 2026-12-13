@@ -1,0 +1,76 @@
+{
+  "id": "vl-1000-supplement/block-connection-diagrams",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000-supplement/block-connection-diagrams",
+    "title": "VL-1000 Technical Supplement — Block and Interconnection Diagrams",
+    "container": {
+      "title": "VL-1000 Technical Supplement (E08979100)",
+      "url": "/library/vl-1000-supplement"
+    }
+  },
+  "path": [],
+  "pages": [
+    21,
+    22
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p021.png": {
+      "page": 21,
+      "box": [
+        117,
+        64,
+        1101,
+        750
+      ],
+      "dpi": 300,
+      "gray": true
+    },
+    "figures/drawing-p022.png": {
+      "page": 22,
+      "box": [
+        96,
+        64,
+        1102,
+        752
+      ],
+      "dpi": 300,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "block-diagram",
+      "text": "Block Diagram",
+      "page": 21
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p021.png",
+      "alt": "VL-1000 Technical Supplement drawing: Block Diagram",
+      "page": 21
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "interconnection-diagram",
+      "text": "Interconnection Diagram",
+      "page": 22
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p022.png",
+      "alt": "VL-1000 Technical Supplement drawing: Interconnection Diagram",
+      "page": 22
+    }
+  ]
+}

@@ -4,6 +4,9 @@ docs/*
 !docs/assets
 docs/assets/*
 !docs/assets/yaesu_ftdx5000_sm.pdf
+!docs/assets/vl1000um.pdf
+!docs/assets/vp1000um.pdf
+!docs/assets/vl1000_vp1000sm.pdf
 packages/manual-convert/work/
 packages/source-groupsio/work/
 .turbo/

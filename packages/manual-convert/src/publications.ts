@@ -2,7 +2,7 @@
 // The publication itself (title, edition, publisher) is described in packages/library/src/publications.ts.
 import { publicationById, type Publication } from '@ftdx5000/library/publications';
 import { openPdf, type Pdf, type PdfInfo } from './pdf.ts';
-import { CAT_SECTIONS, OM_SECTIONS, SCU17_SECTIONS, DMU_SECTIONS, MK2_SECTIONS, MK3_SECTIONS, SM_SECTIONS, TS_SECTIONS, type SectionSpec } from './sections.ts';
+import { CAT_SECTIONS, OM_SECTIONS, SCU17_SECTIONS, DMU_SECTIONS, MK2_SECTIONS, MK3_SECTIONS, SM_SECTIONS, TS_SECTIONS, VL1000_SECTIONS, VP1000_SECTIONS, VLSM_SECTIONS, type SectionSpec } from './sections.ts';
 
 export interface PdfPublication extends PdfInfo {
   id: string;
@@ -59,6 +59,31 @@ export const PDF_PUBLICATIONS: PdfPublication[] = [
       '\uf081': '①', '\uf082': '②', '\uf083': '③', '\uf084': '④', '\uf085': '⑤', '\uf086': '⑥', '\uf087': '⑦', '\uf088': '⑧', '\uf089': '⑨', '\uf08a': '⑩',
     },
     sections: DMU_SECTIONS,
+  },
+  {
+    id: 'vl-1000',
+    pdf: 'vl1000um.pdf',
+    printedOffset: 1,
+    furniture: [/^\s*(Page \d+\s+)?VL-1000 Operating Manual(\s+Page \d+)?\s*$/, /^\s*Page \d+\s*$/],
+    runningHeader: false,
+    sections: VL1000_SECTIONS,
+  },
+  {
+    id: 'vp-1000',
+    pdf: 'vp1000um.pdf',
+    printedOffset: 0,
+    furniture: [],
+    runningHeader: false,
+    sections: VP1000_SECTIONS,
+  },
+  {
+    // Parts lists and drawings are converted by their own scripts; these are the text sections.
+    id: 'vl-1000-supplement',
+    pdf: 'vl1000_vp1000sm.pdf',
+    printedOffset: 0,
+    furniture: [/VL-1000 Technical Supplement/, /^\s*\d[A-C]?\s*[–-]\s*\d+\s*$/],
+    runningHeader: false,
+    sections: VLSM_SECTIONS,
   },
   {
     id: 'micro-keyer-iii',

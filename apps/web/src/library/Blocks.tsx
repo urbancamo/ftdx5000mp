@@ -7,7 +7,7 @@ import { ZoomFigure } from "./ZoomFigure";
 const px = (points: number) => Math.round((points * 200) / 72);
 
 /** Publications whose figures have detail worth zooming into: the service manual's. */
-const ZOOMABLE = /\/technical-supplement\/$/;
+const ZOOMABLE = /\/(technical-supplement|vl-1000-supplement)\/$/;
 
 const NOTE_TONE: Record<string, string> = { tip: "note-tip", note: "note-note", caution: "note-caution", warning: "note-warning" };
 

@@ -1,0 +1,74 @@
+{
+  "id": "vl-1000-supplement/layout-relay",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000-supplement/layout-relay",
+    "title": "VL-1000 Technical Supplement — Relay Unit Parts Layout",
+    "container": {
+      "title": "VL-1000 Technical Supplement (E08979100)",
+      "url": "/library/vl-1000-supplement"
+    }
+  },
+  "path": [
+    "Parts Layouts"
+  ],
+  "pages": [
+    109
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p109.png": {
+      "page": 109,
+      "box": [
+        50,
+        60,
+        590,
+        699
+      ],
+      "blank": [
+        [
+          54.7,
+          64.13,
+          102.5844,
+          82.256
+        ],
+        [
+          102.2608,
+          64.13,
+          161.5692,
+          82.256
+        ]
+      ],
+      "dpi": 300,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "relay-unit",
+      "text": "Relay Unit",
+      "page": 109
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout",
+      "text": "Parts Layout",
+      "page": 109
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p109.png",
+      "alt": "VL-1000 Technical Supplement drawing: Relay Unit, Parts Layout",
+      "page": 109
+    }
+  ]
+}

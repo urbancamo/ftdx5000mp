@@ -26,7 +26,17 @@ import u22 from '../content/technical-supplement/parts/jack.json' with { type: '
 import u23 from '../content/technical-supplement/parts/mic.json' with { type: 'json' };
 import u24 from '../content/technical-supplement/parts/uel.json' with { type: 'json' };
 import u25 from '../content/technical-supplement/parts/link.json' with { type: 'json' };
+import u26 from '../content/vl-1000-supplement/parts/vl-1000-cntl.json' with { type: 'json' };
+import u27 from '../content/vl-1000-supplement/parts/vl-1000-tuner.json' with { type: 'json' };
+import u28 from '../content/vl-1000-supplement/parts/vl-1000-lpf.json' with { type: 'json' };
+import u29 from '../content/vl-1000-supplement/parts/vl-1000-divider.json' with { type: 'json' };
+import u30 from '../content/vl-1000-supplement/parts/vl-1000-pa.json' with { type: 'json' };
+import u31 from '../content/vl-1000-supplement/parts/vl-1000-display.json' with { type: 'json' };
+import u32 from '../content/vl-1000-supplement/parts/vl-1000-line-filter.json' with { type: 'json' };
+import u33 from '../content/vl-1000-supplement/parts/vl-1000-sensor.json' with { type: 'json' };
+import u34 from '../content/vl-1000-supplement/parts/vl-1000-relay.json' with { type: 'json' };
 import layouts from '../content/technical-supplement/layouts/layouts.json' with { type: 'json' };
+import amplifierLayouts from '../content/vl-1000-supplement/layouts/layouts.json' with { type: 'json' };
 
-export const PARTS_LISTS = [u0, u1, u2, u3, u4, u5, u6, u7, u8, u9, u10, u11, u12, u13, u14, u15, u16, u17, u18, u19, u20, u21, u22, u23, u24, u25] as unknown as PartsList[];
-export const LAYOUTS = layouts as unknown as Layout[];
+export const PARTS_LISTS = [u0, u1, u2, u3, u4, u5, u6, u7, u8, u9, u10, u11, u12, u13, u14, u15, u16, u17, u18, u19, u20, u21, u22, u23, u24, u25, u26, u27, u28, u29, u30, u31, u32, u33, u34] as unknown as PartsList[];
+export const LAYOUTS = [...layouts, ...amplifierLayouts] as unknown as Layout[];

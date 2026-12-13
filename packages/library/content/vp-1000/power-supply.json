@@ -1,0 +1,192 @@
+{
+  "id": "vp-1000/power-supply",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vp-1000",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vp-1000/power-supply",
+    "title": "VP-1000 AC Power Supply — AC Power Supply",
+    "container": {
+      "title": "VP-1000 AC Power Supply (E09101002)",
+      "url": "/library/vp-1000"
+    }
+  },
+  "path": [],
+  "pages": [
+    1
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/front-panel.png": {
+      "page": 1,
+      "box": [
+        686,
+        318,
+        1100,
+        474
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "yaesu-vp-1000-ac-power-supply-for-the-vl-1000-linear-amplifier",
+      "text": "YAESU VP-1000 AC POWER SUPPLY FOR THE VL-1000 LINEAR AMPLIFIER",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "The VP-1000 is an external AC power supply for use with the VL-1000 Linear Amplifier, providing 48 Volts DC at up to 48 amperes for extended periods.",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "Excellent regulation and conservative design assure the owner of many years of trouble-free operation, even in heavy duty applications, such as full power AM, FM, or RTTY transmission. A thermally switched cooling fan automatically activates during long periods of high current demand, to maintain a safe operating temperature in the power supply. An alarm signal output is provided to the VL-1000 to avoid damage in the event that excessive current, excessive voltage, or over-heating of the heatsink should occur.",
+      "page": 1
+    },
+    {
+      "type": "figure",
+      "src": "figures/front-panel.png",
+      "alt": "Line drawing of the VP-1000 front panel, lettered YAESU, POWER SUPPLY, VP-1000, with its MAIN switch.",
+      "page": 1
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "specifications",
+      "text": "SPECIFICATIONS",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "**Output Voltage**: DC +48 V ⎓, DC +12 V ⎓, DC −12 V ⎓",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "**Output Current**: DC +48 V ⎓: 22 A (AC 100-200 V~)\nDC +48 V ⎓: 48 A (AC 200-240 V~)\nDC +12 V ⎓: 2.8 A\nDC −12 V ⎓: 0.1 A",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "**Input Voltage**: AC 100-240 V~, 50-60 Hz",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "**Current Consumption**: 15 A (AC 100-200 V~)\n13 A (AC 200-240 V~)",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "**Operating Temperature Range**: −10 °C-+50 °C",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "**Case Size**: 410 x 135 x 369 mm (W x H x D)",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "**Weight**: 14.6 kg (Approx.)",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "*Specifications are subject to change without notice.*",
+      "page": 1
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "supplied-accessories",
+      "text": "SUPPLIED ACCESSORIES",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "**DC Power Cable**: T9021199 (2 meters) 1",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "**Control Cable**: T9101483 (2 meters) 1",
+      "page": 1
+    }
+  ],
+  "accepted": [
+    "missing:yaesu",
+    "missing:a",
+    "missing:v",
+    "missing:12",
+    "missing:2",
+    "missing:0",
+    "missing:1",
+    "missing:vertex",
+    "missing:standard",
+    "missing:co",
+    "missing:ltd",
+    "missing:488",
+    "missing:nakameguro",
+    "missing:meguroku",
+    "missing:tokyo",
+    "missing:1538644",
+    "missing:japan",
+    "missing:us",
+    "missing:headquarters",
+    "missing:10900",
+    "missing:walker",
+    "missing:street",
+    "missing:cypress",
+    "missing:ca",
+    "missing:90630",
+    "missing:u",
+    "missing:s",
+    "missing:europe",
+    "missing:b",
+    "missing:p",
+    "missing:o",
+    "missing:box",
+    "missing:75525",
+    "missing:1118",
+    "missing:zn",
+    "missing:schiphol",
+    "missing:netherlands",
+    "missing:uk",
+    "missing:unit",
+    "missing:sun",
+    "missing:valley",
+    "missing:business",
+    "missing:park",
+    "missing:winnall",
+    "missing:close",
+    "missing:winchester",
+    "missing:hampshire",
+    "missing:so23",
+    "missing:0lb",
+    "missing:k",
+    "missing:hk",
+    "missing:5",
+    "missing:20",
+    "missing:f",
+    "missing:seaview",
+    "missing:centre",
+    "missing:139141",
+    "missing:hoi",
+    "missing:bun",
+    "missing:road",
+    "missing:kwun",
+    "missing:tong",
+    "missing:kowloon",
+    "missing:hong",
+    "missing:kong",
+    "missing:e",
+    "missing:9"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "vl-1000-supplement/layout-filter",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000-supplement/layout-filter",
+    "title": "VL-1000 Technical Supplement — Filter Unit (AC Power Supply VP-1000) Parts Layout",
+    "container": {
+      "title": "VL-1000 Technical Supplement (E08979100)",
+      "url": "/library/vl-1000-supplement"
+    }
+  },
+  "path": [
+    "Parts Layouts"
+  ],
+  "pages": [
+    111
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p111.png": {
+      "page": 111,
+      "box": [
+        45,
+        60,
+        1130,
+        752
+      ],
+      "dpi": 300,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "filter-unit-ac-power-supply-vp-1000",
+      "text": "Filter Unit (AC Power Supply VP-1000)",
+      "page": 111
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout",
+      "text": "Parts Layout",
+      "page": 111
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p111.png",
+      "alt": "VL-1000 Technical Supplement drawing: Filter Unit (AC Power Supply VP-1000), Parts Layout",
+      "page": 111
+    }
+  ]
+}

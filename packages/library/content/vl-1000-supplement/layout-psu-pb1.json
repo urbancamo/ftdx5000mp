@@ -1,0 +1,78 @@
+{
+  "id": "vl-1000-supplement/layout-psu-pb1",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000-supplement/layout-psu-pb1",
+    "title": "VL-1000 Technical Supplement — Power Supply Unit PB1 (AC Power Supply VP-1000) Parts Layout",
+    "container": {
+      "title": "VL-1000 Technical Supplement (E08979100)",
+      "url": "/library/vl-1000-supplement"
+    }
+  },
+  "path": [
+    "Parts Layouts"
+  ],
+  "pages": [
+    117,
+    118
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p117.png": {
+      "page": 117,
+      "box": [
+        270,
+        75,
+        1040,
+        765
+      ],
+      "dpi": 220
+    },
+    "figures/drawing-p118.png": {
+      "page": 118,
+      "box": [
+        280,
+        118,
+        1056,
+        802
+      ],
+      "dpi": 220
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "power-supply-unit-pb1-ac-power-supply-vp-1000",
+      "text": "Power Supply Unit PB1 (AC Power Supply VP-1000)",
+      "page": 117,
+      "transcribed": true
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout",
+      "text": "Parts Layout",
+      "page": 117,
+      "transcribed": true
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p117.png",
+      "alt": "VL-1000 Technical Supplement drawing: Power Supply Unit PB1 (AC Power Supply VP-1000), Parts Layout",
+      "page": 117
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p118.png",
+      "alt": "VL-1000 Technical Supplement drawing: Power Supply Unit PB1 (AC Power Supply VP-1000)",
+      "page": 118
+    }
+  ]
+}

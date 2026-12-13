@@ -1,0 +1,8 @@
+{"id":"vl-1000-supplement/parts-vl-1000-relay","collection":"vl-1000-supplement","attribution":{"author":{"name":"Vertex Standard Co., Ltd.","url":"https://www.yaesu.com"},"url":"/parts/vl-1000-relay","title":"VL-1000 Technical Supplement — Relay Unit Parts List","container":{"title":"VL-1000 Technical Supplement (E08979100)","url":"/library/vl-1000-supplement"}},"unit":"Relay","pages":[109],"parts":[
+{"ref":"C9501","description":"CERAMIC CAP.","value":"0.01uF","rating":"16V","tolerance":"Y","maker":"EP050Y103N-A","partNumber":"K28129001","lot":"1-","page":109},
+{"ref":"J9501","description":"CONNECTOR","maker":"SC25-02WS","partNumber":"P0090621","lot":"1-","page":109},
+{"ref":"J9502","description":"CONNECTOR","maker":"TMP-J01X-A2","partNumber":"P1090255","lot":"1-","page":109},
+{"ref":"JP9501","description":"WIRE-ASSY","maker":"VIO39 <7>/<7>","partNumber":"T9318053","lot":"1-","page":109},
+{"ref":"P9501","description":"CONNECTOR","maker":"6027B-02Z010-T","partNumber":"P0091204","lot":"1-","page":109},
+{"ref":"RL9501","description":"RELAY","rating":"DC12V","maker":"AG201344 DC12V","partNumber":"M1190124","lot":"1-","page":109}
+]}

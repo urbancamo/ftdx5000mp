@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router";
-import { drawingsFor, partType, squareOf, unitOf, type Layout, type Part } from "@ftdx5000/library/parts";
+import { drawingsFor, partType, radioOf, squareOf, unitOf, type Layout, type Part } from "@ftdx5000/library/parts";
 import { useParts } from "../library/useParts";
 import { ZoomView } from "../library/ZoomView";
 import { PartsAttribution } from "./PartsPage";
@@ -23,7 +23,7 @@ export function PartPage() {
 
   return (
     <article className="prose parts part">
-      <nav className="breadcrumb" aria-label="Breadcrumb"><Link to="/parts">Parts</Link> › <Link to={`/parts/${unit}#${first.ref.toLowerCase()}`}>{list.unit} Unit</Link></nav>
+      <nav className="breadcrumb" aria-label="Breadcrumb"><Link to="/parts">Parts</Link> › <Link to={`/parts/${unit}#${first.ref.toLowerCase()}`}>{radioOf(list)}{list.unit} Unit</Link></nav>
       <h1>{first.ref} <span className="muted">{partType(first.ref, first.description)}</span></h1>
       {rows.map((p, i) => (
         <dl className="part-facts" key={i}>
@@ -33,8 +33,8 @@ export function PartPage() {
         </dl>
       ))}
       <h2>On the board</h2>
-      <Drawings key={`${unit}/${first.ref}`} views={[...views.values()]} />
-      <PartsAttribution cited={[
+      <Drawings key={`${unit}/${first.ref}`} collection={list.collection} views={[...views.values()]} />
+      <PartsAttribution list={list} cited={[
         `parts list ${pages(rows.map((r) => r.page))}`,
         ...(views.size ? [`layout drawing${views.size > 1 ? "s" : ""} ${pages([...views.keys()])}`] : []),
       ].join("; ")} />
@@ -50,7 +50,7 @@ const pages = (of: number[]) => {
 
 const lotsLabel = ([from, to]: Layout["lots"]) => (to === null ? (from === 1 ? "" : `, lots ${from} onwards`) : from === to ? `, lot ${from}` : `, lots ${from}–${to}`);
 
-function Drawings({ views }: { views: { layout: Layout; row: Part }[] }) {
+function Drawings({ collection, views }: { collection: string; views: { layout: Layout; row: Part }[] }) {
   const [at, setAt] = useState(0);
   const view = views[at] ?? views[0];
   const square = view && squareOf(view.layout, view.row);
@@ -63,7 +63,7 @@ function Drawings({ views }: { views: { layout: Layout; row: Part }[] }) {
         <div className="chips" role="group" aria-label="Drawing">
           {views.map((v, i) => (
             <button key={v.layout.page} type="button" className={`chip${i === at ? " active" : ""}`} aria-pressed={i === at} onClick={() => setAt(i)}>
-              Side {v.layout.sides.join(" and ")}{lotsLabel(v.layout.lots)}
+              {v.layout.sides.length ? `Side ${v.layout.sides.join(" and ")}` : `p. ${v.layout.page}`}{lotsLabel(v.layout.lots)}
             </button>
           ))}
         </div>
@@ -74,7 +74,7 @@ function Drawings({ views }: { views: { layout: Layout; row: Part }[] }) {
               {layout.grid?.inferred && " The parts list's squares are not the ones printed on this drawing, so this square was worked out from where the parts are."}</>
           : <>No square is marked: {row.grid ? <>the list's square {row.grid} cannot be placed on this drawing's grid</> : "the list gives no square"}. Look for the label <strong>{row.ref}</strong>{row.side ? ` on side ${row.side}` : ""}.</>}
       </p>
-      <ZoomView key={layout.page} src={`/library/technical-supplement/${layout.image}`} alt={`Parts layout drawing, p. ${layout.page}`}
+      <ZoomView key={layout.page} src={`/library/${collection}/${layout.image}`} alt={`Parts layout drawing, p. ${layout.page}`}
         // Close up on the square; with none to go to, the whole board.
         start={square ? 3 : undefined} whole="Whole board" centreOn={square ? ".part-square" : undefined} centreLabel="Centre on square">
         {square && (

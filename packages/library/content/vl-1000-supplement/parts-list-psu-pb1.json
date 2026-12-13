@@ -1,0 +1,88 @@
+{
+  "id": "vl-1000-supplement/parts-list-psu-pb1",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000-supplement/parts-list-psu-pb1",
+    "title": "VL-1000 Technical Supplement — Power Supply Unit PB1 Parts List",
+    "container": {
+      "title": "VL-1000 Technical Supplement (E08979100)",
+      "url": "/library/vl-1000-supplement"
+    }
+  },
+  "path": [
+    "Parts Lists"
+  ],
+  "pages": [
+    119,
+    120
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p119.png": {
+      "page": 119,
+      "box": [
+        45,
+        30,
+        590,
+        784
+      ],
+      "dpi": 200,
+      "gray": true
+    },
+    "figures/drawing-p120.png": {
+      "page": 120,
+      "box": [
+        26,
+        10,
+        567,
+        780
+      ],
+      "dpi": 200,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "power-supply-unit-pb1-ac-power-supply-vp-1000",
+      "text": "Power Supply Unit PB1 (AC Power Supply VP-1000)",
+      "page": 119,
+      "transcribed": true
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-list",
+      "text": "Parts List",
+      "page": 119,
+      "transcribed": true
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p119.png",
+      "alt": "VL-1000 Technical Supplement drawing: Power Supply Unit PB1 (AC Power Supply VP-1000), Parts List",
+      "page": 119
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-list-2",
+      "text": "Parts List",
+      "page": 120,
+      "transcribed": true
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p120.png",
+      "alt": "VL-1000 Technical Supplement drawing: Power Supply Unit PB1 (AC Power Supply VP-1000), Parts List",
+      "page": 120
+    }
+  ]
+}

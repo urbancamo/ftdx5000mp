@@ -1,0 +1,287 @@
+{
+  "id": "vl-1000/metering",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000/metering",
+    "title": "VL-1000 Operating Manual — Metering and Self-Test",
+    "container": {
+      "title": "VL-1000 Operating Manual (E08971000)",
+      "url": "/library/vl-1000"
+    }
+  },
+  "path": [
+    "Operation"
+  ],
+  "pages": [
+    11
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/multi-meter-1.png": {
+      "page": 11,
+      "box": [
+        70,
+        286,
+        294,
+        338
+      ]
+    },
+    "figures/multi-meter-2.png": {
+      "page": 11,
+      "box": [
+        70,
+        461,
+        294,
+        513
+      ]
+    },
+    "figures/po-meter-1.png": {
+      "page": 11,
+      "box": [
+        70,
+        640,
+        294,
+        690
+      ]
+    },
+    "figures/po-meter-2.png": {
+      "page": 11,
+      "box": [
+        318,
+        84,
+        543,
+        134
+      ]
+    },
+    "figures/tuning-meter.png": {
+      "page": 11,
+      "box": [
+        318,
+        246,
+        543,
+        296
+      ]
+    },
+    "figures/swr-meter.png": {
+      "page": 11,
+      "box": [
+        318,
+        370,
+        543,
+        419
+      ]
+    },
+    "figures/self-diagnosis.png": {
+      "page": 11,
+      "box": [
+        318,
+        697,
+        543,
+        747
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "operation",
+      "text": "Operation",
+      "page": 11
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "metering",
+      "text": "Metering",
+      "page": 11
+    },
+    {
+      "type": "p",
+      "text": "An extensive array of metering selections are available to the owner of the VL-1000. Pressing the DISPLAY SELECT switch allows you to choose from among these options. There are also two “Display Memory” switches on the front panel of the VL-1000, which you may use to store and recall your most-used metering choices. To store a meter selection, press *and hold in for ½ second* the DISPLAY 1 (or DISPLAY 2) switch until you hear a double beep. To recall the saved setting, just *touch* (momentarily) the DISPLAY 1 (or DISPLAY 2) switch.",
+      "page": 11
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "multi-meter-1",
+      "text": "Multi Meter 1:",
+      "page": 11
+    },
+    {
+      "type": "figure",
+      "src": "figures/multi-meter-1.png",
+      "alt": "Multi Meter 1 display: PWR, PEAK, AVG and ID bar graphs, VDD, TRANSMIT, 1000 W, 300 W, SWR:1.5, 7 MHz.",
+      "page": 11
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Peak and Average Power Output Bar Graphs",
+        "Peak and Average Power Output Numeric Displays",
+        "PA Drain Current Bar Graph",
+        "PA Drain Voltage Bar Graph",
+        "Current TX/RX Status",
+        "SWR Numeric Display",
+        "Current Frequency Band (Numeric Display)"
+      ],
+      "page": 11
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "multi-meter-2",
+      "text": "Multi Meter 2:",
+      "page": 11
+    },
+    {
+      "type": "figure",
+      "src": "figures/multi-meter-2.png",
+      "alt": "Multi Meter 2 display: PWR, PEAK, AVG and ID bar graphs, SWR, TRANSMIT, 1000 W, 300 W, SWR:1.5, 7 MHz.",
+      "page": 11
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Peak and Average Power Output Bar Graphs",
+        "Peak and Average Power Output Numeric Displays",
+        "PA Drain Current Bar Graph",
+        "Current TX/RX Status",
+        "SWR Bar Graph",
+        "SWR Numeric Display",
+        "Current Frequency Band (Numeric Display)"
+      ],
+      "page": 11
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "po-meter-1",
+      "text": "PO Meter 1:",
+      "page": 11
+    },
+    {
+      "type": "figure",
+      "src": "figures/po-meter-1.png",
+      "alt": "PO Meter 1 display: OUTPUT POWER, PEAK and AVG bar graphs, TRANSMIT, 1000 W, 300 W, SWR:1.5, 14 MHz.",
+      "page": 11
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Peak and Average Power Output Bar Graphs with Peak-hold Segment",
+        "Peak and Average Power Output Numeric Displays",
+        "SWR Numeric Display",
+        "Current TX/RX Status",
+        "Current Frequency Band (Numeric Display)"
+      ],
+      "page": 11
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "po-meter-2",
+      "text": "PO Meter 2:",
+      "page": 11
+    },
+    {
+      "type": "figure",
+      "src": "figures/po-meter-2.png",
+      "alt": "PO Meter 2 display: OUTPUT POWER, large PEAK bar graph, TRANSMIT, 1000 W, 300 W, SWR:1.5, 3.5 MHz.",
+      "page": 11
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Peak Power Output Bar Graph (large) with Peak-hold Segment",
+        "Peak and Average Power Output Numeric Displays",
+        "SWR Numeric Display",
+        "Current TX/RX Status",
+        "Current Frequency Band (Numeric Display)"
+      ],
+      "page": 11
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "antenna-tuning-meter",
+      "text": "Antenna Tuning Meter:",
+      "page": 11
+    },
+    {
+      "type": "figure",
+      "src": "figures/tuning-meter.png",
+      "alt": "Antenna Tuning Meter display: VC-A, TUNING, VC-B, SWR bar graph from 1.0 to 5.0, 14 MHz.",
+      "page": 11
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Current (changing) SWR Bar Graph",
+        "Pictorial display of relative positions of Antenna Tuner Variable Capacitors",
+        "Current Frequency Band (Numeric Display)"
+      ],
+      "page": 11
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "graphical-swr-meter",
+      "text": "Graphical SWR Meter:",
+      "page": 11
+    },
+    {
+      "type": "figure",
+      "src": "figures/swr-meter.png",
+      "alt": "Graphical SWR Meter display: SWR MONITOR / SPAN 1000 kHz, ANT 1, THRU, A/T, 28 MHz, scale 28.0 to 29.0.",
+      "page": 11
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Current Antenna Jack in Use (ANT 1 ~ ANT 4)",
+        "Display of “TUNER OUT” SWR (Dots on Graph)",
+        "Display of “TUNER IN” SWR (Dashes on Graph, this indicator does not indicate when SWR is above 1.5:1.)",
+        "Current Frequency Band (Numeric Display)",
+        "User-Defined Span on Band Display\n⌑ 1.8 ~ 14 MHz: 100/500/1000 kHz (selectable)\n⌑ 14 ~ 28 MHz: 500/1000 kHz (selectable)\n⌑ 28 ~ 54 MHz: 1000 kHz (fixed)"
+      ],
+      "page": 11
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "initial-amplifier-self-test-protocol",
+      "text": "Initial Amplifier SELF-TEST Protocol",
+      "page": 11
+    },
+    {
+      "type": "p",
+      "text": "When the VL-1000 is initially turned on, it enters a “SELF -TEST” mode, in which the amplifier’s microprocessor checks various aspects of its control signals and supply voltages. If the amplifier’s self-test routine is successfully completed, the following display will be shown:",
+      "page": 11
+    },
+    {
+      "type": "figure",
+      "src": "figures/self-diagnosis.png",
+      "alt": "SELF DIAGNOSIS display: PROTECTION CIRCUIT: ON, PA DRAIN VOLTAGE: NORMAL, PA BIAS CURRENT: NORMAL, PA TEMPERATURE: NORMAL, AUTOMATIC MAINTENANCE MODE: ON, SLAVE MODE: ON.",
+      "page": 11
+    }
+  ],
+  "accepted": [
+    "invented:tuner",
+    "missing:m",
+    "missing:uner",
+    "missing:3"
+  ]
+}

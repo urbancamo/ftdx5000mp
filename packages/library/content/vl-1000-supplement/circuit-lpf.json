@@ -1,0 +1,92 @@
+{
+  "id": "vl-1000-supplement/circuit-lpf",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000-supplement/circuit-lpf",
+    "title": "VL-1000 Technical Supplement — LPF Unit Circuit Diagram",
+    "container": {
+      "title": "VL-1000 Technical Supplement (E08979100)",
+      "url": "/library/vl-1000-supplement"
+    }
+  },
+  "path": [
+    "Circuit Diagrams"
+  ],
+  "pages": [
+    51,
+    55
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p051.png": {
+      "page": 51,
+      "box": [
+        92,
+        87,
+        1112,
+        751
+      ],
+      "dpi": 300,
+      "gray": true
+    },
+    "figures/drawing-p055.png": {
+      "page": 55,
+      "box": [
+        91,
+        87,
+        1110,
+        739
+      ],
+      "dpi": 300,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "lpf-unit",
+      "text": "LPF Unit",
+      "page": 51
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram",
+      "text": "Circuit Diagram",
+      "page": 51
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p051.png",
+      "alt": "VL-1000 Technical Supplement drawing: LPF Unit, Circuit Diagram",
+      "page": 51
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "lpf-unit-lot-4",
+      "text": "LPF Unit (Lot. 4~)",
+      "page": 55
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram-2",
+      "text": "Circuit Diagram",
+      "page": 55
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p055.png",
+      "alt": "VL-1000 Technical Supplement drawing: LPF Unit (Lot. 4~), Circuit Diagram",
+      "page": 55
+    }
+  ]
+}

@@ -135,6 +135,12 @@ export function partsDocument(list: PartsList): Document & { pages: number[] } {
 
 export const unitOf = (list: PartsList): string => list.id.slice(list.id.indexOf('/parts-') + '/parts-'.length);
 
+/** The board's name in its own manual's section slugs: the amplifier's units are prefixed to keep addresses apart. */
+export const boardSlug = (unit: string): string => unit.replace(/^vl-1000-/, '');
+
+/** What tells a board of another radio's from the transceiver's of the same name: "VL-1000 " or nothing. */
+export const radioOf = (list: PartsList): string => (list.collection === 'vl-1000-supplement' ? 'VL-1000 ' : '');
+
 export interface FoundPart { unit: string; ref: string; row: Part }
 
 const REF = /^[A-Z]{1,3}\d{1,4}$/;

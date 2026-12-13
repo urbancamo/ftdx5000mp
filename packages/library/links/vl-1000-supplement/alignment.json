@@ -1,0 +1,24 @@
+{
+ "11:text": [
+  {
+   "start": 375,
+   "end": 377,
+   "text": "FM",
+   "to": "mode/fm"
+  },
+  {
+   "start": 392,
+   "end": 394,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ],
+ "19:items.3": [
+  {
+   "start": 166,
+   "end": 169,
+   "text": "SSB",
+   "to": "mode/ssb"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "26:text": [
+  {
+   "start": 281,
+   "end": 283,
+   "text": "CW",
+   "to": "mode/cw"
+  },
+  {
+   "start": 285,
+   "end": 289,
+   "text": "RTTY",
+   "to": "mode/rtty"
+  }
+ ]
+}

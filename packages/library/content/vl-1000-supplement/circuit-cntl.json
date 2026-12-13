@@ -1,0 +1,120 @@
+{
+  "id": "vl-1000-supplement/circuit-cntl",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000-supplement/circuit-cntl",
+    "title": "VL-1000 Technical Supplement — CNTL Unit Circuit Diagram",
+    "container": {
+      "title": "VL-1000 Technical Supplement (E08979100)",
+      "url": "/library/vl-1000-supplement"
+    }
+  },
+  "path": [
+    "Circuit Diagrams"
+  ],
+  "pages": [
+    23,
+    27
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p023.png": {
+      "page": 23,
+      "box": [
+        112,
+        59,
+        1127,
+        753
+      ],
+      "blank": [
+        [
+          81.3149,
+          58.67,
+          129.21609999999998,
+          76.796
+        ],
+        [
+          128.9247,
+          58.67,
+          188.2499,
+          76.796
+        ]
+      ],
+      "dpi": 300,
+      "gray": true
+    },
+    "figures/drawing-p027.png": {
+      "page": 27,
+      "box": [
+        118,
+        64,
+        1097,
+        744
+      ],
+      "blank": [
+        [
+          81.3149,
+          58.67,
+          129.21609999999998,
+          76.796
+        ],
+        [
+          128.9247,
+          58.67,
+          188.2499,
+          76.796
+        ]
+      ],
+      "dpi": 300,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cntl-unit",
+      "text": "CNTL Unit",
+      "page": 23
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram",
+      "text": "Circuit Diagram",
+      "page": 23
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p023.png",
+      "alt": "VL-1000 Technical Supplement drawing: CNTL Unit, Circuit Diagram",
+      "page": 23
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cntl-unit-lot-2",
+      "text": "CNTL Unit (Lot. 2~)",
+      "page": 27
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram-2",
+      "text": "Circuit Diagram",
+      "page": 27
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p027.png",
+      "alt": "VL-1000 Technical Supplement drawing: CNTL Unit (Lot. 2~), Circuit Diagram",
+      "page": 27
+    }
+  ]
+}

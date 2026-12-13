@@ -1,0 +1,124 @@
+{
+  "id": "vl-1000-supplement/layout-cntl",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000-supplement/layout-cntl",
+    "title": "VL-1000 Technical Supplement — CNTL Unit Parts Layout",
+    "container": {
+      "title": "VL-1000 Technical Supplement (E08979100)",
+      "url": "/library/vl-1000-supplement"
+    }
+  },
+  "path": [
+    "Parts Layouts"
+  ],
+  "pages": [
+    25,
+    26,
+    29,
+    30
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p025.png": {
+      "page": 25,
+      "box": [
+        36,
+        118,
+        1144,
+        740
+      ],
+      "dpi": 220
+    },
+    "figures/drawing-p026.png": {
+      "page": 26,
+      "box": [
+        196,
+        172,
+        823,
+        618
+      ],
+      "dpi": 220
+    },
+    "figures/drawing-p029.png": {
+      "page": 29,
+      "box": [
+        36,
+        118,
+        1144,
+        698
+      ],
+      "dpi": 220
+    },
+    "figures/drawing-p030.png": {
+      "page": 30,
+      "box": [
+        197,
+        167,
+        824,
+        618
+      ],
+      "dpi": 220
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cntl-unit",
+      "text": "CNTL Unit",
+      "page": 25
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout",
+      "text": "Parts Layout",
+      "page": 25
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p025.png",
+      "alt": "VL-1000 Technical Supplement drawing: CNTL Unit, Parts Layout",
+      "page": 25
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p026.png",
+      "alt": "VL-1000 Technical Supplement drawing: CNTL Unit, Parts Layout",
+      "page": 26
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "cntl-unit-lot-2",
+      "text": "CNTL Unit (Lot. 2~)",
+      "page": 29
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-2",
+      "text": "Parts Layout",
+      "page": 29
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p029.png",
+      "alt": "VL-1000 Technical Supplement drawing: CNTL Unit (Lot. 2~), Parts Layout",
+      "page": 29
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p030.png",
+      "alt": "VL-1000 Technical Supplement drawing: CNTL Unit (Lot. 2~), Parts Layout",
+      "page": 30
+    }
+  ]
+}

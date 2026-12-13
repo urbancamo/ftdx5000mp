@@ -1,0 +1,101 @@
+{
+  "id": "vl-1000/general-description",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000/general-description",
+    "title": "VL-1000 Operating Manual — General Description",
+    "container": {
+      "title": "VL-1000 Operating Manual (E08971000)",
+      "url": "/library/vl-1000"
+    }
+  },
+  "path": [],
+  "pages": [
+    1
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/front-panel.png": {
+      "page": 1,
+      "box": [
+        72,
+        140,
+        540,
+        320
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "general-description",
+      "text": "General Description",
+      "page": 1
+    },
+    {
+      "type": "figure",
+      "src": "figures/front-panel.png",
+      "alt": "Line drawing of the VL-1000 front panel: YAESU, HF/50 MHz LINEAR AMPLIFIER, VL-1000; keys POWER, OPERATE, DIM, LOW, INPUT, ATT, ANT, DISPLAY 1, 2 and SELECT, TUNER, TUNE, F SET and the CONTRAST knob.",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "Congratulations! You are now the owner of the Yaesu VL-1000 Linear Amplifier, which brings you leading-edge technology for the ultimate in operating convenience and reliability. We appreciate your investment in Yaesu equipment, and wish you many years of satisfying operation using your new amplifier!",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "The VL-1000 is an all-solid-state linear amplifier operating on the 160 through 6 meter amateur bands (USA version: 160-15 meters) at a power output level of 1000 Watts on CW and SSB (500 Watts on continuous data modes such as RTTY). The VL-1000 includes a built-in antenna tuner with 240 memories for tuning data, and microprocessor control of the tuning circuitry. The VL-1000 features input jacks for two different exciters, as well as four antenna jacks for connection of antennas for different bands. Extensive self-test, system monitoring, and protection circuits are provided, with status and tuning information being displayed on a huge Liquid Crystal Display panel.",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "The separate VP-1000 Power Supply Unit provides the +48 Volts required by the PA transistors, as well as all required control voltages for the amplifier. The VL-1000 normally is powered via 220 Volt AC mains, although it can be operated, at the 500 Watt level, from 117 Volt AC power.",
+      "page": 1
+    },
+    {
+      "type": "p",
+      "text": "We encourage you to read this manual thoroughly before beginning installation and operation of your VL-1000 Linear Amplifier. The details regarding proper installation and operating advice contained in these pages will help you derive maximum satisfaction from your new Yaesu equipment. Be certain to observe all due safety precautions when using this high-power device!",
+      "page": 1
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "supplied-accessories",
+      "text": "Supplied Accessories",
+      "page": 1
+    },
+    {
+      "type": "table",
+      "header": [
+        "Item",
+        "Quantity"
+      ],
+      "rows": [
+        [
+          "ALC Cable (T9101489; 2 m)",
+          "1"
+        ],
+        [
+          "Band Data Cable (T9101487A; 8-pin DIN ↔ 8-pin DIN, 2 m)",
+          "1"
+        ],
+        [
+          "Control Cable (T9101491; D-sub 15-pin ↔ RCA, 2 m)",
+          "1"
+        ]
+      ],
+      "page": 1
+    }
+  ],
+  "accepted": [
+    "missing:1"
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "vl-1000/linear-operation",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000/linear-operation",
+    "title": "VL-1000 Operating Manual — Linear Amplifier Operation",
+    "container": {
+      "title": "VL-1000 Operating Manual (E08971000)",
+      "url": "/library/vl-1000"
+    }
+  },
+  "path": [
+    "Operation"
+  ],
+  "pages": [
+    14
+  ],
+  "reviewed": false,
+  "figures": {},
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "operation",
+      "text": "Operation",
+      "page": 14
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "linear-amplifier-operation",
+      "text": "Linear Amplifier Operation",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "Although continuous full exciter power is required for accurate SWR measurement and antenna matching, this will cause overheating if transmitting for an extended period when OPERATE switch is depressed (that is, when the power amplifier section is on). So once the antenna has been matched the first time, reduce the setting of the exciter’s DRIVE or RF PWR control if you contemplate operation using a continuous-carrier operating mode (see the guidelines below).",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "For SSB and CW operation, make sure to adjust the MIC GAIN and/or DRIVE control on the transceiver for proper ALC indication on the transceiver ALC meter, as described in the transceiver manual. Generally, for SSB, the ALC meter indication should not deflect beyond a certain ALC limit (the “ALC” zone on the transceiver’s meter) on voice peaks; on CW, the ALC indication should be just enough to cause slight meter deflection. Higher ALC levels may produce distortion or key clicks, without producing any additional power output.",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "For FM, SSTV, RTTY, AMTOR or packet, press the LOW switch to select the LOW power condition to prevent the overheating during continuous operation for extended periods.",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "For AM operation, adjust the DRIVE or RF PWR control on the transceiver so that the AVG power meter on the VL-1000 does not exceed 250 watts when transmitting a carrier. On voice peaks, adjust the MIC GAIN control on the transceiver so that the PEAK power meter on the VL-1000 does not exceed 1000 watts.",
+      "page": 14
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "operating-precautions",
+      "text": "Operating Precautions",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "Summarized below are some precautions to adhere to in order to ensure long life and troublefree operation with the VL-1000.",
+      "page": 14
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Do not transmit, after changing bands, until “COMPLETE” appears on the display.",
+        "Do not transmit when turning the POWER switch or the ATT switch on or off.",
+        "When changing bands, always make certain that the VL-1000 is set for the same band as the transceiver before transmitting, and that the proper antenna is connected. Remember that ANT 1 is automatically selected when the VL-1000 is switched off.",
+        "Reduce the drive power or shorten transmissions if Warning Message #1001 appears on the display (see next page)."
+      ],
+      "page": 14
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "beeper-on-off",
+      "text": "Beeper on/off",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "When you press a switch, the beeper provides useful audible feedback to confirm that the switch was successfully activated.",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "If you want to turn the beeper off, first turn the VL-1000 off, then press and hold in the DISPLAY 1 and DISPLAY 2 switches while you turn the VL-1000 on. To turn the beeper back on again, repeat this switch-on procedure.",
+      "page": 14
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "resetting-the-cpu",
+      "text": "Resetting the CPU",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "The VL-1000 can be reset so as to clear all settings, display memories, and antenna tuner data; these will be reset to their factory defaults.",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "To reset the microprocessor, press and hold in the OPERATE and DIM switches while you turn the VL-1000 on.",
+      "page": 14
+    }
+  ],
+  "accepted": [
+    "missing:r"
+  ]
+}

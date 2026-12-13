@@ -1,0 +1,16 @@
+{"id":"vl-1000-supplement/parts-vl-1000-sensor","collection":"vl-1000-supplement","attribution":{"author":{"name":"Vertex Standard Co., Ltd.","url":"https://www.yaesu.com"},"url":"/parts/vl-1000-sensor","title":"VL-1000 Technical Supplement — Sensor Unit Parts List","container":{"title":"VL-1000 Technical Supplement (E08979100)","url":"/library/vl-1000-supplement"}},"unit":"Sensor","pages":[106],"parts":[
+{"ref":"C8501","description":"CERAMIC CAP.","value":"0.047uF","rating":"50V","tolerance":"F","maker":"UP050F473Z-A-B","partNumber":"K28179002","lot":"1-","page":106},
+{"ref":"C8502","description":"CERAMIC CAP.","value":"0.047uF","rating":"50V","tolerance":"F","maker":"UP050F473Z-A-B","partNumber":"K28179002","lot":"1-","page":106},
+{"ref":"J8501","description":"WIRE ASSY","maker":"A0897","partNumber":"T9206660","lot":"1-","page":106},
+{"ref":"J8501","description":"WIRE ASSY","maker":"A0897","partNumber":"T9206660A","lot":"5-","page":106},
+{"ref":"J8502","description":"WIRE ASSY","maker":"A0897","partNumber":"T9206661","lot":"1-","page":106},
+{"ref":"J8502","description":"WIRE ASSY","maker":"A0897","partNumber":"T9206661A","lot":"5-","page":106},
+{"ref":"J8503","description":"WIRE ASSY","maker":"A0897","partNumber":"T9206662","lot":"1-","page":106},
+{"ref":"J8503","description":"WIRE ASSY","maker":"A0897","partNumber":"T9206662A","lot":"5-","page":106},
+{"ref":"Q8501","description":"PHOTO INTERRUPTOR","maker":"GP1A53HR","partNumber":"G0090028","lot":"1-","page":106},
+{"ref":"Q8502","description":"PHOTO INTERRUPTOR","maker":"GP1A53HR","partNumber":"G0090028","lot":"1-","page":106},
+{"ref":"R8501","description":"CARBON FILM RES.","value":"1kohm","rating":"1/6W","tolerance":"5%","maker":"RD16TPJ102 1K","partNumber":"J07225102","lot":"1-","page":106},
+{"ref":"R8502","description":"CARBON FILM RES.","value":"560ohm","rating":"1/6W","tolerance":"5%","maker":"RD16TPJ561 560","partNumber":"J07225561","lot":"1-","page":106},
+{"ref":"R8503","description":"CARBON FILM RES.","value":"1kohm","rating":"1/6W","tolerance":"5%","maker":"RD16TPJ102 1K","partNumber":"J07225102","lot":"1-","page":106},
+{"ref":"R8504","description":"CARBON FILM RES.","value":"560ohm","rating":"1/6W","tolerance":"5%","maker":"RD16TPJ561 560","partNumber":"J07225561","lot":"1-","page":106}
+]}

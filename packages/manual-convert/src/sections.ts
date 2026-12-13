@@ -292,3 +292,122 @@ export const MK2_SECTIONS: SectionSpec[] = [
   { slug: 'tracking', title: 'Appendix C: Tracking', path: ['Appendices'], printed: [54, 54] },
   { slug: 'cables', title: 'Appendix D: Cables and Bridges', path: ['Appendices'], printed: [55, 55] },
 ];
+
+// VL-1000 linear amplifier (PDF page = printed + 1). The cover and back cover are left out.
+export const VL1000_SECTIONS: SectionSpec[] = [
+  { slug: 'general-description', title: 'General Description', path: [], printed: [1, 1] },
+  { slug: 'installation', title: 'Installation', path: ['Installation'], printed: [2, 4] },
+  { slug: 'plug-pinout', title: 'Plug Pinout', path: ['Installation'], printed: [5, 5] },
+  { slug: 'front-panel', title: 'Front Panel Controls and Switches', path: [], printed: [6, 7] },
+  { slug: 'rear-panel', title: 'Rear Panel Connectors and Switch', path: [], printed: [8, 9] },
+  { slug: 'band-changes', title: 'Preliminary Checks, Band Changes and Antenna Selection', path: ['Operation'], printed: [10, 10] },
+  { slug: 'metering', title: 'Metering and Self-Test', path: ['Operation'], printed: [11, 11] },
+  { slug: 'drive-alc-tuning', title: 'Drive Power, ALC Alignment and Antenna Matching', path: ['Operation'], printed: [12, 13] },
+  { slug: 'linear-operation', title: 'Linear Amplifier Operation', path: ['Operation'], printed: [14, 14] },
+  { slug: 'warning-messages', title: 'WARNING Messages', path: [], printed: [15, 15] },
+  { slug: 'specifications', title: 'Specifications', path: [], printed: [16, 16] },
+];
+
+// VP-1000 power supply sheet: two A3 pages, cited by PDF page.
+export const VP1000_SECTIONS: SectionSpec[] = [
+  { slug: 'power-supply', title: 'AC Power Supply', path: [], printed: [1, 1] },
+  { slug: 'installation', title: 'Installation and Circuit Diagram', path: [], printed: [2, 2] },
+];
+
+// The VL-1000 Technical Supplement's text sections; its drawings and parts lists are converted by vl-supplement.ts.
+// Its page labels restart per chapter, so it is cited by PDF page.
+export const VLSM_SECTIONS: SectionSpec[] = [
+  { slug: 'introduction', title: 'Introduction', path: [], printed: [3, 3] },
+  { slug: 'specifications', title: 'Specifications', path: [], printed: [4, 4] },
+  { slug: 'chip-components', title: 'Chip Component Information', path: [], printed: [5, 7] },
+  { slug: 'alignment', title: 'Alignment', path: [], printed: [15, 19] },
+];
+
+// The VL-1000 Technical Supplement's drawings (see vl1000-drawings.ts): each page as a picture under the titles it
+// prints. Pages with no text layer (the VP-1000's drawings) have their titles read from the page, and a box by hand.
+export interface DrawingPage {
+  page: number;
+  /** The unit or view the page is headed with, then what it prints under that. */
+  title: string;
+  sub?: string;
+  kind: 'view' | 'circuit' | 'layout' | 'list';
+  box?: [number, number, number, number];
+}
+export interface DrawingSection { slug: string; title: string; path: string[]; pages: DrawingPage[] }
+
+const view = (page: number, title: string, sub?: string, box?: DrawingPage['box']): DrawingPage => ({ page, title, sub, kind: 'view', box });
+
+const VL_VIEW = 'VL-1000 Exploded View & Miscellaneous Parts', VP_VIEW = 'VP-1000 Exploded View & Miscellaneous Parts';
+const VP = '(AC Power Supply VP-1000)';
+
+/** Scanned pages' boxes, in points. */
+const SCAN_BOXES: Record<number, [number, number, number, number]> = {
+  115: [40, 160, 1100, 600], 117: [270, 75, 1040, 765], 118: [280, 118, 1056, 802],
+  121: [140, 72, 1100, 762], 123: [270, 74, 1036, 760], 124: [280, 126, 1056, 806],
+};
+
+/** One board: the pages of its circuit diagram and of its parts layout, with what each set of lots prints. */
+function board(unit: string, name: string, pages: { circuit: [number, string?][]; layout: [number, string?][] }): DrawingSection[] {
+  const shared = pages.layout.some(([p]) => pages.circuit.some(([c]) => c === p));
+  const of = (kind: 'circuit' | 'layout', label: string, list: [number, string?][]): DrawingSection => ({
+    slug: `${kind}-${unit}`, title: `${name} ${label}`, path: [kind === 'circuit' ? 'Circuit Diagrams' : 'Parts Layouts'],
+    pages: list.map(([page, lots]) => ({
+      page, title: lots ? `${name} ${lots}` : name, kind,
+      // A shared page is one picture, headed as the circuit diagram, with the layout lettered further down.
+      // The scanned second sides print no sub-heading (the lettered pages are checked against their words).
+      sub: page === 118 || page === 124 ? undefined : shared && kind === 'layout' ? 'Parts Layout' : label, box: SCAN_BOXES[page],
+    })),
+  });
+  return [of('circuit', 'Circuit Diagram', pages.circuit), of('layout', 'Parts Layout', pages.layout)];
+}
+
+const boards: DrawingSection[][] = [
+  board('cntl', 'CNTL Unit', { circuit: [[23], [27, '(Lot. 2~)']], layout: [[25], [26], [29, '(Lot. 2~)'], [30, '(Lot. 2~)']] }),
+  board('tuner', 'Tuner Unit', { circuit: [[37], [41, '(Lot. 4~)']], layout: [[39], [40], [43, '(Lot. 4~)'], [44, '(Lot. 4~)'], [45, '(Lot. 7~)'], [46, '(Lot. 7~)']] }),
+  board('lpf', 'LPF Unit', { circuit: [[51], [55, '(Lot. 4~)']], layout: [[53], [54], [57, '(Lot. 4~)'], [58, '(Lot. 4~)']] }),
+  board('divider', 'Divider Unit', { circuit: [[63], [67, '(Lot. 3~)']], layout: [[65], [66], [69, '(Lot. 3~)'], [70, '(Lot. 3~)']] }),
+  board('pa', 'PA Unit', { circuit: [[73], [77, '(Lot. 5~)']], layout: [[75], [76], [79, '(Lot. 5~)'], [80, '(Lot. 5~)']] }),
+  board('display', 'Display Unit', { circuit: [[85]], layout: [[87], [88]] }),
+  board('ant-sw', 'ANT-SW Unit', { circuit: [[93]], layout: [[95]] }),
+  board('connector', 'Connector Unit', { circuit: [[97]], layout: [[97]] }),
+  board('line-filter', 'Line-Filter Unit', { circuit: [[99]], layout: [[101]] }),
+  board('sensor', 'Sensor Unit', { circuit: [[105]], layout: [[105]] }),
+  board('jack', 'Jack Unit', { circuit: [[107]], layout: [[107]] }),
+  board('relay', 'Relay Unit', { circuit: [[109]], layout: [[109]] }),
+  board('filter', `Filter Unit ${VP}`, { circuit: [[111]], layout: [[111]] }),
+  board('psu-pb1', `Power Supply Unit PB1 ${VP}`, { circuit: [[115]], layout: [[117], [118]] }),
+  board('psu-pb2', `Power Supply Unit PB2 ${VP}`, { circuit: [[121]], layout: [[123], [124]] }),
+];
+
+// Some parts lists have no text (the VP-1000 supply boards' are scans, four others are drawn as outlines), so they are
+// shown as printed rather than transcribed. parts.ts reads the rest.
+const listPages = (unit: string, name: string, pages: number[], printed = name): DrawingSection => ({
+  slug: `parts-list-${unit}`, title: `${name} Parts List`, path: ['Parts Lists'],
+  pages: pages.map((page) => ({ page, title: printed, sub: 'Parts List', kind: 'list' })),
+});
+
+export const VLSM_DRAWINGS: DrawingSection[] = [
+  { slug: 'exploded-view', title: 'VL-1000 Exploded View', path: ['Mechanical Drawings'], pages: [view(9, VL_VIEW), view(10, VL_VIEW)] },
+  {
+    slug: 'exploded-view-vp-1000', title: 'VP-1000 Exploded View', path: ['Mechanical Drawings'], pages: [
+      view(11, VP_VIEW, undefined, [30, 66, 1180, 750]), view(12, VP_VIEW, undefined, [100, 100, 1186, 795]),
+      view(13, VP_VIEW, 'PCB1-Unit', [40, 68, 600, 745]), view(14, 'VP-1000 Exploded View & Miscellaneous', 'PCB2-Unit', [20, 66, 580, 740]),
+    ],
+  },
+  { slug: 'block-connection-diagrams', title: 'Block and Interconnection Diagrams', path: [], pages: [view(21, 'Block Diagram'), view(22, 'Interconnection Diagram')] },
+  ...boards.map((b) => b[0]!),
+  ...boards.map((b) => b[1]!),
+  listPages('ant-sw', 'ANT-SW Unit', [96]),
+  listPages('connector', 'Connector Unit', [98]),
+  listPages('jack', 'Jack Unit', [108]),
+  listPages('filter', 'Filter Unit', [113], `Filter Unit ${VP}`),
+  listPages('psu-pb1', 'Power Supply Unit PB1', [119, 120], `Power Supply Unit PB1 ${VP}`),
+  listPages('psu-pb2', 'Power Supply Unit PB2', [125, 126, 127, 128, 129], `Power Supply Unit PB2 ${VP}`),
+];
+
+// The manual's order: its text sections, with the drawings where the manual prints them.
+{
+  const drawings = VLSM_DRAWINGS.map((d): SectionSpec => ({ slug: d.slug, title: d.title, path: d.path, printed: [d.pages[0]!.page, d.pages.at(-1)!.page] }));
+  const alignment = VLSM_SECTIONS.pop()!;
+  VLSM_SECTIONS.push(...drawings.slice(0, 2), alignment, ...drawings.slice(2));
+}

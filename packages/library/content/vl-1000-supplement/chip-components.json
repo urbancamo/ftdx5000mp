@@ -1,0 +1,497 @@
+{
+  "id": "vl-1000-supplement/chip-components",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000-supplement/chip-components",
+    "title": "VL-1000 Technical Supplement — Chip Component Information",
+    "container": {
+      "title": "VL-1000 Technical Supplement (E08979100)",
+      "url": "/library/vl-1000-supplement"
+    }
+  },
+  "path": [],
+  "pages": [
+    5,
+    6,
+    7
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/capacitor.png": {
+      "page": 5,
+      "box": [
+        110,
+        178,
+        256,
+        278
+      ]
+    },
+    "figures/tantalum.png": {
+      "page": 5,
+      "box": [
+        110,
+        302,
+        256,
+        424
+      ]
+    },
+    "figures/resistor.png": {
+      "page": 5,
+      "box": [
+        110,
+        462,
+        256,
+        562
+      ]
+    },
+    "figures/letters.png": {
+      "page": 5,
+      "box": [
+        78,
+        606,
+        304,
+        640
+      ]
+    },
+    "figures/marking.png": {
+      "page": 5,
+      "box": [
+        388,
+        503,
+        556,
+        549
+      ]
+    },
+    "figures/removing-iron.png": {
+      "page": 6,
+      "box": [
+        340,
+        346,
+        528,
+        448
+      ]
+    },
+    "figures/removing-tweezers.png": {
+      "page": 6,
+      "box": [
+        378,
+        636,
+        480,
+        752
+      ]
+    },
+    "figures/solder-land.png": {
+      "page": 7,
+      "box": [
+        100,
+        216,
+        300,
+        336
+      ]
+    },
+    "figures/soldering.png": {
+      "page": 7,
+      "box": [
+        86,
+        428,
+        300,
+        542
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "chip-component-information",
+      "text": "Chip Component Information",
+      "page": 5
+    },
+    {
+      "type": "p",
+      "text": "The diagrams below indicate some of the distinguishing features of common chip components .",
+      "page": 5
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "capacitors",
+      "text": "Capacitors",
+      "page": 5
+    },
+    {
+      "type": "figure",
+      "src": "figures/capacitor.png",
+      "alt": "Chip capacitor with its width W, length L and height H marked.",
+      "page": 5
+    },
+    {
+      "type": "p",
+      "text": "(Unit: mm)",
+      "page": 5
+    },
+    {
+      "type": "table",
+      "header": [
+        "Type",
+        "L",
+        "W",
+        "H"
+      ],
+      "rows": [
+        [
+          "2125",
+          "2.0",
+          "1.25",
+          "0.35 ~ 0.5"
+        ],
+        [
+          "1608",
+          "1.6",
+          "0.8",
+          "0.65 ~ 0.95"
+        ],
+        [
+          "1005",
+          "1.0",
+          "0.5",
+          "0.45 ~ 0.55"
+        ]
+      ],
+      "page": 5
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "tantalum-capacitors",
+      "text": "Tantalum Capacitors",
+      "page": 5
+    },
+    {
+      "type": "figure",
+      "src": "figures/tantalum.png",
+      "alt": "Tantalum chip capacitor with W, L, H and its plus and minus ends marked.",
+      "page": 5
+    },
+    {
+      "type": "p",
+      "text": "(Unit: mm)",
+      "page": 5
+    },
+    {
+      "type": "table",
+      "header": [
+        "Type",
+        "L",
+        "W",
+        "H"
+      ],
+      "rows": [
+        [
+          "P",
+          "2.0",
+          "1.25",
+          "1.2"
+        ],
+        [
+          "A",
+          "3.2",
+          "1.6",
+          "1.6"
+        ],
+        [
+          "B",
+          "3.4",
+          "2.8",
+          "1.9"
+        ],
+        [
+          "C",
+          "5.8",
+          "3.2",
+          "2.3"
+        ]
+      ],
+      "page": 5
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "resistors",
+      "text": "Resistors",
+      "page": 5
+    },
+    {
+      "type": "figure",
+      "src": "figures/resistor.png",
+      "alt": "Chip resistor with W, L and H marked.",
+      "page": 5
+    },
+    {
+      "type": "p",
+      "text": "Indicated Letters",
+      "page": 5
+    },
+    {
+      "type": "figure",
+      "src": "figures/letters.png",
+      "alt": "The indicated letters as printed on a chip: 1234567890 and a full stop.",
+      "page": 5
+    },
+    {
+      "type": "p",
+      "text": "(Unit: mm)",
+      "page": 5
+    },
+    {
+      "type": "table",
+      "header": [
+        "Type",
+        "L",
+        "W",
+        "H"
+      ],
+      "rows": [
+        [
+          "1/10",
+          "2.0",
+          "1.25",
+          "0.5"
+        ],
+        [
+          "1/16",
+          "1.6",
+          "0.8",
+          "0.45"
+        ],
+        [
+          "1/16S",
+          "1.0",
+          "0.5",
+          "0.35"
+        ]
+      ],
+      "page": 5
+    },
+    {
+      "type": "p",
+      "text": "Marking* 100, 222, 473...",
+      "page": 5
+    },
+    {
+      "type": "figure",
+      "src": "figures/marking.png",
+      "alt": "A resistor marked 473, its digits pointing to the Tens, Ones and Multiplier columns.",
+      "page": 5
+    },
+    {
+      "type": "table",
+      "header": [
+        "Tens",
+        "Ones",
+        "Multiplier"
+      ],
+      "rows": [
+        [
+          "0",
+          "0",
+          "10⁰"
+        ],
+        [
+          "1",
+          "1",
+          "10¹"
+        ],
+        [
+          "2",
+          "2",
+          "10²"
+        ],
+        [
+          "3",
+          "3",
+          "10³"
+        ],
+        [
+          "4",
+          "4",
+          "10⁴"
+        ],
+        [
+          "5",
+          "5",
+          "10⁵"
+        ],
+        [
+          "6",
+          "6",
+          "10⁶"
+        ],
+        [
+          "7",
+          "7",
+          "10⁷"
+        ],
+        [
+          "8",
+          "8",
+          "10⁸"
+        ],
+        [
+          "9",
+          "9",
+          "10⁹"
+        ]
+      ],
+      "page": 5
+    },
+    {
+      "type": "p",
+      "text": "Examples: 100=10Ω\n222=2.2kΩ\n473=47kΩ",
+      "page": 5
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "replacing-chip-components",
+      "text": "Replacing Chip Components",
+      "page": 6
+    },
+    {
+      "type": "p",
+      "text": "Chip components are installed at the factory by a series of robots. The first one places a small spot of adhesive resin at the location where each part is to be installed, and later robots handle and place parts using vacuum suction.",
+      "page": 6
+    },
+    {
+      "type": "p",
+      "text": "For single sided boards, solder paste is applied and the board is then baked to harden the resin and flow the solder. For double sided boards, no solder paste is applied, but the board is baked (or exposed to ultra-violet light) to cure the resin before dip soldering.",
+      "page": 6
+    },
+    {
+      "type": "p",
+      "text": "In our laboratories and service shops, small quantities of chip components are mounted manually by applying a spot of resin, placing the components with tweezers, and then soldering by very small dual streams of hot air (without physical contact during soldering). We remove parts by first removing solder using a vacuum suction iron, which applies a light steady vacuum at the iron tip, and then breaking the adhesive with tweezers.",
+      "page": 6
+    },
+    {
+      "type": "p",
+      "text": "Special vacuum/desoldering equipment is recommended if you expect to do a lot of chip replacements. Otherwise, it is usually possible to remove and replace chip components with only a tapered, temperature-controlled soldering iron, a set of tweezers and braided copper solder wick. Soldering iron temperature should be below 280°C (536°F).",
+      "page": 6
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "precautions-for-chip-replacement",
+      "text": "Precautions for Chip Replacement",
+      "page": 6
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "\u0001 Do not disconnect a chip forcefully, or the foil pattern may peel off the board.",
+        "\u0001 Never re-use a chip component. Dispose of all removed chip components immediately to avoid mixing with new parts.",
+        "\u0001 Limit soldering time to 3 seconds or less to avoid damaging the component and board."
+      ],
+      "page": 6
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "removing-chip-components",
+      "text": "Removing Chip Components",
+      "page": 6
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "\u0002 Remove the solder at each joint, one joint at a time, using solder wick whetted with nonacidic fluxes as shown below. Avoid applying pressure, and do not attempt to remove tinning from the chip’s electrode."
+      ],
+      "page": 6
+    },
+    {
+      "type": "figure",
+      "src": "figures/removing-iron.png",
+      "alt": "A soldering iron and solder wick on the joint of a chip.",
+      "page": 6
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "\u0002 Grasp the chip on both sides with tweezers, and gently twist the tweezers back and forth (to break the adhesive bond) while alternately heating each electrode. Be careful to avoid peeling the foil traces from the board. Dispose of the chip when removed.",
+        "\u0002 After removing the chip, use the copper braid and soldering iron to wick away any excess solder and smooth the land for installation of the replacement part."
+      ],
+      "page": 6
+    },
+    {
+      "type": "figure",
+      "src": "figures/removing-tweezers.png",
+      "alt": "Tweezers twisting a chip back and forth.",
+      "page": 6
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "installing-a-replacement-chip",
+      "text": "Installing a Replacement Chip",
+      "page": 7
+    },
+    {
+      "type": "p",
+      "text": "As the value of some chip components is not indicated on the body of the chip, be careful to get the right part for replacement.",
+      "page": 7
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "\u0002 Apply a small amount of solder to the land on one side where the chip is to be installed. Avoid too much solder, which may cause bridging (shorting to other parts)."
+      ],
+      "page": 7
+    },
+    {
+      "type": "figure",
+      "src": "figures/solder-land.png",
+      "alt": "Solder applied to the land on one side.",
+      "page": 7
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "\u0002 Hold the chip with tweezers in the desired position, and apply the soldering iron with a motion line as indicated by the arrow in the diagram below. Do not apply heat for more than 3 seconds."
+      ],
+      "page": 7
+    },
+    {
+      "type": "figure",
+      "src": "figures/soldering.png",
+      "alt": "The chip held in place while the iron moves as the arrow shows.",
+      "page": 7
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "\u0002 Remove the tweezers and solder the electrode on the other side in the manner just described."
+      ],
+      "page": 7
+    }
+  ],
+  "accepted": [
+    "invented:2",
+    "invented:1",
+    "invented:3",
+    "invented:10",
+    "missing:101",
+    "missing:102",
+    "missing:103"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "vl-1000-supplement/exploded-view",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000-supplement/exploded-view",
+    "title": "VL-1000 Technical Supplement — VL-1000 Exploded View",
+    "container": {
+      "title": "VL-1000 Technical Supplement (E08979100)",
+      "url": "/library/vl-1000-supplement"
+    }
+  },
+  "path": [
+    "Mechanical Drawings"
+  ],
+  "pages": [
+    9,
+    10
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p009.png": {
+      "page": 9,
+      "box": [
+        74,
+        76,
+        1110,
+        752
+      ],
+      "dpi": 300,
+      "gray": true
+    },
+    "figures/drawing-p010.png": {
+      "page": 10,
+      "box": [
+        72,
+        69,
+        1125,
+        750
+      ],
+      "dpi": 300,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "vl-1000-exploded-view-miscellaneous-parts",
+      "text": "VL-1000 Exploded View & Miscellaneous Parts",
+      "page": 9
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p009.png",
+      "alt": "VL-1000 Technical Supplement drawing: VL-1000 Exploded View & Miscellaneous Parts",
+      "page": 9
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p010.png",
+      "alt": "VL-1000 Technical Supplement drawing: VL-1000 Exploded View & Miscellaneous Parts",
+      "page": 10
+    }
+  ]
+}

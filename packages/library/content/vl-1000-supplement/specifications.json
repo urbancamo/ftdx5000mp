@@ -1,0 +1,140 @@
+{
+  "id": "vl-1000-supplement/specifications",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000-supplement/specifications",
+    "title": "VL-1000 Technical Supplement — Specifications",
+    "container": {
+      "title": "VL-1000 Technical Supplement (E08979100)",
+      "url": "/library/vl-1000-supplement"
+    }
+  },
+  "path": [],
+  "pages": [
+    4
+  ],
+  "reviewed": false,
+  "figures": {},
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "specifications",
+      "text": "Specifications",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "vl-1000-specifications",
+      "text": "VL-1000 Specifications",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "general",
+      "text": "General",
+      "page": 4
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Frequency Coverage: 160 ~ 6 Meter Amateur Bands\n(USA Version: 160 ~ 15, 6 Meter Amateur Bands)",
+        "Power Output: 1000 Watts @ 220V AC Input to VP-1000 Power Supply",
+        "Continuous Transmission Period: 100% @ 500 W for 1 hour",
+        "Case Size (WHD): 410 × 135 × 410 mm",
+        "Weight (Approx.): 21 kg",
+        "Supply Voltage: +48 VDC, +12 VDC, –12 VDC",
+        "Power Consumption (Max.): 48 A @ +48 VDC, 3 A @ +12 VDC, 0.1 A @ –12 VDC"
+      ],
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "linear-amplifier-section",
+      "text": "Linear Amplifier Section",
+      "page": 4
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Excitation Power: 50 ~ 80 Watts",
+        "ALC Voltage (output) Range: 0 ~ –10 V (Nominal –4 V @ 1000 W output)",
+        "Spurious Radiation: less than –60 dB",
+        "Third-order IMD: less than –30 dB @ 1000 W PEP (Typical)",
+        "Input/Output Impedance: 50 Ohms, unbalanced"
+      ],
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "automatic-antenna-tuner-section",
+      "text": "Automatic Antenna Tuner Section",
+      "page": 4
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Impedance Matching Range: 16 ~ 150 Ohms, unbalanced",
+        "Frequency Range: 160 ~ 6 Meter Amateur Bands",
+        "Matching Time: less than 10 seconds",
+        "Matched SWR: 1.5:1 or better",
+        "Tuning Memory Register: 50 channels"
+      ],
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "vp-1000-specifications",
+      "text": "VP-1000 Specifications",
+      "page": 4
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Output Voltage: +48 VDC, +12 VDC, –12 VDC",
+        "Output Current: +48 V: 48 Amps\n+12V: 3 Amps\n–12V: 0.1 Amps",
+        "Input Voltage: 100 ~ 234 VAC, 50/60 Hz",
+        "Current Consumption: 14 Amps @ 200/220/234 VAC Input\n18 Amps @ 100/117 VAC Input",
+        "Operating Temperature Range: –10 °C ~ +50 °C",
+        "Case Size: 410 × 135 × 369 mm (W × H × D)",
+        "Weight: 13.5 kg (Approx.)"
+      ],
+      "page": 4
+    }
+  ],
+  "accepted": [
+    "…meter amateur bands [power output] 1000 watts 220v…",
+    "…vp1000 power supply [continuous transmission period] 100 500 w…",
+    "…for 1 hour [case size whd] 410 135 410…",
+    "…135 410 mm [weight approx 21 kg supply voltage] 48 vdc 12…",
+    "…vdc 12 vdc [power consumption max] 48 a 48…",
+    "… [excitation power 50 ~ 80] watts alc voltage…",
+    "…1000 w output [spurious radiation] less than 60…",
+    "…than 60 db [thirdorder imd] less than 30…",
+    "…w pep typical [input output impedance 50] ohms unbalanced…",
+    "…150 ohms unbalanced [frequency range] 160 ~ 6…",
+    "…meter amateur bands [matching time] less than 10…",
+    "…than 10 seconds [matched swr] 1 5 1…",
+    "…1 or better [tuning memory register] 50 channels…",
+    "…0 1 amps [input voltage] 100 ~ 234…",
+    "…50 60 hz [current consumption] 14 amps 200…",
+    "…117 vac input [operating temperature range] 10 °c ~…",
+    "…~ 50 °c [case size] 410 135 369…",
+    "…w h d [weight] 13 5 kg…"
+  ]
+}

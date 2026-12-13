@@ -1,0 +1,124 @@
+{
+  "id": "vl-1000-supplement/layout-lpf",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000-supplement/layout-lpf",
+    "title": "VL-1000 Technical Supplement — LPF Unit Parts Layout",
+    "container": {
+      "title": "VL-1000 Technical Supplement (E08979100)",
+      "url": "/library/vl-1000-supplement"
+    }
+  },
+  "path": [
+    "Parts Layouts"
+  ],
+  "pages": [
+    53,
+    54,
+    57,
+    58
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p053.png": {
+      "page": 53,
+      "box": [
+        104,
+        138,
+        1068,
+        683
+      ],
+      "dpi": 220
+    },
+    "figures/drawing-p054.png": {
+      "page": 54,
+      "box": [
+        141,
+        169,
+        1075,
+        653
+      ],
+      "dpi": 220
+    },
+    "figures/drawing-p057.png": {
+      "page": 57,
+      "box": [
+        104,
+        138,
+        1084,
+        676
+      ],
+      "dpi": 220
+    },
+    "figures/drawing-p058.png": {
+      "page": 58,
+      "box": [
+        139,
+        164,
+        1087,
+        653
+      ],
+      "dpi": 220
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "lpf-unit",
+      "text": "LPF Unit",
+      "page": 53
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout",
+      "text": "Parts Layout",
+      "page": 53
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p053.png",
+      "alt": "VL-1000 Technical Supplement drawing: LPF Unit, Parts Layout",
+      "page": 53
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p054.png",
+      "alt": "VL-1000 Technical Supplement drawing: LPF Unit, Parts Layout",
+      "page": 54
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "lpf-unit-lot-4",
+      "text": "LPF Unit (Lot. 4~)",
+      "page": 57
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "parts-layout-2",
+      "text": "Parts Layout",
+      "page": 57
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p057.png",
+      "alt": "VL-1000 Technical Supplement drawing: LPF Unit (Lot. 4~), Parts Layout",
+      "page": 57
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p058.png",
+      "alt": "VL-1000 Technical Supplement drawing: LPF Unit (Lot. 4~), Parts Layout",
+      "page": 58
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { parsePartsPage } from './parts.ts';
+import { parsePartsPage, VL_PARTS } from './parts.ts';
 import { partType } from '../../library/src/parts.ts';
 import type { Word } from './pdf.ts';
 
@@ -35,5 +35,27 @@ describe('partType', () => {
     expect(partType('Q1001', 'IC')).toBe('integrated circuit');
     expect(partType('RL1001', 'RELAY')).toBe('relay');
     expect(partType('D1018', 'DIODE')).toBe('diode');
+  });
+});
+
+describe('a VL-1000 parts-list page', () => {
+  const at = (text: string, x0: number, y0: number) => ({ text, x0, y0, x1: x0 + 10, y1: y0 + 8 });
+  const header = (xs: [string, number][]) => xs.map(([t, x]) => at(t, x, 90));
+  const words = [
+    at('ANT-SW', 400, 30), at('Unit', 500, 30),
+    ...header([['REF.', 50], ['DESCRIPTION', 93], ['VALUE', 179], ['WV', 228], ['TOL.', 257], ["MFGR’S", 306], ['YAESU', 391], ['VERS.', 444], ['LOT.', 479], ['LAY', 501]]),
+    at('PCB', 78, 100), at('with', 97, 100),
+    at('C', 46, 110), at('7001', 54, 110), at('CHIP', 77, 110), at('CAP.', 99, 110), at('0.01uF', 170, 110), at('50V', 221, 110), at('B', 253, 110),
+    at('GRM40B103M50PT', 284, 110), at('K22170817', 392, 110), at('1-', 481, 110),
+  ];
+
+  it('reads the columns from where this manual sets them', () => {
+    const { unit, parts, skipped } = parsePartsPage(words, 96, VL_PARTS);
+    expect(unit).toBe('ANT-SW');
+    expect(parts).toEqual([{
+      ref: 'C7001', description: 'CHIP CAP.', value: '0.01uF', rating: '50V', tolerance: 'B', maker: 'GRM40B103M50PT',
+      partNumber: 'K22170817', lot: '1-', page: 96,
+    }]);
+    expect(skipped).toEqual(['PCB with']);
   });
 });

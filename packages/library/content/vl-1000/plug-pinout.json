@@ -1,0 +1,266 @@
+{
+  "id": "vl-1000/plug-pinout",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000/plug-pinout",
+    "title": "VL-1000 Operating Manual — Plug Pinout",
+    "container": {
+      "title": "VL-1000 Operating Manual (E08971000)",
+      "url": "/library/vl-1000"
+    }
+  },
+  "path": [
+    "Installation"
+  ],
+  "pages": [
+    5
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/band-data-1.png": {
+      "page": 5,
+      "box": [
+        86,
+        98,
+        200,
+        218
+      ]
+    },
+    "figures/control.png": {
+      "page": 5,
+      "box": [
+        328,
+        112,
+        436,
+        204
+      ]
+    },
+    "figures/band-data-2.png": {
+      "page": 5,
+      "box": [
+        96,
+        294,
+        188,
+        438
+      ]
+    },
+    "figures/dc48v.png": {
+      "page": 5,
+      "box": [
+        316,
+        264,
+        450,
+        392
+      ]
+    },
+    "figures/rca.png": {
+      "page": 5,
+      "box": [
+        368,
+        432,
+        474,
+        498
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "plug-pinout",
+      "text": "Plug Pinout",
+      "page": 5
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "band-data-1",
+      "text": "BAND-DATA 1",
+      "page": 5
+    },
+    {
+      "type": "figure",
+      "src": "figures/band-data-1.png",
+      "alt": "BAND-DATA 1 jack, 8 pins, as viewed from rear panel.",
+      "page": 5
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "① +13.5V",
+        "② TX GND",
+        "③ GND",
+        "④ BAND DATA A",
+        "⑤ BAND DATA B",
+        "⑥ BAND DATA C",
+        "⑦ BAND DATA D",
+        "⑧ TX INH"
+      ],
+      "page": 5
+    },
+    {
+      "type": "p",
+      "text": "*as viewed from rear panel*",
+      "page": 5
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "control",
+      "text": "CONTROL",
+      "page": 5
+    },
+    {
+      "type": "figure",
+      "src": "figures/control.png",
+      "alt": "CONTROL socket, 8 pins, as viewed from rear panel.",
+      "page": 5
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "① NC",
+        "② GND",
+        "③ REMOTE",
+        "④ PS ALARM",
+        "⑤ LOW POWER",
+        "⑥ GND",
+        "⑦ -12V INPUT",
+        "⑧ +12V INPUT"
+      ],
+      "page": 5
+    },
+    {
+      "type": "p",
+      "text": "*as viewed from rear panel*",
+      "page": 5
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "band-data-2",
+      "text": "BAND-DATA 2",
+      "page": 5
+    },
+    {
+      "type": "figure",
+      "src": "figures/band-data-2.png",
+      "alt": "BAND-DATA 2 jack, 15 pins, as viewed from rear panel.",
+      "page": 5
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "① +13.5V",
+        "② TX GND",
+        "③ GND",
+        "④ BAND DATA A",
+        "⑤ BAND DATA B",
+        "⑥ BAND DATA C",
+        "⑦ BAND DATA D",
+        "⑧ TX INH",
+        "⑨ F SET COMMON",
+        "⑩ F SET 1",
+        "⑪ F SET 2",
+        "⑫ NC",
+        "⑬ NC",
+        "⑭ NC",
+        "⑮ GND"
+      ],
+      "page": 5
+    },
+    {
+      "type": "p",
+      "text": "*as viewed from rear panel*",
+      "page": 5
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "dc48v-in",
+      "text": "DC48V IN",
+      "page": 5
+    },
+    {
+      "type": "figure",
+      "src": "figures/dc48v.png",
+      "alt": "DC48V IN jack, 8 pins, as viewed from rear panel.",
+      "page": 5
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "① +48V INPUT",
+        "② +48V INPUT",
+        "③ +48V INPUT",
+        "④ +48V INPUT",
+        "⑤ GND",
+        "⑥ GND",
+        "⑦ GND",
+        "⑧ GND"
+      ],
+      "page": 5
+    },
+    {
+      "type": "p",
+      "text": "*as viewed from rear panel*",
+      "page": 5
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "rca-plug",
+      "text": "RCA Plug",
+      "page": 5
+    },
+    {
+      "type": "figure",
+      "src": "figures/rca.png",
+      "alt": "RCA Plug: GND or (−), SIGNAL or (+).",
+      "page": 5
+    }
+  ],
+  "accepted": [
+    "invented:banddata",
+    "invented:control",
+    "invented:common",
+    "invented:dc48v",
+    "invented:rca",
+    "… [control] …",
+    "…inh f set [common] f set 1…",
+    "… [dc48v] in…",
+    "… [rca] plug…",
+    "missing:b",
+    "missing:a",
+    "missing:n",
+    "missing:d",
+    "missing:ata",
+    "missing:c",
+    "missing:o",
+    "missing:tr",
+    "missing:l",
+    "missing:e",
+    "missing:f",
+    "missing:g",
+    "missing:h",
+    "missing:com",
+    "missing:m",
+    "missing:on",
+    "missing:i",
+    "missing:j",
+    "missing:k",
+    "missing:4",
+    "missing:v",
+    "missing:r"
+  ]
+}

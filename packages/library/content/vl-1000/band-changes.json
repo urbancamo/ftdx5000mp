@@ -1,0 +1,130 @@
+{
+  "id": "vl-1000/band-changes",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000/band-changes",
+    "title": "VL-1000 Operating Manual — Preliminary Checks, Band Changes and Antenna Selection",
+    "container": {
+      "title": "VL-1000 Operating Manual (E08971000)",
+      "url": "/library/vl-1000"
+    }
+  },
+  "path": [
+    "Operation"
+  ],
+  "pages": [
+    10
+  ],
+  "reviewed": false,
+  "figures": {},
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "operation",
+      "text": "Operation",
+      "page": 10
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "preliminary-checks",
+      "text": "Preliminary Checks",
+      "page": 10
+    },
+    {
+      "type": "p",
+      "text": "Before switching on power, recheck all interconnections. Be certain that the ground, RF input, and ALC connection cables are all secure.",
+      "page": 10
+    },
+    {
+      "type": "p",
+      "text": "If using a Yaesu FT-980 transceiver for excitation, set the LIN AMP switch on the rear panel to the (upper) Position 1. If using an FT-757GX(II) or FT-767GX, ensure that the LIN or LINEAR switch is depressed (Position 1). Other Yaesu transceivers do not require special switch setting on the transceiver prior to commencing amplifier operation",
+      "page": 10
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "band-changes",
+      "text": "Band Changes",
+      "page": 10
+    },
+    {
+      "type": "p",
+      "text": "By now, you have noticed that there is no “BAND” switch on the VL-1000. Selection of the frequency band is accomplished in one of two ways:",
+      "page": 10
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "If using a Yaesu transceiver with a BAND DATA control cable, band selection and antenna rematching will occur automatically whenever you change bands on the transceiver. Similarly, the antenna last used by the VL-1000 on each band will be reselected when that band is recalled on the transceiver.",
+        "If you are using a transceiver *without* a band control cable, injecting a carrier from the exciter for few seconds causes the VL-1000’s microprocessor to count the input frequency and automatically set the amplifier up for operation on the appropriate band."
+      ],
+      "page": 10
+    },
+    {
+      "type": "p",
+      "text": "Here are the appropriate procedures:",
+      "page": 10
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Set the MODE switch of the exciter to CW, and the DRIVE or RF PWR control of the exciter so as to provide 50 Watts of less of drive power to the VL-1000.",
+        "Press the F SET key on the VL-1000 momentarily, then press the PTT switch of the exciter to activate the transmitter. If necessary, close your key to allow a carrier to be transmitted for a few seconds.",
+        "The microprocessor of the VL-1000 will now detect the frequency of the input signal, and the amplifier will then set itself to the matching band.",
+        "When the correct band appears on the VL-1000 display, release the exciter’s PTT switch so as to return to the receive mode. Preliminary band setup is now complete."
+      ],
+      "page": 10
+    },
+    {
+      "type": "p",
+      "text": "If you attempt to transmit on an improper band (for example, at 6.2 MHz), the VL-1000 will automatically be placed in the “THRU” mode, and no amplification will take place.",
+      "page": 10
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "antenna-selection",
+      "text": "Antenna Selection",
+      "page": 10
+    },
+    {
+      "type": "p",
+      "text": "Pressing the ANT switch repeatedly causes the VL-1000 to “toggle” between the rear panel antenna jacks. Just remember to select the correct antenna when making band changes during initial operation, and the VL-1000 will thereafter remember which of ANT 1 through ANT 4 should be selected when you return to that band.",
+      "page": 10
+    },
+    {
+      "type": "p",
+      "text": "When the amplifier is turned off, the default antenna selection is ANT 1. You may wish to consider putting a grounding-type coaxial switch in the coaxial line connected to the ANT 1 jack, so as to shunt static electricity or nearby lightning pulses to ground.",
+      "page": 10
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "fan-operation",
+      "text": "Fan Operation",
+      "page": 10
+    },
+    {
+      "type": "p",
+      "text": "The cooling fans for the amplifier and power supply are both thermostatically controlled. The thermostats are set to activate well before “dangerous” heat has built up inside the cabinets. It is quite normal for the fans to cycle on and off, occasionally, even during receive operation. The fans also may continue to operate after the front panel power switch is turned off, this feature allows the complete dissipation of heat so as to ensure long life of the components.",
+      "page": 10
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "Important Note",
+      "text": "The VL-1000 requires input drive power of 50~60 watts. Please ensure that the transmitter used with this amplifier is capable of producing at least 60 Watts of drive power so as to ensure full output from the VL-1000.\nWhen driving the VL-1000 with a transceiver which includes a built-in antenna tuner, please turn the transceiver’s antenna tuner off when using the VL-1000.",
+      "page": 10
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "3:items.3": [
+  {
+   "start": 27,
+   "end": 29,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ],
+ "12:items.1": [
+  {
+   "start": 334,
+   "end": 337,
+   "text": "SSB",
+   "to": "mode/ssb"
+  }
+ ]
+}

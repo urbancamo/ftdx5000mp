@@ -34,6 +34,10 @@ export const LINKED: Record<string, { itself?: string; computer?: true }> = {
   // They are computer interfaces too (`computer`): “USB” there is the bus unless it is written beside “LSB”.
   'micro-keyer-ii': { itself: 'accessory/micro-keyer-ii', computer: true },
   'micro-keyer-iii': { itself: 'accessory/micro-keyer-iii', computer: true },
+  // The VL-1000 amplifier, its power supply and its service manual: their switches, jacks and displays are their own.
+  'vl-1000': { itself: 'accessory/vl-1000' },
+  'vp-1000': { itself: 'accessory/vl-1000' },
+  'vl-1000-supplement': { itself: 'accessory/vl-1000' },
 };
 const TRANSCEIVERS_JACK = /^ jacks? on the FTDX5000/;
 

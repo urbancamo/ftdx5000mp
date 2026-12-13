@@ -1,0 +1,74 @@
+{
+  "id": "vl-1000-supplement/circuit-jack",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000-supplement/circuit-jack",
+    "title": "VL-1000 Technical Supplement — Jack Unit Circuit Diagram",
+    "container": {
+      "title": "VL-1000 Technical Supplement (E08979100)",
+      "url": "/library/vl-1000-supplement"
+    }
+  },
+  "path": [
+    "Circuit Diagrams"
+  ],
+  "pages": [
+    107
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p107.png": {
+      "page": 107,
+      "box": [
+        50,
+        59,
+        564,
+        752
+      ],
+      "blank": [
+        [
+          54.7,
+          64.13,
+          102.6012,
+          82.256
+        ],
+        [
+          102.3098,
+          64.13,
+          161.635,
+          82.256
+        ]
+      ],
+      "dpi": 300,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "jack-unit",
+      "text": "Jack Unit",
+      "page": 107
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram",
+      "text": "Circuit Diagram",
+      "page": 107
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p107.png",
+      "alt": "VL-1000 Technical Supplement drawing: Jack Unit, Circuit Diagram",
+      "page": 107
+    }
+  ]
+}

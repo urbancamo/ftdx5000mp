@@ -1,0 +1,209 @@
+{
+  "id": "vl-1000/rear-panel",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000",
+  "attribution": {
+    "author": {
+      "name": "Yaesu Musen Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000/rear-panel",
+    "title": "VL-1000 Operating Manual — Rear Panel Connectors and Switch",
+    "container": {
+      "title": "VL-1000 Operating Manual (E08971000)",
+      "url": "/library/vl-1000"
+    }
+  },
+  "path": [],
+  "pages": [
+    8,
+    9
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/connectors.png": {
+      "page": 8,
+      "box": [
+        55,
+        124,
+        530,
+        338
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "rear-panel-connectors-and-switch",
+      "text": "Rear Panel Connectors and Switch",
+      "page": 8
+    },
+    {
+      "type": "figure",
+      "src": "figures/connectors.png",
+      "alt": "The VL-1000 rear panel with its connectors numbered 1 to 10, as described below: ANT 1 to ANT 4, REMOTE ON/OFF, BAND-DATA 1, BAND-DATA 2, PTT 1, PTT 2, ALC 1, ALC 2, GND, INPUT 1, INPUT 2, CONTROL, DC48V IN.",
+      "page": 8
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "1-antenna-jacks",
+      "text": "1. ANTENNA Jacks",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "text": "Connect these type M (SO-239) jacks to your antennas using large (RG-213 or larger) 50 Ω impedance coaxial cable with mating plugs (Type M/PL-259).",
+      "page": 8
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "2-remote-switch",
+      "text": "2. REMOTE Switch",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "text": "When this switch is in the ON position, the VP-1000’s +48V DC supply voltage will be controlled by the *transceiver’s* power switch if you are using a Yaesu transceiver with a BAND DATA cable.",
+      "page": 8
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "3-band-data-1-jack",
+      "text": "3. BAND-DATA 1 Jack",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "text": "This 8-pin DIN jack provides for a supplied control cable for the Yaesu transceivers, to allow automatic band selection, T/R control, and power on/off control.",
+      "page": 8
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "4-band-data-2-jack",
+      "text": "4. BAND-DATA 2 Jack",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "text": "This D-sub 15-pin jack provides the same connections as does the BAND-DATA 1 Jack, plus additional connections for special applications.",
+      "page": 8
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "5-ptt-jacks",
+      "text": "5. PTT Jacks",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "text": "Shorting the center pins of these jacks to ground activates the amplifier for transmission. This function will normally be provided by amplifier control contacts in the T/R relay (or opencollector NPN transistor) in the exciter. Open circuit voltage at this PTT jack is +5V DC, and maximum closed circuit current required is 10 mA.",
+      "page": 8
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "6-alc-jacks",
+      "text": "6. ALC Jacks",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "text": "These RCA jacks provide the ALC (output) voltage for control of the exciter’s RF drive level. The ALC control voltage range is 0 to -10 VDC.",
+      "page": 8
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "7-gnd-terminal-post",
+      "text": "7. GND Terminal Post",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "text": "Connect this terminal to a good earth ground using the shortest practical length of heavy braided cable. All other station equipment should be grounded to the same ground system.",
+      "page": 8
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "8-input-jacks",
+      "text": "8. INPUT Jacks",
+      "page": 9
+    },
+    {
+      "type": "p",
+      "text": "These type M (SO-239) jacks should be connected through a short 50Ω coaxial jumper to the (transmitting) antenna jack of the transceivers.",
+      "page": 9
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "9-control-socket",
+      "text": "9. CONTROL Socket",
+      "page": 9
+    },
+    {
+      "type": "p",
+      "text": "Connect this 8-pin Molex socket to the CON-TROL socket on the Yaesu VP-1000 AC Power Supply. This socket provides ±12V DC and control signals for the VL-1000.",
+      "page": 9
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "10-dc48v-in-jack",
+      "text": "10. DC48V IN Jack",
+      "page": 9
+    },
+    {
+      "type": "p",
+      "text": "Connect this 8-pin Molex socket to the OUTPUT socket on the Yaesu VP-1000 AC Power Supply. This socket provides +48V DC supply voltage for the power amplifier of the VL-1000.",
+      "page": 9
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "operating-advice",
+      "text": "Operating Advice",
+      "page": 9
+    },
+    {
+      "type": "p",
+      "text": "For most operating situations, the REMOTE switch on the rear panel of the VL-1000 should be set to the “Off ” position (unless you have connected an appropriate BAND DATA cable for remote power control). Before commencing initial checkout, verify that the REMOTE switch is OFF.",
+      "page": 9
+    },
+    {
+      "type": "p",
+      "text": "If the REMOTE switch is on, and the VL-1000 is not connected to a Yaesu transceiver providing remote power actuation, Error Message #1005 (which warns of “Excessive PA DC Voltage”) will appear following the “Self Test” procedure. If you experience this situation, check to be sure that the REMOTE switch has not accidentally been turned on.",
+      "page": 9
+    }
+  ],
+  "accepted": [
+    "invented:1",
+    "invented:2",
+    "invented:3",
+    "invented:4",
+    "invented:5",
+    "invented:10",
+    "invented:6",
+    "invented:7",
+    "invented:8",
+    "invented:9",
+    "…1 [antenna] jacks…",
+    "… [2] remote switch…",
+    "… [3] banddata 1 jack…",
+    "… [4] banddata 2 jack…",
+    "… [5] ptt jacks…",
+    "… [6] alc jacks…",
+    "… [7] gnd terminal post…",
+    "… [8] input jacks…",
+    "… [9] control socket…",
+    "… [10] dc48v in jack…"
+  ]
+}

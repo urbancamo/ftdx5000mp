@@ -19,7 +19,12 @@ for (const pub of readdirSync(content, { withFileTypes: true }).filter((d) => d.
 
 // Publishers' PDFs offered for download (Publication.pdf in packages/library/src/publications.ts), from docs/assets.
 const assets = fileURLToPath(new URL("../../../docs/assets/", import.meta.url));
-for (const [pub, file] of [["technical-supplement", "yaesu_ftdx5000_sm.pdf"]]) {
+for (const [pub, file] of [
+  ["technical-supplement", "yaesu_ftdx5000_sm.pdf"],
+  ["vl-1000", "vl1000um.pdf"],
+  ["vp-1000", "vp1000um.pdf"],
+  ["vl-1000-supplement", "vl1000_vp1000sm.pdf"],
+]) {
   // A Git LFS pointer is a few hundred bytes: publishing one would offer a broken file.
   if (statSync(`${assets}${file}`).size < 10_000) throw new Error(`${file} is not downloaded: run git lfs pull`);
   mkdirSync(`${out}${pub}`, { recursive: true });

@@ -1,0 +1,60 @@
+{
+  "id": "vl-1000-supplement/circuit-connector",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000-supplement/circuit-connector",
+    "title": "VL-1000 Technical Supplement — Connector Unit Circuit Diagram",
+    "container": {
+      "title": "VL-1000 Technical Supplement (E08979100)",
+      "url": "/library/vl-1000-supplement"
+    }
+  },
+  "path": [
+    "Circuit Diagrams"
+  ],
+  "pages": [
+    97
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p097.png": {
+      "page": 97,
+      "box": [
+        50,
+        69,
+        555,
+        752
+      ],
+      "dpi": 300,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "connector-unit",
+      "text": "Connector Unit",
+      "page": 97
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "circuit-diagram",
+      "text": "Circuit Diagram",
+      "page": 97
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p097.png",
+      "alt": "VL-1000 Technical Supplement drawing: Connector Unit, Circuit Diagram",
+      "page": 97
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+ "3:text": [
+  {
+   "start": 4,
+   "end": 7,
+   "text": "SSB",
+   "to": "mode/ssb"
+  },
+  {
+   "start": 12,
+   "end": 14,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ],
+ "4:text": [
+  {
+   "start": 4,
+   "end": 6,
+   "text": "FM",
+   "to": "mode/fm"
+  },
+  {
+   "start": 14,
+   "end": 18,
+   "text": "RTTY",
+   "to": "mode/rtty"
+  }
+ ],
+ "5:text": [
+  {
+   "start": 4,
+   "end": 6,
+   "text": "AM",
+   "to": "mode/am"
+  }
+ ]
+}

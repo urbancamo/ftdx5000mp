@@ -1,0 +1,74 @@
+{
+  "id": "vl-1000-supplement/introduction",
+  "source": "manual",
+  "authority": "official",
+  "collection": "vl-1000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/vl-1000-supplement/introduction",
+    "title": "VL-1000 Technical Supplement — Introduction",
+    "container": {
+      "title": "VL-1000 Technical Supplement (E08979100)",
+      "url": "/library/vl-1000-supplement"
+    }
+  },
+  "path": [],
+  "pages": [
+    3
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/front-panel.png": {
+      "page": 3,
+      "box": [
+        118,
+        96,
+        500,
+        230
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "introduction",
+      "text": "Introduction",
+      "page": 3
+    },
+    {
+      "type": "figure",
+      "src": "figures/front-panel.png",
+      "alt": "Line drawing of the VL-1000 front panel.",
+      "page": 3
+    },
+    {
+      "type": "p",
+      "text": "This manual provides technical information necessary for servicing the Yaesu VL-1000 HF & 50-MHz-Band Linear Amplifier. It does not include information on installation and operation, which are described in the VL-1000 Operating Manual provided with the transceiver, or on accessories which are described in their manuals.",
+      "page": 3
+    },
+    {
+      "type": "p",
+      "text": "The VL-1000 is carefully designed to allow the knowledgeable operator to make nearly all adjustments required for various station conditions, modes and operator preferences simply from the controls on the panels, without opening the case of the Linear Amplifier. The VL-1000 Operating Manual describes these adjustments, plus certain internal settings.",
+      "page": 3
+    },
+    {
+      "type": "p",
+      "text": "Servicing this equipment requires expertise in handling surface mount chip components. Attempts by unqualified persons to service this equipment may result in permanent damage not covered by warranty. For the major circuit boards, each side of the board is identified by the type of the majority of components installed on that side. In most cases one side has only chip components, and the other has either a mixture of both chip and lead components (trimmers, coils, electrolytic capacitors, packaged ICs, etc.), or lead components only.",
+      "page": 3
+    },
+    {
+      "type": "p",
+      "text": "While we believe the technical information in this manual is correct, Yaesu assumes no liability for damage that may occur as a result of typographical or other errors that may be present.",
+      "page": 3
+    },
+    {
+      "type": "p",
+      "text": "Your cooperation in pointing out any inconsistencies in the technical information would be appreciated. Yaesu Musen reserves the right to make changes in this transceiver and the alignment procedures, in the interest of technological improvement, without notification of owners.",
+      "page": 3
+    }
+  ]
+}

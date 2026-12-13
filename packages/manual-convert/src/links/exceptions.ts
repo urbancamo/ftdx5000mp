@@ -175,4 +175,20 @@ export const EXCEPTIONS: Exception[] = [
     section: 'micro-keyer-iii/display-system', text: 'Antenna Tuner', action: 'suppress',
     reason: 'An external automatic tuner that speaks the Icom protocol, not the transceiver’s.',
   },
+  // The VL-1000 amplifier has its own attenuator and antenna tuner. One sentence in band-changes does mean the
+  // transceiver's tuner, and stays linked.
+  ...([
+    ['vl-1000/front-panel', ['ATT', 'attenuator']], ['vl-1000/drive-alc-tuning', ['ATT', 'attenuator']], ['vl-1000/linear-operation', ['ATT']],
+    ['vl-1000/warning-messages', ['ATT']], ['vl-1000-supplement/alignment', ['ATT']],
+  ] as const).flatMap(([section, texts]) => texts.map((text): Exception => ({
+    section, text, action: 'suppress', reason: 'The VL-1000’s own ATT switch and attenuator, not the transceiver’s ATT.',
+  }))),
+  ...([
+    ['vl-1000/general-description', ['antenna tuner']], ['vl-1000/front-panel', ['antenna tuner', 'TUNER']],
+    ['vl-1000/metering', ['Antenna Tuner']], ['vl-1000/drive-alc-tuning', ['antenna tuner']],
+    ['vl-1000/linear-operation', ['antenna tuner']], ['vl-1000/specifications', ['Antenna Tuner']],
+    ['vl-1000-supplement/specifications', ['Antenna Tuner']], ['vl-1000-supplement/alignment', ['Antenna Tuner']],
+  ] as const).flatMap(([section, texts]) => texts.map((text): Exception => ({
+    section, text, action: 'suppress', reason: 'The VL-1000’s own antenna tuner, not the transceiver’s.',
+  }))),
 ];
