@@ -16,8 +16,8 @@ is not used). If the rights holder objects, remove the publication, the asset an
 | Grid squares placed on 22 gridded drawings | done |
 | Parts lookup, unit lists, part view with its square marked | done |
 | Parts in search and Ask (each list is an ordinary `Document`) | done; not yet tried against a real deployment |
-| Introduction (p. 1), Specifications (pp. 2–3) | done, not yet reviewed |
-| Alignment (pp. 17–44): nine sections, 14 figures | done, not yet reviewed |
+| Introduction (p. 1), Specifications (pp. 2–3) | done, reviewed by the owner 2026-12-13 |
+| Alignment (pp. 17–44): nine sections, 14 figures | done, reviewed by the owner 2026-12-13 |
 | Operating manual's specifications preferred over this one's | done; Ask not yet tried against a real deployment |
 | PDF download (this manual only), from the publication page | done |
 

@@ -21,7 +21,7 @@
   "pages": [
     28
   ],
-  "reviewed": false,
+  "reviewed": true,
   "figures": {
     "figures/oscilloscope-screen.png": {
       "page": 28,

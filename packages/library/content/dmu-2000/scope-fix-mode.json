@@ -21,7 +21,7 @@
   "pages": [
     25
   ],
-  "reviewed": false,
+  "reviewed": true,
   "figures": {
     "figures/fix-screen.png": {
       "page": 25,

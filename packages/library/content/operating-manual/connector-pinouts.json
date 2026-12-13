@@ -19,7 +19,7 @@
   "pages": [
     15
   ],
-  "reviewed": false,
+  "reviewed": true,
   "figures": {
     "figures/connector-pinouts.png": {
       "page": 15,

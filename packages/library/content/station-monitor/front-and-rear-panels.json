@@ -19,7 +19,7 @@
   "pages": [
     2
   ],
-  "reviewed": false,
+  "reviewed": true,
   "accepted": [
     "invented:ftdx5000",
     "missing:5000",

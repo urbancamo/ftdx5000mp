@@ -23,13 +23,13 @@ All PDFs and images in `docs/assets/` are stored with Git LFS.
 
 ### Per-source notes
 
-**`om` — Operating Manual.** *Status: in use: fully converted (58 sections, `packages/library/content/operating-manual`), awaiting human review.* The primary source: the basis of the site.
+**`om` — Operating Manual.** *Status: in use: fully converted (58 sections, `packages/library/content/operating-manual`), reviewed by the owner 2026-12-13.* The primary source: the basis of the site.
 Text layer is clean; PDF page = printed page + 2. Back cover: “Copyright 2013 YAESU MUSEN CO., LTD. All rights reserved.
 No portion of this manual may be reproduced without the permission of YAESU MUSEN CO., LTD.”
 Attribution: *Yaesu Musen Co., Ltd., FTDX5000 Series Operating Manual (EH036H207), p. N.*
 
 **`cat` — CAT Operation Reference Book.** *Status: in use: fully converted (8 sections,
-`packages/library/content/cat-reference`), awaiting human review.* The computer-control command set (CAT commands,
+`packages/library/content/cat-reference`), reviewed by the owner 2026-12-13.* The computer-control command set (CAT commands,
 parameters, answers). Text layer present (~11,000 words); PDF page = printed page + 1. The command grids are read from
 word positions (`packages/manual-convert/src/cat-tables.ts`); a few parameter notes laid out side by side are read by
 eye (`HAND_NOTES`) and still word-checked. Some characters are set in a symbol font (`}`, `_`, `↔`), mapped back in
@@ -37,7 +37,7 @@ eye (`HAND_NOTES`) and still word-checked. Some characters are set in a symbol f
 Attribution: *Yaesu Musen Co., Ltd., FTDX5000 Series CAT Operation Reference Book (1907-D), p. N.*
 
 **`sm5000` — SM-5000 Station Monitor manual.** *Status: in use: fully converted (5 sections,
-`packages/library/content/station-monitor`), awaiting human review.* The optional station monitor (spectrum display,
+`packages/library/content/station-monitor`), reviewed by the owner 2026-12-13.* The optional station monitor (spectrum display,
 speakers), referenced by the operating manual (e.g. menu item 011 DISP DIM ELCD). Text layer present (~3,000 words);
 PDF page = printed page (footer `-N-`, no running header, so `runningHeader: false`). Connection and panel drawings
 are figures with their labels in the alt text (panel callouts `transcribed`). Printed quirks kept: the LBWS procedure
@@ -51,7 +51,7 @@ Attribution: *Vertex Standard Co., Ltd., SM-5000 Station Monitor Operating Manua
 2026-12-07).* Converted:
 introduction, specifications (the operating manual's take precedence), exploded views, block, connection and circuit
 diagrams, alignment, parts lists, parts-layout drawings;
-not yet reviewed (see `requirements/convert-manual/service-manual-plan.md`). The
+reviewed by the owner 2026-12-13 (see `requirements/convert-manual/service-manual-plan.md`). The
 service manual: specifications, exploded views, diagrams, alignment, and per board unit its schematics, parts layouts
 and parts lists. PDF page = the page number we cite (its own labels restart per chapter, e.g. “ALIGNMENT-1”). The
 parts lists have a text layer; the drawings' labels are line strokes with none. **The PDF is marked as not allowing
@@ -60,7 +60,7 @@ and what was converted from it. No tool's restriction override is used.
 Attribution: *Vertex Standard Co., Ltd., FTDX5000 Series Technical Supplement (EH036H90C), p. N.*
 
 **`scu17` — SCU-17 USB Interface Unit manual.** *Status: in use: the FTDX5000-relevant English pages converted
-(`packages/library/content/scu-17`), awaiting human review. Owner's decision to convert, 2026-12-12.* USB interface used
+(`packages/library/content/scu-17`), reviewed by the owner 2026-12-13. Owner's decision to convert, 2026-12-12.* USB interface used
 for CAT control and digital-mode audio with the FTDX5000. Text layer present; PDF page = printed page + 2. Converted:
 printed pp. 1–4, 10–11 and 15–17. Left out (owner's choice): pp. 5–9 and 12–14 (wiring for other transceivers) and
 pp. 18–32 (the Japanese text). Back cover: “Copyright 2018 YAESU MUSEN CO., LTD. All rights reserved. No portion of
@@ -68,7 +68,7 @@ this manual may be reproduced without the permission of YAESU MUSEN CO., LTD.”
 Attribution: *Yaesu Musen Co., Ltd., SCU-17 USB Interface Unit Instruction Manual (1801R-ES), p. N.*
 
 **`dmu2000` — DMU-2000 Data Management Unit manual.** *Status: in use: converted
-(`packages/library/content/dmu-2000`), awaiting human review. Owner's decision to convert, 2026-12-12.* The unit and
+(`packages/library/content/dmu-2000`), reviewed by the owner 2026-12-13. Owner's decision to convert, 2026-12-12.* The unit and
 external monitor shared by the FT-2000, FT-950 and FTDX5000; the text covers all three. Text layer present; PDF page =
 printed page + 2. Converted: all 52 numbered pages, including installation in the FT-2000 and FT-950 (owner's choice). Pp. 19 and 29 are blank “Note” pages and have no section. **The PDF is marked as not allowing copying** (`pdfinfo`: `copy:no`) and the repository is
 public. Back cover: “Copyright 2010 VERTEX STANDARD CO., LTD. All rights reserved. No portion of this manual may be

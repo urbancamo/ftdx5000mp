@@ -27,7 +27,7 @@
     41,
     42
   ],
-  "reviewed": false,
+  "reviewed": true,
   "accepted": [
     "row “27-04 CAL10”: ours has [10 100 mhz cwu 75 w w ± 5], PDF has []"
   ],

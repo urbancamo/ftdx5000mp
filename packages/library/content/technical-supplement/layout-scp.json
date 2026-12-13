@@ -21,7 +21,7 @@
   "pages": [
     100
   ],
-  "reviewed": false,
+  "reviewed": true,
   "figures": {
     "layouts/p100.png": {
       "page": 100,

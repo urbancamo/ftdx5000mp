@@ -19,7 +19,7 @@
   "pages": [
     1
   ],
-  "reviewed": false,
+  "reviewed": true,
   "figures": {
     "figures/cat-connection.png": {
       "page": 1,

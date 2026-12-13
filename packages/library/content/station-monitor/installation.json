@@ -19,7 +19,7 @@
   "pages": [
     1
   ],
-  "reviewed": false,
+  "reviewed": true,
   "figures": {
     "figures/connection-ftdx5000.png": {
       "page": 1,

@@ -1,6 +1,6 @@
 # Handover / working memory
 
-Last updated 2026-12-12, with the `v0.13.0` release. It records state that is not in the code, the commits or the
+Last updated 2026-12-13, with the `v0.13.1` release. It records state that is not in the code, the commits or the
 ignored `work/` folders. Update it or delete it once it is out of date.
 
 ## Where things stand
@@ -18,17 +18,20 @@ ignored `work/` folders. Update it or delete it once it is out of date.
   be given (recorded in `docs/CATALOG.md` and `docs/requirements/groupsio/requirements.md`). Record who agreed, when and
   any conditions there when it arrives; also ask them for the group's guidelines.
 
+## Review
+
+- 2026-12-13: the owner signed off the converted publications ("everything looks good"), so all 170 sections are
+  `reviewed: true` and the site shows no "not yet reviewed" badge. The conversion scripts will not overwrite them. New
+  conversions start unreviewed.
+
 ## SCU-17 manual (2026-12-12)
 
-- Live since `v0.13.0` (2026-12-12; owner: "release it", before review). Awaiting human review, the four `transcribed`
-  tables first.
+- Live since `v0.13.0` (2026-12-12; owner: "release it", before review). Reviewed by the owner 2026-12-13.
 - The chunker now indexes a heading with only a drawing under it (six new chunks).
 
 ## DMU-2000 manual (2026-12-12)
 
-- Live since `v0.13.0` (2026-12-12; owner: "release it", before review). Awaiting human review. Check by eye the
-  `transcribed` blocks in `external-monitor-operation` and `log-book` (p. 31, the screen diagram as a table), and the
-  figure crops.
+- Live since `v0.13.0` (2026-12-12; owner: "release it", before review). Reviewed by the owner 2026-12-13.
 - Suspected printed errors are listed in `docs/requirements/convert-manual/errata.md`.
 - The key reference table repeats on most pages, so search snippets can be mostly key names.
 
@@ -68,14 +71,13 @@ ignored `work/` folders. Update it or delete it once it is out of date.
 
 ## Technical Supplement (plan in `docs/requirements/convert-manual/service-manual-plan.md`)
 
-- Awaiting human review, the alignment procedures first: a wrong setting there could affect a radio. Five places where
-  the manual appears to be wrong carry attributed site notes.
+- Reviewed by the owner 2026-12-13. Five places where the manual appears to be wrong carry attributed site notes.
 - Seen once on the live site: Ask added an inference of its own to an alignment answer (that a misprinted starting level
   "matters less"). Holding Ask more strictly to the text for procedures is an open question.
 - "All assets should be available as a separate downloadable item" (the requirements): only the service manual's PDF
   is offered so far.
 - The exploded views, all diagrams and a parts layout page per board are live (`v0.11.0`, 2026-12-07): see "Stage 2" in
-  the plan. Not separately reviewed. Left open: parts layout images keep the printed title and footer; the DVS layout is
+  the plan. Left open: parts layout images keep the printed title and footer; the DVS layout is
   shown in grey; some contents page ranges span pages shown elsewhere; parts lists are not in the contents.
 - Not agreed yet: finding parts on the schematics (parked), exact positions on boards, following connections.
 
