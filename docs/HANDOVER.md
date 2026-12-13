@@ -125,3 +125,10 @@ Left to do:
 - Releasing needs `vercel link` (project `agilemindswork/ftdx5000mp`) and `urbancamo` as the active `gh` account.
 - Source PDFs, figures and drawings are Git LFS: run `git lfs pull` before building or releasing.
 - Releasing and loading the production index, with or without `.env.local`: `docs/deployment/README.md`.
+
+## groups.io daily sync and favicon (2026-12-13)
+
+A Convex cron now reads new and changed groups.io topics each day (`docs/requirements/groupsio/plan.md`, "The daily
+sync"). Tried once on dev. Production needs `GROUPSIO_API_KEY` set before it does anything. New threads go on the site
+without anyone reading them first; triage's accuracy has not been measured. The site has a favicon
+(`apps/web/public/favicon.svg`).

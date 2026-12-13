@@ -56,7 +56,8 @@ A pnpm + Turborepo monorepo, the same framework as `~/code/sorcerers-cave`:
   every section has where each printed page begins. A missing link is better than a wrong one.
 - `packages/source-groupsio` — the groups.io FTdx-5000 adapter (`docs/requirements/groupsio/`): fetch, clean, triage,
   summarise, then `documents.ts` and `upload.ts --send`. Members' words stay in its ignored `work/` folder and in
-  Convex, never in the repository. Remove a thread or an author with `community:withdraw`.
+  Convex, never in the repository. A daily Convex cron (`apps/web/convex/groupsio.ts`) reads new and changed topics.
+  Remove a thread or an author with `community:withdraw`.
 - Other source adapters go in their own packages, each producing corpus `Document`s.
 - `docs/` — `requirements/<topic>/` (requirements + plan per piece of work), `specs/`, `assets/`, `deployment/`
   (Vercel + Convex, `pnpm release`; see `docs/deployment/README.md`).

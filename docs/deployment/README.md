@@ -83,7 +83,11 @@ so it is never printed:
 CONVEX_DEPLOY_KEY="$(sed -n 's/^ftdx5000mp-convex-deploy=//p' ../../.env | tr -d '"\r')" npx convex run ingest:syncLibrary
 ```
 
-Community threads are loaded separately, with the deploy key in the environment as above, from
+New and changed groups.io threads are read daily by the Convex cron (`docs/requirements/groupsio/plan.md`). It needs
+`GROUPSIO_API_KEY` on the deployment: `npx convex env set GROUPSIO_API_KEY --prod -- '<key>'`. Remove that variable to
+stop it. `npx convex run groupsio:sync --prod` runs it at once.
+
+The backfill's community threads are loaded separately, with the deploy key in the environment as above, from
 `packages/source-groupsio`: `node src/upload.ts --send` (`--prod` is not passed on, so without the key this loads dev).
 Remove a thread or an author with `npx convex run community:withdraw … --prod`.
 

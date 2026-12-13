@@ -29,6 +29,9 @@ importers:
       '@ftdx5000/library':
         specifier: workspace:*
         version: link:../../packages/library
+      '@ftdx5000/source-groupsio':
+        specifier: workspace:*
+        version: link:../../packages/source-groupsio
       convex:
         specifier: ^1.51.1
         version: 1.51.1(react@19.3.1)

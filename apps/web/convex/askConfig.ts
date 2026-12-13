@@ -25,6 +25,9 @@ export const DAILY_BUDGET_CENTS = 500;
 export const SESSION_QUESTIONS_PER_HOUR = 10;
 export const SITE_QUESTIONS_PER_HOUR = 200;
 
+/** Claude spend allowed per day for the scheduled ingest of community sources, apart from Ask's. US cents. */
+export const INGEST_BUDGET_CENTS = 50;
+
 // Embeddings (Voyage AI) for the vector index and for questions.
 /** Embedding model; changing it means re-embedding everything (delete the `embeddings` rows, run `embeddings:embedMissing`). */
 export const EMBED_MODEL = "voyage-4";

@@ -85,8 +85,13 @@ export default defineSchema({
   withdrawals: defineTable({ source: sourceKind, kind: withdrawalKind, key: v.string() })
     .index("by_source_and_kind_and_key", ["source", "kind", "key"]),
 
-  // Spend outside Ask questions (indexing runs), so every paid call is recorded.
-  usageLog: defineTable({ kind: v.literal("index_embeddings"), model: v.string(), items: v.number(), tokens: v.number(), costUsd: v.number() }),
+  // How far each scheduled source has been read: everything changed up to `since` is done. A thread that fails holds
+  // the mark until it has been tried enough times.
+  sourceState: defineTable({ source: sourceKind, since: v.string(), failing: v.optional(v.object({ key: v.string(), tries: v.number() })) })
+    .index("by_source", ["source"]),
+
+  // Spend outside Ask questions (indexing and ingest runs), so every paid call is recorded.
+  usageLog: defineTable({ kind: v.union(v.literal("index_embeddings"), v.literal("ingest_triage"), v.literal("ingest_summary")), model: v.string(), items: v.number(), tokens: v.number(), costUsd: v.number() }),
 
   // One row per Ask question: what was asked, which passages were sent, and what it cost.
   askLog: defineTable({

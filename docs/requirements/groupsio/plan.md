@@ -119,14 +119,28 @@ words.
   `documents.reliability`, `relatesTo`, `authorId`; `chunks.cite` and `authorId`, so a search hit or citation names the
   post's writer and links to the message. `community:load` takes community documents only;
   `node src/upload.ts --send` (in `source-groupsio`) sends the backfill and embeds it.
-- `sourceState` table: per source, the last `msg_num`/`updated` seen, so the cron fetches only new messages and
-  re-processes only topics that changed.
-- **Cron** (daily, `crons.ts`): `groupsio.sync` fetches new messages, re-cleans, re-triages and re-summarises changed
-  topics, upserts, then `embedMissing`. Under its own daily budget (`INGEST_BUDGET_CENTS`) in the rate limiter.
 - **Withdrawal** (built): `community:withdraw` by thread or by author deletes the words and their vectors at once and
   records it in `withdrawals`, which every later load obeys. An author is known by their groups.io member id, not their
   name (5 of 5,503 posts have none: those go only with their thread). A thread that lost a post also loses its summary,
   which may repeat it.
+
+## The daily sync (built 2026-12-13)
+
+`apps/web/convex/groupsio.ts`, scheduled by `crons.ts` at 04:17 UTC; `npx convex run groupsio:sync` runs it by hand.
+
+- Needs `GROUPSIO_API_KEY` (and `ANTHROPIC_API_KEY`) in the Convex environment; without them it does nothing, so it is
+  off on dev unless the key is put there.
+- Reads the whole topic list (about ten calls) and takes topics whose `updated` (their latest message) is after the
+  mark in `sourceState`, oldest first. The mark starts at the newest thread the backfill stored; with nothing stored it
+  starts from now, never the whole archive.
+- Each topic is fetched, cleaned, triaged and summarised by the backfill's code, with ordinary (not batch) calls, and
+  upserted. A thread already on the site stays there even if a later post makes triage drop it. A member already on the
+  site keeps the call sign credit they have there; a new one is credited from this thread's posts alone.
+- Withdrawn threads are not fetched and withdrawn members' posts are removed before anything is sent to Claude.
+- Spend is capped at `INGEST_BUDGET_CENTS` (50 US cents) a day, apart from Ask's, and recorded in `usageLog`. A run
+  takes 10 topics and schedules the next; a topic that fails three runs in a row is passed over.
+- Not noticed: a message or topic deleted on groups.io (use `community:withdraw`).
+- Trial on dev, 2026-12-13: 4 topics changed since the backfill, 1 added, 1 updated, 2 dropped, 5.9 cents.
 
 ## Cleaning and credit (corrected after the dev trial, 2026-12-07)
 
