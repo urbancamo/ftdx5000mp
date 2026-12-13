@@ -129,6 +129,6 @@ Left to do:
 ## groups.io daily sync and favicon (2026-12-13)
 
 A Convex cron now reads new and changed groups.io topics each day (`docs/requirements/groupsio/plan.md`, "The daily
-sync"). Tried once on dev. Production needs `GROUPSIO_API_KEY` set before it does anything. New threads go on the site
+sync"). Released in v0.16.0; `GROUPSIO_API_KEY` is set on production and the first run there added 1 thread and updated 1. New threads go on the site
 without anyone reading them first; triage's accuracy has not been measured. The site has a favicon
 (`apps/web/public/favicon.svg`).
