@@ -1,0 +1,226 @@
+{
+  "id": "micro-keyer-ii/audio-levels",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-ii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-ii/audio-levels",
+    "title": "microKEYER II Manual — Setting Audio Levels",
+    "container": {
+      "title": "microKEYER II Manual (Version 8.0)",
+      "url": "/library/micro-keyer-ii"
+    }
+  },
+  "path": [],
+  "pages": [
+    42,
+    43,
+    44
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p42-1.png": {
+      "page": 42,
+      "box": [
+        388,
+        309,
+        569,
+        381
+      ]
+    },
+    "figures/p42-2.png": {
+      "page": 42,
+      "box": [
+        195,
+        491,
+        570,
+        672
+      ]
+    },
+    "figures/p43-1.png": {
+      "page": 43,
+      "box": [
+        313,
+        69,
+        570,
+        361
+      ]
+    },
+    "figures/p43-2.png": {
+      "page": 43,
+      "box": [
+        43,
+        305,
+        300,
+        597
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "6-setting-audio-levels",
+      "text": "6 – Setting Audio Levels",
+      "page": 42
+    },
+    {
+      "type": "p",
+      "text": "For optimum operation of microKEYER II, the audio levels must be set properly. Following a step-by-step approach will help you to set proper levels. **Do not** move to the next step until you achieve the expected results on the current step.",
+      "page": 42
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "configuring-microkeyer-ii-for-your-radio",
+      "text": "Configuring microKEYER II for your radio:",
+      "page": 42
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Connect the original microphone for your transceiver directly to the mic input of the transceiver.",
+        "Connect the transceiver to a dummy load and set it to USB or LSB.",
+        "Turn off any speech processor, key the radio, talk into the mic and while watching the ALC indication rotate the transceiver Mic Gain so that the ALC peaks at the top of the ALC zone.\n**Do not adjust the transceiver Mic Gain again.**",
+        "Disconnect the microphone from from your transceiver and attach the mic cable from MK II.",
+        "Open the cover of microKEYER II and check the position of the jumpers for the microphones."
+      ],
+      "page": 42
+    },
+    {
+      "type": "figure",
+      "src": "figures/p42-1.png",
+      "alt": "Photo of the three trimmers on the circuit board, in front of the RADIO connector.",
+      "page": 42
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Set the three trimmers (located just to the front of the RADIO DB37) to the middle of their range.",
+        "Connect the radio mic to the RJ-45 connector and select the “Rear” mic on the Audio Switching tab. Set both VOICE and FSK/DIGITAL to “Microphone jack”.",
+        "Key the transceiver, speak into the radio microphone and adjust the MIC (center) trimmer so that the transceiver ALC peaks at the top of the ALC zone.",
+        "Disconnect the radio mic from the RJ-45 connector. Connect your headset or boom microphone to the EXT MIC jack and select the “Front” mic on the Audio Switching tab.",
+        "Put the transceiver into transmit, speak into the microphone and adjust the EXT MIC (left) trimmer so that the transceiver ALC peaks at the top of the ALC zone (same as step 9)."
+      ],
+      "page": 42,
+      "start": 6
+    },
+    {
+      "type": "figure",
+      "src": "figures/p42-2.png",
+      "alt": "Audio Devices window with Headset Earphone (microHAM CODEC) selected, and the Test Signal, TX Mixer, RX Mixer and Close buttons.",
+      "page": 42
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Select Router's Audio Switching tab and click the \"Sound Card\" button.",
+        "On the \"Audio Devices\" window, select \"Headset Earphone (microHAM CODEC)\" in the Mixer and WaveOut boxes.",
+        "Click the TX Mixer button. If the Mixer does not appear, open the Windows Sound Control Panel and select the \"Playback\" tab."
+      ],
+      "page": 42,
+      "start": 11
+    },
+    {
+      "type": "figure",
+      "src": "figures/p43-1.png",
+      "alt": "Windows Sound panel, Playback tab.",
+      "page": 43
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Click the TX Mixer button and select the “Headset Earphone“ device in Windows Volume Mixer. If the Mixer does not appear, open the Windows Sound Control Panel and select the \"Playback\" tab.",
+        "Close the Audio Devices window but leave the Sound Control Panel open.",
+        "Select the \"Playback\" tab in the Sound Control Panel\n● double click \"Headset Earphone (microHAM CODEC)\"\n● click Levels tab and unmute the Headset Earphone and mute the Microphone\n● right click on the “Headset Earphone“ slider and select decibels.\n● click Balance and set LEFT and RIGHT to 0.0 dB, then click OK twice."
+      ],
+      "page": 43,
+      "start": 14
+    },
+    {
+      "type": "figure",
+      "src": "figures/p43-2.png",
+      "alt": "Windows Sound panel, Recording tab.",
+      "page": 43
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Select the \"Recording\" tab in the Sound Control Panel\n● double click \"Headset Microphone (microHAM CODEC)\"\n● click Levels tab and unmute the Microphone\n● Preset the Microphone level to +10.6 dB."
+      ],
+      "page": 43,
+      "start": 17
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "It may be necessary temporarily set “Headset Microphone” as “Default Device” and immediately reset the Default Device to the sound card in your computer in order to activate Headset Microphone for this step.",
+      "page": 43
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "While speaking into the microphone, adjust the Microphone level until you see the top green bar light on the VU meter for \"Headset Microphone (microHAM CODEC) on the Recording tab, then click OK.",
+        "Set the TX control on the front of microKEYER II to 12 o'clock.",
+        "Select the \"Playback\" tab in the Sound Control Panel\n● double click \"Headset Earphone (microHAM CODEC)\"\n● click the Levels tab",
+        "Switch your transceiver to AFSK mode (PKT, DIG or DATA for Yaesu, LSB-D or USB-D for current Icom transceivers, RTTY or RTTY-R on K2 and USB or LSB for Kenwood, TenTec and older Icom transceivers). Do not select RTTY or FSK; those modes do not use the audio input."
+      ],
+      "page": 43,
+      "start": 18
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Select the Audio Switching tab. Set both FSK/DIGITAL and VOICE to “Line input (rear)”",
+        "Click the Sound Card button to open the Audio Devices window and select \"Headset Earphone (microHAM CODEC)\" in the WaveOut box. .",
+        "Click the “Test Signal” button and adjust the Headset Earphone level (in the Levels window of the Sound Control Panel) for normal (rated) output of your transceiver while keeping the ALC meter as low as possible."
+      ],
+      "page": 44,
+      "start": 22
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "For the Elecraft K3 only: Do not adjust the TX WAVE level. Instead, adjust the K3 Line In level (Mic Gain) until the ALC shows five (5) bars.",
+      "page": 44
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Select the Audio Switching tab. Set both FSK/DIGITAL and VOICE to “Microphone jack.”",
+        "Set your radio to USB or LSB and click the “Test Signal” button on the Audio Devices window. Adjust the BALANCE (right) trimmer so that the ALC reading on your transceiver sets at the top of the ALC zone (rated output).",
+        "If you cannot balance the microphone and sound card levels with the trimmer, return it to the midpoint. Go back to Step 9, increase or decrease the TX Level control slightly and repeat steps 10 - 17 until balance is achieved.",
+        "This sets proper levels for and all modes.",
+        "Select the DVK tab in Router\n● Set REC MIC to “Headset Microphone (microHAM CODEC)\n● Set TX to “Headset Earphone (microHAM CODEC)”\n● Set REC MIC level to 70%\n● Set TX level to 70% .",
+        "Record a message and adjust the REC MIC slightly if necessary so that the REC MIC VU Meter does not peak into the red.",
+        "Play back the message and adjust the TX level so the transceiver ALC meter peaks at the top of the ALC zone (the same level as steps 16)."
+      ],
+      "page": 44,
+      "start": 25
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "DVK levels are separate from those set by other applications. DVK levels are stored with the message banks.",
+      "page": 44
+    }
+  ],
+  "accepted": [
+    "…stored with the [message banks] …"
+  ]
+}

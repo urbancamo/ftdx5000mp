@@ -1,0 +1,261 @@
+{
+  "id": "micro-keyer-iii/linux",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-iii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-iii/linux",
+    "title": "micro KEYER III Manual — Linux Installation",
+    "container": {
+      "title": "micro KEYER III Manual (Version 1.2)",
+      "url": "/library/micro-keyer-iii"
+    }
+  },
+  "path": [
+    "Software Installation"
+  ],
+  "pages": [
+    20,
+    21,
+    22,
+    23
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p20-1.png": {
+      "page": 20,
+      "box": [
+        43,
+        256,
+        553,
+        586
+      ]
+    },
+    "figures/p20-2.png": {
+      "page": 20,
+      "box": [
+        43,
+        553,
+        553,
+        842
+      ]
+    },
+    "figures/p20-3.png": {
+      "page": 20,
+      "box": [
+        42,
+        586,
+        553,
+        761
+      ]
+    },
+    "figures/p21-1.png": {
+      "page": 21,
+      "box": [
+        43,
+        94,
+        553,
+        448
+      ]
+    },
+    "figures/p21-2.png": {
+      "page": 21,
+      "box": [
+        40,
+        170,
+        551,
+        576
+      ]
+    },
+    "figures/p21-3.png": {
+      "page": 21,
+      "box": [
+        43,
+        497,
+        554,
+        733
+      ]
+    },
+    "figures/p22-1.png": {
+      "page": 22,
+      "box": [
+        272,
+        279,
+        547,
+        463
+      ]
+    },
+    "figures/p22-2.png": {
+      "page": 22,
+      "box": [
+        43,
+        579,
+        554,
+        761
+      ]
+    },
+    "figures/p23-1.png": {
+      "page": 23,
+      "box": [
+        173,
+        83,
+        553,
+        313
+      ]
+    },
+    "figures/p23-2.png": {
+      "page": 23,
+      "box": [
+        173,
+        333,
+        553,
+        563
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "8-linux-installation",
+      "text": "8 - Linux INSTALLATION",
+      "page": 20
+    },
+    {
+      "type": "p",
+      "text": "Linux core since version 3.0.0-19 includes FTDI driver for our exclusive set of VID/PID numbers assigned by FTDI company to microHAM, thus there is no need to install any external drivers, neither for communication port nor for audio. In case your distribution doesn't have FTDI drivers installed, please visit http://www.ftdichip.com/Drivers/VCP.htm for download and installation instructions. MKIII uses VID: 0x0403 PID:0xEEEF.",
+      "page": 20
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "microHAM does not provide MKIII configuration tool for Linux, but thanks to Matthias, DJ5QV and his **mhuxd** Router, also Linux users can use MKIII in very similar fashion as Windows users for virtually any available Linux based logging or digital modes program. For more details please check http://mhuxd.dj5qv.de where you can find mhuxd Router and installation/setup instructions. Below you can find few screenshots with recommended settings made on our Ubuntu 18.04.",
+      "page": 20
+    },
+    {
+      "type": "figure",
+      "src": "figures/p20-1.png",
+      "alt": "mhuxd Device Router: Daemon Ports Configuration and Routing page.",
+      "page": 20
+    },
+    {
+      "type": "figure",
+      "src": "figures/p20-2.png",
+      "alt": "mhuxd Device Router: Radio Communication Parameters page.",
+      "page": 20
+    },
+    {
+      "type": "figure",
+      "src": "figures/p20-3.png",
+      "alt": "mhuxd Device Router: Audio Configuration page.",
+      "page": 20
+    },
+    {
+      "type": "figure",
+      "src": "figures/p21-1.png",
+      "alt": "mhuxd Device Router: PTT Configuration page.",
+      "page": 21
+    },
+    {
+      "type": "figure",
+      "src": "figures/p21-2.png",
+      "alt": "mhuxd Device Router: PTT and footswitch sequencer settings.",
+      "page": 21
+    },
+    {
+      "type": "figure",
+      "src": "figures/p21-3.png",
+      "alt": "mhuxd Device Router: FSK Channel Parameters page.",
+      "page": 21
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "linux-usb-audio-setup",
+      "text": "Linux USB Audio Setup",
+      "page": 22
+    },
+    {
+      "type": "p",
+      "text": "Audio devices built-in MKIII are on Linux automatically recognized and shown in operating system. However, audio engine called ALSA as well as higher level Pulse Audio in Linux tries to fit detected sound card to some match one of general audio devices structure instead of following USB descriptors, therefore it is necessary to “help” OS to detect sound card in a way to be usable with applications using Alsa drivers as well as Pulse Audio. This “help” is provided by copying specific description files to the specific place where OS is installed. These files are provided by microHAM and can be downloaded here:",
+      "page": 22
+    },
+    {
+      "type": "p",
+      "text": "http://www.microham.com/Downloads/mk3_on_linux.zip",
+      "page": 22
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "unzip downloaded package",
+        "enter inside **mk3_on_linux** folder",
+        "copy whole **MKIII** folder to **/etc/share/alsa/ucm**",
+        "restart MKIII and OS"
+      ],
+      "page": 22
+    },
+    {
+      "type": "figure",
+      "src": "figures/p22-1.png",
+      "alt": "Ubuntu terminal listing the MKIII audio devices with aplay -l and arecord -l.",
+      "page": 22
+    },
+    {
+      "type": "p",
+      "text": "After restart, you get stereo Line input, mono Microphone input and stereo Line output for ALSA and stereo Line input and stereo Line output for Pulse Audio. You can verify available ALSA devices by aplay -l and arecord -l commands in terminal.",
+      "page": 22
+    },
+    {
+      "type": "p",
+      "text": "MKIII Microphone input contains microphone audio and is always connected to either the MAIN or EXT MIC microphone input on MKIII. MKIII shows level of signal arriving to this input on VU-Meter next to R-MIC label in the status area of the OLED display. Maximal sample rate for this mono input is 48,000Hz. Applications can use this input for microphone audio recording, in general as an audio source for Digital Voice Keyer in SSB, assuming application supports such functionality. When application is taking audio from this input, R-MIC label on the OLED display changes color to from gray to green.",
+      "page": 22
+    },
+    {
+      "type": "p",
+      "text": "Using pavucontrol program you can setup and list audio devices available for Pulse Audio engine.",
+      "page": 22
+    },
+    {
+      "type": "figure",
+      "src": "figures/p22-2.png",
+      "alt": "Ubuntu Volume Control, Configuration tab, with the MKIII profile Line Out+In.",
+      "page": 22
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Microphone input is available only in ALSA, not in Pulse Audio.",
+      "page": 23
+    },
+    {
+      "type": "figure",
+      "src": "figures/p23-1.png",
+      "alt": "Ubuntu Volume Control, Input Devices tab, showing the MKIII Line In.",
+      "page": 23
+    },
+    {
+      "type": "p",
+      "text": "MKIII Line In input carries transceiver's receive audio. Main receiver audio is connected to the left channel input, sub receiver audio to the right. Maximal sample rate is 96,000Hz. Receive signal level is shown on dual VU-Meter for each receiver separately, next to sample rate on OLED display. Level bought to this input can be manipulated by RX MAIN knob on front panel. When knob is pushed while turned, it manipulates level of sub receiver audio. When application is receiving from this input, RX: label shown on the OLED display changes color from gray to green.",
+      "page": 23
+    },
+    {
+      "type": "figure",
+      "src": "figures/p23-2.png",
+      "alt": "Ubuntu Volume Control, Output Devices tab, showing the MKIII Line Out.",
+      "page": 23
+    },
+    {
+      "type": "p",
+      "text": "MKIII Line Out is stereo output, used as a modulation source for connected transceiver in all modes. Maximal sample rate for output is 48,000Hz and output supports both 16-bit and 24-bit sample depth. Output signal level is shown on VU-Meter next to TX: sign. Left channel carries audio modulation and level can be manipulated by TX knob on front panel. Right channel audio can be optionally used as Q-CW or P-FSK source for audio based keying (OOK) in CW and RTTY modes respectively. When application is sending audio to this output, TX: label on the OLED display changes color from gray to red.",
+      "page": 23
+    }
+  ]
+}

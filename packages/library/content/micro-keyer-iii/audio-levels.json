@@ -1,0 +1,218 @@
+{
+  "id": "micro-keyer-iii/audio-levels",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-iii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-iii/audio-levels",
+    "title": "micro KEYER III Manual — Computer Audio Levels Setup",
+    "container": {
+      "title": "micro KEYER III Manual (Version 1.2)",
+      "url": "/library/micro-keyer-iii"
+    }
+  },
+  "path": [
+    "Device Configuration"
+  ],
+  "pages": [
+    44,
+    45
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p44-1.png": {
+      "page": 44,
+      "box": [
+        459,
+        263,
+        553,
+        358
+      ]
+    },
+    "figures/p44-2.png": {
+      "page": 44,
+      "box": [
+        400,
+        397,
+        553,
+        494
+      ]
+    },
+    "figures/p44-3.png": {
+      "page": 44,
+      "box": [
+        458,
+        536,
+        553,
+        629
+      ]
+    },
+    "figures/p44-4.png": {
+      "page": 44,
+      "box": [
+        393,
+        663,
+        554,
+        766
+      ]
+    },
+    "figures/p45-1.png": {
+      "page": 45,
+      "box": [
+        459,
+        83,
+        553,
+        176
+      ]
+    },
+    "figures/p45-2.png": {
+      "page": 45,
+      "box": [
+        409,
+        207,
+        553,
+        301
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "hardware-installaton-part-iii",
+      "text": "HARDWARE INSTALLATON … part III",
+      "page": 44
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "computer-audio-levels-setup",
+      "text": "Computer Audio Levels Setup",
+      "page": 44
+    },
+    {
+      "type": "p",
+      "text": "MKIII is intentionally designed to have all level controls at one place and it is MKIII. Although level sliders are present for audio devices on computer, they are ignored and do nothing. Only reason for their presence on computer is to keep USB Audio Class implementation requirements to not cause incompatible situations. Concentrating level adjustment in MKIII greatly simplifies setup process because input/output level adjustment on computer is no longer needed to be considered.",
+      "page": 44
+    },
+    {
+      "type": "p",
+      "text": "Now it is a right time to finish HW settings of MKIII we couldn't do before audio switching explanation and working CAT control. Go to SETUP menu 2.2 and set TX gain to **0dB** by adjusting TX knob on MKIII front panel. Connect dummy load or go to dead band to not cause QRM.",
+      "page": 44
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "voice-mode-driving-level",
+      "text": "VOICE mode driving level:",
+      "page": 44
+    },
+    {
+      "type": "figure",
+      "src": "figures/p44-1.png",
+      "alt": "Router Computer generated audio settings.",
+      "page": 44
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Set radio to USB mode. Make sure the radio is configured to use MIC input for VOICE modes and not line. Icoms have it set by default for both, you need to change DATA OFF MOD = MIC. Please refer to transceiver manual for details.",
+        "Go to Audio Switching tab in the Router and set VOICE/DIGITAL switching to **Use VOICE settings.** On macOS/Linux set **ACA** or **CCC** switching for VOICE mode.",
+        "Make sure the black rectangle is around the VOICE settings and set them to **Microphone jack, DVK control**. Verify you can see **VOICE/MIC** shown on OLED display."
+      ],
+      "page": 44
+    },
+    {
+      "type": "figure",
+      "src": "figures/p44-2.png",
+      "alt": "Router VOICE settings set to Microphone jack, DVK control.",
+      "page": 44
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "If you are using compressor, turn it on.",
+        "Push the knob to generate test TONE and verify the OLED display shows TT->M audio routing in status area. Adjust level by RX MAIN knob to see proper ALC, and COMPRESSOR level on radio. When done, Push knob to turn off the test tone, computer audio output level for VOICE mode is set."
+      ],
+      "page": 44
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "digital-modes-driving-level-for-line-input",
+      "text": "DIGITAL modes driving level for line input:",
+      "page": 44
+    },
+    {
+      "type": "figure",
+      "src": "figures/p44-3.png",
+      "alt": "Router Voice/Digital settings selector.",
+      "page": 44
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Set radio to digital mode (USB-D, PKT, DIG etc …), but no RTTY or FSK, or CW. Make sure the radio is configured to use line (ACC) input for digital modes, not MIC. Again, Icoms need to be set to DATA MOD = ACC. Please refer to your transceiver manual for details.",
+        "If your transceiver doesn't have digital modes, set VOICE/DIGITAL selector to **Use DIGITAL settings.** On macOS/Linux set **BBB** switching for DIGITAL mode.",
+        "Make sure the black rectangle is around the DIGITAL settings and set them to **Line input (rear)**. Verify you can see **DIGI/LINE** shown on OLED display."
+      ],
+      "page": 44
+    },
+    {
+      "type": "figure",
+      "src": "figures/p44-4.png",
+      "alt": "Router FSK/DIGITAL settings set to Line input (rear).",
+      "page": 44
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Push the knob to generate test TONE and verify the OLED display shows TT->L audio routing in status area. Adjust level by RX MAIN knob to see no ALC, and no COMPRESSOR level on radio. Do not move TX knob, it has to be at 0dB. When done, push knob to turn off the test tone, computer audio output level for DIGITAL mode to line input is set."
+      ],
+      "page": 44
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "digital-modes-driving-level-for-microphone-input",
+      "text": "DIGITAL modes driving level for microphone input:",
+      "page": 45
+    },
+    {
+      "type": "figure",
+      "src": "figures/p45-1.png",
+      "alt": "OLED screen SETUP 2.2 PC DRIVE LEVEL, NO ALC, DIGI/MIC.",
+      "page": 45
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Set radio back to USB mode.",
+        "Go to Audio Switching tab in the Router and set VOICE/DIGITAL switching to **Use DIGITAL settings.** On macOS/Linux set **CCC** switching for DIGITAL mode.",
+        "Make sure the black rectangle is around the DIGITAL settings and set them to **Microphone jack**. Verify you can see **DIGI/MIC** shown on OLED display.",
+        "Push the knob to generate test TONE and verify the OLED display shows TT->M audio routing in status area. Adjust level by RX MAIN knob to see no ALC, and no COMPRESSOR level on radio. Keep TX knob at 0dB. When done, push knob to turn off the test tone. Computer audio output level for DIGITAL mode to microphone input is set."
+      ],
+      "page": 45
+    },
+    {
+      "type": "figure",
+      "src": "figures/p45-2.png",
+      "alt": "Radio display in USB mode showing 14.173.9 and the meters during the test tone.",
+      "page": 45
+    },
+    {
+      "type": "p",
+      "text": "At this point you have all levels set and you can run any digital mode or SSB with confidence that the driving levels are set correctly.",
+      "page": 45
+    }
+  ]
+}

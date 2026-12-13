@@ -1,0 +1,52 @@
+{
+ "9:text": [
+  {
+   "start": 0,
+   "end": 2,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ],
+ "12:text": [
+  {
+   "start": 75,
+   "end": 77,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ],
+ "20:text": [
+  {
+   "start": 12,
+   "end": 16,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  },
+  {
+   "start": 72,
+   "end": 76,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  },
+  {
+   "start": 92,
+   "end": 96,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  },
+  {
+   "start": 179,
+   "end": 183,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  }
+ ],
+ "21:text": [
+  {
+   "start": 0,
+   "end": 4,
+   "text": "FH-2",
+   "to": "accessory/fh-2"
+  }
+ ]
+}

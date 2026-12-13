@@ -1,0 +1,46 @@
+{
+ "5:text": [
+  {
+   "start": 7,
+   "end": 10,
+   "text": "SSB",
+   "to": "mode/ssb"
+  },
+  {
+   "start": 11,
+   "end": 13,
+   "text": "AM",
+   "to": "mode/am"
+  },
+  {
+   "start": 14,
+   "end": 16,
+   "text": "FM",
+   "to": "mode/fm"
+  }
+ ],
+ "8:items.5": [
+  {
+   "start": 30,
+   "end": 34,
+   "text": "RTTY",
+   "to": "mode/rtty"
+  }
+ ],
+ "9:text": [
+  {
+   "start": 0,
+   "end": 2,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ],
+ "10:items.5": [
+  {
+   "start": 48,
+   "end": 50,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ]
+}

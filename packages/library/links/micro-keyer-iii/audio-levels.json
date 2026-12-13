@@ -1,0 +1,30 @@
+{
+ "11:items.0": [
+  {
+   "start": 34,
+   "end": 37,
+   "text": "PKT",
+   "to": "mode/packet"
+  },
+  {
+   "start": 58,
+   "end": 62,
+   "text": "RTTY",
+   "to": "mode/rtty"
+  },
+  {
+   "start": 74,
+   "end": 76,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ],
+ "18:text": [
+  {
+   "start": 74,
+   "end": 77,
+   "text": "SSB",
+   "to": "mode/ssb"
+  }
+ ]
+}

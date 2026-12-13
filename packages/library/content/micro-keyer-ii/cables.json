@@ -1,0 +1,76 @@
+{
+  "id": "micro-keyer-ii/cables",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-ii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-ii/cables",
+    "title": "microKEYER II Manual — Appendix D: Cables and Bridges",
+    "container": {
+      "title": "microKEYER II Manual (Version 8.0)",
+      "url": "/library/micro-keyer-ii"
+    }
+  },
+  "path": [
+    "Appendices"
+  ],
+  "pages": [
+    55
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p55-1.png": {
+      "page": 55,
+      "box": [
+        385,
+        134,
+        563,
+        283
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "appendix-d-cables-and-bridges",
+      "text": "APPENDIX D – Cables and Bridges",
+      "page": 55
+    },
+    {
+      "type": "p",
+      "text": "Cables are Bridges are an experimental capability – microHAM provides no support or warranty for the Cables and Bridges capability. These features are undocumented but relatively self-explanatory.",
+      "page": 55
+    },
+    {
+      "type": "figure",
+      "src": "figures/p55-1.png",
+      "alt": "Create Virtual Cable window with two COM ports and TX boxes.",
+      "page": 55
+    },
+    {
+      "type": "p",
+      "text": "Cables (cross wired, aka “null modem” cable) create interconnected virtual ports which can be configured as a bus, point to point pair like com0com, or point to multi-point (star, splitter or combiner) - like VSPE. Applications may connect to each other using cables. For example, the Secondary CAT Serial Port in DXLab Suite's Commander may connect to one end of a cable and a software panadapter might connect to the other end of the cable. There is one exception, cables **can not** connect to any port used in Router's Ports tab.",
+      "page": 55
+    },
+    {
+      "type": "p",
+      "text": "The TX check box designates the port as a bidirectional port – the TxD line is active/connected. If the TX box is unchecked, the port is a \"receive only\" (listen) port like the “listen” leg of the \"Y\" cable used between a computer serial port and transceiver for devices like a SteppIR controller, \"AT-Auto\" tuner or some automatic power amplifiers.",
+      "page": 55
+    },
+    {
+      "type": "p",
+      "text": "Bridges (straight “extender” cable) allow connecting any two (existing) ports - serial port to serial port, serial port to virtual port (cable), or virtual port (cable) to virtual port (cable) but again Bridges **can not** connect to any port used in Router's Ports tab.",
+      "page": 55
+    },
+    {
+      "type": "p",
+      "text": "The only purpose of cables and bridges is to replace third party software serial splitters or software null modem connections like Com0com, DDutil, LP-Bridge, VSPE, etc. that may conflict with the Eltima VSPAX drivers used by microHAM USB Device Router. In this regard, microHAM USB Device Router provides a means to enable and configure the capabilities that exist in the Eltima VSPAX product.",
+      "page": 55
+    }
+  ]
+}

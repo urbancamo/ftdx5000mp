@@ -1,0 +1,347 @@
+{
+  "id": "micro-keyer-ii/keypad",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-ii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-ii/keypad",
+    "title": "microKEYER II Manual — External Keyboard/Keypad",
+    "container": {
+      "title": "microKEYER II Manual (Version 8.0)",
+      "url": "/library/micro-keyer-ii"
+    }
+  },
+  "path": [],
+  "pages": [
+    46,
+    47
+  ],
+  "reviewed": false,
+  "figures": {},
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "8-external-keyboard-keypad",
+      "text": "8 - EXTERNAL KEYBOARD/KEYPAD",
+      "page": 46
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "The keyboard/Keypad must be PS/2. A USB device with PS/2 adapter will not work properly.",
+      "page": 46
+    },
+    {
+      "type": "p",
+      "text": "microKEYER II includes the ability to generate FSK or CW, record and play CW, FSK or VOICE messages using a PS/2 keyboard or numeric keypad connected to the PS/2 jack. A numeric key pad is sufficient to record and play CW and DVK messages, control CW speed (WPM) or play a serial number message. “Live” CW or FSK (RTTY) requires a full keyboard.",
+      "page": 46
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "switching-modes",
+      "text": "Switching modes:",
+      "page": 46
+    },
+    {
+      "type": "p",
+      "text": "The keyboard or keypad mode will follow the mode of the transceiver with Transmit Focus. If the radio is not computer controllable or its control protocol is not supported, the keyboard or keypad can be used to switch Router's operating mode if the “radio” selection is “no radio (mode selected manually).”",
+      "page": 46
+    },
+    {
+      "type": "p",
+      "text": "**STATUS INDICATION**",
+      "page": 46
+    },
+    {
+      "type": "table",
+      "header": [
+        "NUM",
+        "CAPS",
+        "SCROLL",
+        "play/rec",
+        "mode"
+      ],
+      "rows": [
+        [
+          "OFF",
+          "x",
+          "x",
+          "playback",
+          ""
+        ],
+        [
+          "ON",
+          "x",
+          "x",
+          "recording",
+          ""
+        ],
+        [
+          "x",
+          "OFF",
+          "OFF",
+          "",
+          "CW"
+        ],
+        [
+          "x",
+          "OFF",
+          "ON",
+          "",
+          "DIGITAL"
+        ],
+        [
+          "x",
+          "ON",
+          "OFF",
+          "",
+          "FSK"
+        ],
+        [
+          "x",
+          "ON",
+          "ON",
+          "",
+          "VOICE"
+        ]
+      ],
+      "page": 46
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "playing-messages",
+      "text": "Playing messages:",
+      "page": 46
+    },
+    {
+      "type": "p",
+      "text": "A message is started by pressing F1-F9 on the keypad or 1-9 on the number pad. A message can be aborted with the ESC key or the zero key on the number pad. Messages may be made to repeat (loop) by pressing DEL (period) on the number pad while the message is playing. The default (minimum) wait time after ending a message and starting again is one second. The pause time may be set from 1 to 9 seconds by entering the desired delay immediately after pressing DEL. For example, 1 ‹DEL› 5 will start message number 1 and cause it to repeat with five a second delay. Pressing zero (0) will terminate a message loop.",
+      "page": 46
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "recording-messages",
+      "text": "Recording messages:",
+      "page": 46
+    },
+    {
+      "type": "p",
+      "text": "Recording is started (and stopped) by pressing NUM LOCK. To start recording, press NUM LOCK followed by the number of the message to be recorded. To abort a message without saving, press zero on the number pad or Escape. To end recording and save the message press NUM LOCK.",
+      "page": 46
+    },
+    {
+      "type": "p",
+      "text": "In CW, microKEYER II stores characters as they are echoed from the internal WinKey2: only those characters actually transmitted are stored. However, CW messages may be recorded from either paddles or the keyboard. The gap “|” and other WinKey commands cannot be entered from the keyboard but may be used in messages loaded from Router’s CW/FSK Messages tab.",
+      "page": 46
+    },
+    {
+      "type": "p",
+      "text": "In FSK, all characters entered from the keyboard are stored.",
+      "page": 46
+    },
+    {
+      "type": "table",
+      "header": [
+        "std. key",
+        "Numeric Keypad",
+        "",
+        "",
+        "CW mode",
+        "FSK mode",
+        "Voice mode"
+      ],
+      "rows": [
+        [
+          "",
+          "NUM LOCK",
+          "",
+          "start/stop recording of message (recording mode is indicated by NUM LED)",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "",
+          "NUM *",
+          "",
+          "Tune (can be canceled by keys NUM 0 or ESC, or by the paddle)",
+          "✓",
+          "",
+          ""
+        ],
+        [
+          "ESC",
+          "NUM 0",
+          "",
+          "playback: stop transmitting (message or any characters in buffer)\nrecording: abort recording without storing the message",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "F1-F9",
+          "NUM 1 – NUM 9",
+          "",
+          "playback: start message playback\nrecording: set message number",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "",
+          "NUM DEL",
+          "",
+          "playback: periodically repeat last message (default interval is 1 second, it can be changed by pressing the number on number pad)\nrecording: no function",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "",
+          "NUM /",
+          "",
+          "Switch between \"speed control mode\" and \"serial number mode\" (serial number mode is indicated by SCROLL LED, if present)",
+          "✓",
+          "",
+          ""
+        ],
+        [
+          "ALT",
+          "",
+          "",
+          "When held allows setting the serial number",
+          "✓",
+          "",
+          ""
+        ],
+        [
+          "PG UP",
+          "NUM +",
+          "WPM control",
+          "Increase CW speed (step defined by configuration)",
+          "✓",
+          "",
+          ""
+        ],
+        [
+          "UP",
+          "",
+          "S/N mode",
+          "Increment number by one without transmitting",
+          "✓",
+          "",
+          ""
+        ],
+        [
+          "PG DN",
+          "NUM -",
+          "WPM control",
+          "Decrease CW speed (step defined by configuration)",
+          "✓",
+          "",
+          ""
+        ],
+        [
+          "DN",
+          "",
+          "S/N mode",
+          "Decrement number by one",
+          "✓",
+          "",
+          ""
+        ],
+        [
+          "HOME",
+          "NUM ENTER",
+          "WPM control",
+          "Reset CW speed to pot (knob) value",
+          "✓",
+          "",
+          ""
+        ],
+        [
+          "ENTER",
+          "",
+          "S/N mode",
+          "Transmit number with optional report and increase number by one (format defined by configuration)",
+          "✓",
+          "",
+          ""
+        ],
+        [
+          "ENTER",
+          "",
+          "",
+          "transmit CR and LF characters",
+          "",
+          "✓",
+          ""
+        ],
+        [
+          "F10",
+          "",
+          "",
+          "Toggle PTT – alternative to foot switch",
+          "✓",
+          "✓",
+          ""
+        ],
+        [
+          "CAPS LOCK",
+          "",
+          "",
+          "Switch between CW mode and FSK mode\n(FSK mode is indicated by CAPS LED)",
+          "✓",
+          "✓",
+          ""
+        ],
+        [
+          "SPACE",
+          "",
+          "",
+          "transmit space (if \"type ahead\" mode is active all buffered characters are transmitted before this space)",
+          "✓",
+          "✓",
+          ""
+        ],
+        [
+          "|",
+          "",
+          "",
+          "transmit gap (one-half dit delay time), this character cannot be recorded to a message from keyboard – it may only be entered from Router",
+          "✓",
+          "",
+          ""
+        ],
+        [
+          "0-9 a–z \"#$%&'()*+,-./:;<=>?@\\\\",
+          "",
+          "",
+          "transmit character, if \"CW type ahead\" mode is active character is pushed to type ahead buffer to be transmitted after next space. Note: some special characters are mapped to standard prosigns (see WinKey manual)",
+          "✓",
+          "",
+          ""
+        ],
+        [
+          "0-9 A–Z !\"$&='(),-./:;?",
+          "",
+          "",
+          "transmit character, if \"FSK type ahead\" mode is active character is pushed to type ahead buffer to be transmitted after next space",
+          "",
+          "✓",
+          ""
+        ]
+      ],
+      "page": 47
+    }
+  ]
+}

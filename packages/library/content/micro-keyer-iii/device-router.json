@@ -1,0 +1,219 @@
+{
+  "id": "micro-keyer-iii/device-router",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-iii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-iii/device-router",
+    "title": "micro KEYER III Manual — Configuring the USB Device Router and Virtual Serial Ports",
+    "container": {
+      "title": "micro KEYER III Manual (Version 1.2)",
+      "url": "/library/micro-keyer-iii"
+    }
+  },
+  "path": [],
+  "pages": [
+    28,
+    29
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p28-1.png": {
+      "page": 28,
+      "box": [
+        43,
+        279,
+        239,
+        348
+      ]
+    },
+    "figures/p28-2.png": {
+      "page": 28,
+      "box": [
+        43,
+        355,
+        239,
+        425
+      ]
+    },
+    "figures/p28-3.png": {
+      "page": 28,
+      "box": [
+        43,
+        433,
+        239,
+        503
+      ]
+    },
+    "figures/p29-1.png": {
+      "page": 29,
+      "box": [
+        43,
+        240,
+        179,
+        387
+      ]
+    },
+    "figures/p29-2.png": {
+      "page": 29,
+      "box": [
+        403,
+        393,
+        552,
+        733
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "10-configuring-microham-usb-device-router",
+      "text": "10 - Configuring microHAM USB Device Router",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "The microHAM USB Device Router (Router) program provides a Windows compatible configuration tool for microHAM USB Devices (micro KEYER III as well as DIGI KEYER II, CW Keyer and USB Interfaces) and software interface to other Windows applications (logging software, digital mode software, etc.). The software interface is provided as Virtual Serial Ports.",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "In order to configure and use micro KEYER III with Windows compatible application programs, you must be running Router and have turned on micro KEYER III. Router is then configured as required by the application (logging, control or digital mode) software.",
+      "page": 28
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "micro-keyer-iii-status",
+      "text": "micro KEYER III Status",
+      "page": 28
+    },
+    {
+      "type": "figure",
+      "src": "figures/p28-1.png",
+      "alt": "Router window with a green check beside the micro KEYER III device tab.",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "When the USB driver is installed correctly and micro KEYER III is turned on Router will show a device tab with a **GREEN** check beside the device name.",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "When Router shows a **YELLOW** “**X**” instead of a green ✓, it means that the Router doesn't see the responses from the micro KEYER III. If state persist, it is a sign of problem.",
+      "page": 28
+    },
+    {
+      "type": "figure",
+      "src": "figures/p28-2.png",
+      "alt": "Router window with a yellow X beside the micro KEYER III device tab.",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "When Router shows a **RED** “**X**” instead of a green ✓, it means the micro KEYER III device is disconnected. This happens when the USB cable is unplugged or the USB driver is not correctly installed or if the micro KEYER III is turned off.",
+      "page": 28
+    },
+    {
+      "type": "figure",
+      "src": "figures/p28-3.png",
+      "alt": "Router window with a red X beside the micro KEYER III device tab.",
+      "page": 28
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "troubleshooting",
+      "text": "Troubleshooting:",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "Yellow sign is real problem, if persist try to replace USB cable as a first, try different USB socket on your computer, if you use external HUB, check its power or connection to the computer. If problem still persists, try to reset USB driver. Unplug USB cables from all microHAM devices and other USB devices which use or may use FTDI chip and go to the Router menu | USB tab and click Reset USB driver. If nothing above helps, last resort is to reset firmware. Procedure is: Turn MKIII OFF, push and hold right arrow button while turning MKIII ON. When CLIP led starts slowly flashing, release button. Click Device | Upload Firmware, select provided firmware file and click OK. CLIP led will flash rapidly as MKIII's firmware is being reflashed. If it won't help either, contact us.",
+      "page": 28
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "11-microham-usb-device-router",
+      "text": "11 - microHAM USB DEVICE ROUTER",
+      "page": 29
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "virtual-serial-ports",
+      "text": "VIRTUAL SERIAL PORTS",
+      "page": 29
+    },
+    {
+      "type": "p",
+      "text": "microHAM Router provides a set of virtual serial ports which allow Windows applications (logging and digital software) to work with micro KEYER III just as they would work with \"real\" (hardware) serial ports. In order to use these virtual Ports, you must first create the ports and then assign a port to each function you wish to use (radio CAT control, PTT, CW, FSK, etc.). Virtual ports are created and deleted from the **Virtual Port** menu located on top Router's menu bar.",
+      "page": 29
+    },
+    {
+      "type": "p",
+      "text": "**Create Port:** Creates virtual COM ports. It is possible to select more than one port at a time by checking appropriate boxes. Creating virtual ports may take a long time (several tens of seconds), be patient. **DO NOT** define a port that is already in use (for example, COM1 or",
+      "page": 29
+    },
+    {
+      "type": "figure",
+      "src": "figures/p29-1.png",
+      "alt": "Create Virtual Serial Ports window with a list of COM ports to select.",
+      "page": 29
+    },
+    {
+      "type": "p",
+      "text": "COM2 which are hardware ports on some motherboards) or a virtual port that is already used by another USB device. Even though Router will not allow creating a virtual port on a COM port number which is currently present in the system (like hardware COM ports or internal modems), sometimes these ports are hidden. If another device that also uses virtual ports (external USB devices, bluetooth devices, mobile phones, PDAs etc.) is not connected when creating virtual ports in Router, the ports can overlap and will not work properly when you connect such device.",
+      "page": 29
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "IMPORTANT",
+      "text": "Before you begin to create virtual ports, attach all external devices you are using with computer and allow them to connect to the system. Restart Router and then create virtual ports.",
+      "page": 29
+    },
+    {
+      "type": "figure",
+      "src": "figures/p29-2.png",
+      "alt": "Windows Device Manager showing the virtual serial ports and MKIII sound devices.",
+      "page": 29
+    },
+    {
+      "type": "p",
+      "text": "**Delete Port:** Deletes any single virtual port.",
+      "page": 29
+    },
+    {
+      "type": "p",
+      "text": "**Delete All:** Deletes all previously created virtual ports.",
+      "page": 29
+    },
+    {
+      "type": "p",
+      "text": "Do not delete a virtual port until all applications using that port have been closed.",
+      "page": 29
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "TIP",
+      "text": "If you have removed another device which used virtual ports and Router does not offer the released port number, you will need to reset the virtual port bus. You can do this by deleting all virtual ports in Router at once. Select \"Virtual Port | Delete All\" then create the ports again. Any missing COM port numbers should appear.",
+      "page": 29
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "When Virtual Ports are first created, they are located in a special folder in the Device Manager called Virtual Serial Ports 7 (upper picture). After Windows restart, they are moved to common Ports (COM & LPT) folder.",
+      "page": 29
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "1:text": [
+  {
+   "start": 123,
+   "end": 125,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ],
+ "40:text": [
+  {
+   "start": 154,
+   "end": 165,
+   "text": "transverter",
+   "to": "feature/transverter"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "micro-keyer-ii/conformity",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-ii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-ii/conformity",
+    "title": "microKEYER II Manual — Declaration of Conformity",
+    "container": {
+      "title": "microKEYER II Manual (Version 8.0)",
+      "url": "/library/micro-keyer-ii"
+    }
+  },
+  "path": [],
+  "pages": [
+    50
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p50-1.png": {
+      "page": 50,
+      "box": [
+        43,
+        105,
+        98,
+        141
+      ]
+    },
+    "figures/p50-2.png": {
+      "page": 50,
+      "box": [
+        43,
+        233,
+        114,
+        291
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "declaration-of-conformity",
+      "text": "DECLARATION OF CONFORMITY",
+      "page": 50
+    },
+    {
+      "type": "figure",
+      "src": "figures/p50-1.png",
+      "alt": "Federal Communications Commission (FC) logo.",
+      "page": 50
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "federal-communications-commission-statement-usa",
+      "text": "Federal Communications Commission Statement (USA)",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "**This device complies with Part 15 of the FCC Rules. Operation is subject to the following two conditions: (1) this device may not cause harmful interference, and (2) this device must accept any interference received, including interference that may cause undesired operation.**",
+      "page": 50
+    },
+    {
+      "type": "figure",
+      "src": "figures/p50-2.png",
+      "alt": "CE conformity marking.",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "European Union Declaration of Conformity microHAM, s.r.o. declares that the products:",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "Product Name: microKEYER II",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "Conforms to the following Product Specifications:",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "EN 55022: 1998 Class B following the provisions of the Electromagnetic Compatibility Directive 89/336/EEC",
+      "page": 50
+    }
+  ]
+}

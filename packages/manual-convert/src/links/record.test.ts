@@ -363,3 +363,29 @@ describe('links in the DMU-2000 manual', () => {
     ]);
   });
 });
+
+describe.each(['micro-keyer-ii', 'micro-keyer-iii'])('links in the %s manual', (keyer) => {
+  const own = Object.entries(build.sections).filter(([id]) => id.startsWith(`${keyer}/`))
+    .flatMap(([id, s]) => Object.entries(s).flatMap(([slot, list]) => list.map((span) => ({ ...span, id, slot }))));
+  const text = (slug: string, slot: string) => {
+    const section = LIBRARY.find((s) => s.id === `${keyer}/${slug}`)!;
+    const [index, at] = slot.split(':') as [string, string];
+    return slotsOf(section.blocks[Number(index)]!).find((s) => s.slot === at)!.text;
+  };
+
+  it('links “USB” only where it is the sideband, written beside LSB, and never the computer’s bus', () => {
+    const usb = own.filter((s) => s.text === 'USB');
+    expect(usb.length).toBeGreaterThan(0);
+    for (const s of usb) expect(text(s.id.split('/')[1]!, s.slot)).toMatch(/USB(\/| or |, )LSB|LSB(\/| or |, )USB/);
+  });
+
+  it('links nothing of its own: no keyer, microHAM product name, other maker’s tuner or keyer in general', () => {
+    const found = [...new Set(own.filter((s) => !s.href).map((s) => `${s.text} ${s.to}`))].sort();
+    const shared = [
+      'AM mode/am', 'CW mode/cw', 'FH-2 accessory/fh-2', 'FM mode/fm', 'LSB mode/ssb', 'PKT mode/packet', 'PSK mode/psk', 'QSK feature/break-in',
+      'RTTY mode/rtty', 'SSB mode/ssb', 'USB mode/ssb', 'VOX feature/vox', 'transverter feature/transverter',
+    ];
+    const more = keyer === 'micro-keyer-ii' ? ['speech processor feature/speech-processor'] : [];
+    expect(found).toEqual([...shared, ...more].sort());
+  });
+});

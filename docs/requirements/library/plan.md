@@ -61,6 +61,22 @@
   FT-2000 menu items and knobs, and "USB" the keyboard bus are not the transceiver's.
 - The PDF is marked `copy:no` and is not offered for download.
 
+## microHAM keyer manuals
+
+- `micro-keyer-iii` (Version 1.2, 69 pages, 26 sections) and `micro-keyer-ii` (Version 8.0, 55 pages, 24 sections), added
+  2026-12-13: the first publications that are not Yaesu's. Full text (owner's choice); PDF page = printed page. The
+  owner stated they have microHAM's permission; the details are still to be recorded in `docs/CATALOG.md`.
+- They are `official` sources (a maker's own manual), so in Ask they compete with Yaesu's text for the same places. The
+  system prompt says that a keyer's settings and jacks are the keyer's, not the transceiver's.
+- `verify` is clean. Accepted findings are pin and key numbers printed alone on a line, and side-by-side columns. Where a
+  page is shared between two sections, each reports the other's words as missing.
+- “1 <DEL> 5” in the keyboard sections is set as “1 ‹DEL› 5”, because content may hold nothing that looks like HTML.
+- The MK II PDF's fonts are not embedded, so the page renders from `extract` show no bold; bold was checked against a
+  macOS render (`sips`).
+- Linked, never to themselves. Both are computer interfaces (`computer` in `LINKED`): “USB” links to the sideband mode
+  only beside “LSB”. “electronic keyer”, the “CW” of the product name “CW Keyer” and an external “Antenna Tuner” are
+  suppressed in `links/exceptions.ts`.
+
 ## Backend
 
 - `documents` gain `collection`, `containerTitle`, `containerUrl`; `chunks` and `embeddings` gain `collection`, added to

@@ -1,0 +1,405 @@
+{
+  "id": "micro-keyer-iii/ports-cat",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-iii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-iii/ports-cat",
+    "title": "micro KEYER III Manual — Ports Tab: CAT and 2nd CAT Ports",
+    "container": {
+      "title": "micro KEYER III Manual (Version 1.2)",
+      "url": "/library/micro-keyer-iii"
+    }
+  },
+  "path": [
+    "Device Configuration"
+  ],
+  "pages": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p30-1.png": {
+      "page": 30,
+      "box": [
+        43,
+        144,
+        553,
+        211
+      ]
+    },
+    "figures/p31-1.png": {
+      "page": 31,
+      "box": [
+        51,
+        144,
+        544,
+        515
+      ]
+    },
+    "figures/p32-1.png": {
+      "page": 32,
+      "box": [
+        297,
+        209,
+        553,
+        243
+      ]
+    },
+    "figures/p32-2.png": {
+      "page": 32,
+      "box": [
+        172,
+        455,
+        553,
+        695
+      ]
+    },
+    "figures/p34-1.png": {
+      "page": 34,
+      "box": [
+        54,
+        395,
+        542,
+        656
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "12-device-configuration-tabs",
+      "text": "12 - DEVICE CONFIGURATION TABS",
+      "page": 30
+    },
+    {
+      "type": "p",
+      "text": "There are ten (10) tabs for configuring micro KEYER III. Each tab controls part of micro KEYER III's functions. Except for CW Messages and FSK Messages, any change is applied immediately.",
+      "page": 30
+    },
+    {
+      "type": "figure",
+      "src": "figures/p30-1.png",
+      "alt": "Router tabs: Ports, Audio Switching, PTT, CW / WinKey, CW Messages, FSK Messages, DVK, Keyboard, Display, System Settings.",
+      "page": 30
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**Ports:** assign virtual ports to the micro KEYER III for use by applications",
+        "**Audio Switching:** configures microphone audio routing based on operator preference, application sound card handling and operating mode",
+        "**PTT:** configures T/R keying, keying sequencer and foot switch functions",
+        "**CW / WinKey:** configures the internal CW keyer",
+        "**CW Messages:** enter/store internal CW message memories",
+        "**FSK Messages:** enter/store internal FSK message memories",
+        "**DVK:** configure and control the level of Router's voice keyer",
+        "**Keyboard:** configure operation of PS/2 keyboard or keypad",
+        "**Display:** configures operation of the LCD display.",
+        "**System Settings:** configures power control and operation of the auxiliary CI-V/serial ports"
+      ],
+      "page": 30
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "ports-tab",
+      "text": "PORTS TAB",
+      "page": 31
+    },
+    {
+      "type": "p",
+      "text": "Once the virtual ports have been created they must be associated with a specific function or device channel (e.g., Control, CW, PTT, etc.). These assignments should correspond to settings of the application software and must be configured first in Router then in the application.",
+      "page": 31
+    },
+    {
+      "type": "figure",
+      "src": "figures/p31-1.png",
+      "alt": "Router Ports tab: virtual port assignments for CAT, 2nd CAT, FSK, 2nd FSK, CW, PTT, 2nd PTT, Foot Switch, Auxiliary, WinKey and Control.",
+      "page": 31
+    },
+    {
+      "type": "p",
+      "text": "**Correct port assignment is critical for proper operation with application software.**",
+      "page": 31
+    },
+    {
+      "type": "p",
+      "text": "micro KEYER III has 11 channels – each channel provides an indication of the settings applied by the application and current state (e.g., on or off):",
+      "page": 31
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**CAT** (uses RxD and TxD)",
+        "**2nd CAT** (virtual “fork” for the main CAT channel)",
+        "**FSK** (uses TxD for FSK and RTS for PTT if checked)",
+        "**2nd FSK** (uses TxD for FSK and RTS for PTT if checked)",
+        "**CW** (uses DTR or RTS)",
+        "**PTT** (uses DTR or RTS)",
+        "**2nd PTT** (uses DTR or RTS)",
+        "**Foot Switch** (uses CTS, DCD, DSR or RING)",
+        "**Auxiliary** (uses RxD and TxD)",
+        "**WinKey** (uses RxD and TxD)",
+        "**Control** (uses RxD and TxD)"
+      ],
+      "page": 31
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Do not assign virtual ports to the channels/functions which are not used by your applications. It is unnecessary and only consumes resources.",
+      "page": 31
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "cat-port",
+      "text": "CAT Port",
+      "page": 32
+    },
+    {
+      "type": "p",
+      "text": "The CAT channel is used by the application software to control transceiver frequency, mode, T/R switching and many other parameters. The application communicates with the radio using a serial protocol. Although most modern radios implement some form of serial control, nearly every radio implementation is different. The degree of control available for each radio depends on that radio and the application (logger or digital program).",
+      "page": 32
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "The COM port number assigned in Router MUST match the port number assigned in the host application. First configure the virtual COM ports in Router then configure the application.",
+      "page": 32
+    },
+    {
+      "type": "figure",
+      "src": "figures/p32-1.png",
+      "alt": "Router CAT and 2nd CAT port settings, showing COM3, open 9600 8N1 and Set.",
+      "page": 32
+    },
+    {
+      "type": "p",
+      "text": "When a COM port is assigned in the Router but not in the application (or the application is not running) Router will indicate the channel is **closed**.",
+      "page": 32
+    },
+    {
+      "type": "p",
+      "text": "When an application opens the COM port assigned for control (usually at start-up), Router shows the channel as **open** and displays Baud rate, data bits, parity and number of stop bits used by the application. For example, 4800 8N2 means: 4800 Baud, 8 bits data length, parity = none, and two stop bits.",
+      "page": 32
+    },
+    {
+      "type": "p",
+      "text": "Data flowing through the CAT channel is indicated by two arrows. A green arrow indicates data flow from the host application to the radio and a red arrow indicates data flow from the radio to the application.",
+      "page": 32
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "TIP",
+      "text": "If the application provides for PTT (T/R) keying by radio control (CAT) turn this function OFF. PTT by CAT is not reliable because RFI can prevent the radio from switching back to receive. There is a dedicated T/R switching channel for this purpose called PTT.",
+      "page": 32
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "If your radio does not support handshake (most do not), configure DTR and RTS settings in your application program (logger) for Always On or Always Off. Do not select “Handshake.”",
+      "page": 32
+    },
+    {
+      "type": "figure",
+      "src": "figures/p32-2.png",
+      "alt": "Radio Control window with radio, baud rate, CI-V address, VFO frequencies and the CAT communication log.",
+      "page": 32
+    },
+    {
+      "type": "p",
+      "text": "For Router to determine the operating frequency and mode, it must know what radio (CAT protocol) being used. To select the radio, click the **Set** button, choose your radio in the **Radio** combo box, select communication speed in the **Baud rate** box, and set the CI-V address for Icom and some TenTec radios.",
+      "page": 32
+    },
+    {
+      "type": "p",
+      "text": "When the radio is communicating with Router, click Device | Store as Power-up Setting. This will save the radio type to the\nEEPROM and allow frequency decoding/iLink updates even if Router is not running (stand-alone mode).",
+      "page": 32
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "IMPORTANT",
+      "text": "Disable **AUTOBAUD** in Icom transceivers. Set the radio, Router, and application software to operate at 9600 or 19200 Baud.",
+      "page": 32
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "The Baud rate must match your radio. Icom and some TenTec radios require the correct **CI-V address**. If everything is configured properly, your radio’s current operating frequency and mode will be displayed.",
+      "page": 33
+    },
+    {
+      "type": "p",
+      "text": "**Disable router queries** – When this box checked, Router will not poll the radio for frequency and mode when that information is not available from the communication between the application and radio.",
+      "page": 33
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "\"Disable router queries\" disables Router polling only when the port has been opened by an application program. When the virtual port is closed, Router always polls the radio to support the automatic switching functions of micro KEYER III. If it is necessary to disable all polling, select one of the \"none\" options in the Radio box.",
+      "page": 33
+    },
+    {
+      "type": "note",
+      "tone": "warning",
+      "label": "WARNING",
+      "text": "**DO NOT select \"Disable Router queries\"** unless you have a specific reason to do so. Router only polls for information that is not requested by the logger and does not interfere with logger polling. Disabling Router queries may result in incorrect frequency and/or mode decoding and can have a serious impact on overall operation.",
+      "page": 33
+    },
+    {
+      "type": "p",
+      "text": "**PW1 on radio bus** – When this box checked, Router periodically generates an Icom \"Transceive\" broadcast to keep the PW1 synchronized.",
+      "page": 33
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Check this box **only** if you have an IC-PW1 or other Icom compatible accessory physically connected (in parallel with the transceiver). Do not check this box if the only CAT connection is to the transceiver and the PW1 or other other accessory is connected to the accessory CI-V PA port (described later).",
+      "page": 33
+    },
+    {
+      "type": "p",
+      "text": "**Forward autoinformation to CAT port:** When checked, all unsolicited packets (Icom \"CI-V Transceive\" packets or \"Auto-information\" data from Kenwood, Elecraft and recent Yaesu transceivers), coming from the radio are transferred to the CAT port. Each CAT port has its own check box.",
+      "page": 33
+    },
+    {
+      "type": "p",
+      "text": "The bottom two-thirds of the **Radio** window is a CAT communication monitor. The monitor uses colors and tags to indicate which device is responsible for the data. Black queries (H1-TX or H2-TX) and gray radio responses (H1-RX or H2-TX) are from the \"host\" application (e.g., logger), H1 indicates the host application on the main CAT port, H2 is the host application on the 2nd CAT port. Green packets (R-TX and R-RX) are polls/responses from/to Router and not routed to the application.",
+      "page": 33
+    },
+    {
+      "type": "p",
+      "text": "Router monitors the communication when the host application performs control and polls the radio periodically for any missing information (VFO frequencies and mode). Because some applications do not poll the radio regularly or completely, Router must break this communication to update its internal state. In order to avoid confusing the application when Router polls the radio, data from the application is buffered and sent to the radio after Router receives a response to its query. If Router does not receive response to a poll within the time allowed or does not understand the response, it displays \"oldest query discarded\" but forwards all data to the virtual serial port to avoid confusing the application (logger).",
+      "page": 33
+    },
+    {
+      "type": "p",
+      "text": "USB transmits data in frames with a delay between frames, Router indicates frame boundaries with three dots (...). When a packet ends with three dots it means that the data continues in the next frame.",
+      "page": 33
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "IMPORTANT",
+      "text": "For micro KEYER III to operate properly when Router is not running, the settings must be saved as power-up defaults using “Device | Store as Power-Up Settings.”",
+      "page": 33
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "sdr-tracking",
+      "text": "SDR Tracking",
+      "page": 34
+    },
+    {
+      "type": "p",
+      "text": "Since Router knows the frequency and mode of connected transceiver, it can provide this information for additional SDR receiver. Router can provide this information in two formats, Icom and Kenwood. Data in Icom format are optimized for connection to Perseus SDR. Data in Kenwood format are simulating TS2000 radio used by most SDR programs.",
+      "page": 34
+    },
+    {
+      "type": "p",
+      "text": "**Radio:** Specifies SDR receiver model. Current choices are Perseus and TS-2000 Compatible.",
+      "page": 34
+    },
+    {
+      "type": "p",
+      "text": "**Port:** Specifies COM port used to communicate with the SDR. For Perseus, COM port must be COM10 as number is fixed in Perseus control software. The port must be defined as a “virtual serial port for router interface”.",
+      "page": 34
+    },
+    {
+      "type": "p",
+      "text": "**Source QRG:** Specifies the frequency for the SDR to track. Where two sources are shown (e.g., VFO A, VFO B) the first source will be sent to the SDR in Receive and the second source in Transmit.",
+      "page": 34
+    },
+    {
+      "type": "p",
+      "text": "**Offset:** Frequency offset between the transceiver frequency and the frequency sent to the SDR. This is useful when the transceiver is used as an IF with a transverter. Default is 0Hz, resolution is 1Hz.",
+      "page": 34
+    },
+    {
+      "type": "p",
+      "text": "**Track modes:** Send mode as well as frequency to the SDR software.",
+      "page": 34
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Tracking feature is working in one direction only, from Router to SDR. It means that SDR tracks band changes on transceiver but it isn't possible to change transceiver frequency from SDR.",
+      "page": 34
+    },
+    {
+      "type": "figure",
+      "src": "figures/p34-1.png",
+      "alt": "Radio Tracking Control window for a TS 2000 compatible SDR, with its CAT communication log.",
+      "page": 34
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "2nd-cat-port",
+      "text": "2nd CAT Port",
+      "page": 35
+    },
+    {
+      "type": "p",
+      "text": "Beginning with version 7.0, Router provides a unique control capability: the 2nd CAT Port is a managed data splitter/combiner (software 'Y' connector) that allows a second application to share control of the radio. Router monitors when data is sent from each application and routes the radio's responses to the correct virtual port.",
+      "page": 35
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "IMPORTANT",
+      "text": "Both applications must use same communication parameters (Baud rate, data length, parity and number of stop bits) for proper operation!",
+      "page": 35
+    },
+    {
+      "type": "p",
+      "text": "Neither CAT port has priority. Polls/commands from each application are processed alternately. In order to avoid collisions and avoid confusion due to unexpected data, responses from the radio are returned only to the application that generated the command. Unsolicited data from the radio such as automatic frequency/mode updates (Icom \"transceive\" packets or \"Auto-information\" data from Kenwood, Elecraft and recent Yaesu transceivers) can be forwarded to both CAT ports individually when appropriate “Forward autoinformation to CAT port” box is checked.",
+      "page": 35
+    },
+    {
+      "type": "p",
+      "text": "Due to limitations in the transceiver CAT port bandwidth and its proccessor load, there are several important rules which must be observed.",
+      "page": 35
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Total data throughput from both applications must not exceed maximum response rate of the transceiver. In other words, the polling rate from one application may need to be decreased to provide data space for the second application and vice versa.",
+        "Applications must be tolerant of response delays. Each logger must be able to wait for a response while the other logger communicates with the radio.",
+        "Due to protocol deficiencies in handling VFO split commands with many transceivers (particularly Icom), split mode must be initiated and ended by only one application and manual split control (from the front panel of the radio) should not be used."
+      ],
+      "page": 35
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Although Router has been tested extensively using many different applications on the CAT and 2nd CAT ports, microHAM cannot guarantee proper operation with every possible combination of software.",
+      "page": 35
+    }
+  ]
+}

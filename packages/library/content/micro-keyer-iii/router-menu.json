@@ -1,0 +1,560 @@
+{
+  "id": "micro-keyer-iii/router-menu",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-iii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-iii/router-menu",
+    "title": "micro KEYER III Manual — Router Menu Items",
+    "container": {
+      "title": "micro KEYER III Manual (Version 1.2)",
+      "url": "/library/micro-keyer-iii"
+    }
+  },
+  "path": [],
+  "pages": [
+    58,
+    59,
+    60,
+    61,
+    62
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p59-1.png": {
+      "page": 59,
+      "box": [
+        412,
+        155,
+        553,
+        183
+      ]
+    },
+    "figures/p59-2.png": {
+      "page": 59,
+      "box": [
+        437,
+        577,
+        553,
+        707
+      ]
+    },
+    "figures/p59-3.png": {
+      "page": 59,
+      "box": [
+        43,
+        770,
+        553,
+        803
+      ]
+    },
+    "figures/p60-1.png": {
+      "page": 60,
+      "box": [
+        437,
+        62,
+        553,
+        161
+      ]
+    },
+    "figures/p60-2.png": {
+      "page": 60,
+      "box": [
+        373,
+        225,
+        553,
+        304
+      ]
+    },
+    "figures/p60-3.png": {
+      "page": 60,
+      "box": [
+        373,
+        314,
+        553,
+        393
+      ]
+    },
+    "figures/p61-1.png": {
+      "page": 61,
+      "box": [
+        43,
+        407,
+        179,
+        553
+      ]
+    },
+    "figures/p62-1.png": {
+      "page": 62,
+      "box": [
+        397,
+        100,
+        546,
+        205
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "13-router-menu-items-description",
+      "text": "13 - ROUTER MENU ITEMS DESCRIPTION",
+      "page": 58
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "router-menu",
+      "text": "ROUTER MENU",
+      "page": 58
+    },
+    {
+      "type": "p",
+      "text": "**Default Router Settings:** Used to completely reset Router to factory (default) settings. \"Default\" removes all device tabs and deletes all stored configuration data, including all user presets. from the Windows Registry.",
+      "page": 58
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "TIP",
+      "text": "micro KEYER III can be reset to the factory configuration by selecting **Default Router Settings** followed by **Device | Store as Power-up Settings** to save the defaults to the microKEYER III memory.",
+      "page": 58
+    },
+    {
+      "type": "p",
+      "text": "**Restore Router Settings:** Used to restore settings from a urs file created by the backup command. A urs file can be used only with the device for which it was generated (the file contains the unit’s serial number) on a computer with same port assignments.",
+      "page": 58
+    },
+    {
+      "type": "note",
+      "tone": "warning",
+      "label": "WARNING",
+      "text": "Restoring a backup deletes all current Router settings including presets, **use it carefully!**",
+      "page": 58
+    },
+    {
+      "type": "p",
+      "text": "**Backup Router Settings:** Used to create backup urs file. This file contains Router settings (including Presets) for all devices defined in Router.",
+      "page": 58
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "options-general",
+      "text": "Options | General:",
+      "page": 58
+    },
+    {
+      "type": "p",
+      "text": "**Load Router on Start-up:** When checked, Router will start automatically each time the computer is started or rebooted.",
+      "page": 58
+    },
+    {
+      "type": "p",
+      "text": "**Start Router Minimized:** When checked, Router will started minimized",
+      "page": 58
+    },
+    {
+      "type": "p",
+      "text": "**Options | Band Map:** (Not used in micro KEYER III)",
+      "page": 58
+    },
+    {
+      "type": "p",
+      "text": "**Options | Digital Band Map:** Customizable band limits for digital mode operation. This setting is used to automatically select VOICE or DIGITAL audio switching and the proper PTT output (PTT1/PTT2). The boundaries are necessary for transceivers which do not have a special mode for AFSK operation or do not provide this information via computer control. This primarily effects Kenwood and Ten-Tec transceivers although it is also applicable to some older Icom and Yaesu radios.",
+      "page": 58
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "options-audio-devices",
+      "text": "Options | Audio Devices:",
+      "page": 58
+    },
+    {
+      "type": "p",
+      "text": "**Don't use audio devices:** When checked, Router does not use audio devices and the settings on the DVK tab have no effect.",
+      "page": 58
+    },
+    {
+      "type": "note",
+      "tone": "warning",
+      "label": "WARNING",
+      "text": "When selected, Router will not be able to control DVK, **use it carefully!**",
+      "page": 58
+    },
+    {
+      "type": "p",
+      "text": "**Manually assign audio devices:** when checked, Router will allow the user to select audio devices (sound card) in the appropriate fields and will actively control the audio devices.",
+      "page": 58
+    },
+    {
+      "type": "p",
+      "text": "**Automatically assign microHAM audio devices:** (Not used with micro KEYER III)",
+      "page": 58
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "options-dvk",
+      "text": "Options | DVK:",
+      "page": 58
+    },
+    {
+      "type": "p",
+      "text": "**Voice message time limit:** Maximum time for each voice message up to 120 seconds.\n**Sample rate:** Sampling frequency used during recording and playback of voice messages.\n**Sample size:** Sampling size used during recording of voice messages. Sampling size primarily effects audio quality of the messages. 16 bit samples provide higher quality than 8 bit.",
+      "page": 58
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Select the same sample rate and size as used by your software (logger) to avoid message distortion.",
+      "page": 58
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "options-usb",
+      "text": "Options | USB:",
+      "page": 59
+    },
+    {
+      "type": "p",
+      "text": "**Noise immunity:** Selects how many times an undelivered USB packet will be repeated before the USB device is disconnected from the operating system.",
+      "page": 59
+    },
+    {
+      "type": "p",
+      "text": "**Response time:** Selects how long the USB interface will wait for additional data before sending data to the operating system.",
+      "page": 59
+    },
+    {
+      "type": "p",
+      "text": "**Minimize:** Clicking this will minimize Router to the system tray at the bottom right corner of the Windows Task Bar (the \"System Notification Area\").",
+      "page": 59
+    },
+    {
+      "type": "figure",
+      "src": "figures/p59-1.png",
+      "alt": "Windows system tray with the Router icon, dated 9/25/2018.",
+      "page": 59
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "TIP",
+      "text": "When Router is minimized you can restore it by double-clicking on the Router tray icon. You can also restore Router by double-clicking on the Router icon on the desktop or in the Programs menu.",
+      "page": 59
+    },
+    {
+      "type": "p",
+      "text": "**Exit:** Clicking on this item will terminate Router.",
+      "page": 59
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "IMPORTANT",
+      "text": "when Router is terminated the virtual ports will be closed and application software will be unable to communicate with micro KEYER III and the radio.",
+      "page": 59
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "preset-menu",
+      "text": "PRESET MENU",
+      "page": 59
+    },
+    {
+      "type": "p",
+      "text": "The requirements of each application (logging, control and digital mode programs) are different. Each program handles radio control, CW, FSK, PTT, and the sound card its own way. In some cases, what works for one application may not work properly with another. To get maximum performance from micro KEYER III, the user should create customized settings for each application used.",
+      "page": 59
+    },
+    {
+      "type": "p",
+      "text": "For easy switching among applications, Router supports up to 12 user definable **Presets**. Different configurations can be stored in these presets and recalled almost instantly simply by clicking on the preset button.",
+      "page": 59
+    },
+    {
+      "type": "p",
+      "text": "Each preset contains the settings for all devices connected to, and controlled by, Router. For example, if Router controls a micro KEYER III, a USB Interface II and Station Master, each preset remembers the settings for all devices including the assignment of COM ports and the contents of all sub-tabs except the FSK/CW Messages and DVK tabs.",
+      "page": 59
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Presets are not available until they have been created and saved by the user using **Preset | Save as**. For sample configurations for popular software, refer to the Setup Guide documents available in Router Help menu. Use **Help | Download Documents** if the Setup Guides are not available or incomplete.",
+      "page": 59
+    },
+    {
+      "type": "figure",
+      "src": "figures/p59-2.png",
+      "alt": "Router Preset menu: Save As, Rename, Delete, Show Buttons and the preset names.",
+      "page": 59
+    },
+    {
+      "type": "p",
+      "text": "There are three ways to apply a preset once it is created:",
+      "page": 59
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Click on **Preset** and select from the pull-down menu.",
+        "Click on a preset button. For the buttons to be visible in Router, **Preset | Show Buttons** must be checked. When the settings from a preset are applied, a green light located in the preset button is lit. This green light is on ONLY when all settings in Router are same as those stored in the preset.",
+        "By right clicking on the system tray icon when the Router is minimized.",
+        "The presets and the current router configuration are stored to the registry when Router is closed and recalled when Router is loaded."
+      ],
+      "page": 59
+    },
+    {
+      "type": "figure",
+      "src": "figures/p59-3.png",
+      "alt": "Router preset buttons Default, experimental and 22-9-2018.",
+      "page": 59
+    },
+    {
+      "type": "figure",
+      "src": "figures/p60-1.png",
+      "alt": "Menu of the Router system tray icon: Configure, Exit and the preset names.",
+      "page": 60
+    },
+    {
+      "type": "p",
+      "text": "**Save as:** Saves the current Router settings to a preset for future use.",
+      "page": 60
+    },
+    {
+      "type": "p",
+      "text": "**Rename:** Allows renaming of an existing preset.",
+      "page": 60
+    },
+    {
+      "type": "p",
+      "text": "**Delete:** Delete chosen preset.",
+      "page": 60
+    },
+    {
+      "type": "p",
+      "text": "**Show buttons:** When checked, Router shows the preset buttons.",
+      "page": 60
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "device-menu",
+      "text": "DEVICE MENU",
+      "page": 60
+    },
+    {
+      "type": "p",
+      "text": "Router can control several devices. This allows configuring the settings for all (interfaces) connected to the computer at the same time using the Presets.",
+      "page": 60
+    },
+    {
+      "type": "figure",
+      "src": "figures/p60-2.png",
+      "alt": "Router window with tabs for micro KEYER III and micro KEYER II.",
+      "page": 60
+    },
+    {
+      "type": "p",
+      "text": "Each device has its own tab (page) in the main Router notebook. The content of each device tab depends on the type of device. Adding a device is automatic when Router detects a new device. Once detected, a device remains in Router even though device is disconnected. Each device is identified by a unique serial string.",
+      "page": 60
+    },
+    {
+      "type": "figure",
+      "src": "figures/p60-3.png",
+      "alt": "Router window with tabs for IC-7300 and FT-1000MP.",
+      "page": 60
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Router supports all microHAM USB devices in a single instance by creating a separate root tab for each device. It is not necessary to run multiple instances of Router; a secondary instance can not be started.",
+      "page": 60
+    },
+    {
+      "type": "p",
+      "text": "**Rename:** Creates a custom device name. This is useful if two or more devices are connected to the Router. For example micro KEYER III and micro KEYER II can be renamed to more identifiable names as shown here...",
+      "page": 60
+    },
+    {
+      "type": "p",
+      "text": "**Delete:** Removes a device from the Router. Only devices that have been disconnected (those with a **RED “X”** on device tab) can be removed. To disconnect a device from Router, unplug the USB cable.",
+      "page": 60
+    },
+    {
+      "type": "p",
+      "text": "**Save Template:** Will save the current Router settings to template file.\nWhen clicked, Router will open a standard File Save dialog window – the default location is C:\\Documents and Settings\\All Users\\Application Data\\microHAM\\cfg. If a hypertext (html) or plain text (txt) documentation file of the same name as the template is present in the same directory, it will be associated with the template.",
+      "page": 60
+    },
+    {
+      "type": "p",
+      "text": "**Load Template:** Will automatically configure Router from a template (*.tpl file). When clicked, Router will open a standard File dialog – the default location is: C:\\Documents and Settings\\All Users\\Application Data\\microHAM\\cfg - and the desired template can be chosen. When Router loads a template, it looks for an html or txt file with the same name as the template in the same directory. If such file is found, it is displayed.",
+      "page": 60
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "TIP",
+      "text": "Templates are a powerful tool for quickly configuring Router to work with a particular application. Template files are interchangeable between computers and ideal for cloning setups in multi-computer stations or for sharing configurations between users.",
+      "page": 61
+    },
+    {
+      "type": "p",
+      "text": "**Store as Power-Up Settings:** Will store the current settings of the Audio Switching, PTT, CW/WinKey, Keyboard, Display and System tabs to the micro KEYER III EEPROM. If micro KEYER III is operated without connection to the computer it will use the settings stored in EEPROM. If micro KEYER III is connected to a computer running Router, the Router settings will be used instead EEPROM settings but the power up settings are retained in EEPROM.",
+      "page": 61
+    },
+    {
+      "type": "p",
+      "text": "**Upload Firmware:** microHAM will occasionally release updates to the firmware in micro KEYER III. The update may support new features in Router or improve application compatibility. To update firmware, click on **Device | Upload Firmware.** A Windows file dialog will open, navigate to the directory where firmwares are located, by default: Program Files (x86)\\microHAM\\firmware\\.",
+      "page": 61
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "When upgrading Router, the upgrade **will** include the latest firmware for micro KEYER III. If the firmware is newer than the currently installed firmware, Router will automatically ask for permission to update the installed firmware the first time it connects to micro KEYER III.",
+      "page": 61
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "virtual-port-menu",
+      "text": "VIRTUAL PORT MENU",
+      "page": 61
+    },
+    {
+      "type": "p",
+      "text": "Virtual ports are created and deleted from the Virtual Port menu located on top Router's menu bar.",
+      "page": 61
+    },
+    {
+      "type": "p",
+      "text": "**Create Port:** Creates virtual COM ports. It is possible to select more than one port at a time by checking appropriate boxes. Creating virtual ports may take a long time (several tens of seconds), be patient. **DO NOT** define a port that is already in use (for example, COM1 or",
+      "page": 61
+    },
+    {
+      "type": "figure",
+      "src": "figures/p61-1.png",
+      "alt": "Create Virtual Serial Ports window with a list of COM ports to select.",
+      "page": 61
+    },
+    {
+      "type": "p",
+      "text": "COM2 which are hardware ports on some motherboards) or a virtual port that is already used by another USB device. Even though Router will not allow creating a virtual port on a COM port number which is currently present in the system (like hardware COM ports or internal modems), sometimes these ports are hidden. If another device that also uses virtual ports (external USB devices, bluetooth devices, mobile phones, PDAs etc.) is not connected when creating virtual ports in Router, the ports can overlap and will not work properly when you connect such device.",
+      "page": 61
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "IMPORTANT",
+      "text": "Before you begin to create virtual ports, attach all external devices you are using with computer and allow them to connected to the system. Restart Router and then create virtual ports.",
+      "page": 61
+    },
+    {
+      "type": "p",
+      "text": "**Delete Port:** Deletes any single virtual port.",
+      "page": 61
+    },
+    {
+      "type": "p",
+      "text": "**Delete All:** Deletes all previously created virtual ports.",
+      "page": 61
+    },
+    {
+      "type": "p",
+      "text": "Do not delete a virtual port until all applications using that port have been closed.",
+      "page": 61
+    },
+    {
+      "type": "p",
+      "text": "**Show All:** Shows all COM ports existing in operating system, already existing ports, all created virtual ports, created virtual cable and bridges.",
+      "page": 61
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "cables-bridges",
+      "text": "Cables & Bridges",
+      "page": 62
+    },
+    {
+      "type": "figure",
+      "src": "figures/p62-1.png",
+      "alt": "Create Virtual Cable window with two COM ports and TX boxes.",
+      "page": 62
+    },
+    {
+      "type": "p",
+      "text": "Cables (software “null modem” cable) create interconnected virtual ports transferring data in both direction, which can be configured as a point to point pair like com0com, or point to multi-point (star, splitter or combiner) like VSPE or bus. Applications may connect to each other using cables. For example, the Secondary CAT Serial Port in DXLab Suite's Commander may connect to one end of a cable and a software panadapter might connect to the other end of the cable.",
+      "page": 62
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Cables **can not** connect to any port used in Router's Ports tab.",
+      "page": 62
+    },
+    {
+      "type": "p",
+      "text": "The TX check box designates the port as a bidirectional port – the TxD line is active/connected. If the TX box is unchecked, the port is a \"receive only\" (listen) port like the “listen” leg of the \"Y\" cable used between a computer serial port and transceiver for devices like a SteppIR controller, \"AT-Auto\" tuner or some automatic power amplifiers. With +/- buttons can be added additional ports in order to create COM port splitters and combiners.",
+      "page": 62
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "IMPORTANT",
+      "text": "Created splitters and combiners are **not managed**, in other words not aware of data content they are transferring, same as VSPE or any other unmanaged splitter/combiner. Contrary to managed Router's CAT / 2ndCAT splitter/combiner which is CAT protocol aware and can merge and distribute data according to particular CAT protocol structure, data obtained with not managed splitters/combiners have no guarantee of keeping packet structure and merged result can be confusing for device receiving data. It’s like as if you would hear two persons speaking at the same time and you should write what they speak without thinking. Without synchronization between them, your written text will be a meaningless sequence of correct words, instead of logical sentences each were saying. Same applies to combiner, while separate data will have correct packets format, merged data will have corrupted packet structure very soon. Use with care!",
+      "page": 62
+    },
+    {
+      "type": "p",
+      "text": "Bridges (straight “extender” cable) allow connecting any two (existing) ports - serial port to serial port, serial port to virtual port (cable), or virtual port (cable) to virtual port (cable). Bridge “opens” two ports at selected Baud rate and data length/parity, similar as any Windows application and transfers data from one end to another, even at different speed for each end.",
+      "page": 62
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Bridges **can not** connect to any port used in Router's Ports tab.",
+      "page": 62
+    },
+    {
+      "type": "p",
+      "text": "**Create Cable:** Creates virtual null modem cable, splitter/combiner or bus.",
+      "page": 62
+    },
+    {
+      "type": "p",
+      "text": "**Delete Cable:** Deletes specified virtual cable.",
+      "page": 62
+    },
+    {
+      "type": "p",
+      "text": "**Create Bridge:** Creates virtual data bridge between two existing COM ports.",
+      "page": 62
+    },
+    {
+      "type": "p",
+      "text": "**Delete Bridge:** Deletes specified bridge.",
+      "page": 62
+    },
+    {
+      "type": "p",
+      "text": "The only purpose of cables and bridges is to replace third party software serial splitters or software null modem connections like Com0com, DDutil, LP-Bridge, VSPE, etc. that may conflict with the Eltima VSPAX drivers used by microHAM USB Device Router. In this regard, microHAM USB Device Router provides a means to enable and configure the capabilities that exist in the Eltima VSPAX product.",
+      "page": 62
+    }
+  ]
+}

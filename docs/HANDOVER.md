@@ -29,6 +29,17 @@ ignored `work/` folders. Update it or delete it once it is out of date.
 - Live since `v0.13.0` (2026-12-12; owner: "release it", before review). Reviewed by the owner 2026-12-13.
 - The chunker now indexes a heading with only a drawing under it (six new chunks).
 
+## microHAM keyer manuals (2026-12-13)
+
+- micro KEYER III and microKEYER II, converted in full. **Awaiting human review** (50 sections, `reviewed: false`, so
+  they show the “not yet reviewed” badge). Not released; only the dev Convex deployment has them.
+- **Permission to publish:** the owner said they have microHAM's. Record who gave it, when, how and on what conditions
+  in `docs/CATALOG.md` before releasing.
+- Ask retrieval weakness seen while testing: “On the microKEYER III, how do I connect a straight key?” said the passages
+  did not cover it, though the MK III note on p. 48 does. The keyword half of the search returned unrelated DMU-2000
+  passages for the whole question, which took places from the vector hits. It is not particular to these manuals.
+- Suspected printed errors are listed in `docs/requirements/convert-manual/errata.md`.
+
 ## DMU-2000 manual (2026-12-12)
 
 - Live since `v0.13.0` (2026-12-12; owner: "release it", before review). Reviewed by the owner 2026-12-13.

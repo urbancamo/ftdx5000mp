@@ -1,0 +1,855 @@
+{
+  "id": "micro-keyer-ii/ports",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-ii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-ii/ports",
+    "title": "microKEYER II Manual — Device Configuration and Ports Tab",
+    "container": {
+      "title": "microKEYER II Manual (Version 8.0)",
+      "url": "/library/micro-keyer-ii"
+    }
+  },
+  "path": [
+    "Device Configuration"
+  ],
+  "pages": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p19-1.png": {
+      "page": 19,
+      "box": [
+        51,
+        131,
+        561,
+        201
+      ]
+    },
+    "figures/p20-1.png": {
+      "page": 20,
+      "box": [
+        43,
+        143,
+        570,
+        433
+      ]
+    },
+    "figures/p21-1.png": {
+      "page": 21,
+      "box": [
+        313,
+        187,
+        570,
+        229
+      ]
+    },
+    "figures/p21-2.png": {
+      "page": 21,
+      "box": [
+        234,
+        394,
+        569,
+        666
+      ]
+    },
+    "figures/p24-1.png": {
+      "page": 24,
+      "box": [
+        292,
+        474,
+        569,
+        523
+      ]
+    },
+    "figures/p25-1.png": {
+      "page": 25,
+      "box": [
+        324,
+        460,
+        570,
+        485
+      ]
+    },
+    "figures/p26-1.png": {
+      "page": 26,
+      "box": [
+        309,
+        211,
+        570,
+        254
+      ]
+    },
+    "figures/p26-2.png": {
+      "page": 26,
+      "box": [
+        296,
+        563,
+        569,
+        589
+      ]
+    },
+    "figures/p27-1.png": {
+      "page": 27,
+      "box": [
+        277,
+        167,
+        570,
+        189
+      ]
+    },
+    "figures/p27-2.png": {
+      "page": 27,
+      "box": [
+        221,
+        370,
+        570,
+        601
+      ]
+    },
+    "figures/p28-1.png": {
+      "page": 28,
+      "box": [
+        309,
+        147,
+        569,
+        173
+      ]
+    },
+    "figures/p28-2.png": {
+      "page": 28,
+      "box": [
+        315,
+        459,
+        570,
+        482
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "device-configuration-tabs",
+      "text": "DEVICE CONFIGURATION TABS",
+      "page": 19
+    },
+    {
+      "type": "p",
+      "text": "There are eleven (11) tabs for configuring microKEYER II. Each tab controls part of microKEYER II's functions. Except for CW Messages and FSK Messages, any change is applied immediately.",
+      "page": 19
+    },
+    {
+      "type": "figure",
+      "src": "figures/p19-1.png",
+      "alt": "Router tabs, in a red rectangle: Ports, Audio Switching, PTT, CW / WinKey, CW Messages, FSK Messages, DVK, Keyboard, Display, System Settings.",
+      "page": 19
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**Ports:** assign virtual ports to the microKEYER II for use by applications",
+        "**Audio Switching:** configures microphone audio routing based on operator preference, application sound card handling and operating mode",
+        "**Audio Mixer:** sets microHAM CODEC levels."
+      ],
+      "page": 19
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "The Audio Mixer is not available under Windows Vista or 7. Those operating systems do not allow an application like Router overall control of the sound device.",
+      "page": 19
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**PTT:** configures T/R keying, keying sequencer and foot switch functions",
+        "**CW/WinKey:** configures the internal CW keyer",
+        "**CW Messages:** enter/store internal CW message memories",
+        "**FSK Messages:** enter/store internal FSK message memories",
+        "**DVK:** configure and control the level of Router's voice keyer",
+        "**Keyboard:** configure operation of PS/2 keyboard or keypad",
+        "**Display:** configures operation of the LCD display.",
+        "**System Settings:** configures power control and operation of the auxiliary CI-V/serial ports"
+      ],
+      "page": 19
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "ports-tab",
+      "text": "PORTS TAB",
+      "page": 20
+    },
+    {
+      "type": "p",
+      "text": "Once the virtual ports have been created they must be associated with a specific function or device channel (e.g., Control, CW, PTT, etc.). These assignments should correspond to settings of the application software and must be configured first in Router then in the application.",
+      "page": 20
+    },
+    {
+      "type": "figure",
+      "src": "figures/p20-1.png",
+      "alt": "Router Ports tab: virtual port assignments for CAT, 2nd CAT, FSK, 2nd FSK, CW, PTT, 2nd PTT, Foot Switch, Auxiliary, WinKey and Control.",
+      "page": 20
+    },
+    {
+      "type": "p",
+      "text": "**Correct port assignment is critical for proper operation with application software.**",
+      "page": 20
+    },
+    {
+      "type": "p",
+      "text": "microKEYER II has 11 channels – each channel provides an indication of the settings applied by the application and current state (e.g., or or off):",
+      "page": 20
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**CAT** (uses RxD and TxD)",
+        "**2nd CAT** (virtual “fork” for the main CAT channel)",
+        "**FSK** (uses TxD for FSK and RTS for PTT if checked)",
+        "**2nd FSK** (uses TxD for FSK and RTS for PTT if checked)",
+        "**CW** (uses DTR or RTS)",
+        "**PTT** (uses DTR or RTS)",
+        "**2nd PTT** (uses DTR or RTS)",
+        "**Foot Switch** (uses CTS, DCD, DSR or RING)",
+        "**Auxiliary** (uses RxD and TxD)",
+        "**WinKey** (uses RxD and TxD)",
+        "**Control** (uses RxD and TxD)"
+      ],
+      "page": 20
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Do not assign virtual ports to the channels/functions which are not used by your applications. It is unnecessary and only consumes resources.",
+      "page": 20
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "cat-port-2nd-cat-port",
+      "text": "CAT PORT & 2nd CAT PORT",
+      "page": 21
+    },
+    {
+      "type": "p",
+      "text": "The CAT channel is used by the application software to control transceiver frequency, mode, T/R switching and many other parameters. The application communicates with the radio using a serial protocol. Although most modern radios implement some form of serial control, nearly every radio implementation is different. The degree of control available for each radio depends on that radio and the application (logger or digital program).",
+      "page": 21
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "The COM port number assigned in Router MUST match the port number assigned in the host application. First configure the virtual COM ports in Router then configure the application.",
+      "page": 21
+    },
+    {
+      "type": "figure",
+      "src": "figures/p21-1.png",
+      "alt": "Router CAT and 2nd CAT port settings.",
+      "page": 21
+    },
+    {
+      "type": "p",
+      "text": "When a COM port is assigned in the Router but not in the application (or the application is not running) Router will indicate the channel is **closed**.",
+      "page": 21
+    },
+    {
+      "type": "p",
+      "text": "When an application opens the COM port assigned for control (usually at start-up), Router shows the channel as **open** and displays baud rate, data bits, parity and number of stop bits used by the application. For example, 4800 8N2 means: 4800 baud, 8 bits data length, parity = none, and two stop bits.",
+      "page": 21
+    },
+    {
+      "type": "p",
+      "text": "Data flowing through the CAT channel is indicated by two arrows. A green arrow indicates data flow from the host application to the radio and a red arrow indicates data flow from the radio to the application.",
+      "page": 21
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "TIP",
+      "text": "If the application provides for PTT (T/R) keying by radio control (CAT) turn this function OFF. PTT by CAT is not reliable because RFI can prevent the radio from switching back to receive. There is a dedicated T/R switching channel for this purpose called PTT.",
+      "page": 21
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "If your radio does not support handshake (most do not). Configure DTR and RTS settings in your application program (logger) for Always On or Always Off. Do not select “Handshake.”",
+      "page": 21
+    },
+    {
+      "type": "figure",
+      "src": "figures/p21-2.png",
+      "alt": "Radio Control window with radio, baud rate, CI-V address, VFO frequencies and the CAT communication log.",
+      "page": 21
+    },
+    {
+      "type": "p",
+      "text": "For Router to determine the operating frequency and mode, it must know what radio (CAT protocol) being used. To select the radio, click the **Set** button, choose your radio in the **Radio** combo box, select communication speed in the **Baud rate** box, and set the CI-V address for Icom and some TenTec radios.",
+      "page": 21
+    },
+    {
+      "type": "p",
+      "text": "When the radio is communicating with Router, click Device | Store as Power-up Setting. This will save the radio type to the EEPROM and allow frequency decoding/iLink updates even if Router is not running (stand-alone mode).",
+      "page": 21
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "TIP",
+      "text": "Disable **AUTOBAUD** in Icom transceivers. Set the radio, Router, and application software to operate at 9600 or 19200 baud.",
+      "page": 21
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "The baud rate must match your radio. Icom and some TenTec radios require the correct **CI-V address**. If everything is configured properly, your radio’s current operating frequency and mode should be displayed.",
+      "page": 21
+    },
+    {
+      "type": "p",
+      "text": "**Disable router queries** – When this box checked, Router will not poll the radio for frequency and mode when that information is not available from the communication between the application and radio.",
+      "page": 22
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "\"Disable router queries\" disables Router polling only when the port has been opened by an application program. When the virtual port is closed, Router always polls the radio to support the automatic switching functions of microKEYER. If it is necessary to disable all polling, select one of the \"none\" options in the Radio box.",
+      "page": 22
+    },
+    {
+      "type": "note",
+      "tone": "warning",
+      "label": "WARNING",
+      "text": "**DO NOT select \"Disable Router queries\"** unless you have a specific reason to do so. Router only polls for information that is not requested by the logger and does not interfere with logger polling. Disabling Router queries may result in incorrect frequency and/or mode decoding and can have a serious impact on overall operation.",
+      "page": 22
+    },
+    {
+      "type": "p",
+      "text": "**PW1 on radio bus** – When this box checked, Router periodically generates an Icom \"Transceive\" broadcast to keep the PW1 synchronized.",
+      "page": 22
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Check this box **only** if you have an IC-PW1 or other Icom compatible accessory physically connected (in parallel with the transceiver). Do not check this box if the only connection is to the transceiver and the PW1 or other other accessory is connected to the accessory CI-V PA port (described later).",
+      "page": 22
+    },
+    {
+      "type": "p",
+      "text": "**Forward autoinformation to CAT port:** When checked, all unsolicited packets (Icom \"CI-V Transceive\" packets or \"Auto-information\" data from Kenwood, Elecraft and recent Yaesu transceivers), coming from the radio are transferred to the CAT port. Each CAT port has own check box.",
+      "page": 22
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "tracking",
+      "text": "Tracking:",
+      "page": 22
+    },
+    {
+      "type": "p",
+      "text": "**Tracking:** This function allows an external receiver to track the transceiver attached to DK II.",
+      "page": 22
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "For specific information, please refer to Appendix C.",
+      "page": 22
+    },
+    {
+      "type": "p",
+      "text": "The bottom two-thirds of the **Radio** window is a CAT communication monitor. The monitor uses colors and tags to indicate which device is responsible for the data. Black queries (H1-TX or H2-TX) and gray radio responses (H1-RX or H2-TX) are from the \"host\" application (e.g., logger), H1 indicates the host application on the main CAT port, H2 is the host application on the 2nd CAT port. Green packets (R-TX and R-RX) are polls/responses from/to Router and not routed to the application.",
+      "page": 22
+    },
+    {
+      "type": "p",
+      "text": "Router monitors the communication when the host application performs control and polls the radio periodically for any missing information (VFO frequencies and mode). Because some applications do not poll the radio regularly or completely, Router must break this communication to update its internal state. In order to avoid confusing the application when Router polls the radio, data from the application is buffered and sent to the radio after Router receives a response to its query. If Router does not receive response to a poll within the time allowed or does not understand the response, it displays \"oldest query discarded\" but forwards all data to the virtual serial port to avoid confusing the application (logger).",
+      "page": 22
+    },
+    {
+      "type": "p",
+      "text": "USB transmits data in frames with a delay between frames, Router indicates frame boundaries with three dots (...). When a packet ends with three dots it means that the data continues in the next frame.",
+      "page": 22
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "IMPORTANT",
+      "text": "For microKEYER II to operate properly when Router is not running, the settings must be saved as power-up defaults using “Device | Store as Power-Up Settings.”",
+      "page": 22
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "2nd-cat-port",
+      "text": "2nd CAT PORT",
+      "page": 23
+    },
+    {
+      "type": "p",
+      "text": "Beginning with version 7.0, Router provides a unique control capability: the 2nd CAT Port is an intelligent data fork (software 'Y' connector) that allows a second application to share control of the radio. Router monitors when data is sent from each application and routes the radio's responses to the correct virtual port.",
+      "page": 23
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "IMPORTANT",
+      "text": "Both applications must use same communication parameters (baud rate, data length, parity and number of stop bits) for proper operation!",
+      "page": 23
+    },
+    {
+      "type": "p",
+      "text": "Neither CAT port has priority. Polls/commands from each application are processed alternately. In order to avoid collisions and avoid confusion due to unexpected data, responses from the radio are returned only to the application that generated the command. Unsolicited data from the radio such as automatic frequency/mode updates (Icom \"transceive\" packets or \"Auto-information\" data from Kenwood, Elecraft and recent Yaesu transceivers) can be forwarded to both CAT ports individually when appropriate “Forward autoinformation to CAT port” box is checked.",
+      "page": 23
+    },
+    {
+      "type": "p",
+      "text": "Due to limitations in the data channel throughput in the radio and the controller capabilities in various transceivers, there are several important rules which must be observed.",
+      "page": 23
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Total data throughput from both applications must not exceed maximum response rate of the transceiver. In other words, the polling rate from one application may need to be decreased to provide data space for the second application and vice versa.",
+        "Applications must be tolerant of response delays. Each logger must be able to wait for a response while the other logger communicates with the radio.",
+        "Due to protocol deficiencies in handling VFO split commands with many transceivers (particularly Icom), split mode must be initiated and ended by only one application and manual split control (from the front panel of the radio) should not be used."
+      ],
+      "page": 23
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Although Router has been tested extensively using many different applications on the CAT and 2nd CAT ports, microHAM cannot guarantee proper operation with every possible combination of software.",
+      "page": 23
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "fsk-2nd-fsk-ports",
+      "text": "FSK & 2nd FSK PORTS",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "The FSK channels are used by application programs to send the FSK keying signal. FSK is used primarily for RTTY. It is very important to understand the difference between FSK and AFSK.",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "**FSK** is a digital (On/Off) signal used in the transceiver to generate a frequency shift. FSK must be supported by the transceiver (this mode is commonly labeled RTTY or FSK).",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "**AFSK** is an analog (audio) signal used to modulate the transceiver for digital modes like RTTY, PSK31, AMTOR etc. Computer sound card generated AFSK or PSK does not require special transceiver support and can be used in the LSB, USB or FM mode of the transceiver. Some radios have dedicated modes for AFSK (generally labeled PKT, DATA, LSB-D or USB-D) with special features.",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "It is very important to properly adjust the audio drive level of an AFSK system so as to not overdrive the first transmit audio amplifier stage in the transceiver and produce a wide, distorted signal, full of intermodulation products. It is important to appreciate that distortion generated at this point due to overdrive CANNOT be reduced or eliminated by the reduction of the microphone gain control – it is the signal level that must be adjusted to be about the same as would be expected from a microphone. The microphone gain control then becomes a form of transmit power control.",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "An initial indication of proper audio drive level can be seen on the ALC meter of the radio. Provided that there is NO audio processing in circuit and that the microphone gain control is in its normal operating position, then, if the ALC does not show or just starts to indicate during transmission, the signal is likely to be clean. It is also important is to turn off the microphone compressor, ANY transmit audio equalizer, AND transmit DSP when AFSK is used. DO NOT use any form of digital modulation (sometimes called \"Transmit DSP\") with AFSK or PSK. Some transceivers bypass these circuits automatically when signal is routed to the rear audio jack instead of the microphone jack, but some do not (for example, the TS-850).",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "Edited by Geoff Anderson, G3NPA",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "**If your transceiver supports FSK, use FSK for RTTY whenever possible. It's the only sure way to get a clean RTTY signal no matter the microphone gain or compressor (processor) settings on your radio.**",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "When a COM port is assigned in Router but not in the application program (or the application is not running), Router will indicate the channel is **closed**.",
+      "page": 24
+    },
+    {
+      "type": "figure",
+      "src": "figures/p24-1.png",
+      "alt": "Router FSK and 2nd FSK port settings.",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "When an application opens the COM port, Router will indicate the channel is **open** and display baud rate, number of data bits, parity and number of stop bits in use. For example, 45 5N1.5 means: 45 Baud, 5 data bits, no parity, and 1.5 stop bits.",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "The 2nd FSK port is useful when operating split with radios that have two receivers (e.g., FT-1000, FT-2000, FT-9000, K3, Orion or IC-7800). The second instance of the RTTY program should specify \"right channel\" for its audio source and should be configured to use the 2nd FSK port for its FSK output.",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "Radios without a second receiver can use the 2nd FSK port for a second RTTY program with a different decoding algorithm to provide diversity decoding and permit transmitting from either program.",
+      "page": 24
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "TIP",
+      "text": "If you see a baud rate other than 45.5 baud (e.g., 4800 or 9600), the application is NOT configured correctly for FSK RTTY operation.",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "**PTT:** The virtual port used for FSK can also support PTT (required by MMTTY). When you use MMTTY, select the PTT box and RTS will used for PTT. Do not use the FSK port for any other purpose.",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "**Invert:** Some transceivers lack the ability to set the sense of the FSK input. If you cannot set the proper sense, check the invert box. This is normally necessary only with the TenTec Omni V, Omni VI and Kenwood TS-940.",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "**Strict bps:** Some programs rely on the the UART \"buffer full\" signal for proper PTT timing and drop PTT (unkey) when the UART buffer is empty. Because virtual ports generally have two buffers - one in the USB driver and one in the hardware - the first buffer may empty before all of the data has been transmitted allowing the PTT to before the message is complete. 'Strict bps' disables the USB buffering and sends one character at a time to the FSK output. With \"Strict BPS\" selected, the output will be about 20% slower due to the presence of extra stop bits between characters but proper PTT operation will be assured.",
+      "page": 25
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "DO NOT select Strict bps for MMTTY, USB option C provides accurate timing.",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "To test FSK operation from the computer to the radio, click on **Test** button with no port assigned or the port closed. The Test button will generate \"RY\" two times.",
+      "page": 25
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "cw-port",
+      "text": "CW PORT",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "By its very nature, USB is not well suited to transfer the real time events required for CW keying. In addition to the latency inherent in the USB protocols, there are also latencies caused by computer CPU load, internal Windows message processing (inter-process communication) and data flow from another peripherals sharing same the USB hub. This can result in transmitted characters that are garbled. To minimize these unwanted operating system effects Router uses a specially developed oversampling and prediction algorithm to assure the smoothest possible transfer of control signal events over USB. Using this principle, CW keying in the Router is, in most cases, usable up to 50 WPM if the application generates keying signals accurately and does not consume 100% of CPU time at the highest priority class.",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "Router allows assigning a virtual serial port for software CW using DTR or RTS signals. The DTR* and RTS* are identical to DTR/RTS except that the output is inhibited for one second after the COM port is opened. RTS*/DTR* should only be used with programs that cause unwanted key-ups during startup.",
+      "page": 25
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "TIP",
+      "text": "More applications use DTR for CW than RTS.",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "When an application opens the COM port (usually at start-up), Router will indicate the channel is **open.**",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "The state of the CW channel is indicated by a red arrow. If port is opened, it does not mean that it is properly configured. The red arrow will light in time with the transmitted CW when the port is properly configured.",
+      "page": 25
+    },
+    {
+      "type": "figure",
+      "src": "figures/p25-1.png",
+      "alt": "Router CW port setting.",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "To test CW operation, click on the **Test** button with no port assigned or the port closed",
+      "page": 25
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "ptt-2nd-ptt-ports",
+      "text": "PTT & 2nd PTT PORTS",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "The PTT channels are used to control transmit/receive switching of the transceiver and power amplifier. An internal sequencer assures 100% protection against hot switching of the PA when the PTT channel is used. More information about T/R switching and the sequencer is provided under the PTT tab.",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "Router allows assigning virtual serial ports for PTT using the DTR or RTS signals. DTR* and RTS* are identical to DTR/RTS except that the output is inhibited for one second after the COM port is opened and . should only be used with programs that cause unwanted key-ups during startup.",
+      "page": 26
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "TIP",
+      "text": "Most applications use RTS for PTT.",
+      "page": 26
+    },
+    {
+      "type": "figure",
+      "src": "figures/p26-1.png",
+      "alt": "Router PTT and 2nd PTT port settings.",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "The state of the PTT channel is indicated by a green arrow. If the port is opened, it does not mean it is properly configured. When the port is properly configured, the arrow will light during the entire transmission. To test PTT operation, click on the **Test** button with no port assigned or the port closed.",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "The 2nd PTT channel is identical to the primary PTT channel. 2nd PTT provides a way for a second application to key the radio if the primary application also controls PTT – for example, a logging program and CW reader/keyboard.",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "To test PTT, click on the **Test** button with no port assigned or the port closed.",
+      "page": 26
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "foot-switch",
+      "text": "FOOT SWITCH",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "Even though many applications do not monitor the status of the foot switch and do not have the ability to perform specific functions base on closing or releasing the foot switch, we have decided to implement this feature in Router. Hopefully sometime soon applications will be able to detect the foot switch status and use this this information for automating user functions like in the DOS based TRLog.",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "Router allows assigning a virtual serial port to the foot switch channel and selecting one of four available input control lines (CTS, DCD, DSR or RING).",
+      "page": 26
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "CTS is not available if the foot switch channel is shared with the radio control port. The state of the signal on the virtual port can be inverted by checking **inverted** box.",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "When a COM port is assigned for the foot switch but the application does not support foot switch status (or no application is running), Router reports the channel as **closed**.",
+      "page": 26
+    },
+    {
+      "type": "figure",
+      "src": "figures/p26-2.png",
+      "alt": "Router Foot Switch port setting.",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "When an application opens the COM port (usually at start-up), Router reports channel as **open.**",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "When the foot switch is pressed, this state is indicated by a red arrow.",
+      "page": 26
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "winkey-port",
+      "text": "WinKey PORT",
+      "page": 27
+    },
+    {
+      "type": "p",
+      "text": "WinKey is a unique external CW processor developed by Steve Elliot, K1EL. This CW processor supports paddle input like any other electronic keyer, offers many configuration options, and in addition converts ASCII data from the computer to Morse characters. This unique property assures perfectly timed CW output from the computer regardless of OS load. More detailed instruction for configuring WinKey is found in the description of the CW/WinKey tab.",
+      "page": 27
+    },
+    {
+      "type": "figure",
+      "src": "figures/p27-1.png",
+      "alt": "Router WinKey port setting.",
+      "page": 27
+    },
+    {
+      "type": "p",
+      "text": "When a COM port is assigned to WinKey in Router but not in the application program (or no application is running), Router reports the port **closed**. When an application opens WinKey, (usually at start-up), Router shows the port **open** and displays settings used to configure COM port.",
+      "page": 27
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "TIP",
+      "text": "If you see settings other than 1200 8N2, the application is not configured correctly for WinKey. If the data rate is incorrect, Router will transfer data to to WinKey at 1200 baud. However, reliable operation is not guaranteed.",
+      "page": 27
+    },
+    {
+      "type": "p",
+      "text": "Data flow is indicated by two arrows. The green arrow indicates data flow from the application to WinKey and the red arrow indicates data flow from WinKey to the host application.",
+      "page": 27
+    },
+    {
+      "type": "p",
+      "text": "**Test:** Sends \"Test\" via WinKey when the channel unassigned or closed.",
+      "page": 27
+    },
+    {
+      "type": "p",
+      "text": "**Mon:** “WinKey Monitor” allows capturing communications between Router or the application and WinKey. Controls for the monitor include **Start, Stop, Clear** and **Save**.",
+      "page": 27
+    },
+    {
+      "type": "figure",
+      "src": "figures/p27-2.png",
+      "alt": "WinKey Monitor window showing the WK communication log.",
+      "page": 27
+    },
+    {
+      "type": "p",
+      "text": "WinKey Monitor should not be used under normal conditions. However, if there are problems with WinKey and a logger, it may be useful to **Start** a capture and close the window. When a problem is noticed, the window can be opened and the WK communications log **Saved** for analysis.",
+      "page": 27
+    },
+    {
+      "type": "p",
+      "text": "WinKey Monitor is circular – only the last 20 kilobytes or so will be saved in order to prevent creating very large files.",
+      "page": 27
+    },
+    {
+      "type": "p",
+      "text": "WK Monitor will display a description of each command from Router or the application and “decoded” response from WinKey. “ If a line ends in three dots (...) it means that the command or response has been broken across two USB packets.",
+      "page": 27
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "auxiliary-port",
+      "text": "AUXILIARY PORT",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "The Auxiliary Port allows an application program (logger) to control an auxiliary device attached to the iLink port. The Auxiliary port implements serial in and serial out (RxD and TxD) as TTL signals – interfacing to an RS-232 device will require a TTL to RS-232 converter, for example the microHAM iLINK/SteppIR.",
+      "page": 28
+    },
+    {
+      "type": "figure",
+      "src": "figures/p28-1.png",
+      "alt": "Router Auxiliary port setting.",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "When an application opens the Auxiliary port, Router reports port as **open** and displays settings used to configure COM port.",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "Data flowing through the channel are indicated by two arrows. The green arrow indicates data flow from the application and a red arrow indicates data to the host application.",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "**Mon:** Opens an “Auxiliary Serial Port Monitor” window to capture data between the application and auxiliary device. Controls for the monitor include **Start, Stop, Clear** and **Save**.",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "The Auxiliary Serial Port Monitor should not be used under normal conditions. However, for debugging purposes, it may be useful to **Start** a capture and close the window. When a problem occurs, the window can be opened and the Serial Port log **Saved** for analysis.",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "The monitor log is circular – only the last 20 kilobytes or so will be saved in order to prevent creating very large files.",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "If a line ends in three dots (...) it means that the command or response has been broken across two USB packets.",
+      "page": 28
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "control-port",
+      "text": "CONTROL PORT",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "The Control Port allows an application program (logger) that implements the microHAM Control Protocol to make use of the microKEYER II CW, FSK and DVK message memories",
+      "page": 28
+    },
+    {
+      "type": "figure",
+      "src": "figures/p28-2.png",
+      "alt": "Router Control port setting.",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "When an application opens the control port, Router reports port as **open** and displays settings used to configure COM port.",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "Data flowing through the channel are indicated by two arrows. The green arrow indicates data flow from the application and a red arrow indicates data to the host application.",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "**Mon:** Opens a “Control Protocol Monitor” window to capture microHAM Protocol communications between a logger and Router. Controls for the monitor include **Start, Stop, Clear** and **Save**.",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "The Control Protocol Monitor should not be used under normal conditions. However, if there are problems between a logger and Router, it may be useful to **Start** a capture and close the window. When a problem is noticed, the window can be opened and the Control protocol log **Saved** for analysis.",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "The monitor log is circular – only the last 20 kilobytes or so will be saved in order to prevent creating very large files.",
+      "page": 28
+    },
+    {
+      "type": "p",
+      "text": "The monitor will display a description of each command from the application and the response from Router. If a line ends in three dots (...) it means that the command or response has been broken across two USB packets.",
+      "page": 28
+    }
+  ]
+}

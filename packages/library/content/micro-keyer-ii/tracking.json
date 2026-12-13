@@ -1,0 +1,88 @@
+{
+  "id": "micro-keyer-ii/tracking",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-ii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-ii/tracking",
+    "title": "microKEYER II Manual — Appendix C: Tracking",
+    "container": {
+      "title": "microKEYER II Manual (Version 8.0)",
+      "url": "/library/micro-keyer-ii"
+    }
+  },
+  "path": [
+    "Appendices"
+  ],
+  "pages": [
+    54
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p54-1.png": {
+      "page": 54,
+      "box": [
+        57,
+        131,
+        555,
+        374
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "appendix-c-tracking",
+      "text": "APPENDIX C – Tracking",
+      "page": 54
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Tracking is experimental code for linking the transceiver frequency to a tracking receiver begun in Router 7.5.0. Bidirectional frequency tracking is not supported.",
+      "page": 54
+    },
+    {
+      "type": "figure",
+      "src": "figures/p54-1.png",
+      "alt": "Radio Tracking Control window for a TS 2000 compatible SDR, with its CAT communication log.",
+      "page": 54
+    },
+    {
+      "type": "p",
+      "text": "**Radio:** Specifies SDR receiver model. Current choices are Perseus and TS-2000 Compatible.",
+      "page": 54
+    },
+    {
+      "type": "p",
+      "text": "**Port:** Specifies COM port used to communicate with the SDR. Must be COM 10 for Perseus. The port must be defined as a “virtual serial port for router interface”.",
+      "page": 54
+    },
+    {
+      "type": "p",
+      "text": "**Source QRG:** Specifies the frequency for the SDR to track. Where two sources are shown (e.g., VFO A, VFO B) the first source will be sent to the SDR in Receive and the second source in Transmit.",
+      "page": 54
+    },
+    {
+      "type": "p",
+      "text": "**Offset:** Frequency offset between the transceiver frequency and the frequency sent to the SDR. This is useful when the transceiver is used as an IF with a transverter. Default is 0Hz, resolution is 1Hz.",
+      "page": 54
+    },
+    {
+      "type": "p",
+      "text": "**Track modes:** Send mode as well as frequency to the SDR software.",
+      "page": 54
+    },
+    {
+      "type": "p",
+      "text": "The bottom two-thirds of the window is a serial communication monitor which displays the data sent to the SDR for diagnostic purposes. The log is a circular buffer; the size is set in Router | General.",
+      "page": 54
+    }
+  ]
+}

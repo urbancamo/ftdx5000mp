@@ -1,0 +1,255 @@
+{
+  "id": "micro-keyer-ii/preparing",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-ii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-ii/preparing",
+    "title": "microKEYER II Manual — Preparing microKEYER II for Use",
+    "container": {
+      "title": "microKEYER II Manual (Version 8.0)",
+      "url": "/library/micro-keyer-ii"
+    }
+  },
+  "path": [
+    "Installation"
+  ],
+  "pages": [
+    8,
+    9
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p8-1.png": {
+      "page": 8,
+      "box": [
+        475,
+        308,
+        555,
+        377
+      ]
+    },
+    "figures/p8-2.png": {
+      "page": 8,
+      "box": [
+        411,
+        461,
+        563,
+        553
+      ]
+    },
+    "figures/p8-3.png": {
+      "page": 8,
+      "box": [
+        412,
+        580,
+        612,
+        670
+      ]
+    },
+    "figures/p9-1.png": {
+      "page": 9,
+      "box": [
+        457,
+        69,
+        561,
+        140
+      ]
+    },
+    "figures/p9-2.png": {
+      "page": 9,
+      "box": [
+        476,
+        153,
+        555,
+        254
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "4-installation",
+      "text": "4 - INSTALLATION",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "text": "Installing microKEYER II consists of several steps:\n1) prepare MK II to work with your radios\n2) install microHAM USB Device Router (the control and interface software)\n3) configure microHAM CODEC\n4) configure Router\n5) set audio levels",
+      "page": 8
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "preparing-microkeyer-ii-for-use",
+      "text": "Preparing microKEYER II for Use",
+      "page": 8
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Turn off the radio and make the rear panel of microKEYER II accessible.",
+        "Plug the DB37M of the radio cable set into the RADIO connector on the rear panel of the MK II. Connect ALL connectors from the cable set to the matching jacks on the rear panel of your transceiver.",
+        "If your transceiver has dual receivers (FT-1000D, FT-1000MP, FT-2000, FT-9000, Orion, IC-7800, K3, etc.) connect the fixed level audio output from the second receiver to the SUB RX jack"
+      ],
+      "page": 8
+    },
+    {
+      "type": "figure",
+      "src": "figures/p8-1.png",
+      "alt": "Photo of the Electret jumper on the circuit board.",
+      "page": 8
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Connect the station microphone to the RJ45 MIC jack. If your microphone has a Foster (round) connector, use the adapter supplied with the cable set.",
+        "If the station microphone uses an electret element (most Icom radios), open microKEYER II and place the Electret jumper located just in front of the three trimmers in the center of the board on both pins."
+      ],
+      "page": 8,
+      "start": 4
+    },
+    {
+      "type": "note",
+      "tone": "warning",
+      "label": "WARNING",
+      "text": "Microphones with both dynamic and electret elements are not supported. Configure the MIC (RJ-45) input for either a dynamic or electret element and do not switch types.",
+      "page": 8
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "If you use a second microphone, connect your headset to the EXT MIC jack on the front panel.\n**Serial Numbers less than 900:**"
+      ],
+      "page": 8,
+      "start": 6
+    },
+    {
+      "type": "figure",
+      "src": "figures/p8-2.png",
+      "alt": "Photo of the DYN-EL jumper on boards with serial numbers below 900.",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "text": "If the headset microphone uses an electret element (e.g. Heil iC or typical computer headset), open the microKEYER II and move the DYN-EL jumper located behind the EXT MIC jack to the EL position.",
+      "page": 8
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "an electret element must be connected to both the tip and ring of the 3.5mm STEREO plug. Heil headsets will require a 3.5mm mono to stereo adapter.",
+      "page": 8
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "serial-numbers-greater-than-than-900",
+      "text": "Serial Numbers greater than than 900:",
+      "page": 8
+    },
+    {
+      "type": "figure",
+      "src": "figures/p8-3.png",
+      "alt": "Photo of the DYN-EL-iC jumper on boards with serial numbers above 900.",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "text": "If the headset or boom microphone uses an Electret microphone with a STEREO plug (e.g, many computer headsets), open MK II and move the DYN-EL jumper located behind the EXT MIC jack to the EL position.",
+      "page": 8
+    },
+    {
+      "type": "p",
+      "text": "If the headset or boom microphone uses an electret mic with a MONO plug (e.g., Heil iC elements), open MK II and move the jumper to the iC position.",
+      "page": 8
+    },
+    {
+      "type": "note",
+      "tone": "warning",
+      "label": "WARNING",
+      "text": "Headsets with both dynamic and electret elements are not supported. Configure the EXT MIC for either dynamic or electret element and do not switch types.",
+      "page": 8
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Connect your paddles to the PADDLE jack."
+      ],
+      "page": 9,
+      "start": 7
+    },
+    {
+      "type": "figure",
+      "src": "figures/p9-1.png",
+      "alt": "Photo of the ICVOX jumper on the circuit board.",
+      "page": 9
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "For Icom transceivers, open MK II and install the ICVOX jumper located behind the PTT IN jack. Otherwise, connect your transceiver PTT Out (linear) to the PTT IN jack using the supplied RCA to RCA cable.",
+        "If you use a foot switch, connect the foot switch to the FOOTSW jack."
+      ],
+      "page": 9,
+      "start": 8
+    },
+    {
+      "type": "figure",
+      "src": "figures/p9-2.png",
+      "alt": "Photo of the DB37 Power jumper on the circuit board.",
+      "page": 9
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "If your transceiver's accessory port is capable of supplying +13.8 V at 500 mA, you may install the DB37 Power jumper located in the right rear corner just in front of the +13.5 V DC jack."
+      ],
+      "page": 9,
+      "start": 10
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Beginning with serial number 900, this header was converted to three positions. microKEYER II is shipped with the left pair of terminals connected. Move the jumper to the right to select power via the DB37 jack/transceiver cable.",
+      "page": 9
+    },
+    {
+      "type": "note",
+      "tone": "warning",
+      "label": "WARNING",
+      "text": "DO NOT use DB37 Power input with Yaesu transceivers or if the Accessory power is less than 12 Volts when transmitting (e.g., Elecraft K3).",
+      "page": 9
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Connect a 12 to 16V DC supply to the DC 13.8V jack if you are not taking power from the transceiver. **Be sure to observe the proper polarity!**\n**NOTE: DO NOT** use the same power supply as the transceiver.",
+        "Locate but DO NOT connect the USB cable to the MK II at this time**.**"
+      ],
+      "page": 9,
+      "start": 11
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "If you will be installing on a Windows computer, skip to page 10.",
+      "page": 9
+    }
+  ]
+}

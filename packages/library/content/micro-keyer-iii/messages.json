@@ -1,0 +1,236 @@
+{
+  "id": "micro-keyer-iii/messages",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-iii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-iii/messages",
+    "title": "micro KEYER III Manual — CW Messages, FSK Messages and DVK Tabs",
+    "container": {
+      "title": "micro KEYER III Manual (Version 1.2)",
+      "url": "/library/micro-keyer-iii"
+    }
+  },
+  "path": [
+    "Device Configuration"
+  ],
+  "pages": [
+    49,
+    50,
+    51
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p49-1.png": {
+      "page": 49,
+      "box": [
+        43,
+        131,
+        553,
+        306
+      ]
+    },
+    "figures/p50-1.png": {
+      "page": 50,
+      "box": [
+        43,
+        131,
+        553,
+        299
+      ]
+    },
+    "figures/p51-1.png": {
+      "page": 51,
+      "box": [
+        43,
+        293,
+        553,
+        489
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "cw-messages-tab",
+      "text": "CW MESSAGES TAB",
+      "page": 49
+    },
+    {
+      "type": "p",
+      "text": "On this tab you can define nine CW messages of up to 50 characters each which are stored in EEPROM. Each memory may have a programmable repeat delay and/or call another memory.",
+      "page": 49
+    },
+    {
+      "type": "figure",
+      "src": "figures/p49-1.png",
+      "alt": "Router CW Messages tab with nine message memories and Merge, Cancel WPM, Set WPM, Set Key, Set Wait and Store All buttons.",
+      "page": 49
+    },
+    {
+      "type": "p",
+      "text": "Commands which may be included in a memory are:",
+      "page": 49
+    },
+    {
+      "type": "p",
+      "text": "**Merge:** Merge two characters without a letter space – [M]AS will sound AS **.-...**\n**Cancel WPM:** Restore speed set by the Speed pot.\n**Set WPM:** Force speed to the selected value regardless of position of speed knob.\n**Set Key:** Close CW output for selected time in seconds.\n**Set Wait:** Wait selected seconds during playback.",
+      "page": 49
+    },
+    {
+      "type": "p",
+      "text": "**Jump to:** Used for looping a message or calling another message\n**Delay:** Sets the delay in seconds before looping or calling another message",
+      "page": 49
+    },
+    {
+      "type": "p",
+      "text": "**Test:** Plays a message without storing it\n**Store:** Saves one message to micro KEYER III memory\n**Store All:** Saves all messages to micro KEYER III memory",
+      "page": 49
+    },
+    {
+      "type": "p",
+      "text": "**Load from File:** Loads all messages from file\n**Save to File:** Saves all messages to file",
+      "page": 49
+    },
+    {
+      "type": "p",
+      "text": "Messages can also be saved and replayed using an external keyboard or numeric keypad attached to the **PS/2** jack. See: KEYBOARD TAB chapter",
+      "page": 49
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Messages are not saved or loaded with Presets",
+      "page": 49
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "fsk-messages-tab",
+      "text": "FSK MESSAGES TAB",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "On this tab you can define nine FSK messages of up to 50 characters each which are stored in EEPROM. Each memory may have a programmable repeat delay and/or call another memory.",
+      "page": 50
+    },
+    {
+      "type": "figure",
+      "src": "figures/p50-1.png",
+      "alt": "Router FSK Messages tab with nine message memories and CR & LF, Figure, Letter, Blank, BEL and Store All buttons.",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "Commands which may be included in a memory are:",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "**CR & LF:** Insert Carriage Return/Line Feed\n**Figure:** Insert special Figure character\n**Letter:** Insert special Letter character\n**Blank:** Insert special Blank character\n**BEL:** Insert special Bell character",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "**Jump to:** Used for looping a message or calling another message\n**Delay:** Sets the delay in seconds before looping or calling another message",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "**Store:** Saves one message to micro KEYER III memory\n**Store All:** Saves all messages to micro KEYER III memory",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "**Load from File:** Loads all messages from file\n**Save to File:** Saves all messages to file",
+      "page": 50
+    },
+    {
+      "type": "p",
+      "text": "Messages can also be saved and replayed using an external keyboard attached to the **PS/2** jack. See: KEYBOARD TAB chapter",
+      "page": 50
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Messages are not saved or loaded with Presets",
+      "page": 50
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "dvk-tab",
+      "text": "DVK TAB",
+      "page": 51
+    },
+    {
+      "type": "p",
+      "text": "micro KEYER III allows recording and playing an unlimited number of messages (limited only by the capacity of the computer hard drive) - nine voice messages per bank. Banks can be managed with Rename, Add and Remove buttons. **Rename** to rename the current bank, **Add** to create a new bank, and **Remove** to delete the current bank. Bank selection is provided by **Bank** box.",
+      "page": 51
+    },
+    {
+      "type": "p",
+      "text": "Each memory may repeat with a programmable delay (loop) or can be chained with another memory using external keyboard or keypad.",
+      "page": 51
+    },
+    {
+      "type": "p",
+      "text": "While a DVK message is being recorded or played micro KEYER III uses the DVK mixer settings. When recording or playback is done, the settings in the Audio Mixer are restored. DVK mixer settings are not stored with presets but in the message banks. This means each bank can have its own levels (slider position). It also allows each bank to be configured for the voice of a different operator if micro KEYER III is used in a club station or other multi-operator situation.",
+      "page": 51
+    },
+    {
+      "type": "p",
+      "text": "DVK memories can be recorded or played under logger control if your logger supports microHAM Control Protocol.",
+      "page": 51
+    },
+    {
+      "type": "figure",
+      "src": "figures/p51-1.png",
+      "alt": "Router DVK tab: REC MIC, TX, bank selection, nine message memories with Record and Play buttons, and On Air Recording.",
+      "page": 51
+    },
+    {
+      "type": "p",
+      "text": "For proper DVK functionality it is necessary to correctly assign input and output audio devices. For a recording microphone REC MIC set Microphone device of MKIII and for TX output Line of MKIII.",
+      "page": 51
+    },
+    {
+      "type": "p",
+      "text": "**REC MIC:** “Microphone (MKIII)”",
+      "page": 51
+    },
+    {
+      "type": "p",
+      "text": "**TX:** “Line (MKIII)”",
+      "page": 51
+    },
+    {
+      "type": "p",
+      "text": "If \"**On Air Recording**\" box is checked, the microphone is connected to both the sound card and the transceiver input while messages are being recorded.",
+      "page": 51
+    }
+  ],
+  "accepted": [
+    "…will sound as [cancel wpm] restore speed set…",
+    "…the speed pot [set wpm] force speed to…",
+    "…of speed knob [set key] close cw output…",
+    "…time in seconds [set wait wait] selected seconds during…",
+    "…calling another message [delay] sets the delay…",
+    "…without storing it [store] saves one message…",
+    "…keyer iii memory [store all] saves all messages…",
+    "…return line feed [figure] insert special figure…",
+    "…special figure character [letter] insert special letter…",
+    "…special letter character [blank] insert special blank…",
+    "…special blank character [bel] insert special bell…",
+    "…calling another message [delay] sets the delay…",
+    "…keyer iii memory [store all] saves all messages…"
+  ]
+}

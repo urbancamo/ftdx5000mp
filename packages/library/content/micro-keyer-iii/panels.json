@@ -1,0 +1,153 @@
+{
+  "id": "micro-keyer-iii/panels",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-iii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-iii/panels",
+    "title": "micro KEYER III Manual — Panel Description",
+    "container": {
+      "title": "micro KEYER III Manual (Version 1.2)",
+      "url": "/library/micro-keyer-iii"
+    }
+  },
+  "path": [],
+  "pages": [
+    6,
+    7,
+    8
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p6-1.png": {
+      "page": 6,
+      "box": [
+        43,
+        124,
+        554,
+        278
+      ]
+    },
+    "figures/p7-1.png": {
+      "page": 7,
+      "box": [
+        43,
+        97,
+        553,
+        255
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "3-panel-description",
+      "text": "3 - PANEL DESCRIPTION",
+      "page": 6
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "front-panel",
+      "text": "Front Panel",
+      "page": 6
+    },
+    {
+      "type": "figure",
+      "src": "figures/p6-1.png",
+      "alt": "Front panel drawing of the micro KEYER III with callouts 1 to 11. Labels: micro KEYER III, 24-bit AUDIO, CW SPEED, TX, POWER, CW - FSK, PTT1 - PTT2, SETUP, CLIP, RX MAIN, SUB, microHAM.",
+      "page": 6
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**POWER**\nLED lights when +13.8V is applied (power switch on). Flashing in Stand-by.",
+        "**CW/FSK**\nLED flashes in red color with CW output.\nLED flashes in green color with FSK output.",
+        "**PTT1/PTT2**\nLED lights in red when PTT1 (transceiver microphone connector) is active. LED lights in green when PTT2 (transceiver accessory/data connector) is active.",
+        "**←**\nLeft button for setup and OLED screen navigation.",
+        "**→**\nRight button for setup and OLED screen navigation.\nInvokes and closes SETUP menu when pushed together with left button.",
+        "**CLIP**\nLED flashes when any audio signal is clipping (signal is too strong).",
+        "**LCD**\nStatus LCD display.",
+        "**CW SPEED**\nWinKey speed control. Range (MIN, MAX) is defined by software.",
+        "**TX**\nAudio output level to transmitter.",
+        "**OLED**\nSignal level monitor display.",
+        "**RX MAIN/RX SUB**\nAudio input level from Main Receiver (left channel) to the codec. Pushed and turned sets audio level from Sub Receiver (right channel) to the codec.\nKnob sets parameters and on/off functions (push) in setup."
+      ],
+      "page": 6
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "rear-panel",
+      "text": "Rear Panel",
+      "page": 7
+    },
+    {
+      "type": "figure",
+      "src": "figures/p7-1.png",
+      "alt": "Rear panel drawing of the micro KEYER III with callouts 1 to 20. Labels: GND, POWER, u2R, MONI, SUB RX, DC 13.8V, USB, S/PDIF IN OUT, EXT MIC, MAIN MIC, CI-V, PS/2, iLINK, PADDLE, RADIO, FOOTSW, LNAPTT, PTTIN, PAPTT, MADE IN SLOVAKIA.",
+      "page": 7
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**DC 13.8V**\nPower Supply - 2.1 x 5.5 mm coaxial jack, center is positive (+).\n**WARNING: Be sure to observe the proper polarity!**",
+        "**USB**\nUSB B connector for computer connection. Uses standard USB A-B cable.",
+        "**S/PDIF IN**\nS/PDIF input from transceiver. Uses standard Toslink cable.",
+        "**S/PDIF OUT**\nS/PDIF output to transceiver. Uses standard Toslink cable.",
+        "**SUB RX**\nAudio input from transceiver (second receiver - right channel).\nConnector: 3.5mm (1/8”) TIP = Signal, RING = N/C, SLEEVE = Ground",
+        "**MONI**\nTX monitor speaker connection.\nConnector: 3.5mm (1/8”) TIP = Speaker +, RING = Speaker -, SLEEVE = N/C",
+        "**EXT MIC**\nConnection for headset microphone.\nConnector: 3.5mm (1/8”) TIP = Signal (+Electret Bias), SLEEVE = Ground",
+        "**MAIN MIC**\nOEM station microphone (original). Connector: RJ45 female",
+        "**RADIO**\nDB37F connector for radio interconnections. See Appendix A for details",
+        "**PTT IN**\nConnects transceiver PTT OUT (Send). Used for sensing when transceiver has been switched to transmit by VOX, MOX or by CAT PTT.\nConnector: RCA TIP = Signal, SHELL = Ground",
+        "**PA PTT**\nPTT output for Power Amplifier. Active output goes to ground.\nConnector: RCA TIP = Signal, SHELL = Ground",
+        "**GND**\nTerminal for connection to station ground.",
+        "**POWER PADDLE**"
+      ],
+      "page": 7
+    },
+    {
+      "type": "p",
+      "text": "Power Switch",
+      "page": 8
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**u2R**\nAudio output for microHAM micro2R two radio SO2R controller.",
+        "**CI-V FOOTSW**\nAuxiliary CI-V output for controlling external devices using Icom transceive protocol Connector: 3.5mm (1/8”) TIP = Signal, RING = N/C, SLEEVE = Ground",
+        "**PS/2**\nMiniDIN6 for the PS/2 keyboard or PS/2 keypad.",
+        "**iLINK**\nMiniDIN6 for iLINK connection to the iLINK enabled device.",
+        "**PADDLE**\nCW Paddle connection.\nConnector: 6.3mm (¼\") TIP = Dit, RING = Dah, SLEEVE = Ground"
+      ],
+      "page": 8,
+      "start": 14
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "The paddle sense can be reversed using Router settings",
+      "page": 8
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**FOOTSW**\nRCA foot switch input. Active when closed to ground.\nConnector: RCA TIP = Signal, SHELL = Ground",
+        "**LNA PTT**\nPTT output for controlling Low Noise Preamplifier or Receive antenna switching. Active polarity is set in the Router.\nConnector: RCA TIP = Signal, SHELL = Ground"
+      ],
+      "page": 8,
+      "start": 19
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+ "0:text": [
+  {
+   "start": 0,
+   "end": 2,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ],
+ "1:text": [
+  {
+   "start": 67,
+   "end": 69,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ],
+ "20:text": [
+  {
+   "start": 67,
+   "end": 70,
+   "text": "QSK",
+   "to": "feature/break-in"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "micro-keyer-ii/macos",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-ii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-ii/macos",
+    "title": "microKEYER II Manual — Macintosh (OS X) Installation",
+    "container": {
+      "title": "microKEYER II Manual (Version 8.0)",
+      "url": "/library/micro-keyer-ii"
+    }
+  },
+  "path": [
+    "Installation"
+  ],
+  "pages": [
+    9
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p9-3.png": {
+      "page": 9,
+      "box": [
+        303,
+        436,
+        563,
+        619
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "mac-os-x-installation",
+      "text": "Mac OS X INSTALLATION",
+      "page": 9
+    },
+    {
+      "type": "figure",
+      "src": "figures/p9-3.png",
+      "alt": "macOS installer window of the FTDI serial driver (Install FTDIUSBSerialDriver Kernel Extension).",
+      "page": 9
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Insert the microHAM CD in your CDROM/DVD drive and navigate to Drivers/OS-X or use your web browser to go to http://www.ftdichip.com/Drivers/VCP.htm and down load the latest driver image for OS-X.",
+        "Open FTDIUSBSerialDriver_v2_2_18.dmg by clicking on it.",
+        "For OS-X 10.4, 10.5 or 10.6 open FTDIUSBSerialDriver_10_4_10_5_10_6 and follow the instructions to install.",
+        "Plug in the USB cable",
+        "Turn on the radio or external power supply.",
+        "Follow the instructions for your software to configure the application to work with microKEYER II."
+      ],
+      "page": 9
+    }
+  ]
+}

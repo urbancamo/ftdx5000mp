@@ -1,0 +1,54 @@
+{
+ "3:text": [
+  {
+   "start": 176,
+   "end": 179,
+   "text": "PSK",
+   "to": "mode/psk"
+  },
+  {
+   "start": 422,
+   "end": 425,
+   "text": "USB",
+   "to": "mode/ssb"
+  }
+ ],
+ "6:text": [
+  {
+   "start": 96,
+   "end": 98,
+   "text": "AM",
+   "to": "mode/am"
+  },
+  {
+   "start": 100,
+   "end": 102,
+   "text": "FM",
+   "to": "mode/fm"
+  }
+ ],
+ "8:text": [
+  {
+   "start": 77,
+   "end": 80,
+   "text": "PKT",
+   "to": "mode/packet"
+  }
+ ],
+ "9:text": [
+  {
+   "start": 323,
+   "end": 327,
+   "text": "RTTY",
+   "to": "mode/rtty"
+  }
+ ],
+ "26:text": [
+  {
+   "start": 94,
+   "end": 96,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ]
+}

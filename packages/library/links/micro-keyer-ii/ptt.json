@@ -1,0 +1,46 @@
+{
+ "7:text": [
+  {
+   "start": 69,
+   "end": 71,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ],
+ "14:text": [
+  {
+   "start": 61,
+   "end": 64,
+   "text": "USB",
+   "to": "mode/ssb"
+  },
+  {
+   "start": 71,
+   "end": 73,
+   "text": "AM",
+   "to": "mode/am"
+  },
+  {
+   "start": 78,
+   "end": 80,
+   "text": "FM",
+   "to": "mode/fm"
+  }
+ ],
+ "15:text": [
+  {
+   "start": 0,
+   "end": 2,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ],
+ "16:text": [
+  {
+   "start": 24,
+   "end": 27,
+   "text": "QSK",
+   "to": "feature/break-in"
+  }
+ ]
+}

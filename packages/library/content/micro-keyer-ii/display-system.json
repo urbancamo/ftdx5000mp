@@ -1,0 +1,226 @@
+{
+  "id": "micro-keyer-ii/display-system",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-ii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-ii/display-system",
+    "title": "microKEYER II Manual — Display and System Settings Tabs",
+    "container": {
+      "title": "microKEYER II Manual (Version 8.0)",
+      "url": "/library/micro-keyer-ii"
+    }
+  },
+  "path": [
+    "Device Configuration"
+  ],
+  "pages": [
+    40,
+    41
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p40-1.png": {
+      "page": 40,
+      "box": [
+        70,
+        124,
+        543,
+        364
+      ]
+    },
+    "figures/p41-1.png": {
+      "page": 41,
+      "box": [
+        491,
+        97,
+        570,
+        151
+      ]
+    },
+    "figures/p41-2.png": {
+      "page": 41,
+      "box": [
+        370,
+        157,
+        569,
+        226
+      ]
+    },
+    "figures/p41-3.png": {
+      "page": 41,
+      "box": [
+        322,
+        312,
+        569,
+        361
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "display-tab",
+      "text": "DISPLAY TAB",
+      "page": 40
+    },
+    {
+      "type": "p",
+      "text": "The display tab provides controls for configuring the microKEYER II display.",
+      "page": 40
+    },
+    {
+      "type": "figure",
+      "src": "figures/p40-1.png",
+      "alt": "Router Display tab settings.",
+      "page": 40
+    },
+    {
+      "type": "p",
+      "text": "Each line can display one of eight default (background) functions and any of “temporary” status reports. The “background” functions are those that appear at idle. The status messages appear depending on operating mode.",
+      "page": 40
+    },
+    {
+      "type": "p",
+      "text": "**Contrast:** controls the LCD contrast",
+      "page": 40
+    },
+    {
+      "type": "p",
+      "text": "**Light:** sets the LCD backlight brightness",
+      "page": 40
+    },
+    {
+      "type": "p",
+      "text": "**Report time:** sets the length of time that transient (status change) reports remain visible",
+      "page": 40
+    },
+    {
+      "type": "p",
+      "text": "**Set Strings:** set the “Welcome Message” to be displayed when microKEYER II is initialized.",
+      "page": 40
+    },
+    {
+      "type": "p",
+      "text": "**Set Defaults:** returns the display to factory settings",
+      "page": 40
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "system-settings-tab",
+      "text": "SYSTEM SETTINGS TAB",
+      "page": 41
+    },
+    {
+      "type": "figure",
+      "src": "figures/p41-1.png",
+      "alt": "System Settings: System power 13.3 V OK and Enable sleep mode.",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "**System Power** displays the voltage at the +13.8 V input jack (+12V to +16V)",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "**Enable sleep mode:** When checked, microKEYER II will sleep when the radio power (DB37, pin 1) is turned off and Router is not running.",
+      "page": 41
+    },
+    {
+      "type": "figure",
+      "src": "figures/p41-2.png",
+      "alt": "System Settings: CI-V port settings with Function, Baud rate and Address.",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "**CI-V port settings:** The CI-V port will emulate an Icom transceiver and “broadcast” the frequency data if Router can determine it by polling the rig or reading polling data from the logging program. The transceive broadcast can be used to control peripherals that use Icom protocol.",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "There are six frequencies which can be broadcast: Operating frequency, VFO A frequency or VFO B frequency, TX frequency, RX frequency, or Sub RX frequency. In practice, operation of each setting depends on the transceiver and its CAT protocol. All options may not work with some transceivers.",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "**Baud Rate:** sets the baud rate for the CI-V broadcast",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "**Address:** sets the “from” CI-V address for the CI-V broadcast",
+      "page": 41
+    },
+    {
+      "type": "figure",
+      "src": "figures/p41-3.png",
+      "alt": "System Settings: iLink port settings with Function and Parameters.",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "**iLink port settings:** sets the function of the TTL serial lines on the iLink connector. The iLink Port supports two optional functions: **Auxiliary Port** or **Antenna Control.**",
+      "page": 41
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Connecting microKEYER II to an antenna controller or auxiliary RS-232 device requires a TTL to RS-232 converter like the **microHAM iLINK/SteppIR.** Pin-out documentation for the iLINK port can be found in Appendix A.",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "**Auxiliary (general purpose) serial port:** When the iLINK port function is set to Auxiliary port, data is transferred between the “Auxiliary” virtual port defined on Ports tab and the iLINK serial lines without modification. Maximum data rate is 19,200 baud.",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "**Antenna Control:** microKEYER II can control SteppIR and Ultra Beam antennas using the antenna's native protocol. For connection information see your antenna's manual.",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "Native mode control has two advantages over control based on transceiver frequency only.",
+      "page": 41
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "microKEYER II protects the antenna while elements are moving (retuning). Transmission can not be initiated using PTT while the antenna is retuning. When using VOX, microKEYER II will not activate PAPTT to prevent a power amplifier from operating the SteppIR is tuning.",
+        "When operating in split frequency mode, the transmit frequency is sent to the SteppIR to prevent retuning between transmit and receive when operating with wide splits."
+      ],
+      "page": 41
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "This function does not replace the OEM controller, the original controller is still used.",
+      "page": 41
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "IMPORTANT",
+      "text": "The original SteppIR controller MUST be switched into the GENERAL mode. Manual band changes on controller front panel are disabled. Autotrack must be turned on with the SDA-100. Use 9,600 bps or lower for reliability.",
+      "page": 41
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "IMPORTANT",
+      "text": "Baud rate must be set to 19200 bps for Ultrabeam. A special DB9M-DB9M cable must be used between the **microHAM iLink-SteppIR** adapter and Ultrabeam controller. Connect pins 2-3, 3-2, 5-5 from end to end and a jumper between pin 4 (DTR) and 8 (CTS) on the Ultrabeam end.",
+      "page": 41
+    }
+  ]
+}

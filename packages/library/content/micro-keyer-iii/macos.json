@@ -1,0 +1,233 @@
+{
+  "id": "micro-keyer-iii/macos",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-iii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-iii/macos",
+    "title": "micro KEYER III Manual — macOS Installation",
+    "container": {
+      "title": "micro KEYER III Manual (Version 1.2)",
+      "url": "/library/micro-keyer-iii"
+    }
+  },
+  "path": [
+    "Software Installation"
+  ],
+  "pages": [
+    17,
+    18,
+    19
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p17-1.png": {
+      "page": 17,
+      "box": [
+        287,
+        99,
+        546,
+        283
+      ]
+    },
+    "figures/p17-2.png": {
+      "page": 17,
+      "box": [
+        383,
+        359,
+        553,
+        475
+      ]
+    },
+    "figures/p17-3.png": {
+      "page": 17,
+      "box": [
+        42,
+        486,
+        553,
+        751
+      ]
+    },
+    "figures/p18-1.png": {
+      "page": 18,
+      "box": [
+        43,
+        57,
+        553,
+        456
+      ]
+    },
+    "figures/p18-2.png": {
+      "page": 18,
+      "box": [
+        315,
+        549,
+        553,
+        757
+      ]
+    },
+    "figures/p19-1.png": {
+      "page": 19,
+      "box": [
+        43,
+        193,
+        281,
+        402
+      ]
+    },
+    "figures/p19-2.png": {
+      "page": 19,
+      "box": [
+        315,
+        193,
+        553,
+        402
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "7-macos-installation",
+      "text": "7 - macOS INSTALLATION",
+      "page": 17
+    },
+    {
+      "type": "figure",
+      "src": "figures/p17-1.png",
+      "alt": "macOS installer window of the FTDI serial driver (Install FTDIUSBSerialDriver Kernel Extension).",
+      "page": 17
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Use your web browser to go to http://www.ftdichip.com/Drivers/VCP.htm and download the latest driver image for proper version of your OS.",
+        "Open dmg package by clicking on it and follow the instructions to install.",
+        "Plug in the USB cable.",
+        "Turn on the radio or external power supply.",
+        "Configure MKIII Audio devices.",
+        "See configuration Setup Guides for further MKIII configuration under macOS and specific app."
+      ],
+      "page": 17
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Thanks to Kok Chen, W7AY who originally programmed uH Router for microHAM products support on Apple computers and provided license and source codes to microHAM, we were able to add support for MKIII into original uH Router package. To avoid confusion between original and updated version, uH Router was renamed to uHAM Router.",
+      "page": 17
+    },
+    {
+      "type": "figure",
+      "src": "figures/p17-2.png",
+      "alt": "The uHAM Router preferences window on macOS.",
+      "page": 17
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "use your web browser to go to www.microham.com Downloads section",
+        "download uHAM Router.dmg package",
+        "click on package and move uHAM Router to application folder",
+        "run uHAM Router"
+      ],
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "Below you can find few screenshots with recommended settings made on our macOS 10.14.1",
+      "page": 17
+    },
+    {
+      "type": "figure",
+      "src": "figures/p17-3.png",
+      "alt": "The microKeyer II Settings window on macOS: mode dependent routing table with PTT, audio, receive and transmit routing, and PTT, CW and RTTY options.",
+      "page": 17
+    },
+    {
+      "type": "figure",
+      "src": "figures/p18-1.png",
+      "alt": "The microKeyer II Settings window on macOS: LCD display, stored messages, UTC clock, events reported to LCD, audio monitor levels and CI-V radio emulation.",
+      "page": 18
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "macos-usb-audio-setup",
+      "text": "macOS USB Audio Setup",
+      "page": 18
+    },
+    {
+      "type": "p",
+      "text": "To set MKIII audio on macOS, please open Audio and MIDI Setup. At the left you will see two MKIII devices.",
+      "page": 18
+    },
+    {
+      "type": "figure",
+      "src": "figures/p18-2.png",
+      "alt": "macOS Audio Devices window with the first MKIII device (1 in / 2 outs) selected.",
+      "page": 18
+    },
+    {
+      "type": "p",
+      "text": "Select first MKIII device with 1 in / 2 outs. Input of this device is always connected to either the MAIN or EXT MIC microphone input on MKIII. MKIII shows level of signal arriving to this input on VU-Meter next to R-MIC label in the status area of the OLED display, described in OLED Screen Description chapter, items 5, 6.",
+      "page": 18
+    },
+    {
+      "type": "p",
+      "text": "Maximal sample rate for this mono input is 48,000Hz. Apps can use it for microphone audio recording, in general as an audio source for Digital Voice Keyer in SSB, assuming app supports such functionality. When app is taking audio from this input, R-MIC label on the OLED display changes color to from gray to green.",
+      "page": 18
+    },
+    {
+      "type": "p",
+      "text": "Output of this device is stereo and is used as a",
+      "page": 18
+    },
+    {
+      "type": "p",
+      "text": "modulation source for connected transceiver in all modes. Maximal sample rate for output is 48,000Hz and output supports both 16-bit and 24-bit sample depths. Output signal level is shown on VU-Meter next to TX: sign, described in OLED Screen Description chapter, items 8, 10. Left channel carries audio modulation and level can be manipulated by TX knob on front panel. Right channel audio can be optionally used as Q-CW or P-FSK source for audio based keying (OOK) in CW and RTTY respectively. When app is sending audio to this output, TX: label on the OLED display changes color from gray to",
+      "page": 19
+    },
+    {
+      "type": "p",
+      "text": "red.",
+      "page": 19
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Software sliders on all MKIII audio devices have intentionally no function, all levels are exclusively set on MKIII front panel and in hardware SETUP. Their presence in Audio and MIDI setup is only for keeping USB Audio Class requirements and USB implementation in Core Audio of macOS.",
+      "page": 19
+    },
+    {
+      "type": "figure",
+      "src": "figures/p19-1.png",
+      "alt": "macOS Audio Devices window: the MKIII input side.",
+      "page": 19
+    },
+    {
+      "type": "figure",
+      "src": "figures/p19-2.png",
+      "alt": "macOS Audio Devices window: the MKIII output side.",
+      "page": 19
+    },
+    {
+      "type": "p",
+      "text": "Second device, MKIII LINE with 2 ins / 0 outs is used for feeding computer with transceiver's receive audio, it doesn't have any output. Main receiver audio is connected to the left channel input, sub receiver audio to the right channel input. Maximal sample rate is 96,000Hz and device supports mono mode for single receiver transceivers.",
+      "page": 19
+    },
+    {
+      "type": "p",
+      "text": "Receive signal level is shown on dual VU-Meter for each receiver separately, next to sample rate, see items 3, 7 in OLED Screen Description chapter. Level bought to this input can be manipulated by RX MAIN knob on front panel. When knob is pushed while turned, or just pushed to make RXS label green, it manipulates level of sub receiver audio. When app is receiving from this input, RX: label shown on the OLED display changes color from gray to green.",
+      "page": 19
+    }
+  ]
+}

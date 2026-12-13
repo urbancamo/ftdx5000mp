@@ -14,12 +14,15 @@ export interface LinkBuild {
   skipped: string[];
 }
 
+/** “USB” beside “LSB” is the upper sideband. */
+const SIDEBAND = /USB(\/| or |, )LSB|LSB(\/| or |, )USB/;
+
 /**
  * The publications that get links. The names are always the transceiver's. A publication about something else names
  * it as `itself`: that is not linked to, and as it has jacks of its own, a jack is only linked where the text says it
  * is the transceiver's.
  */
-export const LINKED: Record<string, { itself?: string }> = {
+export const LINKED: Record<string, { itself?: string; computer?: true }> = {
   'operating-manual': {},
   'technical-supplement': {},
   'station-monitor': { itself: 'accessory/sm-5000' },
@@ -27,6 +30,10 @@ export const LINKED: Record<string, { itself?: string }> = {
   // own jacks back.
   'scu-17': { itself: 'accessory/scu-17' },
   'dmu-2000': { itself: 'accessory/dmu-2000' },
+  // microHAM's keyers, which no other publication names. Their front panels, jacks and settings are their own.
+  // They are computer interfaces too (`computer`): “USB” there is the bus unless it is written beside “LSB”.
+  'micro-keyer-ii': { itself: 'accessory/micro-keyer-ii', computer: true },
+  'micro-keyer-iii': { itself: 'accessory/micro-keyer-iii', computer: true },
 };
 const TRANSCEIVERS_JACK = /^ jacks? on the FTDX5000/;
 
@@ -53,7 +60,7 @@ export function buildLinks(sections: ManualSection[], categories: Category[], ex
   const build: LinkBuild = { entries: [...entries.values()], sections: {}, report: [], skipped: [] };
 
   for (const section of sections.filter((s) => s.collection in LINKED)) {
-    const { itself } = LINKED[section.collection]!;
+    const { itself, computer } = LINKED[section.collection]!;
     const links: SectionLinks = {};
     let anchor: string | null = null;
     let heading: string | null = null;
@@ -113,6 +120,8 @@ export function buildLinks(sections: ManualSection[], categories: Category[], ex
           const to = exception ? exception.action.to : f.to;
           const note = exception ? undefined : f.note;
           if (itself && (to === itself || (to.startsWith('connector/') && !TRANSCEIVERS_JACK.test(plain.slice(f.end))))) continue;
+
+          if (computer && words === 'USB' && !SIDEBAND.test(plain.slice(Math.max(0, f.start - 7), f.end + 7))) continue;
 
           const entry = entries.get(to);
           if (!entry) { build.skipped.push(`${where} “${words}”: no entry ${to}`); continue; }

@@ -1,0 +1,53 @@
+{
+  "id": "micro-keyer-iii/warnings",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-iii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-iii/warnings",
+    "title": "micro KEYER III Manual — Important Warnings",
+    "container": {
+      "title": "micro KEYER III Manual (Version 1.2)",
+      "url": "/library/micro-keyer-iii"
+    }
+  },
+  "path": [],
+  "pages": [
+    5
+  ],
+  "reviewed": false,
+  "figures": {},
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "2-important-warnings",
+      "text": "2 - IMPORTANT WARNINGS",
+      "page": 5
+    },
+    {
+      "type": "p",
+      "text": "**ALWAYS check the polarity of the 13.8 V power supply.**",
+      "page": 5
+    },
+    {
+      "type": "p",
+      "text": "**If you use micro KEYER III with more than one transceiver, ALWAYS be sure the proper microphone is connected to the RJ45 jack BEFORE connecting the RADIO interface cable.**",
+      "page": 5
+    },
+    {
+      "type": "p",
+      "text": "**If your radio includes upgradeable firmware DO NOT perform any upgrade through micro KEYER III.**",
+      "page": 5
+    },
+    {
+      "type": "p",
+      "text": "**Remember, under Windows, microHAM USB Device Router must be running anytime the interface is used (not just for setup). If Router is not running, the device cannot be accessed!**",
+      "page": 5
+    }
+  ]
+}

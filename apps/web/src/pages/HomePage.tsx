@@ -22,7 +22,7 @@ export function HomePage() {
       <h1>FTDX5000MP Information Repository</h1>
       <p className="lede">
         Information on the Yaesu FTDX5000, FTDX5000D and FTDX5000MP HF/50 MHz transceivers, in one place: Yaesu’s
-        manuals in full and searchable, and answers to your questions drawn from them, each linked to the page it came from.
+        manuals, and microHAM’s for its micro KEYER III and II, in full and searchable, and answers to your questions drawn from them, each linked to the page it came from.
       </p>
       <p className="home-actions">
         <Link to="/ask" className="button">Ask a question</Link>
@@ -32,7 +32,7 @@ export function HomePage() {
       <FrontPanel />
 
       <h2>The library</h2>
-      <p>Each publication is converted from Yaesu’s PDF with its printed page numbers, so you can always check the original.</p>
+      <p>Each publication is converted from its publisher’s PDF with its printed page numbers, so you can always check the original.</p>
       <PublicationCards />
 
       <h2>Popular pages</h2>
@@ -42,7 +42,7 @@ export function HomePage() {
         ))}
       </ul>
       <p className="muted">
-        Sources: Yaesu Musen Co., Ltd. publications, credited on every page. See <Link to="/about">About &amp; sources</Link>.
+        Sources: publications of Yaesu Musen Co., Ltd. and microHAM, credited on every page. See <Link to="/about">About &amp; sources</Link>.
       </p>
     </article>
   );

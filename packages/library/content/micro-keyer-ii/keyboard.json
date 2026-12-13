@@ -1,0 +1,181 @@
+{
+  "id": "micro-keyer-ii/keyboard",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-ii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-ii/keyboard",
+    "title": "microKEYER II Manual — Keyboard Tab",
+    "container": {
+      "title": "microKEYER II Manual (Version 8.0)",
+      "url": "/library/micro-keyer-ii"
+    }
+  },
+  "path": [
+    "Device Configuration"
+  ],
+  "pages": [
+    39
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p39-1.png": {
+      "page": 39,
+      "box": [
+        460,
+        196,
+        569,
+        274
+      ]
+    },
+    "figures/p39-2.png": {
+      "page": 39,
+      "box": [
+        463,
+        323,
+        559,
+        402
+      ]
+    },
+    "figures/p39-3.png": {
+      "page": 39,
+      "box": [
+        463,
+        438,
+        558,
+        542
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "keyboard-tab",
+      "text": "KEYBOARD TAB",
+      "page": 39
+    },
+    {
+      "type": "p",
+      "text": "The Keyboard Tab controls the operation of a PS/2 keyboard or numeric keypad connected to the PS/2 jack. It is also possible to define control functions for the numeric keypad. Custom controls are invoked by pressing and holding the asterisk key (*) with Numkey0-9.",
+      "page": 39
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "general",
+      "text": "General:",
+      "page": 39
+    },
+    {
+      "type": "p",
+      "text": "**QWERTZ layout** – configures the keyboard for a QWERTZ layout.",
+      "page": 39
+    },
+    {
+      "type": "figure",
+      "src": "figures/p39-1.png",
+      "alt": "Keyboard tab: General options.",
+      "page": 39
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "fsk-from-keyboard",
+      "text": "FSK from keyboard:",
+      "page": 39
+    },
+    {
+      "type": "p",
+      "text": "**Diddle LETTERS:** send the LETTERS character whenever there is nothing in the transmit buffer.",
+      "page": 39
+    },
+    {
+      "type": "p",
+      "text": "**UOS:** shift back to LETTERS case whenever a space is encountered in the transmit data.",
+      "page": 39
+    },
+    {
+      "type": "p",
+      "text": "**Type ahead:** enables type ahead when using a PS/2 keyboard. Characters are transmitted after a **space** (word mode) or when the buffer has reached its limit (16 characters).",
+      "page": 39
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "cw-from-keyboard",
+      "text": "CW from keyboard:",
+      "page": 39
+    },
+    {
+      "type": "figure",
+      "src": "figures/p39-2.png",
+      "alt": "Keyboard tab: CW from keyboard options.",
+      "page": 39
+    },
+    {
+      "type": "p",
+      "text": "**Type ahead:** enables type ahead when using a PS/2 keyboard. Characters are transmitted after a **space** (word mode). or when the buffer has reached its limit (16 characters).",
+      "page": 39
+    },
+    {
+      "type": "p",
+      "text": "**Speed Step:** set the amount by which the Up/Down or NUM +/- keys change the CW speed.",
+      "page": 39
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "auto-numbering",
+      "text": "Auto numbering:",
+      "page": 39
+    },
+    {
+      "type": "figure",
+      "src": "figures/p39-3.png",
+      "alt": "Keyboard tab: Auto numbering options.",
+      "page": 39
+    },
+    {
+      "type": "p",
+      "text": "**Leading zero as T:** sends leading zeros in contest report as T. For example 001 will be send as TT1.",
+      "page": 39
+    },
+    {
+      "type": "p",
+      "text": "**Zero as T:** sends all \"zeros\" in contest report as T. For example number 100 will be send as 1TT.",
+      "page": 39
+    },
+    {
+      "type": "p",
+      "text": "**One as A:** sends all \"ones\" in contest report as A. For example number 101 will be send as A0A.",
+      "page": 39
+    },
+    {
+      "type": "p",
+      "text": "**Nine as N:** sends all \"nines\" in contest report as N. For example number 199 will be send as 1NN.",
+      "page": 39
+    },
+    {
+      "type": "p",
+      "text": "**Report 5NN:** send 5NN before contest serial number.",
+      "page": 39
+    },
+    {
+      "type": "p",
+      "text": "The PS2 and FH-2 sub tabs allow assigning control functions to PS/2 and FH-2 style keypads. FH-2 connects to pins 2 and 3 of the PS/2 jack. microHAM does not supplies adapter for FH-2 keypad.",
+      "page": 39
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "FH-2 cannot be connected to the transceiver and to the MKII at the same time.",
+      "page": 39
+    }
+  ]
+}

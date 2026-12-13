@@ -1,0 +1,32 @@
+{
+ "3:items.1": [
+  {
+   "start": 54,
+   "end": 57,
+   "text": "USB",
+   "to": "mode/ssb"
+  }
+ ],
+ "3:items.2": [
+  {
+   "start": 13,
+   "end": 29,
+   "text": "speech processor",
+   "to": "feature/speech-processor"
+  }
+ ],
+ "13:items.3": [
+  {
+   "start": 38,
+   "end": 41,
+   "text": "PKT",
+   "to": "mode/packet"
+  },
+  {
+   "start": 112,
+   "end": 116,
+   "text": "RTTY",
+   "to": "mode/rtty"
+  }
+ ]
+}

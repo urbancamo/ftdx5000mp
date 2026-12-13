@@ -234,3 +234,61 @@ export function printedPages(s: SectionSpec): number[] {
   for (let p = s.printed[0]; p <= s.printed[1]; p++) out.push(p);
   return out;
 }
+
+// microHAM micro KEYER III (printed page = PDF page). Pp. 1–3 are the cover and contents.
+export const MK3_SECTIONS: SectionSpec[] = [
+  { slug: 'features', title: 'Features and Functions', path: [], printed: [4, 5] },
+  { slug: 'warnings', title: 'Important Warnings', path: [], printed: [5, 5] },
+  { slug: 'panels', title: 'Panel Description', path: [], printed: [6, 8] },
+  { slug: 'cables', title: 'Cables Connection and OLED Screen', path: ['Installation'], printed: [9, 12] },
+  { slug: 'microphones', title: 'Clipping and Microphones Setup', path: ['Installation'], printed: [13, 15] },
+  { slug: 'usb-audio', title: 'Software Installation: USB Audio', path: ['Software Installation'], printed: [16, 16] },
+  { slug: 'macos', title: 'macOS Installation', path: ['Software Installation'], printed: [17, 19] },
+  { slug: 'linux', title: 'Linux Installation', path: ['Software Installation'], printed: [20, 23] },
+  { slug: 'windows', title: 'Windows Installation', path: ['Software Installation'], printed: [24, 27] },
+  { slug: 'device-router', title: 'Configuring the USB Device Router and Virtual Serial Ports', path: [], printed: [28, 29] },
+  { slug: 'ports-cat', title: 'Ports Tab: CAT and 2nd CAT Ports', path: ['Device Configuration'], printed: [30, 35] },
+  { slug: 'ports-keying', title: 'FSK, CW, PTT, WinKey, Auxiliary and Control Ports', path: ['Device Configuration'], printed: [36, 40] },
+  { slug: 'audio-switching', title: 'Audio Switching Tab', path: ['Device Configuration'], printed: [41, 43] },
+  { slug: 'audio-levels', title: 'Computer Audio Levels Setup', path: ['Device Configuration'], printed: [44, 45] },
+  { slug: 'ptt', title: 'PTT Tab', path: ['Device Configuration'], printed: [45, 47] },
+  { slug: 'cw-winkey', title: 'CW / WinKey Tab', path: ['Device Configuration'], printed: [48, 48] },
+  { slug: 'messages', title: 'CW Messages, FSK Messages and DVK Tabs', path: ['Device Configuration'], printed: [49, 51] },
+  { slug: 'keyboard', title: 'Keyboard Tab', path: ['Device Configuration'], printed: [52, 55] },
+  { slug: 'display-system', title: 'Display and System Settings Tabs', path: ['Device Configuration'], printed: [56, 57] },
+  { slug: 'router-menu', title: 'Router Menu Items', path: [], printed: [58, 62] },
+  { slug: 'help-and-system', title: 'Help Menu and System Considerations', path: [], printed: [63, 63] },
+  { slug: 'specifications', title: 'Hardware Specifications', path: [], printed: [64, 64] },
+  { slug: 'package-warranty', title: 'Package Contents and Warranty', path: [], printed: [65, 65] },
+  { slug: 'conformity', title: 'Declaration of Conformity', path: [], printed: [66, 66] },
+  { slug: 'connectors', title: 'Appendix A: Connectors', path: ['Appendices'], printed: [67, 68] },
+  { slug: 'rfi', title: 'Appendix B: RFI Considerations', path: ['Appendices'], printed: [69, 69] },
+];
+
+// microHAM microKEYER II. Pp. 1–2 are the cover and contents.
+export const MK2_SECTIONS: SectionSpec[] = [
+  { slug: 'features', title: 'Features and Functions', path: [], printed: [3, 4] },
+  { slug: 'warnings', title: 'Important Warnings', path: [], printed: [4, 4] },
+  { slug: 'panels', title: 'Panel Description', path: [], printed: [5, 7] },
+  { slug: 'preparing', title: 'Preparing microKEYER II for Use', path: ['Installation'], printed: [8, 9] },
+  { slug: 'macos', title: 'Macintosh (OS X) Installation', path: ['Installation'], printed: [9, 9] },
+  { slug: 'windows', title: 'Windows Installation', path: ['Installation'], printed: [10, 13] },
+  { slug: 'device-router', title: 'microHAM USB Device Router', path: [], printed: [14, 18] },
+  { slug: 'ports', title: 'Device Configuration and Ports Tab', path: ['Device Configuration'], printed: [19, 28] },
+  { slug: 'audio-switching', title: 'Audio Switching Tab', path: ['Device Configuration'], printed: [29, 31] },
+  { slug: 'ptt', title: 'PTT Tab', path: ['Device Configuration'], printed: [32, 34] },
+  { slug: 'cw-winkey', title: 'CW/WinKey Tab', path: ['Device Configuration'], printed: [35, 35] },
+  { slug: 'messages', title: 'CW Messages, FSK Messages and DVK Tabs', path: ['Device Configuration'], printed: [36, 38] },
+  { slug: 'keyboard', title: 'Keyboard Tab', path: ['Device Configuration'], printed: [39, 39] },
+  { slug: 'display-system', title: 'Display and System Settings Tabs', path: ['Device Configuration'], printed: [40, 41] },
+  { slug: 'audio-levels', title: 'Setting Audio Levels', path: [], printed: [42, 44] },
+  { slug: 'system', title: 'System Considerations', path: [], printed: [45, 45] },
+  { slug: 'keypad', title: 'External Keyboard/Keypad', path: [], printed: [46, 47] },
+  { slug: 'specifications', title: 'Hardware Specifications', path: [], printed: [48, 48] },
+  { slug: 'package-warranty', title: 'Package Contents and Warranty', path: [], printed: [49, 49] },
+  { slug: 'conformity', title: 'Declaration of Conformity', path: [], printed: [50, 50] },
+  { slug: 'db37', title: 'Appendix A: DB37 Radio Connector and Other Connectors', path: ['Appendices'], printed: [51, 52] },
+  { slug: 'rfi', title: 'Appendix B: RFI Considerations', path: ['Appendices'], printed: [53, 53] },
+  { slug: 'tracking', title: 'Appendix C: Tracking', path: ['Appendices'], printed: [54, 54] },
+  { slug: 'cables', title: 'Appendix D: Cables and Bridges', path: ['Appendices'], printed: [55, 55] },
+];

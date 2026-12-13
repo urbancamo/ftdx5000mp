@@ -1,0 +1,108 @@
+{
+  "id": "micro-keyer-iii/conformity",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-iii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-iii/conformity",
+    "title": "micro KEYER III Manual — Declaration of Conformity",
+    "container": {
+      "title": "micro KEYER III Manual (Version 1.2)",
+      "url": "/library/micro-keyer-iii"
+    }
+  },
+  "path": [],
+  "pages": [
+    66
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p66-1.png": {
+      "page": 66,
+      "box": [
+        43,
+        105,
+        98,
+        143
+      ]
+    },
+    "figures/p66-2.png": {
+      "page": 66,
+      "box": [
+        43,
+        242,
+        114,
+        300
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "declaration-of-conformity",
+      "text": "DECLARATION OF CONFORMITY",
+      "page": 66
+    },
+    {
+      "type": "figure",
+      "src": "figures/p66-1.png",
+      "alt": "Federal Communications Commission (FC) logo.",
+      "page": 66
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "federal-communications-commission-statement-usa",
+      "text": "Federal Communications Commission Statement (USA)",
+      "page": 66
+    },
+    {
+      "type": "p",
+      "text": "**This device complies with Part 15 of the FCC Rules. Operation is subject to the following two conditions: (1) this device may not cause harmful interference, and (2) this device must accept any interference received, including interference that may cause undesired operation.**",
+      "page": 66
+    },
+    {
+      "type": "figure",
+      "src": "figures/p66-2.png",
+      "alt": "CE conformity marking.",
+      "page": 66
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "european-union-declaration-of-conformity",
+      "text": "European Union Declaration of Conformity",
+      "page": 66
+    },
+    {
+      "type": "p",
+      "text": "**microHAM, s.r.o. declares that the products:**",
+      "page": 66
+    },
+    {
+      "type": "p",
+      "text": "**Product Name: micro KEYER III**",
+      "page": 66
+    },
+    {
+      "type": "p",
+      "text": "**Conforms to the following Product Specifications:**",
+      "page": 66
+    },
+    {
+      "type": "p",
+      "text": "**EN 55032: 2015**",
+      "page": 66
+    },
+    {
+      "type": "p",
+      "text": "**Compliance with this standard provides presumption of conformity with the specified essential requirements of EC Directive 2004/108/EC (EMC Directive) and EC Directive 1999/5/EC (R&TTE Directive).**",
+      "page": 66
+    }
+  ]
+}

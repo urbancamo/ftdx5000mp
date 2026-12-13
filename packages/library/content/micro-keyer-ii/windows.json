@@ -1,0 +1,360 @@
+{
+  "id": "micro-keyer-ii/windows",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-ii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-ii/windows",
+    "title": "microKEYER II Manual — Windows Installation",
+    "container": {
+      "title": "microKEYER II Manual (Version 8.0)",
+      "url": "/library/micro-keyer-ii"
+    }
+  },
+  "path": [
+    "Installation"
+  ],
+  "pages": [
+    10,
+    11,
+    12,
+    13
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p10-1.png": {
+      "page": 10,
+      "box": [
+        43,
+        121,
+        302,
+        310
+      ]
+    },
+    "figures/p10-2.png": {
+      "page": 10,
+      "box": [
+        311,
+        232,
+        570,
+        427
+      ]
+    },
+    "figures/p11-1.png": {
+      "page": 11,
+      "box": [
+        43,
+        185,
+        300,
+        477
+      ]
+    },
+    "figures/p11-2.png": {
+      "page": 11,
+      "box": [
+        313,
+        259,
+        570,
+        551
+      ]
+    },
+    "figures/p12-1.png": {
+      "page": 12,
+      "box": [
+        47,
+        255,
+        241,
+        299
+      ]
+    },
+    "figures/p12-2.png": {
+      "page": 12,
+      "box": [
+        47,
+        315,
+        240,
+        359
+      ]
+    },
+    "figures/p12-3.png": {
+      "page": 12,
+      "box": [
+        46,
+        375,
+        240,
+        419
+      ]
+    },
+    "figures/p12-4.png": {
+      "page": 12,
+      "box": [
+        51,
+        479,
+        561,
+        550
+      ]
+    },
+    "figures/p13-1.png": {
+      "page": 13,
+      "box": [
+        43,
+        297,
+        256,
+        553
+      ]
+    },
+    "figures/p13-2.png": {
+      "page": 13,
+      "box": [
+        327,
+        298,
+        554,
+        379
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "microsoft-windows-installation",
+      "text": "MICROSOFT WINDOWS INSTALLATION",
+      "page": 10
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "installing-microham-usb-device-router",
+      "text": "Installing microHAM USB Device Router",
+      "page": 10
+    },
+    {
+      "type": "figure",
+      "src": "figures/p10-1.png",
+      "alt": "Router setup window: Welcome to the microHAM USB Device Router Setup Wizard.",
+      "page": 10
+    },
+    {
+      "type": "p",
+      "text": "To install Router click on the Install USB Device Router link on the installation CD or download the most recent installation package from the web site: www.microham.com/contents/en-us/d29.html",
+      "page": 10
+    },
+    {
+      "type": "p",
+      "text": "If you download an updated package, right click on \"urouter_release_xx_xx.exe\" (xx_xx is version) and choose “Run as administrator” to start installation.",
+      "page": 10
+    },
+    {
+      "type": "figure",
+      "src": "figures/p10-2.png",
+      "alt": "Router setup window: Completing the microHAM USB Device Router Setup Wizard.",
+      "page": 10
+    },
+    {
+      "type": "p",
+      "text": "The Windows setup utility will start and ask into which folder Router and its supporting files should be installed. Note: unless you have a very strong reason to install Router elsewhere, please accept the default location.",
+      "page": 10
+    },
+    {
+      "type": "p",
+      "text": "When the Router installation is completed, click \"Finish\" to launch Router for the first time. Then plug in the USB cable and proceed to configuring Router for your station and software.",
+      "page": 10
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "configuring-microham-codec",
+      "text": "Configuring microHAM CODEC",
+      "page": 11
+    },
+    {
+      "type": "p",
+      "text": "Windows will automatically install the USB Audio Device driver to support the microHAM CODEC in microKEYER II.",
+      "page": 11
+    },
+    {
+      "type": "p",
+      "text": "Windows automatically activates any new audio device as the default device for Sound Playback and Sound recording. This is undesirable as Windows Sounds would be played through microKEYER II and onto the air!",
+      "page": 11
+    },
+    {
+      "type": "figure",
+      "src": "figures/p11-1.png",
+      "alt": "Windows Sound panel, Playback tab.",
+      "page": 11
+    },
+    {
+      "type": "p",
+      "text": "Open \"Sound“ in the Control Panel or right click on the Speaker icon on the Taskbar and select “Playback.“ Reset the Default device for Sound Playback to Speakers of your computer's primary sound device.",
+      "page": 11
+    },
+    {
+      "type": "figure",
+      "src": "figures/p11-2.png",
+      "alt": "Windows Sound panel, Recording tab.",
+      "page": 11
+    },
+    {
+      "type": "p",
+      "text": "Select “Recording.” Reset Default Device and Default Communications Device to an input on the internal (primary) sound card in your computer.",
+      "page": 11
+    },
+    {
+      "type": "p",
+      "text": "Double click on “Line” microHAM CODEC, click on Advanced tab and verify that Default Format is set to 2 channel.",
+      "page": 11
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "configuring-microham-usb-device-router",
+      "text": "Configuring microHAM USB Device Router",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "The microHAM USB Device Router (Router) program provides a Windows compatible configuration tool for microHAM USB Devices (microKEYER II as well as DIGI KEYER, microKEYER, CW Keyer and USB Interfaces) and software interface to other Windows applications (logging software, digital mode software, etc.). The software interface is provided as Virtual Serial Ports.",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "In order to configure and use microKEYER II with Windows compatible application programs, you must be running Router and have turned on microKEYER II. Router is then configured as required by the application (logging, control or digital mode) software.",
+      "page": 12
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "microkeyer-ii-status",
+      "text": "microKEYER II Status",
+      "page": 12
+    },
+    {
+      "type": "figure",
+      "src": "figures/p12-1.png",
+      "alt": "Router window with a green check beside the microKEYER II device tab.",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "When the USB driver is installed correctly and microKEYER II is turned on Router will show a device tab with a **GREEN** check beside the device name.",
+      "page": 12
+    },
+    {
+      "type": "figure",
+      "src": "figures/p12-2.png",
+      "alt": "Router window with a yellow X beside the microKEYER II device tab.",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "When Router shows a **YELLOW** “**X**” instead of a green ✓, it means the USB driver is correctly installed but microKEYER II is not turned on.",
+      "page": 12
+    },
+    {
+      "type": "figure",
+      "src": "figures/p12-3.png",
+      "alt": "Router window with a red X beside the microKEYER II device tab.",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "When Router shows a **RED** “**X**” instead of a green ✓, it means the device is disconnected and Router does not see the USB part of microKEYER II. This happens when the USB cable is unplugged or the USB driver is not correctly installed.",
+      "page": 12
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "initial-setup",
+      "text": "Initial Setup",
+      "page": 12
+    },
+    {
+      "type": "figure",
+      "src": "figures/p12-4.png",
+      "alt": "Router device configuration tabs, in a red rectangle.",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "Router must be used to configure microKEYER II for proper operation. The device configuration tabs (in the red rectangle) are used to setup each part of the microKEYER II.",
+      "page": 12
+    },
+    {
+      "type": "p",
+      "text": "Creating and Using Virtual Serial Ports microHAM Router provides a set of virtual serial ports which allow Windows applications (logging and digital software) to work with microKEYER II just as they would work with \"real\" (hardware) serial ports.",
+      "page": 13
+    },
+    {
+      "type": "p",
+      "text": "In order to use these virtual Ports, you must first create the ports and then assign a port to each function you wish to use (radio control, PTT, CW, FSK, etc.).",
+      "page": 13
+    },
+    {
+      "type": "p",
+      "text": "**DO NOT** define a port that is already in use (for example, COM1 or COM2 which are hardware ports on many motherboards) or a virtual port that is used by another USB device. Even though Router will not allow creating a virtual port on a COM port number which is already present in the system (like hardware COM ports or internal modems), sometimes these ports are hidden. If another device that also uses virtual ports (external USB devices, bluetooth devices, mobile phones, PDAs etc.) is not connected when creating virtual ports in Router, the ports can overlap and will not work properly when you connect such device.",
+      "page": 13
+    },
+    {
+      "type": "note",
+      "tone": "warning",
+      "label": "WARNING",
+      "text": "Before you begin to create virtual ports, attach all external devices you are using with computer and allow them to connected to the system. Restart Router and then create virtual ports.",
+      "page": 13
+    },
+    {
+      "type": "p",
+      "text": "Virtual ports are created and deleted from the Virtual Port menu.",
+      "page": 13
+    },
+    {
+      "type": "figure",
+      "src": "figures/p13-1.png",
+      "alt": "Create Virtual Serial Ports window with a list of COM ports to select.",
+      "page": 13
+    },
+    {
+      "type": "figure",
+      "src": "figures/p13-2.png",
+      "alt": "Router Virtual Port menu.",
+      "page": 13
+    },
+    {
+      "type": "p",
+      "text": "**Create** - Creates virtual COM ports. It is possible to select more than one port at a time by holding the Ctrl key on keyboard and clicking on COM port numbers. Creating virtual ports may take a long time (several tens of seconds), be patient.",
+      "page": 13
+    },
+    {
+      "type": "p",
+      "text": "**Delete** - Deletes any single virtual port.",
+      "page": 13
+    },
+    {
+      "type": "p",
+      "text": "**Delete All** - Deletes all previously created virtual ports.",
+      "page": 13
+    },
+    {
+      "type": "p",
+      "text": "Do not delete a virtual port until all applications using that port have been closed.",
+      "page": 13
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "TIP",
+      "text": "It is possible to select multiple ports at one time by holding the Control key on keyboard and clicking on the COM port numbers.",
+      "page": 13
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "TIP",
+      "text": "If you have removed another device which used virtual ports and Router does not offer the released port number, you will need to reset the virtual port bus. You can do this by deleting all virtual ports in Router at once. Select \"Virtual Port | Delete All\" then create the ports again. Any missing COM port numbers should appear.",
+      "page": 13
+    }
+  ]
+}

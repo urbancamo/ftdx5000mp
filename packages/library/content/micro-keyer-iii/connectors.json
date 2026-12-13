@@ -1,0 +1,389 @@
+{
+  "id": "micro-keyer-iii/connectors",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-iii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-iii/connectors",
+    "title": "micro KEYER III Manual — Appendix A: Connectors",
+    "container": {
+      "title": "micro KEYER III Manual (Version 1.2)",
+      "url": "/library/micro-keyer-iii"
+    }
+  },
+  "path": [
+    "Appendices"
+  ],
+  "pages": [
+    67,
+    68
+  ],
+  "reviewed": false,
+  "figures": {},
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "appendix-a-connectors",
+      "text": "APPENDIX A – CONNECTORS",
+      "page": 67
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "radio-db37",
+      "text": "RADIO – DB37",
+      "page": 67
+    },
+    {
+      "type": "table",
+      "header": [
+        "Pin #",
+        "Label",
+        "Description"
+      ],
+      "rows": [
+        [
+          "1",
+          "POWER",
+          "Auxiliary 12V power input"
+        ],
+        [
+          "20",
+          "RS232 RTS",
+          "RS232 radio port RTS output"
+        ],
+        [
+          "2",
+          "RS232 CTS",
+          "RS232 radio port CTS input"
+        ],
+        [
+          "21",
+          "IF-FIF",
+          "iface matrix - used for configuring desired levels for radio control interface"
+        ],
+        [
+          "3",
+          "IF IN",
+          "iface matrix - used for configuring desired levels for radio control interface"
+        ],
+        [
+          "22",
+          "FIF IN",
+          "iface matrix - used for configuring desired levels for radio control interface"
+        ],
+        [
+          "4",
+          "RS-TTL OUT",
+          "iface matrix - used for configuring desired levels for radio control interface"
+        ],
+        [
+          "23",
+          "FILTER OUT",
+          "iface matrix - used for configuring desired levels for radio control interface"
+        ],
+        [
+          "5",
+          "CI-V IN",
+          "iface matrix - used for configuring desired levels for radio control interface"
+        ],
+        [
+          "24",
+          "RS232 IN",
+          "iface matrix - used for configuring desired levels for radio control interface"
+        ],
+        [
+          "6",
+          "CI-V OUT",
+          "CI-V bus output \"open collector\""
+        ],
+        [
+          "25",
+          "RS232 OUT",
+          "RS232 TXD output"
+        ],
+        [
+          "7",
+          "FIF OUT",
+          "FIF-232 TXD output \"TTL\""
+        ],
+        [
+          "26",
+          "IF OUT",
+          "IF-232 TXD output \"TTL\""
+        ],
+        [
+          "8",
+          "FILTER IN",
+          "RXD input for all interfaces"
+        ],
+        [
+          "27",
+          "PTT1",
+          "PTT1 output \"open collector\" generally used as all mode front panel MIC PTT"
+        ],
+        [
+          "9",
+          "PTT2",
+          "PTT2 output \"open collector\" generally used as rear panel digital modes PTT"
+        ],
+        [
+          "28",
+          "CW OUT",
+          "CW output \"open collector\""
+        ],
+        [
+          "10",
+          "PULL UP",
+          "+5V through a 10K resistor"
+        ],
+        [
+          "29",
+          "FSK OUT",
+          "FSK output \"open collector\""
+        ],
+        [
+          "11",
+          "FSW IN",
+          "Hand Mic PTT input"
+        ],
+        [
+          "30",
+          "MIC #1",
+          "RJ45 Microphone jack pin #1"
+        ],
+        [
+          "12",
+          "MIC #2",
+          "RJ45 Microphone jack pin #2"
+        ],
+        [
+          "31",
+          "MIC #3",
+          "RJ45 Microphone jack pin #3"
+        ],
+        [
+          "13",
+          "MIC #4",
+          "RJ45 Microphone jack pin #4"
+        ],
+        [
+          "32",
+          "MIC #5",
+          "RJ45 Microphone jack pin #5"
+        ],
+        [
+          "14",
+          "MIC #6",
+          "RJ45 Microphone jack pin #6"
+        ],
+        [
+          "33",
+          "MIC #7",
+          "RJ45 Microphone jack pin #7"
+        ],
+        [
+          "15",
+          "MIC #8",
+          "RJ45 Microphone jack pin #8"
+        ],
+        [
+          "34",
+          "MIC GND",
+          "Microphone ground"
+        ],
+        [
+          "16",
+          "MIC",
+          "Microphone signal"
+        ],
+        [
+          "35",
+          "RADIO MIC IN GND",
+          "Radio MIC ground"
+        ],
+        [
+          "17",
+          "RADIO MIC IN",
+          "Radio MIC signal"
+        ],
+        [
+          "36",
+          "RADIO AF IN GND",
+          "Radio AUDIO input ground"
+        ],
+        [
+          "18",
+          "RADIO AF IN",
+          "Radio AUDIO input signal"
+        ],
+        [
+          "37",
+          "RADIO AF OUT GND",
+          "Radio AUDIO output ground"
+        ],
+        [
+          "19",
+          "RADIO AF OUT",
+          "Radio AUDIO output signal"
+        ],
+        [
+          "SHELL",
+          "GND",
+          "Radio and power GND"
+        ]
+      ],
+      "page": 67
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "ilink-minidin-6",
+      "text": "iLINK – miniDIN 6",
+      "page": 68
+    },
+    {
+      "type": "table",
+      "header": [
+        "Pin #",
+        "Label",
+        "Description"
+      ],
+      "rows": [
+        [
+          "1",
+          "DATA",
+          "I2C Data (TTL)"
+        ],
+        [
+          "2",
+          "RX EXT",
+          "Serial Data In (TTL)"
+        ],
+        [
+          "3",
+          "GND",
+          "Connected to system ground and case"
+        ],
+        [
+          "4",
+          "+5 V",
+          "+5V output, max.100mA."
+        ],
+        [
+          "5",
+          "CLOCK",
+          "I2C Clock (TTL)"
+        ],
+        [
+          "6",
+          "TX EXT",
+          "Serial Data Out (TTL)"
+        ],
+        [
+          "SHELL",
+          "GND",
+          "Connected to system ground and case"
+        ]
+      ],
+      "page": 68
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "ps-2-minidin-6",
+      "text": "PS/2 – miniDIN 6",
+      "page": 68
+    },
+    {
+      "type": "table",
+      "header": [
+        "Pin #",
+        "Label",
+        "Description"
+      ],
+      "rows": [
+        [
+          "1",
+          "PS/2 DATA",
+          "TTL PS/2 DATA"
+        ],
+        [
+          "2",
+          "RESPAD",
+          "Input for resistive keypad (FH-2), max.+5V/1mA"
+        ],
+        [
+          "3",
+          "GND",
+          "Connected to the system ground and case."
+        ],
+        [
+          "4",
+          "+5 V",
+          "+5V output, max.100mA."
+        ],
+        [
+          "5",
+          "PS/2 Clock",
+          "TTL PS/2 CLOCK"
+        ],
+        [
+          "6",
+          "n/c",
+          "Not connected"
+        ],
+        [
+          "SHELL",
+          "GND",
+          "Connected to system ground and case"
+        ]
+      ],
+      "page": 68
+    }
+  ],
+  "accepted": [
+    "invented:1",
+    "invented:2",
+    "invented:3",
+    "invented:4",
+    "invented:5",
+    "invented:6",
+    "invented:7",
+    "invented:8",
+    "invented:9",
+    "invented:10",
+    "invented:11",
+    "invented:12",
+    "invented:13",
+    "invented:14",
+    "invented:15",
+    "invented:16",
+    "invented:17",
+    "invented:18",
+    "invented:19",
+    "invented:20",
+    "invented:21",
+    "invented:22",
+    "invented:23",
+    "invented:24",
+    "invented:25",
+    "invented:26",
+    "invented:27",
+    "invented:28",
+    "invented:29",
+    "invented:30",
+    "invented:31",
+    "invented:32",
+    "invented:33",
+    "invented:34",
+    "invented:35",
+    "invented:36",
+    "invented:37"
+  ]
+}

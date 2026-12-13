@@ -1,0 +1,117 @@
+{
+  "id": "micro-keyer-iii/help-and-system",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-iii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-iii/help-and-system",
+    "title": "micro KEYER III Manual — Help Menu and System Considerations",
+    "container": {
+      "title": "micro KEYER III Manual (Version 1.2)",
+      "url": "/library/micro-keyer-iii"
+    }
+  },
+  "path": [],
+  "pages": [
+    63
+  ],
+  "reviewed": false,
+  "figures": {},
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "help-menu",
+      "text": "HELP MENU",
+      "page": 63
+    },
+    {
+      "type": "p",
+      "text": "**Manuals:** Link to microHAM manuals located on your system.",
+      "page": 63
+    },
+    {
+      "type": "p",
+      "text": "**Setup Guides:** Link to software configuration guides for many common applications.",
+      "page": 63
+    },
+    {
+      "type": "p",
+      "text": "**Cable Schematics:** Link to cable diagrams.",
+      "page": 63
+    },
+    {
+      "type": "p",
+      "text": "**Download Documents:** Downloads microHAM documentation including updated manuals and setup guides. You may specify the products for which you want documentation.",
+      "page": 63
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Requires an Internet connection.",
+      "page": 63
+    },
+    {
+      "type": "p",
+      "text": "**microHAM Home Page:** Link to www.microHAM.com",
+      "page": 63
+    },
+    {
+      "type": "p",
+      "text": "**microHAM Downloads Page:** Link to https://www.microham.com/contents/en-us/d29_downloads.html",
+      "page": 63
+    },
+    {
+      "type": "p",
+      "text": "**Show Tooltips:** When checked, small, single line help is displayed below the mouse cursor.",
+      "page": 63
+    },
+    {
+      "type": "p",
+      "text": "**Update Router:** Download and install the most recent version of Router.",
+      "page": 63
+    },
+    {
+      "type": "p",
+      "text": "**About:** Shows the Router's internal version number and drivers version.",
+      "page": 63
+    },
+    {
+      "type": "p",
+      "text": "**Change logs:** Shows the Router and firmware changes.",
+      "page": 63
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "14-system-considerations",
+      "text": "14 - SYSTEM CONSIDERATIONS",
+      "page": 63
+    },
+    {
+      "type": "p",
+      "text": "**micro KEYER III** can be used with a wide variety of software. The capabilities of those packages will have large influence on the level of computing power needed to utilize micro KEYER III.",
+      "page": 63
+    },
+    {
+      "type": "p",
+      "text": "When used with Windows based contest logging applications like N1MM Logger Plus, Win-Test, DXLog.net and WriteLog or Windows based general logging applications like DXLab Suite, DX4Win, Logger 32 and others, the microHAM control and interface application “microHAM Router” must run with the application. Since both the logging program and microHAM Router are real-time applications, system performance will be dependent on both CPU speed and the amount of available RAM.",
+      "page": 63
+    },
+    {
+      "type": "p",
+      "text": "While microHAM Router may run on slower computers, the minimum tested system is a 1.1 GHz dual core processor, Windows 7, 2 GB RAM, and USB 2 port. Whether Router can run as designed on slower machines with less memory and leave enough resources for application programs has not been determined.",
+      "page": 63
+    },
+    {
+      "type": "p",
+      "text": "In order to provide sufficient performance for simultaneous operation of microHAM Router, a logging application, Internet connectivity and other accessory programs, the recommended system is a 2 GHz or faster multi-core CPU with Windows 7 or later, 4 GB RAM, root USB 2.0 port, and a transceiver with supported control protocol and logger, control, or digital mode software.",
+      "page": 63
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "micro-keyer-iii/package-warranty",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-iii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-iii/package-warranty",
+    "title": "micro KEYER III Manual — Package Contents and Warranty",
+    "container": {
+      "title": "micro KEYER III Manual (Version 1.2)",
+      "url": "/library/micro-keyer-iii"
+    }
+  },
+  "path": [],
+  "pages": [
+    65
+  ],
+  "reviewed": false,
+  "figures": {},
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "16-package-contents",
+      "text": "16 - PACKAGE CONTENTS",
+      "page": 65
+    },
+    {
+      "type": "p",
+      "text": "The product includes micro KEYER III, USB cable, 3.5 mm audio cable (sub-receiver audio), RCA to RCA cable (PTT IN), coaxial 2.1mm/5.5mm power plug, and RJ-45 – Foster 8 microphone adapter.",
+      "page": 65
+    },
+    {
+      "type": "p",
+      "text": "If the shipment is incomplete, please contact your supplier or us at the following address:",
+      "page": 65
+    },
+    {
+      "type": "p",
+      "text": "E-mail: support@microham.com fax : +421 2 4594 5100\nby Post: **microHAM s.r.o.**\n**Nadrazna 36**\n**90028 Ivanka pri Dunaji**\n**SLOVAKIA**",
+      "page": 65
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "17-warranty",
+      "text": "17 - WARRANTY",
+      "page": 65
+    },
+    {
+      "type": "p",
+      "text": "microHAM warrants this product for two (2) years. The product must not be modified in any way or the warranty is voided. Cables are warranted against defects in materials and workmanship for a period of 60 days.",
+      "page": 65
+    },
+    {
+      "type": "p",
+      "text": "**What is covered:** During the warranty, microHAM, s.r.o., will repair or replace defective product at their sole discretion. You must send the unit postpaid with a copy of the original invoice to the distributor from whom you purchased the product. microHAM will pay return shipping.",
+      "page": 65
+    },
+    {
+      "type": "p",
+      "text": "**What is not covered:** This Limited Warranty does not cover (1) correction of installation or software errors in the user's computer(s), (2) damage caused by misuse, negligence, user modifications or failure to follow the user manual, (3) connection to improper or excessive voltage or voltage surges, (4) the incorrect installation of any cables connected to the device by the user or (5) weather related storm, lightning or electrostatic discharge damage.",
+      "page": 65
+    },
+    {
+      "type": "p",
+      "text": "**microHAM USB Device Router** (the software) is provided “as is” without guarantee of compatibility with any specific operating system, computer, peripheral or accessory.",
+      "page": 65
+    },
+    {
+      "type": "p",
+      "text": "microHAM assumes no liability or responsibility for damage to other devices or injuries to persons as a consequence of using our products.",
+      "page": 65
+    },
+    {
+      "type": "p",
+      "text": "If the terms of the above warranty are not acceptable, return the unit, all associated documents and accessories in the original unopened package, prepaid, to microHAM or to your supplier for refund less shipping and a restocking fee.",
+      "page": 65
+    }
+  ]
+}

@@ -1,0 +1,493 @@
+{
+  "id": "micro-keyer-iii/windows",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-iii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-iii/windows",
+    "title": "micro KEYER III Manual — Windows Installation",
+    "container": {
+      "title": "micro KEYER III Manual (Version 1.2)",
+      "url": "/library/micro-keyer-iii"
+    }
+  },
+  "path": [
+    "Software Installation"
+  ],
+  "pages": [
+    24,
+    25,
+    26,
+    27
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p24-1.png": {
+      "page": 24,
+      "box": [
+        291,
+        196,
+        553,
+        399
+      ]
+    },
+    "figures/p24-2.png": {
+      "page": 24,
+      "box": [
+        43,
+        411,
+        259,
+        498
+      ]
+    },
+    "figures/p24-3.png": {
+      "page": 24,
+      "box": [
+        291,
+        465,
+        553,
+        669
+      ]
+    },
+    "figures/p24-4.png": {
+      "page": 24,
+      "box": [
+        44,
+        598,
+        139,
+        692
+      ]
+    },
+    "figures/p25-1.png": {
+      "page": 25,
+      "box": [
+        42,
+        147,
+        222,
+        351
+      ]
+    },
+    "figures/p25-2.png": {
+      "page": 25,
+      "box": [
+        389,
+        302,
+        554,
+        489
+      ]
+    },
+    "figures/p25-3.png": {
+      "page": 25,
+      "box": [
+        43,
+        524,
+        209,
+        711
+      ]
+    },
+    "figures/p25-4.png": {
+      "page": 25,
+      "box": [
+        217,
+        524,
+        382,
+        711
+      ]
+    },
+    "figures/p25-5.png": {
+      "page": 25,
+      "box": [
+        389,
+        524,
+        554,
+        712
+      ]
+    },
+    "figures/p26-1.png": {
+      "page": 26,
+      "box": [
+        43,
+        131,
+        223,
+        335
+      ]
+    },
+    "figures/p26-2.png": {
+      "page": 26,
+      "box": [
+        43,
+        343,
+        208,
+        530
+      ]
+    },
+    "figures/p26-3.png": {
+      "page": 26,
+      "box": [
+        217,
+        343,
+        382,
+        530
+      ]
+    },
+    "figures/p26-4.png": {
+      "page": 26,
+      "box": [
+        389,
+        343,
+        554,
+        530
+      ]
+    },
+    "figures/p27-1.png": {
+      "page": 27,
+      "box": [
+        45,
+        58,
+        209,
+        246
+      ]
+    },
+    "figures/p27-2.png": {
+      "page": 27,
+      "box": [
+        218,
+        59,
+        383,
+        247
+      ]
+    },
+    "figures/p27-3.png": {
+      "page": 27,
+      "box": [
+        387,
+        59,
+        553,
+        247
+      ]
+    },
+    "figures/p27-4.png": {
+      "page": 27,
+      "box": [
+        122,
+        284,
+        302,
+        489
+      ]
+    },
+    "figures/p27-5.png": {
+      "page": 27,
+      "box": [
+        309,
+        284,
+        489,
+        489
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "9-windows-installation",
+      "text": "9 - Windows INSTALLATION",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "Operating MKIII on Windows computer requires installation and running USB Device Router (Router). Router is providing Virtual Serial Ports (VSP) based interface for logging or control programs running on computer, and advanced software setup tool for MKIII.",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "To install Router, download the most recent installation package from the web site: https://www.microham.com/contents/en-us/d29_downloads.html or go to www.microham.com and locate USB Device Router installation package at Downloads page.",
+      "page": 24
+    },
+    {
+      "type": "figure",
+      "src": "figures/p24-1.png",
+      "alt": "Router setup window: Select Destination Location.",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "**Right click** on \"urouter_release_xx_xx.exe\" (xx_xx is version) and choose **“Run as administrator”** to start the installation.",
+      "page": 24
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "IMPORTANT",
+      "text": "Failing to run installation package “as administrator” may lead to improperly installed Router with no access rights to registry.",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "The Windows setup utility will start and ask into which folder Router and its supporting files should be installed.",
+      "page": 24
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Unless you have a very strong reason to install Router elsewhere, please accept the default location.",
+      "page": 24
+    },
+    {
+      "type": "figure",
+      "src": "figures/p24-2.png",
+      "alt": "Setup message asking to unplug USB cables from microHAM devices and other FTDI based USB devices.",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "When the Router installation is completed, click \"Finish\" to launch Router for the first time. Plug in the USB cable.",
+      "page": 24
+    },
+    {
+      "type": "figure",
+      "src": "figures/p24-3.png",
+      "alt": "Router setup window: Completing the microHAM USB Device Router Setup Wizard.",
+      "page": 24
+    },
+    {
+      "type": "note",
+      "tone": "warning",
+      "label": "WARNING",
+      "text": "If you are installing MKIII on",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "Windows XP computer, do not plug USB cable to the computer now. Push both arrow buttons on MKIII front panel at once to enter hardware SETUP. Push left or keep pushing right arrow button until you see SETUP 5.1 screen. Then turn RX",
+      "page": 24
+    },
+    {
+      "type": "figure",
+      "src": "figures/p24-4.png",
+      "alt": "OLED screen SETUP 5.1 USB MODE, COMPATIBLE with WinXP, CONFIRM.",
+      "page": 24
+    },
+    {
+      "type": "p",
+      "text": "MAIN knob to see “COMPATIBLE with WinXP” mode shown on screen and CONFIRM selection by pushing the knob. Since USB cable was not plugged in yet, you don't need to restart computer as instructed. Push both arrow buttons at once to exit setup and plug the USB cable into the computer now.",
+      "page": 24
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "windows-usb-audio-setup",
+      "text": "Windows USB Audio Setup",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "By default, Windows automatically sets any new audio device as the system default device for Sound Playback, Sound Recording and Communication. This is undesirable as all Windows generated sounds, browser and movie player audio would be played through micro KEYER III and onto the air!",
+      "page": 25
+    },
+    {
+      "type": "figure",
+      "src": "figures/p25-1.png",
+      "alt": "Windows Sound panel, Playback tab, with the Line MKIII device.",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "To return system sounds back where belongs, open \"Sound“ in the Control Panel or right click on the Speaker icon on the Taskbar and select “Sound Settings.“ Reset the Default device for Sound Playback and Communication to Speakers of your computer's primary sound device.",
+      "page": 25
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "If your computer's primary sound device is shown as “Not available” or “Not plugged in”, insert a dummy plug to appropriate jack on computer. This makes it available for above settings.",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "Select “Line, MKIII” device and click Configure or double click on it and set proper settings on other tabs.",
+      "page": 25
+    },
+    {
+      "type": "figure",
+      "src": "figures/p25-2.png",
+      "alt": "Windows Line Properties, General tab.",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "On **General** tab you can change name of the MKIII Line output device. Although it isn't necessary, we recommend to change it to more recognizable name. It will help a lot if you are going to use more than one MKIII on the same computer.",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "On **Levels** tab check if output is not muted. Slider position is intentionally **ignored** in MKIII firmware, its position **does not** change output level.",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "On **Advanced** tab check if output is set to 48000 Hz sampling rate.",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "On **Spatial sound** tab set all features to off.",
+      "page": 25
+    },
+    {
+      "type": "figure",
+      "src": "figures/p25-3.png",
+      "alt": "Windows Line Properties, Levels tab.",
+      "page": 25
+    },
+    {
+      "type": "figure",
+      "src": "figures/p25-4.png",
+      "alt": "Windows Line Properties, Advanced tab.",
+      "page": 25
+    },
+    {
+      "type": "figure",
+      "src": "figures/p25-5.png",
+      "alt": "Windows Line Properties, Spatial sound tab.",
+      "page": 25
+    },
+    {
+      "type": "p",
+      "text": "Now select “Recording” tab. Reset Default Device and Default Communications Device to a microphone input on the internal (primary) sound card in your computer. This sets your internal or external microphone attached to the computer default audio source for computer related communication programs like Skype or TeamViewer. Use “trick” described for Playback settings if device is “Not available” or “Not plugged in”.",
+      "page": 26
+    },
+    {
+      "type": "figure",
+      "src": "figures/p26-1.png",
+      "alt": "Windows Sound panel, Recording tab, with the Microphone MKIII and Line MKIII devices.",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "Select “Microphone, MKIII” device and click Configure or double click on it and proper settings on other tabs.",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "On **General** tab you can again change name of the Microphone input device as before.",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "On **Listen** tab do nothing.",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "On **Levels** tab check if input is not muted. Slider position is intentionally **ignored** in MKIII firmware, its position **does not** change microphone level.",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "On **Advanced** tab check if input is set to 1ch 16bit 48000 Hz sampling rate.",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "Click OK.",
+      "page": 26
+    },
+    {
+      "type": "figure",
+      "src": "figures/p26-2.png",
+      "alt": "Windows Microphone Properties, Listen tab.",
+      "page": 26
+    },
+    {
+      "type": "figure",
+      "src": "figures/p26-3.png",
+      "alt": "Windows Microphone Properties, Levels tab.",
+      "page": 26
+    },
+    {
+      "type": "figure",
+      "src": "figures/p26-4.png",
+      "alt": "Windows Microphone Properties, Advanced tab.",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "Select “Line, MKIII” device and click Configure or double click on it and proper settings on other tabs.",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "On **General** tab once again is possible to change name of the Line input device.",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "On **Listen** tab do nothing.",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "On **Levels** tab check if input is not muted. Slider position is intentionally **ignored** in MKIII firmware, its position **does not** change Line (receive) level.",
+      "page": 26
+    },
+    {
+      "type": "p",
+      "text": "**Advanced** tab is used to set base sampling rate from which is sampling rate derived to all application running on computer. If you have transceiver with two receivers connected to MKIII, select 2ch 24bit, 48000Hz. If you have capable computer, you can set 96000Hz sampling but make sure the MKIII is plugged directly to the computer's USB jack, because on external HUB you may not have enough bandwidth.",
+      "page": 26
+    },
+    {
+      "type": "figure",
+      "src": "figures/p27-1.png",
+      "alt": "Windows Line Properties, Listen tab.",
+      "page": 27
+    },
+    {
+      "type": "figure",
+      "src": "figures/p27-2.png",
+      "alt": "Windows Line Properties, Levels tab.",
+      "page": 27
+    },
+    {
+      "type": "figure",
+      "src": "figures/p27-3.png",
+      "alt": "Windows Line Properties, Advanced tab.",
+      "page": 27
+    },
+    {
+      "type": "p",
+      "text": "When you finish, you should end up with somewhat similarly looking Playback and Recording panes.",
+      "page": 27
+    },
+    {
+      "type": "figure",
+      "src": "figures/p27-4.png",
+      "alt": "Windows Sound panel, Playback tab, after setup.",
+      "page": 27
+    },
+    {
+      "type": "figure",
+      "src": "figures/p27-5.png",
+      "alt": "Windows Sound panel, Recording tab, after setup.",
+      "page": 27
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "WARNING1",
+      "text": "When you have Recording tab opened, Windows open all available sound cards at selected sampling and bit depth in order to show signal on small VU-meters. Active audio data flow to computer is also indicated by activating RX and R-MIC indicators on MKIII's OLED display. Please remember this Windows behavior as it may lead to false troubleshooting conclusions if this window is opened together with digital modes programs. Open it only when it is necessary.",
+      "page": 27
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "WARNING2",
+      "text": "If you are installing MKIII on Windows 10 computer, since OS update 1803, privacy restrictions may require user to enable input on audio devices. Setting is not worded much intuitive but means that you are allowing non Windows applications to use audio from input of all audio devices. If this setting is not enabled, no application other than from Microsoft will be able to process incoming audio. You must enable it in order to operate digital modes or use DVK. Go to Settings | Privacy | Microphone and set it ON.",
+      "page": 27
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "id": "micro-keyer-iii/cables",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-iii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-iii/cables",
+    "title": "micro KEYER III Manual — Cables Connection and OLED Screen",
+    "container": {
+      "title": "micro KEYER III Manual (Version 1.2)",
+      "url": "/library/micro-keyer-iii"
+    }
+  },
+  "path": [
+    "Installation"
+  ],
+  "pages": [
+    9,
+    10,
+    11,
+    12
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p9-1.png": {
+      "page": 9,
+      "box": [
+        449,
+        260,
+        553,
+        405
+      ]
+    },
+    "figures/p9-2.png": {
+      "page": 9,
+      "box": [
+        439,
+        418,
+        553,
+        523
+      ]
+    },
+    "figures/p10-1.png": {
+      "page": 10,
+      "box": [
+        47,
+        155,
+        581,
+        615
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "4-hardware-installation-part-i",
+      "text": "4 - HARDWARE INSTALLATION … part I",
+      "page": 9
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "cables-connection",
+      "text": "Cables Connection",
+      "page": 9
+    },
+    {
+      "type": "p",
+      "text": "Installation of MKIII consists of hardware and software part. First, it is necessary to setup hardware part.",
+      "page": 9
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Turn off the radio and make the rear panel of micro KEYER III accessible.",
+        "Plug the DB37M of the radio cable set into the RADIO connector on the rear panel of the MK III. Connect ALL connectors from the cable set to the matching jacks of your transceiver.",
+        "If your transceiver has dual receivers (FT-1000D, 1000MPxx, 2000, 5000, 9000, Orion, IC-7800, 7851, K3, K3S, TS-950, 990 etc.) connect the fixed level audio output from the second receiver to the SUB RX jack using the supplied patch cable. Sub receiver output is always located on 1/8” female pigtail outgoing from main receiver plug."
+      ],
+      "page": 9
+    },
+    {
+      "type": "figure",
+      "src": "figures/p9-1.png",
+      "alt": "Photo of the DB37 Power jumper on the micro KEYER III circuit board.",
+      "page": 9
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Connect the station microphone to the RJ45 MIC jack. If your microphone has a Foster (round) connector, use the supplied adapter. Do not reverse spiral cable on Yaesu desk microphones, always use it as designed for your type of transceiver and use supplied RJ45-Foster 8 adapter if necessary!",
+        "Connect your paddles to the PADDLE jack.",
+        "If you use a foot switch, connect the foot switch to the FOOTSW jack.",
+        "Connect your transceiver PTT output (TX GND, SEND, LINEAR etc …) to the PTT IN jack using the supplied RCA to RCA cable."
+      ],
+      "page": 9,
+      "start": 4
+    },
+    {
+      "type": "figure",
+      "src": "figures/p9-2.png",
+      "alt": "Photo of the ICVOX jumper on the micro KEYER III circuit board.",
+      "page": 9
+    },
+    {
+      "type": "p",
+      "text": "**Optional:** For Icom transceivers, open MK III and install the ICVOX jumper located behind the PTT IN jack to close both pins. Jumper replaces above connection. Applicable **ONLY** for Icom transceivers! Default factory setting is open jumper (as shown on photo).",
+      "page": 9
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Connect a 13,8 to 16V DC supply to the DC 13.8V jack. **Be sure to observe the proper polarity!**"
+      ],
+      "page": 9,
+      "start": 8
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "IMPORTANT",
+      "text": "DO NOT use the same power supply as the transceiver.",
+      "page": 9
+    },
+    {
+      "type": "p",
+      "text": "**Optional:** If your transceiver's accessory port is capable of supplying +13.8V at 800 mA in peaks, you may install the **DB37** Power jumper located in the right rear corner just in front of the +13.8V DC jack to short middle and right pins. MKIII gets power by DB37 cable leads, DC 13.8V jack is not used. Default **MAIN** position shorting middle and left pins sets DC 13.8V jack as power input (as shown on photo).",
+      "page": 9
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Most Icom radios are capable providing 13.8V at 1000 mA on its ACC jack. Most other brand radios do not. DO NOT move jumper to use DB37 Power input with Yaesu transceiver which has fused 200mA output current limit (replacing fuse isn't fun) or if the Accessory power is less than 13.8 Volts when transmitting (e.g., Elecraft K3).",
+      "page": 9
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Locate but **DO NOT** connect the USB cable to the MK III at this time**.**",
+        "Turn MKIII ON by flipping rear panel power switch or by turning on transceiver."
+      ],
+      "page": 9,
+      "start": 9
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "oled-screen-description",
+      "text": "OLED Screen Description",
+      "page": 10
+    },
+    {
+      "type": "p",
+      "text": "OLED display of MKIII provides real time information about levels and state of the internal audio. Real time screens can be changed by ← → buttons next to display. Additional screens are providing tuning indicator for RTTY, while top status area remains on its position.",
+      "page": 10
+    },
+    {
+      "type": "figure",
+      "src": "figures/p10-1.png",
+      "alt": "The OLED screen with its parts labelled: 1. Receive audio source, LINE or S/PDIF; 2. Receive audio sampling rate; 3. Receive audio signal level, TOP = MAIN RX, BOTT = SUB RX; 4. Receive audio gain knob position, TOP = MAIN RX, BOTT = SUB RX; 5. Microphone level to computer; 6. Microphone input recording indicator; 7. Active RX audio data indicator; 8. Active TX audio data indicator; 9. Transmit audio signal path; 10. Computer generated transmit audio level to radio; 11. Transmit Audio level to radio; 12. Transmit audio gain knob position; 13. Microphone input level; 14. Main RX input level; 15. Main RX gain knob position; 16. Sub RX Input level; 17. Sub RX gain knob position.",
+      "page": 10
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**Receive audio source indicator.**\nIf receive audio is taken from analog line output of connected transceiver display shows LINE. If audio is taken from optical output of transceiver display shows S/PDIF. Switching between LINE and S/PDIF is automatic, based on presence of optical data stream. If optical data are not present or not in required format, MKIII input receives audio from LINE input.",
+        "**Receive audio sampling rate.**\nShows sampling rate chosen on host computer for line input of MKIII sound card. Format is “bit depth” / “sample rate”. For example 24/96 means 24bit audio data sampled at 96000Hz."
+      ],
+      "page": 10
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "IMPORTANT",
+      "text": "If you are using S/PDIF optical input and shown number is in red color instead white, it means that chosen sampling rate or bit depth on computer is not supported by",
+      "page": 10
+    },
+    {
+      "type": "p",
+      "text": "transceiver. Please refer to your transceiver manual to check available sampling rates or change sampling on computer until display shows white numbers.",
+      "page": 11
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**Receive audio signal level.**\nTwo stacked real time VU-meters show receive signal level going to stereo line input of internal sound card, and from there to the attached computer as stereo signal on line input channel. Top meter shows main receiver signal level (left audio channel), bottom shows sub receiver signal level (right audio channel). This input is generally used as signal source for digital modes programs or as a source for contest audio recording."
+      ],
+      "page": 11,
+      "start": 3
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "These meters don't move until computer is taking audio from line input of the MKIII's built-in sound card. If you don't see them moving, computer is not receiving audio data.",
+      "page": 11
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**Receive audio gain knob position.**\nTwo stacked indicators shows position of digital gain knob. Strip is shown in white color when gain is set to 0dB. Changes color to magenta when gain is positive, or to cyan when gain is set to negative value (attenuation). Top indicator shows gain position for main receiver, bottom for sub receiver.",
+        "**Microphone level to computer.**\nReal time VU-meter indicates microphone signal level going to microphone input of internal sound card, and from there to the attached computer as signal on microphone input channel. This input is generally used as signal source for DVK messages.",
+        "**Microphone input recording indicator.**\nShows R-MIC label in green color when computer is taking audio (recording) from microphone input channel of internal MKIII sound card. Recorded audio contains only signal from microphone attached to the MKIII, either MAIN MIC or EXT MIC jack.",
+        "**Active RX audio data indicator.**\nRX label goes green when attached computer is taking audio from line input of the MKIII's internal sound card. When audio data are not taken, indicator is grey."
+      ],
+      "page": 11,
+      "start": 4
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "This indicator well serves as first hand troubleshooting help because it must go green when digital modes program or contest audio recorder is started and principally indicates that this program has correct audio input device selected.",
+      "page": 11
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**Active TX audio data indicator.**\nTX label goes red when attached computer is sending audio to line output of the MKIII's internal sound card. When audio is not sent, indicator is grey.\nIndicator well serves as first hand troubleshooting help because it must go red when TX on digital modes program or DVK is initiated.",
+        "**Transmit audio signal path.**\nLabel shows active audio switching path inside the MKIII. It contains two parts, source and destination separated by → arrow.\nMM → M, signal from MAIN MIC goes to MICROPHONE jack on transceiver EM → M, signal from EXT MIC goes to MICROPHONE jack on transceiver PC → M, signal from the computer goes to MICROPHONE jack on transceiver PC → L, signal from the computer goes to LINE input on transceiver\nTT → M, internal test tone of the MKIII goes to MICROPHONE input on transceiver TT → L, internal test tone of the MKIII goes to LINE input on transceiver",
+        "**Computer generated transmit audio level to radio.**\nReal time VU-meter indicates audio signal level generated by computer, delivered either to the microphone or the line input on the attached transceiver, according to active signal path"
+      ],
+      "page": 11,
+      "start": 8
+    },
+    {
+      "type": "p",
+      "text": "described above.",
+      "page": 12
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**Transmit audio level to radio.**\nReal time VU-meter indicates audio signal level delivered either to microphone or line input on the attached transceiver. This VU-meter indicates level of any audio signal sent to radio, including signal from microphone, not only computer generated audio as above.",
+        "**Transmit audio gain knob position.**\nBar indicates position of front panel TX gain knob. Knob adjusts modulation audio level of any audio signal going to the attached transceiver and its relative-to-preset level position. Level of gain or attenuation is also shown as positive or negative number in dB and changes color to magenta (gain), white (zero gain) or cyan (attenuation).",
+        "**Microphone input level.**\nReal time VU-meter indicates active microphone signal level. Microphone gain can be adjusted in menu.",
+        "**Main RX input level.**\nReal time VU-meter indicates input level of the signal coming from main receiver. Level indicator is similar to the status bar VU-meter (3), but shows signal all the time, even if computer is not attached.",
+        "**Main RX gain knob position.**\nBar indicates position of front panel main RX MAIN gain knob. Knob adjusts main receiver signal level delivered to the computer providing larger readout as position in the status bar (4). Level of gain or attenuation is also shown as positive or negative number in dB and changes color to magenta (gain), white (zero gain) or cyan (attenuation)."
+      ],
+      "page": 12,
+      "start": 11
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Knob sets digital gain or attenuation of the main RX signal going to computer. It does not changes amplitude of the receive signal coming from the radio, it must be set in transceiver menu.",
+      "page": 12
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**Sub RX input level.**\nSame as (14) but indicates signal coming from sub receiver of the attached transceiver."
+      ],
+      "page": 12,
+      "start": 16
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Sub receiver audio is connected to the MKIII separately by supplied 3.5mm patch cable, connecting SUB RX jack of MKIII to 3.5mm female jack located on pigtail on specific DB37 cable.",
+      "page": 12
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**Sub RX gain knob position.**\nSame as (15), but to adjust sub receiver signal level, you have to push and turn the knob."
+      ],
+      "page": 12,
+      "start": 17
+    }
+  ]
+}

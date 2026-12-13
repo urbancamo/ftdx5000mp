@@ -1,0 +1,67 @@
+{
+  "id": "micro-keyer-iii/usb-audio",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-iii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-iii/usb-audio",
+    "title": "micro KEYER III Manual — Software Installation: USB Audio",
+    "container": {
+      "title": "micro KEYER III Manual (Version 1.2)",
+      "url": "/library/micro-keyer-iii"
+    }
+  },
+  "path": [
+    "Software Installation"
+  ],
+  "pages": [
+    16
+  ],
+  "reviewed": false,
+  "figures": {},
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "6-micro-keyer-iii-software-installation",
+      "text": "6 - micro KEYER III SOFTWARE INSTALLATION",
+      "page": 16
+    },
+    {
+      "type": "p",
+      "text": "Software installation for MKIII contains three parts, installation of the FTDI driver, installation of the MKIII configuration tool (Router) and configuration of the MKIII's internal sound card. FTDI driver installation is required only on macOS computers, on Linux are FTDI devices supported by OS core, on the Windows OS it is installed automatically by provided USB Device Router. Installation and configuration of the control program and USB Audio devices will be described separately for each operating system.",
+      "page": 16
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "understanding-usb-audio-in-the-micro-keyer-iii",
+      "text": "Understanding USB Audio in the micro KEYER III",
+      "page": 16
+    },
+    {
+      "type": "p",
+      "text": "USB Audio device built-in to the micro KEYER III serves for several functional requirements: to send TX audio from the computer to the transceiver, to get transceiver's receive audio to the computer and to record microphone audio to the computer. To accomplish these tasks, MKIII provides three independent audio paths, one downstream and two upstream paths.",
+      "page": 16
+    },
+    {
+      "type": "p",
+      "text": "Downstream (playback) audio path (from the computer to the MKIII) is used as TX audio modulation source for transceiver, either from any audio based digital modes operation program for RTTY, PSK31, FT8, etc. or as an output from Digital Voice Keyer (DVK) for SSB. Downstream path is stereo, but only left channel contains audio modulation data. Right channel audio data can be optionally used as P-FSK (RTTY) or Q-CW (CW) keying source if digital modes program supports this keying methods. Analog output from this downstream (playback) path can be connected either to a microphone jack of the transceiver, desirable for DVK operation in SSB where you want to pass signal thru microphone processing blocks in the transceiver (compressor, TX equalizer, etc …) or to the Line input of the transceiver, as is necessary for digital modes operation where you must bypass all audio processing blocks in order to have undistorted, maximally clean and linear output signal. Most transceivers switch these two inputs automatically according to the selected operating mode, Microphone input for USB, LSB, AM, FM, and Line input for USB-D, LSB-D, PKT, DIG, DATA modes. MKIII monitors transceiver's mode by CAT connection and switches playback audio to the proper input accordingly. In addition to these analog connections between MKIII and transceiver, MKIII is also supplying playback audio in digital S/PDIF format in parallel with analog, using optical Toslink port to S/PDIF enabled transceivers, preserving original audio source quality and bypassing D/A (digital to analog) conversion.",
+      "page": 16
+    },
+    {
+      "type": "p",
+      "text": "On the opposite way from the transceiver to the computer, MKIII features two independent upstream (recording) paths working simultaneously. On computer, these paths are recognized as two separate recording devices. First upstream path is a mono audio path, sourced from the microphone attached to the MKIII and always carries microphone audio. Normally this path is used as an audio input (source) for DVK.\nSecond upstream (recording) path, is a stereo audio path carrying receive audio from MKIII to the computer. When MKIII is connected to the transceiver with two receivers, Main RX audio is provided in the left channel of the upstream, Sub RX audio in the right channel. MKIII uses transceiver's constant level analog Line outputs as an audio source for this upstream path, but can also connect to the digital audio S/PDIF data over optical Toslink connection. Switching between analog and digital (SPDIF) is handled automatically in MKIII and uses same upstream path.\nIn general, this upstream audio path is used as an audio source for all digital modes operation programs and as a source for both RX and TX contest audio recording. Transmit audio replaces Main RX audio during TX.",
+      "page": 16
+    },
+    {
+      "type": "p",
+      "text": "USB audio in micro KEYER III is USB Audio Class compliant device. These devices are native supported by all current operating systems (Windows, macOS, Linux) and are recognized automatically when plugged to the USB jack, thus audio installation process on computer does not require installation of any drivers, just setup (optimization) described in further chapters.",
+      "page": 16
+    }
+  ]
+}

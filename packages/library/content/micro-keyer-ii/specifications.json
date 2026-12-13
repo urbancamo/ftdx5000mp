@@ -1,0 +1,93 @@
+{
+  "id": "micro-keyer-ii/specifications",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-ii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-ii/specifications",
+    "title": "microKEYER II Manual — Hardware Specifications",
+    "container": {
+      "title": "microKEYER II Manual (Version 8.0)",
+      "url": "/library/micro-keyer-ii"
+    }
+  },
+  "path": [],
+  "pages": [
+    48
+  ],
+  "reviewed": false,
+  "figures": {},
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "9-hardware-specifications",
+      "text": "9 - HARDWARE SPECIFICATIONS",
+      "page": 48
+    },
+    {
+      "type": "p",
+      "text": "**USB:** USB 2.0 Full speed, USB 1.1 compatible",
+      "page": 48
+    },
+    {
+      "type": "p",
+      "text": "**Power consumption:**",
+      "page": 48
+    },
+    {
+      "type": "p",
+      "text": "USB – less than 100mA\nPower supply – 400mA at 13.8V (max. 16V)",
+      "page": 48
+    },
+    {
+      "type": "p",
+      "text": "**Radio Port:** RxD, TxD – max. 57,600 Baud, RTS/CTS handshake supported Levels: TTL, inverted TTL, open collector bus, RS232",
+      "page": 48
+    },
+    {
+      "type": "p",
+      "text": "**Aux Port:** TTL – RxD, TxD, no handshake – 9600 baud maximum",
+      "page": 48
+    },
+    {
+      "type": "p",
+      "text": "**CI-V Port:** open collector bus – 9600 baud",
+      "page": 48
+    },
+    {
+      "type": "p",
+      "text": "**CW:** open collector, max 30V/400mA\n**FSK:** open collector, max 30V/400mA\n- supports 5/6/7 bit data, 1/1.5/2 stop bits, up to 300 baud\n**PTT1:** open collector, max 30V/400mA\n**PTT2:** open collector, max 30V/400mA\n**PA PTT:** selectable by internal jumpers open collector, max. 45V @ 0.8A\nrelay contact, max. 48V AC/DC @ 1A\n**LNA PTT:** selectable by internal jumpers open collector, max. 45V @ 0.8A\nrelay contact, max. 48V AC/DC @ 1A\n**Foot Switch:** active when closed to ground, max load: 1 mA at 5V\n**PTT IN:** active when closed to ground, max load: 1 mA at 5V",
+      "page": 48
+    },
+    {
+      "type": "p",
+      "text": "**Monitor:** Mono, 2 Watts @ 4 Ohm speaker",
+      "page": 48
+    },
+    {
+      "type": "p",
+      "text": "**Audio Out:** 600 Ohm, 4V p-p max.\nLeft channel\nAC coupled",
+      "page": 48
+    },
+    {
+      "type": "p",
+      "text": "**Audio In:** 50K Ohm, max 4Vpp dual channel (Stereo)\nAC coupled",
+      "page": 48
+    },
+    {
+      "type": "p",
+      "text": "**Dimensions: W** 2325mm (9.125\") x **H** 44mm (1.73\") x **D** 105mm (4.125\")",
+      "page": 48
+    },
+    {
+      "type": "p",
+      "text": "**Weight:** 1.3 kg (1.875 lbs.)",
+      "page": 48
+    }
+  ]
+}

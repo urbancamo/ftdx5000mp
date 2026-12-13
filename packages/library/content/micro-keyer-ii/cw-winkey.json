@@ -1,0 +1,170 @@
+{
+  "id": "micro-keyer-ii/cw-winkey",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-ii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-ii/cw-winkey",
+    "title": "microKEYER II Manual — CW/WinKey Tab",
+    "container": {
+      "title": "microKEYER II Manual (Version 8.0)",
+      "url": "/library/micro-keyer-ii"
+    }
+  },
+  "path": [
+    "Device Configuration"
+  ],
+  "pages": [
+    35
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p35-1.png": {
+      "page": 35,
+      "box": [
+        259,
+        305,
+        562,
+        447
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "cw-winkey-tab",
+      "text": "CW/WinKey TAB",
+      "page": 35
+    },
+    {
+      "type": "p",
+      "text": "This tab provides the configuration for the WinKey based, internal CW keyer. A complete WinKey manual can be downloaded from:http://k1el.tripod.com/files/Winkey10.pdf. Thanks to Steve Elliott, K1EL for this great product.",
+      "page": 35
+    },
+    {
+      "type": "p",
+      "text": "WinKey can be controlled by a logging program or operate in stand alone mode controlled by Router. Router controls the speed range, Paddle mode and other timing characteristics of WinKey. When an application (logger) opens WinKey, Router plays no part in buffer handling and speed control. All other settings remain under Router control, application settings are discarded to avoid timing issues and to keep WinKey behavior consistent across applications.",
+      "page": 35
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "WinKey parameters are stored separately for each Preset. This allows quick selection of parameters by choosing different preset. The Paddle swap parameter can be also controlled from attached PS/2 keypad.",
+      "page": 35
+    },
+    {
+      "type": "note",
+      "tone": "warning",
+      "label": "WARNING",
+      "text": "Do not change parameters while an application (logger) actively accessing WinKey.",
+      "page": 35
+    },
+    {
+      "type": "p",
+      "text": "When WinKey is closed, the basic operating parameters can be adjusted on this tab. Every change is applied immediately.",
+      "page": 35
+    },
+    {
+      "type": "figure",
+      "src": "figures/p35-1.png",
+      "alt": "Router CW/WinKey settings: paddle mode, priority, paddle setpoint, speed pot min and max, Farnsworth speed, DIT/DAH ratio, weighting, 1st extension and keying compensation.",
+      "page": 35
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "paddle-mode",
+      "text": "Paddle Mode",
+      "page": 35
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Iambic A (Curtis)",
+        "Iambic B (Accu-keyer)",
+        "Ultimatic (Single lever)",
+        "Bug Keyer (Vibroplex emulation)"
+      ],
+      "page": 35
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "To connect a straight key to MKII, use \"Bug Keyer\" mode. The straight key should be connected between ring and sleeve of a three conductor plug. The tip must be open.",
+      "page": 35
+    },
+    {
+      "type": "p",
+      "text": "**Priority** – Ultimatic mode offers a choice if DIT or DAH priority for dual lever paddles. If no priority is selected, the keyer works in a \"last paddle wins\" mode.",
+      "page": 35
+    },
+    {
+      "type": "p",
+      "text": "**Paddle set point** - controls when WinKey begins looking for a new paddle press after sensing the current one. The default value is one dit time (50) and is adjustable in percent of a dit time.",
+      "page": 35
+    },
+    {
+      "type": "p",
+      "text": "**Disable paddle memory** – When checked, DIT (or DAH) insertion is disabled.",
+      "page": 35
+    },
+    {
+      "type": "p",
+      "text": "**Swap paddles** - Reverse paddle sense for left handed operation or improperly wired paddle.",
+      "page": 35
+    },
+    {
+      "type": "p",
+      "text": "**Auto space** - Keyer generates automatic character space.",
+      "page": 35
+    },
+    {
+      "type": "p",
+      "text": "**CT space** - Selects “contest” word space (six elements long instead of seven).",
+      "page": 35
+    },
+    {
+      "type": "p",
+      "text": "**Speed pot min/max** - Min/Max value of the front panel speed knob (9) in range 5 to 99 WPM.",
+      "page": 35
+    },
+    {
+      "type": "p",
+      "text": "**Farnsworth speed** – Sets the Farnsworth keying speed (10 to 99 WPM range, 0 disables this feature).",
+      "page": 35
+    },
+    {
+      "type": "p",
+      "text": "**DIT / DAH** - DIT/DAH ratio from 1:2 to 1:4 in hundreds. Accepted numbers are from 200 to 400.",
+      "page": 35
+    },
+    {
+      "type": "p",
+      "text": "**Weighting** - Weighting in percentage (from 10 to 90%).",
+      "page": 35
+    },
+    {
+      "type": "p",
+      "text": "**1st extension** - Extension of the first dit or dah in milliseconds (QSK only).",
+      "page": 35
+    },
+    {
+      "type": "p",
+      "text": "**Keying compensation** - Extension of each dit and dah in milliseconds (QSK only).",
+      "page": 35
+    },
+    {
+      "type": "p",
+      "text": "**Allow logger control:** - Special setting for diagnostics. **Do not use** unless instructed to do so by the factory.",
+      "page": 35
+    }
+  ]
+}

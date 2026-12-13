@@ -1,0 +1,40 @@
+{
+ "4:text": [
+  {
+   "start": 185,
+   "end": 189,
+   "text": "RTTY",
+   "to": "mode/rtty"
+  },
+  {
+   "start": 259,
+   "end": 262,
+   "text": "SSB",
+   "to": "mode/ssb"
+  },
+  {
+   "start": 418,
+   "end": 420,
+   "text": "CW",
+   "to": "mode/cw"
+  },
+  {
+   "start": 1095,
+   "end": 1097,
+   "text": "AM",
+   "to": "mode/am"
+  },
+  {
+   "start": 1099,
+   "end": 1101,
+   "text": "FM",
+   "to": "mode/fm"
+  },
+  {
+   "start": 1136,
+   "end": 1139,
+   "text": "PKT",
+   "to": "mode/packet"
+  }
+ ]
+}

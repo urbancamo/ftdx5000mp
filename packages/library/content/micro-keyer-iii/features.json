@@ -1,0 +1,177 @@
+{
+  "id": "micro-keyer-iii/features",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-iii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-iii/features",
+    "title": "micro KEYER III Manual — Features and Functions",
+    "container": {
+      "title": "micro KEYER III Manual (Version 1.2)",
+      "url": "/library/micro-keyer-iii"
+    }
+  },
+  "path": [],
+  "pages": [
+    4,
+    5
+  ],
+  "reviewed": false,
+  "figures": {},
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "1-features-and-functions",
+      "text": "1 - FEATURES AND FUNCTIONS",
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "general",
+      "text": "General:",
+      "page": 4
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Single USB connection to computer",
+        "Standalone operation",
+        "Complete \"Computer ↔ Transceiver ↔ Amplifier\" galvanic isolation",
+        "Internal **24-bit USB Audio**",
+        "Standard USB Audio Class device – no custom driver required",
+        "Asynchronous data transfer, internal low phase noise LO: -145dBc/Hz @1kHz",
+        "High dynamic range: 110 dB typical, 105 dB minimum",
+        "Simultaneous audio input devices for Line and Microphone Input",
+        "Extremely low noise floor: as low as <10 µV effective",
+        "Additional S/PDIF Optical audio input/output ports",
+        "iLINK port for digital connection to iLINK enabled devices for frequency and data exchange",
+        "Real-Time audio levels monitoring on built-in color OLED display",
+        "Silent switching of all audio signals without relays",
+        "DSP for all analog signals, including microphone inputs",
+        "Compatible with most Windows based logging and control programs"
+      ],
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "radio-control-cat",
+      "text": "Radio control (CAT):",
+      "page": 4
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Two, managed (CAT protocol controlled) CAT ports for connecting two loggers or control programs at the same time",
+        "Up to 57600 Baud with handshake support",
+        "Integrated level converter for CI-V, FIF-232, IF-232, or RS-232 levels",
+        "Supports most Elecraft, Icom, Kenwood, Ten-Tec, Yaesu and other radios",
+        "Simplex SDR receiver tracking feature (Kenwood and Icom protocol support)"
+      ],
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "voice-ssb-am-fm",
+      "text": "Voice (SSB/AM/FM):",
+      "page": 4
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Two microphone support for headset and hand/desktop mic",
+        "Fixed or automatic microphone selection",
+        "Menu driven settings, no jumpers and trimmers",
+        "Individually adjustable Gain, Bias, Tone Emphasis and ALC supports seamless use of electret and dynamic microphones combinations",
+        "Individual “Voice” monitor loopback for “TX Audio recording”",
+        "Digital Voice Keyer with nine messages per bank, up to 120 seconds each, unlimited number of banks"
+      ],
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "digital-fsk-afsk",
+      "text": "Digital (FSK/AFSK):",
+      "page": 4
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "24-bit, high dynamic range, very low distortion analog inputs",
+        "Dual channel receive capability",
+        "Ultra low noise floor for optimal decode level",
+        "Front panel transmit and receive level control knob",
+        "Separate Data PTT output for digital audio modes operation (AFSK) with microphone muting",
+        "True analog feel, low latency RTTY tuning indicator (crossed ellipses)",
+        "UART based, zero jitter FSK output",
+        "Re-sampled computer standard 45.0 Baud rate for accurate 45.45 Baud HAM RTTY speed",
+        "Intelligent diddle stuffing for no random gaps between characters",
+        "Supports data codes with 5/6/7/8 data bits and 1/1.5/2 stop bits",
+        "Sample accurate support for audio based P-FSK keying",
+        "Unique, hot switch protected FSK keying",
+        "Adjustable FSK keying polarity",
+        "PS/2 keyboard or keypad support for stand alone FSK transmission with type ahead function",
+        "Nine (9) user programmable FSK memories"
+      ],
+      "page": 4
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "cw",
+      "text": "CW:",
+      "page": 5
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Genuine WinKey™ version 3 chip",
+        "Front panel speed knob",
+        "Selectable side tone for external speaker with \"paddle side tone only\" function",
+        "Individual side tone for “TX Audio recording”",
+        "Sample accurate support for audio based Q-CW keying",
+        "PS/2 keyboard or keypad support for stand alone CW “memory keyer” with type ahead function",
+        "Nine (9) user programmable memories",
+        "Logger independent contest auto-numbering (Field Day style)"
+      ],
+      "page": 5
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "other",
+      "text": "Other:",
+      "page": 5
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "1 Watt amplifier for monitor/sidetone",
+        "OLED main display",
+        "Isolated, high voltage optoMOS based PA and LNA keying outputs, no clicking relays",
+        "CI-V output for controlling CI-V compatible Power Amplifiers or other accessories",
+        "Serial output for controlling stepper motor based antennas",
+        "User presets to recall all parameters for different logger or control programs",
+        "Optimized for future “Remote Control Suite – Server” connection",
+        "Huge filtering for maximum RFI immunity",
+        "Metal/Aluminum case, powder coated and silk screened",
+        "Free, no time limit firmware/software upgrades via Internet"
+      ],
+      "page": 5
+    }
+  ]
+}

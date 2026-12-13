@@ -1,0 +1,560 @@
+{
+  "id": "micro-keyer-ii/device-router",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-ii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-ii/device-router",
+    "title": "microKEYER II Manual — microHAM USB Device Router",
+    "container": {
+      "title": "microKEYER II Manual (Version 8.0)",
+      "url": "/library/micro-keyer-ii"
+    }
+  },
+  "path": [],
+  "pages": [
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p15-1.png": {
+      "page": 15,
+      "box": [
+        434,
+        303,
+        562,
+        493
+      ]
+    },
+    "figures/p15-2.png": {
+      "page": 15,
+      "box": [
+        60,
+        628,
+        552,
+        689
+      ]
+    },
+    "figures/p16-1.png": {
+      "page": 16,
+      "box": [
+        475,
+        65,
+        552,
+        185
+      ]
+    },
+    "figures/p16-2.png": {
+      "page": 16,
+      "box": [
+        361,
+        275,
+        563,
+        345
+      ]
+    },
+    "figures/p16-3.png": {
+      "page": 16,
+      "box": [
+        363,
+        391,
+        564,
+        460
+      ]
+    },
+    "figures/p16-4.png": {
+      "page": 16,
+      "box": [
+        361,
+        473,
+        555,
+        517
+      ]
+    },
+    "figures/p18-1.png": {
+      "page": 18,
+      "box": [
+        43,
+        95,
+        308,
+        413
+      ]
+    },
+    "figures/p18-2.png": {
+      "page": 18,
+      "box": [
+        332,
+        151,
+        559,
+        232
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "5-microham-usb-device-router",
+      "text": "5. microHAM USB DEVICE ROUTER",
+      "page": 14
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "router-menu",
+      "text": "ROUTER MENU",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "**Default Router Settings:** used to completely reset Router to factory (default) settings. \"Default\" removes all device tabs and deletes all stored configuration data, including all user presets. from the Windows Registry.",
+      "page": 14
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "TIP",
+      "text": "microKEYER II can be reset to the factory configuration by selecting **Default Router Settings** followed by **Device | Store as Power-up Settings** to save the defaults to the keyer's memory.",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "**Restore Router Settings:** used to restore settings from a urs file created by the backup command. A urs file can be used only with the device for which it was generated (the file contains the unit serial number) on a computer with same port assignments.",
+      "page": 14
+    },
+    {
+      "type": "note",
+      "tone": "warning",
+      "label": "WARNING",
+      "text": "Restoring a backup deletes all current Router settings including presets, **use it carefully!**",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "**Backup Router Settings:** used to create backup urs file.\nThis file contains Router settings (including Presets) for all devices defined in Router.",
+      "page": 14
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "options-general",
+      "text": "Options | General",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "**Load Router on Start-up:** when checked, Router will start automatically each time the computer is started or rebooted.\n**Start Router Minimized:** when checked, Router will started minimized",
+      "page": 14
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "options-band-map-not-used-in-microkeyer-ii",
+      "text": "Options | Band Map: (Not used in microKEYER II)",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "Customizable band edge boundaries used to drive the band data output.",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "**Options | Digital Band Map:** Customizable band limits for digital mode operation. This setting is used to automatically select VOICE or DIGITAL audio switching and the proper PTT output (PTT1/PTT2). The boundaries are necessary for transceivers which do not have a special mode for AFSK operation or do not provide this information via computer control. This primarily effects Kenwood and Ten-Tec transceivers although it is also applicable to some older Icom and Yaesu radios.",
+      "page": 14
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "options-audio-devices",
+      "text": "Options | Audio Devices:",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "**Don't use audio devices:** when checked, Router does not use audio devices and the settings on the Audio Mixer and DVK tabs have no effect.",
+      "page": 14
+    },
+    {
+      "type": "note",
+      "tone": "warning",
+      "label": "WARNING",
+      "text": "When selected, Router will not be able to control MKII Audio Mixer and DVK, **use it carefully!**",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "**Manually assign audio devices:** when checked, Router will allow the user to select audio devices (sound card) in the appropriate fields at Audio Mixer tab and will actively control the audio devices",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "Automatically assign microHAM audio devices: (Not used with microKEYER II) when checked, Router will automatically assign proper audio device of the same name if multiple microHAM interfaces of the same kind are connected to the one computer.",
+      "page": 14
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "options-dvk",
+      "text": "Options | DVK:",
+      "page": 14
+    },
+    {
+      "type": "p",
+      "text": "**Voice message time limit:** maximum time for each voice message up to 120 seconds.\n**Sample rate:** sampling frequency used during recording and playback of voice messages.\n**Sample size:** sampling size used during recording of voice messages. Sampling size primarily effects audio quality of the messages. 16bit samples provide higher quality than 8bit.",
+      "page": 14
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Select the same sample rate and size as used by your software (logger) to avoid message distortion.",
+      "page": 14
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "options-usb",
+      "text": "Options | USB:",
+      "page": 15
+    },
+    {
+      "type": "p",
+      "text": "**Noise immunity:** selects how many times an undelivered USB packet will be repeated before the USB device is disconnected from the operating system.\n**Response time:** selects how long the USB interface will wait for additional data before sending data to the operating system.",
+      "page": 15
+    },
+    {
+      "type": "p",
+      "text": "**Minimize:** Clicking this will minimize Router to the system tray at the bottom right corner of the Windows Task Bar (the\n\"System Notification Area\").",
+      "page": 15
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "TIP",
+      "text": "When Router is minimized you can restore it by double-clicking on the Router tray icon. You can also restore Router by double-clicking on the Router icon on the desktop or in the Programs menu.",
+      "page": 15
+    },
+    {
+      "type": "p",
+      "text": "**Exit:** Clicking on this item will terminate Router.",
+      "page": 15
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "when Router is terminated the virtual ports will be closed and application software will be unable to communicate with microKEYER II and the radio.",
+      "page": 15
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "preset-menu",
+      "text": "PRESET MENU",
+      "page": 15
+    },
+    {
+      "type": "figure",
+      "src": "figures/p15-1.png",
+      "alt": "Router Preset menu: Save As, Rename, Delete, Show Buttons and the preset names.",
+      "page": 15
+    },
+    {
+      "type": "p",
+      "text": "The requirements of each application (logging, control and digital mode programs) are different. Each program handles radio control, CW, FSK, PTT, and the sound card its own way. In some cases, what works for one application may not work properly with another. To get maximum performance from microKEYER II, the user should create customized settings for each application used.",
+      "page": 15
+    },
+    {
+      "type": "p",
+      "text": "For easy switching among applications, Router supports up to 12 user definable **Presets**. Different configurations can be stored in these presets and recalled almost instantly simply by clicking on the preset button.",
+      "page": 15
+    },
+    {
+      "type": "p",
+      "text": "Each preset contains the settings for all devices connected to, and controlled by, Router. For example, if Router controls a microKEYER II, a USB Interface II and Station Master, each preset remembers the settings for all devices including the assignment of COM ports and the contents of all sub-tabs except the FSK/CW Messages and DVK tabs.",
+      "page": 15
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Presets are not available until they have been created and saved by the user using **Preset | Save as**. For sample configurations for popular software, refer to the Setup Guide documents available in Router Help menu. Use **Help | Download Documents** if the Setup Guides are not available or incomplete.",
+      "page": 15
+    },
+    {
+      "type": "p",
+      "text": "There are three ways to apply a preset once it is created:",
+      "page": 15
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Click on **Preset** and select from the pull-down menu.",
+        "Click on a preset button. For the buttons to be visible in Router, **Preset | Show Buttons** must be checked. When the settings from a preset are applied, a green light located in the preset button is lit. This green light is on ONLY when all settings in Router are same as those stored in the preset."
+      ],
+      "page": 15
+    },
+    {
+      "type": "figure",
+      "src": "figures/p15-2.png",
+      "alt": "Router preset buttons: default, test, DXLab, Logger32, N1MM, WriteLog, Win-Test and 12-01-2010.",
+      "page": 15
+    },
+    {
+      "type": "figure",
+      "src": "figures/p16-1.png",
+      "alt": "Menu of the Router system tray icon: Configure, Exit and the preset names.",
+      "page": 16
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "By right clicking on the system tray icon when the Router is minimized.",
+        "The presets and the current router configuration are stored to the registry when Router is closed and recalled when Router is loaded."
+      ],
+      "page": 16,
+      "start": 3
+    },
+    {
+      "type": "p",
+      "text": "**Save as** - Saves the current Router settings to a preset for future use.",
+      "page": 16
+    },
+    {
+      "type": "p",
+      "text": "**Rename** - Allows renaming of an existing preset.",
+      "page": 16
+    },
+    {
+      "type": "p",
+      "text": "**Delete** - Delete chosen preset.",
+      "page": 16
+    },
+    {
+      "type": "p",
+      "text": "**Show buttons** - When checked, Router shows the preset buttons.",
+      "page": 16
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "device-menu",
+      "text": "DEVICE MENU",
+      "page": 16
+    },
+    {
+      "type": "p",
+      "text": "Router can control several devices. This allows configuring the settings for all (interfaces) connected to the computer at the same time using the Presets.",
+      "page": 16
+    },
+    {
+      "type": "figure",
+      "src": "figures/p16-2.png",
+      "alt": "Router window with tabs for microKEYER II and USB Interface II.",
+      "page": 16
+    },
+    {
+      "type": "p",
+      "text": "Each device has its own tab (page) in the main Router notebook. The content of each device tab depends on the type of device. Adding a device is automatic when Router detects a new device. Once detected, a device remains in Router even though device is disconnected. Each device is identified by a unique serial string.",
+      "page": 16
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Router supports all microHAM USB devices in a single instance by creating a separate root tab for each device. It is not necessary to run multiple instances of Router; a secondary instance can not be started.",
+      "page": 16
+    },
+    {
+      "type": "figure",
+      "src": "figures/p16-3.png",
+      "alt": "Router window with tabs for FT-2000 and K3.",
+      "page": 16
+    },
+    {
+      "type": "p",
+      "text": "**Rename** – Creates a custom device name. This is useful if two or more devices are connected to the Router. For example microKEYER II and USB Interface II can be renamed to more identifiable names as shown here...",
+      "page": 16
+    },
+    {
+      "type": "figure",
+      "src": "figures/p16-4.png",
+      "alt": "Router window with a red X beside the microKEYER II device tab.",
+      "page": 16
+    },
+    {
+      "type": "p",
+      "text": "**Delete** - Removes a device from the Router. Only devices that have been disconnected (those with a **RED “X”** on device tab) can be removed. To disconnect a device from Router, unplug the USB cable.",
+      "page": 16
+    },
+    {
+      "type": "p",
+      "text": "**Save Template** - will save the current Router settings to template file.\nWhen clicked, Router will open a standard File Save dialog window – the default location is C:\\Documents and Settings\\All Users\\Application Data\\microHAM\\cfg. If a hypertext (html) or plain text (txt) documentation file of the same name as the template is present in the same directory, it will be associated with the template.",
+      "page": 16
+    },
+    {
+      "type": "p",
+      "text": "**Load Template** – will automatically configure Router from a template (*.tpl file). When clicked, Router will open a standard File dialog – the default location is: C:\\Documents and Settings\\All Users\\Application Data\\microHAM\\cfg - and the desired template can be chosen. When Router loads a template, it looks for an html or txt file with the same name as the template in the same directory. If such file is found, it is displayed.",
+      "page": 16
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "TIP",
+      "text": "Templates are a powerful tool for quickly configuring Router to work with a particular application. Template files are interchangeable between computers and ideal for cloning setups in multi-computer stations or for sharing configurations between users.",
+      "page": 16
+    },
+    {
+      "type": "p",
+      "text": "**Store as Power-Up Settings:** - will store the current settings of the Audio Switching, PTT, CW/WinKey, Keyboard, Display and System tabs to the microKEYER II EEPROM. If microKEYER II is operated without connection to the computer it will use the settings stored in EEPROM. If microKEYER II is connected to a computer running Router, the Router settings will be used but the default settings are retained in EEPROM.",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "**Upload Firmware:** microHAM will occasionally release updates to the firmware in microKEYER II. The update may support new features in Router or improve application compatibility. The most recent public version of the firmware is always available from www.microham.com/contents/en-us/d29.html",
+      "page": 17
+    },
+    {
+      "type": "p",
+      "text": "To update firmware, download the firmware file to your computer, then click on **Device | Upload Firmware.** A Windows file dialog will open, navigate to the directory into which you downloaded the firmware file and select the file.",
+      "page": 17
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "When upgrading Router, the upgrade will include the latest firmware for microKEYER II. If the firmware is newer than the currently installed firmware, Router will automatically ask for permission to update the installed firmware the first time it connects to microKEYER II",
+      "page": 17
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "virtual-port-menu",
+      "text": "VIRTUAL PORT MENU",
+      "page": 18
+    },
+    {
+      "type": "figure",
+      "src": "figures/p18-1.png",
+      "alt": "Windows Device Manager showing hardware ports and virtual serial ports.",
+      "page": 18
+    },
+    {
+      "type": "p",
+      "text": "It is necessary to create a number of virtual serial ports (COM ports) in order for a Windows application (logging, control or digital mode program) to access microHAM devices.",
+      "page": 18
+    },
+    {
+      "type": "figure",
+      "src": "figures/p18-2.png",
+      "alt": "Router Virtual Port menu: Create, Delete, Delete All.",
+      "page": 18
+    },
+    {
+      "type": "p",
+      "text": "**Create** - Creates virtual COM ports. It is possible to select more ports at once by holding the Control key on the keyboard and clicking on COM port numbers. Creating a virtual port may take a while, be patient.",
+      "page": 18
+    },
+    {
+      "type": "p",
+      "text": "**Delete** - Deletes any single virtual port.",
+      "page": 18
+    },
+    {
+      "type": "p",
+      "text": "**Delete All** - Deletes all previously created virtual ports and resets Virtual Serial Port bus.",
+      "page": 18
+    },
+    {
+      "type": "p",
+      "text": "Do not delete a virtual port unless all applications using that port have been closed.",
+      "page": 18
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Properly working ports should not display an exclamation mark (!).",
+      "page": 18
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "help-menu",
+      "text": "HELP MENU",
+      "page": 18
+    },
+    {
+      "type": "p",
+      "text": "**Manuals:** Link to microHAM manuals located on your system.",
+      "page": 18
+    },
+    {
+      "type": "p",
+      "text": "**Setup Guides:** Link to software configuration guides for many common applications.",
+      "page": 18
+    },
+    {
+      "type": "p",
+      "text": "**Cable Schematics:** Link to cable diagrams.",
+      "page": 18
+    },
+    {
+      "type": "p",
+      "text": "**Download Documents:** Downloads microHAM documentation including updated manuals and setup guides. You may specify the products for which you want documentation.",
+      "page": 18
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Requires an Internet connection.",
+      "page": 18
+    },
+    {
+      "type": "p",
+      "text": "**microHAM Home Page:** Link to www.microHAM.com",
+      "page": 18
+    },
+    {
+      "type": "p",
+      "text": "**microHAM Downloads Page:** Link to www.microham.com/contents/en-us/d29.html",
+      "page": 18
+    },
+    {
+      "type": "p",
+      "text": "**Show Tooltips:** When checked, small, single line help is displayed below the mouse cursor.",
+      "page": 18
+    },
+    {
+      "type": "p",
+      "text": "**Update Router:** Download and install the most recent version of Router.",
+      "page": 18
+    },
+    {
+      "type": "p",
+      "text": "**About:** Shows the Router's internal version number",
+      "page": 18
+    },
+    {
+      "type": "p",
+      "text": "**Change logs:** Shows the Router and firmware changes.",
+      "page": 18
+    }
+  ],
+  "accepted": [
+    "invented:5",
+    "… [5] microham usb device…"
+  ]
+}

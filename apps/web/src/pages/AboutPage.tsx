@@ -9,7 +9,7 @@ export function AboutPage() {
       <h1>About &amp; sources</h1>
       <p>
         This site collects information on the Yaesu FTDX5000 series transceivers (FTDX5000, FTDX5000D and FTDX5000MP) in a
-        searchable form. It is an independent project and is not affiliated with or endorsed by Yaesu.
+        searchable form. It is an independent project and is not affiliated with or endorsed by Yaesu or microHAM.
       </p>
       <h2>Sources</h2>
       <ul>

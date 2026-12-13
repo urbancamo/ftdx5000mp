@@ -162,4 +162,17 @@ export const EXCEPTIONS: Exception[] = [
     section: 'dmu-2000/audio-scope', text: 'attenuator', action: 'suppress',
     reason: 'The audio scope’s own attenuator, not ATT.',
   },
+  // microHAM’s keyer manuals: names that here belong to something else.
+  ...['micro-keyer-ii/ports', 'micro-keyer-iii/ports-keying'].map((section): Exception => ({
+    section, text: 'electronic keyer', action: 'suppress',
+    reason: 'Any keyer with a paddle input, which the port is compared to, not the transceiver’s.',
+  })),
+  ...['micro-keyer-ii/windows', 'micro-keyer-iii/device-router'].map((section): Exception => ({
+    section, text: 'CW', action: 'suppress',
+    reason: 'Part of “CW Keyer”, the name of a microHAM product.',
+  })),
+  {
+    section: 'micro-keyer-iii/display-system', text: 'Antenna Tuner', action: 'suppress',
+    reason: 'An external automatic tuner that speaks the Icom protocol, not the transceiver’s.',
+  },
 ];

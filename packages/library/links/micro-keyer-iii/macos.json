@@ -1,0 +1,24 @@
+{
+ "13:text": [
+  {
+   "start": 158,
+   "end": 161,
+   "text": "SSB",
+   "to": "mode/ssb"
+  }
+ ],
+ "15:text": [
+  {
+   "start": 470,
+   "end": 472,
+   "text": "CW",
+   "to": "mode/cw"
+  },
+  {
+   "start": 477,
+   "end": 481,
+   "text": "RTTY",
+   "to": "mode/rtty"
+  }
+ ]
+}

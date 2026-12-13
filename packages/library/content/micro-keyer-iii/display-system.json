@@ -1,0 +1,193 @@
+{
+  "id": "micro-keyer-iii/display-system",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-iii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-iii/display-system",
+    "title": "micro KEYER III Manual — Display and System Settings Tabs",
+    "container": {
+      "title": "micro KEYER III Manual (Version 1.2)",
+      "url": "/library/micro-keyer-iii"
+    }
+  },
+  "path": [
+    "Device Configuration"
+  ],
+  "pages": [
+    56,
+    57
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p56-1.png": {
+      "page": 56,
+      "box": [
+        43,
+        125,
+        553,
+        464
+      ]
+    },
+    "figures/p57-1.png": {
+      "page": 57,
+      "box": [
+        249,
+        123,
+        553,
+        298
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "display-tab",
+      "text": "DISPLAY TAB",
+      "page": 56
+    },
+    {
+      "type": "p",
+      "text": "The display tab provides controls for configuring the micro KEYER III left display.",
+      "page": 56
+    },
+    {
+      "type": "figure",
+      "src": "figures/p56-1.png",
+      "alt": "Router Display tab: background and report settings for the upper and lower lines, report time, Set Strings and Set Defaults.",
+      "page": 56
+    },
+    {
+      "type": "p",
+      "text": "Each line can display one default (background) function and any of “temporary” status reports. The “background” functions are those that appear at idle. The status messages appear depending on operating mode.",
+      "page": 56
+    },
+    {
+      "type": "p",
+      "text": "**Report time:** Sets the length of time that transient (status change) reports remain visible",
+      "page": 56
+    },
+    {
+      "type": "p",
+      "text": "**Set Strings:** Set the “Welcome Message” to be displayed when micro KEYER III is initialized.",
+      "page": 56
+    },
+    {
+      "type": "p",
+      "text": "**Set Defaults:** Returns the display to factory settings",
+      "page": 56
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "system-settings-tab",
+      "text": "SYSTEM SETTINGS TAB",
+      "page": 57
+    },
+    {
+      "type": "p",
+      "text": "**System Power:** Displays the voltage at the +13.8 VDC input jack.",
+      "page": 57
+    },
+    {
+      "type": "figure",
+      "src": "figures/p57-1.png",
+      "alt": "Router System Settings tab: system power, enable sleep mode, CI-V port settings and iLINK port settings.",
+      "page": 57
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "enable-sleep-mode",
+      "text": "Enable sleep mode:",
+      "page": 57
+    },
+    {
+      "type": "p",
+      "text": "When checked, micro KEYER III will sleep when the power to DB37, pin 1 is turned off and Router is not running.",
+      "page": 57
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "ci-v-port-settings",
+      "text": "CI-V port settings:",
+      "page": 57
+    },
+    {
+      "type": "p",
+      "text": "The CI-V port will emulate an Icom transceiver regardless of what transceiver model is connected to MKIII and “broadcast” the frequency and mode data in Icom format if Router can determine them by polling the radio or reading polling data from the logging program. The transceive broadcast can be used to control peripherals like Power Amplifier or\nAutomatic Antenna Tuner that use Icom protocol.",
+      "page": 57
+    },
+    {
+      "type": "p",
+      "text": "There are six frequencies which can be broadcast: Operating frequency, VFO A frequency or VFO B frequency, TX frequency, RX frequency, or Sub RX frequency. In practice, operation of each setting depends on the transceiver and its CAT protocol. All options may not work with some transceivers.",
+      "page": 57
+    },
+    {
+      "type": "p",
+      "text": "**Baud Rate:** Sets the Baud rate for the CI-V broadcast",
+      "page": 57
+    },
+    {
+      "type": "p",
+      "text": "**Address:** Sets the “simulated Icom radio” CI-V address for the CI-V broadcast",
+      "page": 57
+    },
+    {
+      "type": "p",
+      "text": "**iLink port settings:** Sets the function of the TTL serial lines on the iLink connector. The iLink Port supports two optional functions: **Auxiliary Port** or **Antenna Control.**",
+      "page": 57
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Connecting micro KEYER III to an antenna controller or auxiliary RS-232 device requires a TTL to RS-232 converter like the **microHAM iLINK-UltraBeam or iLINK-SteppIR.** Pin-out documentation for the iLINK port can be found in Appendix A.",
+      "page": 57
+    },
+    {
+      "type": "p",
+      "text": "**Auxiliary (general purpose) serial port:** When the iLINK port function is set to Auxiliary port, data is transferred between the “Auxiliary” virtual port defined on Ports tab and the iLINK serial lines without modification. Maximum data rate is 19200 Baud.",
+      "page": 57
+    },
+    {
+      "type": "p",
+      "text": "**Antenna Control:** micro KEYER III can control SteppIR and Ultra Beam antennas using the antenna's native protocol. For connection information see your antenna's manual.",
+      "page": 57
+    },
+    {
+      "type": "p",
+      "text": "Native mode control has two advantages over control based on transceiver frequency only.",
+      "page": 57
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "micro KEYER III protects the antenna while elements are moving (retuning). Transmission can not be initiated using PTT while the antenna is retuning. When using VOX, micro KEYER III will not activate PA PTT to prevent a power from amplifier while antenna is tuning.",
+        "When operating in split frequency mode, the transmit frequency is sent to the antenna to prevent retuning between transmit and receive when operating with wide splits."
+      ],
+      "page": 57
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "This function does not replace the OEM controller, the original controller is still used.",
+      "page": 57
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "IMPORTANT",
+      "text": "The original SteppIR controller MUST be switched into the GENERAL mode. Manual band changes on controller front panel are disabled. Autotrack must be turned on with the SDA-100. Use 9600 Baud or lower for reliability. For UltraBeam antenna Baud rate must be set to 19200 Baud.",
+      "page": 57
+    }
+  ]
+}

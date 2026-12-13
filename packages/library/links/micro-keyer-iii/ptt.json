@@ -1,0 +1,54 @@
+{
+ "4:items.6": [
+  {
+   "start": 70,
+   "end": 73,
+   "text": "VOX",
+   "to": "feature/vox"
+  }
+ ],
+ "8:text": [
+  {
+   "start": 69,
+   "end": 71,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ],
+ "15:text": [
+  {
+   "start": 148,
+   "end": 151,
+   "text": "USB",
+   "to": "mode/ssb"
+  },
+  {
+   "start": 158,
+   "end": 160,
+   "text": "AM",
+   "to": "mode/am"
+  },
+  {
+   "start": 165,
+   "end": 167,
+   "text": "FM",
+   "to": "mode/fm"
+  }
+ ],
+ "18:text": [
+  {
+   "start": 0,
+   "end": 2,
+   "text": "CW",
+   "to": "mode/cw"
+  }
+ ],
+ "19:items.1": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "QSK",
+   "to": "feature/break-in"
+  }
+ ]
+}

@@ -1,0 +1,282 @@
+{
+  "id": "micro-keyer-ii/audio-switching",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-ii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-ii/audio-switching",
+    "title": "microKEYER II Manual — Audio Switching Tab",
+    "container": {
+      "title": "microKEYER II Manual (Version 8.0)",
+      "url": "/library/micro-keyer-ii"
+    }
+  },
+  "path": [
+    "Device Configuration"
+  ],
+  "pages": [
+    29,
+    30,
+    31
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p29-1.png": {
+      "page": 29,
+      "box": [
+        322,
+        427,
+        569,
+        476
+      ]
+    },
+    "figures/p30-1.png": {
+      "page": 30,
+      "box": [
+        211,
+        437,
+        570,
+        641
+      ]
+    },
+    "figures/p31-1.png": {
+      "page": 31,
+      "box": [
+        389,
+        85,
+        570,
+        193
+      ]
+    },
+    "figures/p31-2.png": {
+      "page": 31,
+      "box": [
+        382,
+        369,
+        569,
+        512
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "AUDIO SWITCHING TAB microKEYER II uses an advanced, custom USB audio subsystem which allows Router to handle all of the audio routing. Microphone and receive audio are always connected to microHAM CODEC (the microKEYER II “sound card”).",
+      "page": 29
+    },
+    {
+      "type": "p",
+      "text": "On transmit, the selected microphone or sound card output will automatically be connected to the transmitter's microphone or line (rear panel) input based on the mode, and optionally frequency, reported by the transceiver in response to polling by the application (logger) and/or Router. If Router is not able to read the operating mode from your radio (radio does not have computer control port or does not report usable mode information), you can select one of four fixed “no radio” modes or one “no radio” mode with manual (keyboard/keypad) mode selection.",
+      "page": 29
+    },
+    {
+      "type": "p",
+      "text": "Many radios fail to provide a separate mode for digital operation or the serial control protocol implemented by the radio does not report the digital mode when operating AFSK, PSK or other audio based digital modes. This is true for all Kenwood transceivers, most Ten-Tec transceivers, most older Icom transceivers and the Elecraft K2. With those radios, digital operation (except for FSK) must done using voice modes (USB or LSB).",
+      "page": 29
+    },
+    {
+      "type": "p",
+      "text": "The traditional method – feed the microphone jack from the sound card output through a transformer – is not optimum for many reasons: you need to remember to turn off any speech compressor and EDSP or other signal processing when using digital modulation operating using in digital modes. In addition, the microphone amplifier in the radio can cause distortion because it is optimized for voice and its frequency response is often not as flat as necessary for digital modulating signals.",
+      "page": 29
+    },
+    {
+      "type": "p",
+      "text": "The proper method is to feed sound card audio to the microphone jack only for voice modes (SSB, AM, FM) and to the jack designed for digital modes - generally on the transceiver's rear panel – when using sound card based digital modes.",
+      "page": 29
+    },
+    {
+      "type": "figure",
+      "src": "figures/p29-1.png",
+      "alt": "Voice/Digital settings selector on USB/LSB/FM modes, with the Digital Band Map button.",
+      "page": 29
+    },
+    {
+      "type": "p",
+      "text": "Even though the radio may not report a unique DIGITAL mode, Router can make an intelligent choice and apply the DIGITAL or VOICE configuration for Audio and PTT based on the operating frequency from the radio. The **VOICE/DIGITAL settings selector** is used to control automatic switching when the operating frequency is in the “Digital Band” as defined in the **Digital Band Map** and the transceiver is in USB, LSB or FM mode.",
+      "page": 29
+    },
+    {
+      "type": "p",
+      "text": "**Select by frequency:** Router will select DIGITAL settings when detecting a frequency inside the \"Digital Mode\" boundaries. These boundaries can be fully customized in the Band Map by clicking the Digital Band Map button or selecting Router | Options | Digital Band Map.",
+      "page": 29
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Use “Select by frequency” only if your radio does not have a dedicated mode (PKT, DIG, DATA, or USB-D/LSB-D etc.) for audio based digital modes like PSK31, MFSK, OLIVIA, AFSK-RTTY etc. and you must use USB/LSB/FM for digital operation.",
+      "page": 29
+    },
+    {
+      "type": "p",
+      "text": "**Use VOICE settings:** VOICE settings will be used regardless of frequency and mode (USB/LSB or FM). This should be used with most Yaesu transceivers, late model Icom transceivers that support USB-D and LSB-D and the Elecraft K3. Router will select \"DIGITAL\" when it detects the special digital modes and use the \"VOICE\" settings for USB/LSB and FM.",
+      "page": 29
+    },
+    {
+      "type": "p",
+      "text": "**Use DIGITAL settings:** DIGITAL settings will be used regardless of frequency for USB/LSB or FM.",
+      "page": 29
+    },
+    {
+      "type": "p",
+      "text": "The **VOICE** and **FSK/DIGITAL** settings can independently specify whether audio generated by **microHAM CODEC** should be sent to the microphone jack or line input based on the operating mode.",
+      "page": 30
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "voice-settings",
+      "text": "VOICE settings:",
+      "page": 30
+    },
+    {
+      "type": "p",
+      "text": "**Microphone jack, DVK control** (default): The audio from microHAM CODEC is connected to the transceiver's microphone jack when transmitting under DVK control - including while recording DVK messages with \"On Air recording\" selected.",
+      "page": 30
+    },
+    {
+      "type": "p",
+      "text": "**Microphone jack, logger and DVK control:** The audio from microHAM CODEC is connected to the transceiver's microphone jack when transmitting under DVK control or when commanded by user software (e.g., a logging program).",
+      "page": 30
+    },
+    {
+      "type": "p",
+      "text": "**Line input (rear):** The audio from microHAM CODEC is connected to the transceiver's rear panel (line) input.",
+      "page": 30
+    },
+    {
+      "type": "p",
+      "text": "**Remote microphone** The audio from microHAM CODEC is connected to radio microphone jack all the time and does not switch to the local microphone. This selection is useful for use with computer based transmit audio DSP processing (for example, 3rd party audio equalizer software) or for use with remote operation of MKII.",
+      "page": 30
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "fsk-digital-settings",
+      "text": "FSK/DIGITAL settings:",
+      "page": 30
+    },
+    {
+      "type": "p",
+      "text": "**Line input (rear):** Audio from microHAM CODEC is connected to the radio rear panel (line) input all the time. This is the default setting for FSK/Digital operation.",
+      "page": 30
+    },
+    {
+      "type": "p",
+      "text": "**Microphone jack.** Audio output of microHAM CODEC is connected to radio microphone jack all the time.",
+      "page": 30
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "The graphic is “live” and shows the current audio routing. The grey lines show the selected audio path and the red lines show those paths currently transferring audio. The graphic is an excellent tool for troubleshooting the audio configuration.",
+      "page": 30
+    },
+    {
+      "type": "figure",
+      "src": "figures/p30-1.png",
+      "alt": "Audio Devices window listing WaveOut, WaveIn and Mixer devices, with Test Signal, TX Mixer, RX Mixer and Close buttons.",
+      "page": 30
+    },
+    {
+      "type": "p",
+      "text": "**Sound Card:** shows the Name, Mixer ID, Wave In ID and Wave Out ID for each input/output in the computer. The ID numbers are necessary to properly configure of some applications (for example: WSJT, MMVARI etc.).",
+      "page": 30
+    },
+    {
+      "type": "p",
+      "text": "**Sound card overrides microphone:** When checked, audio from the sound card can override signal from microphone even if footswitch is depressed. \"Restore serial PTT and audio routing\" must be selected on the PTT tab to avoid disabling audio from the sound card when the footswitch is released.",
+      "page": 30
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "microphone-selection",
+      "text": "Microphone Selection:",
+      "page": 31
+    },
+    {
+      "type": "figure",
+      "src": "figures/p31-1.png",
+      "alt": "Microphone Selector: Front, Auto, Rear.",
+      "page": 31
+    },
+    {
+      "type": "p",
+      "text": "microKEYER II supports two microphone inputs.",
+      "page": 31
+    },
+    {
+      "type": "p",
+      "text": "The RJ-45 input on the rear panel supports the stock transceiver microphone, including any microphone \"button\" controls – if the transceiver microphone uses a connector other than an RJ-45, use the supplied adapter.",
+      "page": 31
+    },
+    {
+      "type": "p",
+      "text": "The 3.5 mm front panel jack can be configured to support electret or dynamic headset or boom microphones.",
+      "page": 31
+    },
+    {
+      "type": "p",
+      "text": "**Front:** always use front panel (3.5 mm) **EXT MIC** input",
+      "page": 31
+    },
+    {
+      "type": "p",
+      "text": "**Rear:** always use rear panel (RJ-45) mic input",
+      "page": 31
+    },
+    {
+      "type": "p",
+      "text": "**Auto:** automatically select microphone. If both microphones are connected, use the front panel microphone if the footswitch is used and use the rear panel microphone (hand mic) if the microphone PTT is used.",
+      "page": 31
+    },
+    {
+      "type": "p",
+      "text": "The black box will show the selected microphone.",
+      "page": 31
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "The black box here and on other tabs in Router is “live.” It indicates which settings are currently in use. When the black box turns gray, it indicates that Router lost connection with the radio or has expired information (CAT port problem). While the boxes are gray, the settings may not be correct.",
+      "page": 31
+    },
+    {
+      "type": "figure",
+      "src": "figures/p31-2.png",
+      "alt": "TX Monitor sliders CW, DVK and DIGITAL, Side tone 450 Hz and Paddle only.",
+      "page": 31
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "transmit-monitor",
+      "text": "Transmit Monitor:",
+      "page": 31
+    },
+    {
+      "type": "p",
+      "text": "microKEYER II includes a monitor amplifier that provides 2 watts to a user supplied speaker. Router will select the audio source to be monitored based on the operating mode. The monitor level can be set independently for each source/mode.",
+      "page": 31
+    },
+    {
+      "type": "p",
+      "text": "In CW, sidetone is selected – the sidetone frequency is selectable from 338, 450, 675 and 1350 Hz. Sidetone can be enabled for all CW output or only manual (paddle) input. In voice mode, DVK output is selected and in Digital mode the sound card output is selected.",
+      "page": 31
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "TX Monitor contains ONLY transmit audio and CW sidetone generated by microHAM CODEC. It does not include receive audio from the transceiver. .",
+      "page": 31
+    }
+  ]
+}

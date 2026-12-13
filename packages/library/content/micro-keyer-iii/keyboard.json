@@ -1,0 +1,645 @@
+{
+  "id": "micro-keyer-iii/keyboard",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-iii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-iii/keyboard",
+    "title": "micro KEYER III Manual — Keyboard Tab",
+    "container": {
+      "title": "micro KEYER III Manual (Version 1.2)",
+      "url": "/library/micro-keyer-iii"
+    }
+  },
+  "path": [
+    "Device Configuration"
+  ],
+  "pages": [
+    52,
+    53,
+    54,
+    55
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p52-1.png": {
+      "page": 52,
+      "box": [
+        43,
+        149,
+        553,
+        350
+      ]
+    },
+    "figures/p55-1.png": {
+      "page": 55,
+      "box": [
+        447,
+        564,
+        551,
+        690
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "keyboard-tab",
+      "text": "KEYBOARD TAB",
+      "page": 52
+    },
+    {
+      "type": "p",
+      "text": "The Keyboard Tab controls the operation of a PS/2 keyboard or numeric keypad connected to the PS/2 jack. It is also possible to define control functions for the numeric keypad. Custom controls are invoked by pressing and holding the asterisk key (*) with Numkey0-9.",
+      "page": 52
+    },
+    {
+      "type": "figure",
+      "src": "figures/p52-1.png",
+      "alt": "Router Keyboard tab: general, FSK, CW and auto numbering options, and the functions assigned to the numeric keypad.",
+      "page": 52
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "general",
+      "text": "General:",
+      "page": 52
+    },
+    {
+      "type": "p",
+      "text": "**QWERTZ layout** – configures the keyboard for a QWERTZ layout.",
+      "page": 52
+    },
+    {
+      "type": "p",
+      "text": "**AZERTY layout** – configures the keyboard for a AZERTY layout.",
+      "page": 52
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "fsk-from-keyboard",
+      "text": "FSK from keyboard:",
+      "page": 52
+    },
+    {
+      "type": "p",
+      "text": "**Diddle LETTERS:** send the LETTERS character whenever there is nothing in the transmit buffer.",
+      "page": 52
+    },
+    {
+      "type": "p",
+      "text": "**UOS:** shift back to LETTERS case whenever a space is encountered in the transmit data.",
+      "page": 52
+    },
+    {
+      "type": "p",
+      "text": "**Type ahead:** enables type ahead when using a PS/2 keyboard. Characters are transmitted after a space (word mode) or when the buffer has reached its limit (16 characters).",
+      "page": 52
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "cw-from-keyboard",
+      "text": "CW from keyboard:",
+      "page": 52
+    },
+    {
+      "type": "p",
+      "text": "**Type ahead:** enables type ahead when using a PS/2 keyboard. Characters are transmitted after a space (word mode). or when the buffer has reached its limit (16 characters).",
+      "page": 52
+    },
+    {
+      "type": "p",
+      "text": "**Speed Step:** set the amount by which the Up/Down or NUM +/- keys change the CW speed.",
+      "page": 52
+    },
+    {
+      "type": "p",
+      "text": "**Auto numbering:** Allows to configure standalone contest number reports.",
+      "page": 52
+    },
+    {
+      "type": "p",
+      "text": "**Leading zero as T:** sends leading zeros in contest report as T. For example 001 will be send as TT1.",
+      "page": 52
+    },
+    {
+      "type": "p",
+      "text": "**Zero as T:** sends all \"zeros\" in contest report as T. For example number 100 will be send as 1TT.",
+      "page": 52
+    },
+    {
+      "type": "p",
+      "text": "**One as A:** sends all \"ones\" in contest report as A. For example number 101 will be send as A0A.",
+      "page": 52
+    },
+    {
+      "type": "p",
+      "text": "**Nine as N:** sends all \"nines\" in contest report as N. For example number 199 will be send as 1NN.",
+      "page": 52
+    },
+    {
+      "type": "p",
+      "text": "**Report 5NN:** send 5NN before contest serial number.\nThe PS/2 and FH-2 sub tabs allow assigning control functions to PS/2 and FH-2 style keypads. FH-2",
+      "page": 52
+    },
+    {
+      "type": "p",
+      "text": "connects to pins 2 and 3 of the PS/2 jack. microHAM does not supply adapter for FH-2 keypad.",
+      "page": 53
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "FH-2 cannot be connected to the transceiver and to the MKIII at the same time but PS/2 keyboard/keypad and FH-2 keypad can be both connected to MKIII at the same time. Use PS/2 splitter cable available in computer's accessories shops.",
+      "page": 53
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "The keyboard/keypad must be PS/2. A USB device with PS/2 adapter will usually not work.",
+      "page": 53
+    },
+    {
+      "type": "p",
+      "text": "micro KEYER III includes the ability to generate FSK or CW, record and play CW, FSK or VOICE messages using a PS/2 keyboard or numeric keypad connected to the PS/2 jack. A numeric key pad is sufficient to record and play CW and DVK messages, control CW speed (WPM) or play a serial number message. “Live” CW or FSK (RTTY) requires a full keyboard.",
+      "page": 53
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "switching-modes",
+      "text": "Switching modes:",
+      "page": 53
+    },
+    {
+      "type": "p",
+      "text": "The keyboard or keypad mode will follow the mode of the transceiver with Transmit Focus. If the radio is not computer controllable or its control protocol is not supported, the keyboard or keypad can be used to switch Router's operating mode if the “radio” selection is “no radio (mode selected manually).”",
+      "page": 53
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "playing-messages",
+      "text": "Playing messages:",
+      "page": 53
+    },
+    {
+      "type": "p",
+      "text": "A message is started by pressing F1-F9 on the keypad or 1-9 on the number pad. A message can be aborted with the ESC key or the zero key on the number pad. Messages may be made to repeat (loop) by pressing DEL (period) on the number pad while the message is playing. The default (minimum) wait time after ending a message and starting again is one second. The pause time may be set from 1 to 9 seconds by entering the desired delay immediately after pressing DEL. For example, 1 ‹DEL› 5 will start message number 1 and cause it to repeat with five a second delay.\nPressing zero (0) will terminate a message loop.",
+      "page": 53
+    },
+    {
+      "type": "p",
+      "text": "**STATUS INDICATION**",
+      "page": 53
+    },
+    {
+      "type": "table",
+      "header": [
+        "NUM",
+        "CAPS",
+        "SCROLL",
+        "play/rec",
+        "mode"
+      ],
+      "rows": [
+        [
+          "OFF",
+          "x",
+          "x",
+          "playback",
+          ""
+        ],
+        [
+          "ON",
+          "x",
+          "x",
+          "recording",
+          ""
+        ],
+        [
+          "x",
+          "OFF",
+          "OFF",
+          "",
+          "CW"
+        ],
+        [
+          "x",
+          "OFF",
+          "ON",
+          "",
+          "DIGITAL"
+        ],
+        [
+          "x",
+          "ON",
+          "OFF",
+          "",
+          "FSK"
+        ],
+        [
+          "x",
+          "ON",
+          "ON",
+          "",
+          "VOICE"
+        ]
+      ],
+      "page": 53
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "recording-messages",
+      "text": "Recording messages:",
+      "page": 53
+    },
+    {
+      "type": "p",
+      "text": "Recording is started (and stopped) by pressing NUM LOCK. To start recording, press NUM LOCK followed by the number of the message to be recorded. To abort a message without saving, press zero on the number pad or Escape. To end recording and save the message press NUM LOCK.",
+      "page": 53
+    },
+    {
+      "type": "p",
+      "text": "In CW, micro KEYER III stores characters as they are echoed from the internal WinKey3: only those characters actually transmitted are stored. However, CW messages may be recorded from either paddles or the keyboard. The gap “|” and other WinKey commands cannot be entered from the keyboard but may be used in messages loaded from Router’s CW/FSK Messages tab.",
+      "page": 53
+    },
+    {
+      "type": "p",
+      "text": "In FSK, all characters entered from the keyboard are stored.",
+      "page": 53
+    },
+    {
+      "type": "table",
+      "header": [
+        "std. key",
+        "Numeric Keypad",
+        "",
+        "",
+        "CW mode",
+        "FSK mode",
+        "Voice mode"
+      ],
+      "rows": [
+        [
+          "",
+          "NUM LOCK",
+          "",
+          "start/stop recording of message (recording mode is indicated by NUM LED)",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "",
+          "NUM *",
+          "",
+          "Tune (can be canceled by keys NUM 0 or ESC, or by the paddle)",
+          "✓",
+          "",
+          ""
+        ],
+        [
+          "ESC",
+          "NUM 0",
+          "",
+          "playback: stop transmitting (message or any characters in buffer)\nrecording: abort recording without storing the message",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "F1-F9",
+          "NUM 1 – NUM 9",
+          "",
+          "playback: start message playback\nrecording: set message number",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "",
+          "NUM DEL",
+          "",
+          "playback: periodically repeat last message (default interval is 1 second, it can be changed by pressing the number on number pad)\nrecording: no function",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "",
+          "NUM /",
+          "",
+          "Switch between \"speed control mode\" and \"serial number mode\" (serial number mode is indicated by SCROLL LED, if present)",
+          "✓",
+          "",
+          ""
+        ],
+        [
+          "ALT",
+          "",
+          "",
+          "When held allows setting the serial number",
+          "✓",
+          "",
+          ""
+        ],
+        [
+          "PG UP",
+          "NUM +",
+          "WPM control",
+          "Increase CW speed (step defined by configuration)",
+          "✓",
+          "",
+          ""
+        ],
+        [
+          "UP",
+          "",
+          "S/N mode",
+          "Increment number by one without transmitting",
+          "✓",
+          "",
+          ""
+        ],
+        [
+          "PG DN",
+          "NUM -",
+          "WPM control",
+          "Decrease CW speed (step defined by configuration)",
+          "✓",
+          "",
+          ""
+        ],
+        [
+          "DN",
+          "",
+          "S/N mode",
+          "Decrement number by one",
+          "✓",
+          "",
+          ""
+        ],
+        [
+          "HOME",
+          "NUM ENTER",
+          "WPM control",
+          "Reset CW speed to pot (knob) value",
+          "✓",
+          "",
+          ""
+        ],
+        [
+          "ENTER",
+          "",
+          "S/N mode",
+          "Transmit number with optional report and increase number by one (format defined by configuration)",
+          "✓",
+          "",
+          ""
+        ],
+        [
+          "ENTER",
+          "",
+          "",
+          "transmit CR and LF characters",
+          "",
+          "✓",
+          ""
+        ],
+        [
+          "F10",
+          "",
+          "",
+          "Toggle PTT – alternative to foot switch",
+          "✓",
+          "✓",
+          ""
+        ],
+        [
+          "CAPS LOCK",
+          "",
+          "",
+          "Switch between CW mode and FSK mode\n(FSK mode is indicated by CAPS LED)",
+          "✓",
+          "✓",
+          ""
+        ],
+        [
+          "SPACE",
+          "",
+          "",
+          "transmit space (if \"type ahead\" mode is active all buffered characters are transmitted before this space)",
+          "✓",
+          "✓",
+          ""
+        ],
+        [
+          "|",
+          "",
+          "",
+          "transmit gap (one-half dit delay time), this character cannot be recorded to a message from keyboard – it may only be entered from Router",
+          "✓",
+          "",
+          ""
+        ],
+        [
+          "0-9 a–z \"#$%&'()*+,-./:;<=>?@\\\\",
+          "",
+          "",
+          "transmit character, if \"CW type ahead\" mode is active character is pushed to type ahead buffer to be transmitted after next space. Note: some special characters are mapped to standard prosigns (see WinKey manual)",
+          "✓",
+          "",
+          ""
+        ],
+        [
+          "0-9 A–Z !\"$&='(),-./:;?",
+          "",
+          "",
+          "transmit character, if \"FSK type ahead\" mode is active character is pushed to type ahead buffer to be transmitted after next space",
+          "",
+          "✓",
+          ""
+        ]
+      ],
+      "page": 54
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "using-the-fh-2-respad-input-for-simplified-device-control",
+      "text": "Using The FH-2 (RESPAD) Input For Simplified Device Control",
+      "page": 55
+    },
+    {
+      "type": "p",
+      "text": "In several microHAM devices, many of the functions can be conveniently controlled by an attached PS/2-type keyboard or numerical keypad. Functions attached to individual keys can be configured from the Keyboard sub-tab of the device's tab in Router.",
+      "page": 55
+    },
+    {
+      "type": "p",
+      "text": "However, it is sometimes desirable that one or a few of the functions are controlled by a simple pushbutton or a footswitch. For example, when operating within a relatively narrow frequency range, it might be desirable to suppress minor retunes of an attached stepping antenna, which would disable transmission when the frequency is changed across the antenna's tuning boundary. Stepping antenna control can be toggled on/off by pressing one of the keypad buttons. Several similar functions are available.\nFor such simple control purpose, a less-known feature of some of the microHAM devices - an input for attaching a simple resistive keypad - can be employed. This feature is present on the following devices:",
+      "page": 55
+    },
+    {
+      "type": "p",
+      "text": "micro KEYER III, micro KEYER II, micro2R (u2R), Digi Keyer II, Station Master, Station Master DeLuxe",
+      "page": 55
+    },
+    {
+      "type": "p",
+      "text": "This feature was designed with the FH-2 type keyboard in mind, which is a simple resistive keyboard, where pressing a key results in connecting the input through a resistor to ground. However, this keyboard is equipped by a standard mono 3.5 mm jack, so using it requires either to change the jack for a miniDIN6 connector, or to build a simple adapter.",
+      "page": 55
+    },
+    {
+      "type": "p",
+      "text": "The keypad is to be connected between pin 2 (RESPAD) and pin 3 (GND) on the PS/2 connector. The following values of resistance correspond to individual keys on the FH-2 keyboard:",
+      "page": 55
+    },
+    {
+      "type": "table",
+      "header": [
+        "Key",
+        "Resistance"
+      ],
+      "rows": [
+        [
+          "1",
+          "910 Ω"
+        ],
+        [
+          "2",
+          "1,3 kΩ"
+        ],
+        [
+          "3",
+          "1,8 kΩ"
+        ],
+        [
+          "4",
+          "2,4 kΩ"
+        ],
+        [
+          "5",
+          "3,3 kΩ"
+        ],
+        [
+          "6",
+          "4,3 kΩ"
+        ],
+        [
+          "7",
+          "5,1 kΩ"
+        ],
+        [
+          "8",
+          "6,8 kΩ"
+        ],
+        [
+          "9",
+          "9,1 kΩ"
+        ],
+        [
+          "10",
+          "16 kΩ"
+        ],
+        [
+          "11",
+          "12 kΩ"
+        ],
+        [
+          "12",
+          "24 kΩ"
+        ]
+      ],
+      "page": 55
+    },
+    {
+      "type": "table",
+      "header": [
+        "Pin #",
+        "Label",
+        "Description"
+      ],
+      "rows": [
+        [
+          "1",
+          "DATA",
+          "TTL PS/2 DATA line"
+        ],
+        [
+          "2",
+          "RESPAD",
+          "Input for resistive keypad, max.+5V/1mA"
+        ],
+        [
+          "3",
+          "GND",
+          "Connected to the system ground and case."
+        ],
+        [
+          "4",
+          "+5V OUT",
+          "+5V output, max.200mA."
+        ],
+        [
+          "5",
+          "CLOCK",
+          "TTL PS/2 CLOCK line"
+        ],
+        [
+          "6",
+          "NC",
+          "Not connected"
+        ],
+        [
+          "SHELL",
+          "GND",
+          "Connected to the system ground and case."
+        ]
+      ],
+      "page": 55
+    },
+    {
+      "type": "p",
+      "text": "So a simple control could be build by putting a resistor of one of the values from table above in series with a switch, connected between pins 2 and 3 on the PS/2 connector. Use a 5% or better precision resistor. As cable-mount miniDIN6 male connectors are relatively hard to obtain, you can purchase and cut to half a PS/2 mouse or keyboard extension cable, which are widely available as computer accessory.",
+      "page": 55
+    },
+    {
+      "type": "figure",
+      "src": "figures/p55-1.png",
+      "alt": "Front view of miniDIN6 male connector, with pins numbered 1 to 6.",
+      "page": 55
+    },
+    {
+      "type": "p",
+      "text": "Finally, on Keyboard tab select the FH-2 controls. Then set the desired function for key respective to the resistor value used. Finally, store the selection through Menu | Device | Store as Power-up Settings, so that the switch can be functional also when the device is used standalone, without Router running on PC.",
+      "page": 55
+    }
+  ],
+  "accepted": [
+    "invented:1",
+    "invented:2",
+    "invented:3",
+    "invented:4",
+    "invented:5",
+    "invented:6",
+    "invented:7",
+    "invented:8",
+    "invented:9",
+    "invented:10",
+    "invented:11",
+    "invented:12"
+  ]
+}

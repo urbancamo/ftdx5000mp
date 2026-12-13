@@ -18,6 +18,8 @@ All PDFs and images in `docs/assets/` are stored with Git LFS.
 | `ts` | FTDX5000 Series Technical Supplement (service manual) | Vertex Standard Co., Ltd. (Yaesu) | EH036H90C | © 2011 | 282 | [`yaesu_ftdx5000_sm.pdf`](assets/yaesu_ftdx5000_sm.pdf) |
 | `scu17` | SCU-17 USB Interface Unit Instruction Manual | Yaesu Musen Co., Ltd. | EAK21X704, 1801R-ES | 2018 | 36 | [`SCU-17_EAK21X704_1801R-ES.pdf`](assets/SCU-17_EAK21X704_1801R-ES.pdf) |
 | `dmu2000` | DMU-2000 Data Management Unit Operating Manual | Vertex Standard Co., Ltd. | EAE96X105 | © 2010 | 56 | [`DMU-2000_USA_EXP_OM_ENG_EAE96X105.pdf`](assets/DMU-2000_USA_EXP_OM_ENG_EAE96X105.pdf) |
+| `mk3` | micro KEYER III manual | microHAM | Version 1.2 | © 2025 | 69 | [`MK3_English_Manual.pdf`](assets/MK3_English_Manual.pdf) |
+| `mk2` | microKEYER II manual | microHAM | Version 8.0 | © 2016 (1 March 2016) | 55 | [`MK2_English_Manual.pdf`](assets/MK2_English_Manual.pdf) |
 | `brochure` | FTDX5000 Series brochure (“The Answer …”) | Yaesu / Vertex Standard Co., Ltd. | — | 2010 (file date) | 16 | [`FTDX5000 Brochure.pdf`](assets/FTDX5000%20Brochure.pdf) |
 | `photo-front` | FTDX5000 with SM-5000, front view (photograph) | Unknown, probably a Yaesu press image | — | 2009-12-03 (EXIF) | — | [`FTDX5000Front_Detail2.JPG`](assets/FTDX5000Front_Detail2.JPG) |
 
@@ -75,6 +77,15 @@ public. Back cover: “Copyright 2010 VERTEX STANDARD CO., LTD. All rights reser
 reproduced without the permission of VERTEX STANDARD CO., LTD.” No tool's restriction override is used. The PDF is not
 offered for download.
 Attribution: *Vertex Standard Co., Ltd., DMU-2000 Data Management Unit Operating Manual (EAE96X105), p. N.*
+
+**`mk3`, `mk2` — microHAM micro KEYER III and microKEYER II manuals.** *Status: in use: converted in full 2026-12-13 (MK III: 26 sections; MK II: 24), not yet reviewed, not yet released.* The first publications in the
+library that are not Yaesu's: station interfaces (CAT, FSK, CW, PTT and audio) made by microHAM, used with the FTDX5000
+and many other radios. Text layer present. Every page reads “microHAM © 2025 All rights reserved” (MK III) or “microHAM
+© 2016 All rights reserved” (MK II), and the repository is public. **Permission:** the owner stated on 2026-12-13 that
+they have microHAM's permission; who gave it, how and on what conditions is **not yet recorded**. Full text
+converted (owner's choice). The PDFs are not offered for download.
+Attribution: *microHAM, micro KEYER III manual (Version 1.2), p. N.* and *microHAM, microKEYER II manual (Version 8.0),
+p. N.*
 
 **`brochure` — Product brochure.** *Status: reference only (for now).* Marketing material from the Vertex Standard era:
 feature overview, rear panel layout, specifications and options list. **No text layer** (text is outlined in the

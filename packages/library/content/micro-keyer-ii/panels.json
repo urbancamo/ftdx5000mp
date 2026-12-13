@@ -1,0 +1,208 @@
+{
+  "id": "micro-keyer-ii/panels",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-ii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-ii/panels",
+    "title": "microKEYER II Manual — Panel Description",
+    "container": {
+      "title": "microKEYER II Manual (Version 8.0)",
+      "url": "/library/micro-keyer-ii"
+    }
+  },
+  "path": [],
+  "pages": [
+    5,
+    6,
+    7
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p5-1.png": {
+      "page": 5,
+      "box": [
+        51,
+        120,
+        561,
+        268
+      ]
+    },
+    "figures/p6-1.png": {
+      "page": 6,
+      "box": [
+        55,
+        97,
+        557,
+        250
+      ]
+    },
+    "figures/p7-1.png": {
+      "page": 7,
+      "box": [
+        390,
+        94,
+        570,
+        260
+      ]
+    },
+    "figures/p7-2.png": {
+      "page": 7,
+      "box": [
+        425,
+        292,
+        555,
+        349
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "3-panel-description",
+      "text": "3 - PANEL DESCRIPTION",
+      "page": 5
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "front-panel",
+      "text": "Front Panel",
+      "page": 5
+    },
+    {
+      "type": "figure",
+      "src": "figures/p5-1.png",
+      "alt": "Front panel drawing of the microKEYER II with callouts 1 to 12. Labels: microKEYER II, microHAM, POWER, EXT MIC, CW, PTT1, SC, FSK, PTT2, LINE, CW SPEED, TX, RX MAIN, RX SUB, MIN, MAX.",
+      "page": 5
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**EXT MIC**\nConnection for headset mic, e.g. Heil ProSet\n3.5 mm stereo - jumper select\nTIP - Dynamic Mic RING - Electret Mic/Bias SHELL – GND",
+        "**CW**\nLED flashes with CW output",
+        "**PTT1**\nLED lights when PTT1 (microphone connector) is active.",
+        "**SC**\nLED lights when the sound card is generating audio.",
+        "**FSK**\nLED flashes with FSK output.",
+        "**PTT**\nLED lights when PTT2 (transceiver accessory connector) is active.",
+        "**LINE**\nLED indicates \"Line input\" (receiver audio) is active",
+        "**POWER**\nLED lights when +13.8V is applied (power switch on).",
+        "**CW SPEED**\nWinKey speed control. Range (MIN, MAX) is defined by software",
+        "**TX**\nSound card (DVK/Digital) audio level to transmitter.",
+        "**RX MAIN**\nAudio level from Main Receiver (left channel).",
+        "**RX SUB**\nAudio level from Sub Receiver (right channel)."
+      ],
+      "page": 5
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "rear-panel",
+      "text": "Rear Panel",
+      "page": 6
+    },
+    {
+      "type": "figure",
+      "src": "figures/p6-1.png",
+      "alt": "Rear panel drawing of the microKEYER II with callouts 1 to 17. Labels: GND, SUB RX, POWER, PADDLE, PS/2, FOOTSW, LNAPTT, DC 13.8V, MONI, MIC, RADIO, MKD, USB, CI-V, iLINK, PTTIN, PAPTT.",
+      "page": 6
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**DC 13.8V**\nPower Supply - 2.1 x 5.5 mm coaxial jack, center is positive (+).\n**IMPORTANT WARNING: Be sure to observe the proper polarity!**",
+        "**MONI**\nMono output for monitor speaker\nConnector: 3.5mm TIP - Audio RING – no connection SLEEVE – Ground",
+        "**MIC**\nStation microphone (original).\nConnector: RJ45 female",
+        "**RADIO**\nDB37F connector for radio interconnections.\nSee Appendix A for details",
+        "**MKD**\nNot Used.",
+        "**USB**\nUSB B connector for computer connection.\nStandard USB A-B cable.",
+        "**CI-V**\nAuxiliary CI-V output for controlling external devices using Icom transceive protocol Connector: 3.5mm TIP – signal RING – no connection SLEEVE – Ground",
+        "**iLINK**\nMiniDIN-6 for external control applications.",
+        "**PTT IN**\nTransceiver PTT Out (Send)\nused for sensing when transceiver has been switched to transmit by VOX or CAT PTT. Connector: RCA TIP – Signal SLEEVE – Ground"
+      ],
+      "page": 6
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**PA PTT**\nPTT output for Power Amplifier."
+      ],
+      "page": 7,
+      "start": 10
+    },
+    {
+      "type": "figure",
+      "src": "figures/p7-1.png",
+      "alt": "Schematic of the PA PTT output: RE/SS jumper, relay JV-12KT, transistor BCW66H, diode 1N4148, capacitor 6n8, RCA jack, +12V and GND.",
+      "page": 7
+    },
+    {
+      "type": "p",
+      "text": "Output (**S**olid **S**tate or **RE**lay contact) depends on RE/SS jumper position.\nConnector: RCA, when active goes to ground. TIP – Signal SHELL – Ground",
+      "page": 7
+    },
+    {
+      "type": "p",
+      "text": "If the jumper is in the SS position, the switching transistor (open collector) is connected to the PA PTT jack. The transistor can switch up to 45V/0.8A. This position is appropriate for modern Power Amplifiers with electronic keying. Check the manual of your amplifier to be sure the power requirements do not exceed the transistor rating. If the requirements exceed transistor rating set the jumper to the RE position - this position connects the relay contact to the output jack. Maximum rating for the relay is: 48V AC/DC @ 1A.",
+      "page": 7
+    },
+    {
+      "type": "figure",
+      "src": "figures/p7-2.png",
+      "alt": "Photo of the RE/SS jumpers on the circuit board, labelled PA-RE-SS and LNA-RE-SS.",
+      "page": 7
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "TIP",
+      "text": "If you are not sure about the keying voltage of your Power Amplifier or LNA, use the RE position.",
+      "page": 7
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "TIP",
+      "text": "the RE/SS jumpers are located on the edge of the circuit board in front of the PA PTT and LNA PTT jacks.",
+      "page": 7
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**GND**\nTerminal for connection to station ground.",
+        "**SUB RX**\nAudio input from transceiver (second receiver - right channel).\nConnector: 3.5mm TIP - Audio RING – no connection SLEEVE – Ground",
+        "**POWER**\nPower Switch",
+        "**PADDLE**\n6.3mm (1/4\") stereo female for paddle input.\nTIP - DIT RING - DAH SLEEVE – GND"
+      ],
+      "page": 7,
+      "start": 11
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "The paddle sense can be reversed using Router settings",
+      "page": 7
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**PS/2**\nMiniDIN6 for PS/2 keyboard or PS/2 keypad.",
+        "**FOOTSW**\nRCA foot switch input. Active when closed to ground.\nTIP - Signal SHELL – GND",
+        "**LNA PTT**\nPTT output for controlling Low Noise Preamplifier or Receive antenna switching. RCA jack TIP - Signal SHELL - GND\nSee: 10 – PA PTT"
+      ],
+      "page": 7,
+      "start": 15
+    }
+  ]
+}

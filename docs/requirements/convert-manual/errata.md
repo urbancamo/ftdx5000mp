@@ -41,3 +41,28 @@ publishing a note.
 | 44 | Manual Operation | “[KEY3(CCW)] key to rotate the antenna clockwise” | [KEY3(CW)] |
 | 48 | Saving Memory Data | “.mcl” extension “for Menu data” | for memory data |
 | 49 | Loading Memory Data, step 1 | The icon shown is the save (◀) one | the load (▶) icon |
+
+## micro KEYER III manual
+
+| Printed page | Section / block | As printed | Probably meant |
+|---|---|---|---|
+| 7 | Rear panel | “13. POWER PADDLE” as one item | “13. POWER”, then “PADDLE” with the next number’s text |
+| 13 | SETUP menu | “push LEFT and RIGH arrow buttons” | RIGHT |
+| 44 | Heading | “HARDWARE INSTALLATON … part III” | INSTALLATION |
+| 52 | Keyboard tab | “a AZERTY layout” | an AZERTY layout |
+| 52 | Contest numbers | “will be send” | will be sent |
+
+## microKEYER II manual
+
+| Printed page | Section / block | As printed | Probably meant |
+|---|---|---|---|
+| 8 | Heading | “Serial Numbers greater than than 900:” | greater than 900 |
+| 20 | Ports tab | “(e.g., or or off)” | (e.g., on or off) |
+| 26 | PTT port note | “the COM port is opened and . should only be used” | a word is missing |
+| 27 | WinKey port | “transfer data to to WinKey” | to WinKey |
+| 39 | Keyboard tab | “will be send”; “does not supplies adapter” | will be sent; does not supply |
+| 42 | Audio levels, step 4 | “from from your transceiver” | from your transceiver |
+| 43 | Audio levels note | “necessary temporarily set” | necessary to temporarily set |
+| 44 | Audio levels, step 28 | “for and all modes” | for all modes |
+| 48 | Dimensions | “W 2325mm (9.125")” | 232 mm |
+| 55 | Appendix D | “Cables are Bridges are” | Cables and Bridges |

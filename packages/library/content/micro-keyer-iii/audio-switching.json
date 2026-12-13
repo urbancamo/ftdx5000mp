@@ -1,0 +1,322 @@
+{
+  "id": "micro-keyer-iii/audio-switching",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-iii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-iii/audio-switching",
+    "title": "micro KEYER III Manual — Audio Switching Tab",
+    "container": {
+      "title": "micro KEYER III Manual (Version 1.2)",
+      "url": "/library/micro-keyer-iii"
+    }
+  },
+  "path": [
+    "Device Configuration"
+  ],
+  "pages": [
+    41,
+    42,
+    43
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p41-1.png": {
+      "page": 41,
+      "box": [
+        277,
+        388,
+        553,
+        452
+      ]
+    },
+    "figures/p42-1.png": {
+      "page": 42,
+      "box": [
+        275,
+        144,
+        553,
+        298
+      ]
+    },
+    "figures/p43-1.png": {
+      "page": 43,
+      "box": [
+        395,
+        217,
+        553,
+        327
+      ]
+    },
+    "figures/p43-2.png": {
+      "page": 43,
+      "box": [
+        393,
+        571,
+        553,
+        669
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "audio-switching-tab",
+      "text": "AUDIO SWITCHING TAB",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "micro KEYER III uses an advanced, custom USB audio subsystem which allows Router to handle all of the audio routing. Audio Switching tab defines how and where all audio signals will be connected to according to operating mode and operating preferences. During explanation we will finish hardware settings of MKIII too.",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "On transmit, the selected microphone or sound card output will automatically be connected to the transmitter's microphone or line (rear panel) input based on the mode, and optionally frequency, reported by the transceiver in response to polling by the application (logger) and/or Router. If Router is not able to read the operating mode from your radio (radio does not have computer control port or does not report usable mode information), you can select one of four fixed “no radio” modes or one “no radio” mode with manual (keyboard/keypad) mode selection.",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "Some radios fail to provide a separate mode for digital operation or the serial control protocol implemented by the radio does not report the digital mode when operating AFSK, PSK or other audio based digital modes. This is true for all Kenwood transceivers, most Ten-Tec transceivers, most older Icom transceivers and the Elecraft K2. With those radios, digital operation (except for FSK) must be done using voice modes (USB or LSB).",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "The traditional method – feed the microphone jack from the sound card output through a transformer – is not optimal for many reasons: you need to remember to turn off any speech compressor and EDSP or other signal processing when using audio modulation for digital modes. In addition, the microphone amplifier in the radio can cause distortion because it is optimized for voice and its frequency response is often not as flat as necessary for digital modulating signals.",
+      "page": 41
+    },
+    {
+      "type": "figure",
+      "src": "figures/p41-1.png",
+      "alt": "Voice/Digital settings selector on USB/LSB/FM modes, with Digital Band Map and Control Panel | Sound buttons.",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "The proper method is to feed sound card audio to the microphone jack only for voice modes (SSB, AM, FM), and feed it to the jack designed for digital modes – generally on the transceiver's rear panel – when using sound card based digital modes. Even though the radio may not report a unique DIGITAL mode, Router can make an intelligent choice and apply the DIGITAL or VOICE configuration for Audio and PTT based on the operating frequency from the radio. The **VOICE/DIGITAL settings selector** is used to control automatic switching when the operating frequency is in the “Digital Band” as defined in the **Digital Band Map** and the transceiver is in USB, LSB or FM mode.",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "**Select by frequency:** Router will select DIGITAL settings when detecting a frequency inside the \"Digital Mode\" boundaries. These boundaries can be fully customized in the Band Map by clicking the Digital Band Map button or selecting Router | Options | Digital Band Map. Outside of these frequency boundaries, VOICE settings will be used .",
+      "page": 41
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Use “Select by frequency” only if your radio does not have a dedicated mode (PKT, DIG, DATA, or USB-D/LSB-D etc.) for audio based digital modes like FT8, PSK31, MFSK, AFSK-RTTY etc. and you must use USB/LSB/FM for digital operation.",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "**Use VOICE settings:** VOICE settings will be used for USB/LSB or FM modes regardless of frequency. This should be used with most Yaesu transceivers, late model Icom transceivers that support USB-D and LSB-D and the Elecraft K3. Router will select \"DIGITAL\" when it detects the special digital modes like PKT, DIG, DATA, FSK, RTTY, USB-D, LSB-D and use the \"VOICE\" settings for USB/LSB and FM.",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "**Use DIGITAL settings:** DIGITAL settings will be used regardless of frequency for USB/LSB or FM.",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "**Control Panel | Sounds:** Provides shortcut to open Windows Control Panel | Sounds.",
+      "page": 41
+    },
+    {
+      "type": "p",
+      "text": "The **VOICE** and **FSK/DIGITAL** settings can independently specify whether audio generated by **MKIII Line** sound card output should be sent to the microphone jack or line input of the connected radio based on the operating mode.",
+      "page": 42
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Arrows in routing picture are “live” and change according to selected audio routing. Grey arrow indicates active audio path but without signal, red arrow indicates active audio path with audio transfer.",
+      "page": 42
+    },
+    {
+      "type": "figure",
+      "src": "figures/p42-1.png",
+      "alt": "Computer generated audio fed to: VOICE and FSK/DIGITAL settings, Right audio channel used for Q-CW or P-FSK, and a routing picture with IN, OUT and MIC arrows.",
+      "page": 42
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "voice-settings",
+      "text": "VOICE settings:",
+      "page": 42
+    },
+    {
+      "type": "p",
+      "text": "**Microphone jack, DVK control**: The audio output from MKIII Line is connected to the transceiver's microphone jack when transmitting in VOICE mode, microphone is under DVK control. \"On Air recording\" checkbox on DVK tab controls if DVK recording will be On or Off Air. This is recommended choice for VOICE operation (SSB/AM/FM).",
+      "page": 42
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "microphone-jack-logger-control",
+      "text": "Microphone jack, logger control:",
+      "page": 42
+    },
+    {
+      "type": "p",
+      "text": "The audio output from MKIII Line is connected to the transceiver's microphone jack when transmitting in VOICE mode, microphone is under logger control. Logger controls On or Off Air DVK recording by MUTE box on Playback Microphone channel of MKIII Line output. This is recommended choice for VOICE operation if you are not using contest logger support for our DVK but prefer logger's internal DVK.",
+      "page": 42
+    },
+    {
+      "type": "p",
+      "text": "**Line input (rear):** The audio output from MKIII Line is connected to the transceiver's rear panel line (ACC) input. This is very special audio routing option you should use when you have external processing unit (External DSP) plugged between line output of MKIII and line input of the transceiver.",
+      "page": 42
+    },
+    {
+      "type": "p",
+      "text": "**Remote microphone:** The audio output from MKIII Line is connected to radio microphone jack all the time and microphone input of the radio does not switch to the local microphone. This selection is useful for use with computer based transmit audio DSP processing (for example, 3rd party audio equalizer software) or for use with remote operation of MKIII.",
+      "page": 42
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "fsk-digital-settings",
+      "text": "FSK/DIGITAL settings:",
+      "page": 42
+    },
+    {
+      "type": "p",
+      "text": "**Line input (rear):** Audio output from MKIII Line is connected to the radio rear panel line (ACC) input all the time. This is the default setting for FSK/DIGITAL operation.",
+      "page": 42
+    },
+    {
+      "type": "p",
+      "text": "**Microphone jack:** Audio output from MKIII Line is connected to the radio microphone jack all the time when you are operating in FSK/DIGITAL mode. This setting is useful for SSTV where you need instant switching between computer and microphone without changing mode on radio, or for radios like FT-1000MP which doesn't support USB digital modes required by some digital modes like FT8. Should be used together with VOICE/DIGITAL selector set to Use DIGITAL settings and set as separate settings Preset (described later) named SSTV or FT8 or similar. This way MKIII will not switch audio output between microphone jack and line input, but will keep separate output levels for VOICE and DIGITAL.",
+      "page": 42
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "The graphic is “live” and shows the current audio routing. The grey lines show the selected audio path and the red lines show those paths currently transferring audio. The graphic is an excellent tool for troubleshooting the audio configuration.",
+      "page": 42
+    },
+    {
+      "type": "p",
+      "text": "**P-FSK:** Right channel audio output from MKIII Line sound card will be used as keying signal for FSK.",
+      "page": 42
+    },
+    {
+      "type": "p",
+      "text": "**Q-CW:** Right channel audio output from MKIII Line sound card will be used as keying signal for CW.",
+      "page": 42
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "microphone-selection",
+      "text": "Microphone Selection",
+      "page": 43
+    },
+    {
+      "type": "p",
+      "text": "micro KEYER III supports two microphone inputs MAIN MIC and EXT MIC, both are located on rear panel. The MAIN, RJ-45 input supports the stock OEM transceiver microphone, including support for any special microphone \"button\" controls.\nIf the transceiver microphone uses circular Foster 8 connector, use the supplied RJ-45 – Foster 8 adapter. If the transceiver microphone uses RJ-45 connector, you can plug it directly to MAIN MIC jack.",
+      "page": 43
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "IMPORTANT",
+      "text": "Yaesu MD-100/200 microphones contain reversible coiled microphone cord. Do not reverse cord in order to skip RJ-45 – Foster 8 adapter for radios with circular Foster 8 connector. By reversing spiral cord you change pinout of microphone and it will not work. Another important detail on MD-100 microphone is PTT switch on microphone body (not stand). Make sure this PTT button is NOT inadvertently depressed.",
+      "page": 43
+    },
+    {
+      "type": "figure",
+      "src": "figures/p43-1.png",
+      "alt": "Microphone Selector: EXT, Auto, MAIN and Sound card overrides microphone.",
+      "page": 43
+    },
+    {
+      "type": "p",
+      "text": "The 3.5 mm EXT MIC jack can be configured to support electret or dynamic headset or boom microphones.",
+      "page": 43
+    },
+    {
+      "type": "p",
+      "text": "**EXT:** Always use rear panel (3.5 mm) **EXT MIC** input.",
+      "page": 43
+    },
+    {
+      "type": "p",
+      "text": "**MAIN:** Always use rear panel (RJ-45) **MAIN MIC** mic input.",
+      "page": 43
+    },
+    {
+      "type": "p",
+      "text": "**Auto:** Selects microphone automatically.",
+      "page": 43
+    },
+    {
+      "type": "p",
+      "text": "When enabled, MKIII features automatic microphone selection. If both microphones are plugged in, EXT MIC has priority. However, when you press PTT button on MAIN MIC microphone, MAIN MIC overrides EXT MIC priority. Using footswitch for PTT, EXT MIC priority is not overridden.",
+      "page": 43
+    },
+    {
+      "type": "p",
+      "text": "The black box will show the selected microphone in real time as well as audio routing status on OLED display. **MM** stands for MAIN MIC, **EM** stands for EXT MIC.",
+      "page": 43
+    },
+    {
+      "type": "p",
+      "text": "**Sound card overrides microphone:** When checked, audio from the sound card can override signal from microphone even if footswitch is depressed. If \"Restore serial PTT and audio routing\" is checked on the PTT tab, sound card audio will be restored on footswitch release. If is NOT checked, transceiver returns to RX state on footswitch release and computer audio will not be restored until next sound card sending cycle.",
+      "page": 43
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "The black box here and on other tabs in Router is “live.” It indicates which settings are currently in use. When the black box turns gray, it indicates that Router lost connection with the radio or has expired information (CAT port problem). While the boxes are gray, the settings may not be correct.",
+      "page": 43
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "id": "transmit-monitor",
+      "text": "Transmit Monitor",
+      "page": 43
+    },
+    {
+      "type": "p",
+      "text": "micro KEYER III includes a monitor amplifier that provides 1 watt to a user supplied speaker.",
+      "page": 43
+    },
+    {
+      "type": "figure",
+      "src": "figures/p43-2.png",
+      "alt": "TX Monitor sliders CW, DVK and DIGITAL, Side tone 675 Hz and Paddle only.",
+      "page": 43
+    },
+    {
+      "type": "note",
+      "tone": "caution",
+      "label": "IMPORTANT",
+      "text": "Connect speaker to MONI jack using stereo plug, with speaker connected between TIP and RING. Sleeve is not used.",
+      "page": 43
+    },
+    {
+      "type": "p",
+      "text": "Router will select the audio source to be monitored based on the operating mode. The monitor level can be set independently for each mode. In CW, the sidetone frequency is selectable from 338, 450, 675 and 1350 Hz. Sidetone can be enabled for all CW output or only manual (paddle) input. In voice mode, DVK output is selected and in Digital mode the sound card output is selected.",
+      "page": 43
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "TX Monitor contains ONLY transmit audio and CW sidetone generated by MKIII. It does not include receive audio from the transceiver.",
+      "page": 43
+    }
+  ]
+}

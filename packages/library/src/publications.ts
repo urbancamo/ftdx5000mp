@@ -26,6 +26,7 @@ export interface Publication {
 
 const YAESU: Author = { name: 'Yaesu Musen Co., Ltd.', url: 'https://www.yaesu.com' };
 const VERTEX_STANDARD: Author = { name: 'Vertex Standard Co., Ltd.', url: 'https://www.yaesu.com' };
+const MICROHAM: Author = { name: 'microHAM', url: 'https://www.microham.com' };
 
 export const PUBLICATIONS: Publication[] = [
   {
@@ -79,6 +80,26 @@ export const PUBLICATIONS: Publication[] = [
     year: 2010,
     publisher: VERTEX_STANDARD,
     description: 'The optional DMU-2000 Data Management Unit and its external monitor: world clock, spectrum and audio scopes, log book, temperature and SWR, rotator control, memory list and menu files.',
+  },
+  {
+    id: 'micro-keyer-iii',
+    catalogId: 'mk3',
+    title: 'micro KEYER III Manual',
+    shortTitle: 'micro KEYER III Manual',
+    edition: 'Version 1.2',
+    year: 2025,
+    publisher: MICROHAM,
+    description: 'microHAM’s micro KEYER III station interface (CAT, FSK, CW, PTT and audio): installation, the USB Device Router software and connectors.',
+  },
+  {
+    id: 'micro-keyer-ii',
+    catalogId: 'mk2',
+    title: 'microKEYER II Manual',
+    shortTitle: 'microKEYER II Manual',
+    edition: 'Version 8.0',
+    year: 2016,
+    publisher: MICROHAM,
+    description: 'microHAM’s earlier microKEYER II station interface: installation, the USB Device Router software, audio levels and connectors.',
   },
   {
     id: 'technical-supplement',

@@ -1,0 +1,128 @@
+{
+  "id": "micro-keyer-iii/specifications",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-iii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-iii/specifications",
+    "title": "micro KEYER III Manual — Hardware Specifications",
+    "container": {
+      "title": "micro KEYER III Manual (Version 1.2)",
+      "url": "/library/micro-keyer-iii"
+    }
+  },
+  "path": [],
+  "pages": [
+    64
+  ],
+  "reviewed": false,
+  "figures": {},
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "15-hardware-specifications",
+      "text": "15 - HARDWARE SPECIFICATIONS",
+      "page": 64
+    },
+    {
+      "type": "p",
+      "text": "**USB:** USB 2.0 Full speed, isolated\nFTDI USB – serial\nUAC1 asynchronous downstream, max. 24-bit/48kHz asynchronous/synchronous upstream, max. 24-bit/96kHz",
+      "page": 64
+    },
+    {
+      "type": "p",
+      "text": "**Power consumption:** USB – less than 10mA\nPower supply – max. 450mA @ 13.8VDC (max.16VDC)",
+      "page": 64
+    },
+    {
+      "type": "p",
+      "text": "**Radio Port:** RxD, TxD – max. 57600 Baud, RTS/CTS handshake supported Levels: FIF-232, IF-232, CI-V, RS-232",
+      "page": 64
+    },
+    {
+      "type": "p",
+      "text": "**Aux Port:** TTL – RxD, TxD, no handshake – max. 19200 Baud",
+      "page": 64
+    },
+    {
+      "type": "p",
+      "text": "**CI-V Port:** open collector bus – max. 19200 Baud",
+      "page": 64
+    },
+    {
+      "type": "p",
+      "text": "**CW:** open collector, max 30V/400mA",
+      "page": 64
+    },
+    {
+      "type": "p",
+      "text": "**FSK:** open collector, max 30V/400mA\n5/6/7 bit data, 1/1.5/2 stop bits, up to 300 Baud",
+      "page": 64
+    },
+    {
+      "type": "p",
+      "text": "**PTT1:** open collector, max 30V/400mA",
+      "page": 64
+    },
+    {
+      "type": "p",
+      "text": "**PTT2:** open collector, max 30V/400mA",
+      "page": 64
+    },
+    {
+      "type": "p",
+      "text": "**PA PTT:** optoMOS, max. 300VAC/VDC @ 0.1A",
+      "page": 64
+    },
+    {
+      "type": "p",
+      "text": "**LNA PTT:** optoMOS, max. 300VAC/VDC @ 0.1A",
+      "page": 64
+    },
+    {
+      "type": "p",
+      "text": "**Foot Switch:** active when closed to ground, max load: 1 mA at 5V",
+      "page": 64
+    },
+    {
+      "type": "p",
+      "text": "**PTT IN:** active when closed to ground, max load: 1 mA at 5V",
+      "page": 64
+    },
+    {
+      "type": "p",
+      "text": "**Monitor:** Mono, 1 Watt @ 4 Ohm speaker",
+      "page": 64
+    },
+    {
+      "type": "p",
+      "text": "**Audio Line Output:** 600 Ohm, max. 1.5Vp-p\nAC coupled",
+      "page": 64
+    },
+    {
+      "type": "p",
+      "text": "**Audio Mic Output:** 600 Ohm, max. 370mVp-p\nAC coupled",
+      "page": 64
+    },
+    {
+      "type": "p",
+      "text": "**Audio Line In:** 10K Ohm, max 5Vp-p dual channel (Stereo)\nDynamic Range: min. 105dBA, typ. 110dBA\nTHD: 0.0009%\nIMD+Noise: 0.004%\nAC coupled",
+      "page": 64
+    },
+    {
+      "type": "p",
+      "text": "**Dimensions: W** 232mm (9.125\") x **H** 44mm (1.73\") x **D** 105mm (4.125\")",
+      "page": 64
+    },
+    {
+      "type": "p",
+      "text": "**Weight:** 1.3 kg (1.875 lbs.)",
+      "page": 64
+    }
+  ]
+}

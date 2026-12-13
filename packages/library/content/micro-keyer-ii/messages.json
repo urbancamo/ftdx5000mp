@@ -1,0 +1,268 @@
+{
+  "id": "micro-keyer-ii/messages",
+  "source": "manual",
+  "authority": "official",
+  "collection": "micro-keyer-ii",
+  "attribution": {
+    "author": {
+      "name": "microHAM",
+      "url": "https://www.microham.com"
+    },
+    "url": "/library/micro-keyer-ii/messages",
+    "title": "microKEYER II Manual — CW Messages, FSK Messages and DVK Tabs",
+    "container": {
+      "title": "microKEYER II Manual (Version 8.0)",
+      "url": "/library/micro-keyer-ii"
+    }
+  },
+  "path": [
+    "Device Configuration"
+  ],
+  "pages": [
+    36,
+    37,
+    38
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/p36-1.png": {
+      "page": 36,
+      "box": [
+        63,
+        131,
+        549,
+        369
+      ]
+    },
+    "figures/p37-1.png": {
+      "page": 37,
+      "box": [
+        61,
+        125,
+        551,
+        357
+      ]
+    },
+    "figures/p38-1.png": {
+      "page": 38,
+      "box": [
+        324,
+        157,
+        570,
+        369
+      ]
+    },
+    "figures/p38-2.png": {
+      "page": 38,
+      "box": [
+        324,
+        375,
+        570,
+        577
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "cw-messages-tab",
+      "text": "CW MESSAGES TAB",
+      "page": 36
+    },
+    {
+      "type": "p",
+      "text": "On this tab you can define nine CW messages of up to 50 characters each which are stored in EEPROM. Each memory may have a programmable repeat delay and/or call another memory.",
+      "page": 36
+    },
+    {
+      "type": "figure",
+      "src": "figures/p36-1.png",
+      "alt": "Router CW Messages tab with nine message memories and Merge, Cancel WPM, Set WPM, Set Key, Set Wait, Store All, Load from File and Save to File buttons.",
+      "page": 36
+    },
+    {
+      "type": "p",
+      "text": "Commands which may be included in a memory are:",
+      "page": 36
+    },
+    {
+      "type": "p",
+      "text": "**Merge:** merge two characters without a letter space – [M]AS will sound AS **.-...**\n**Cancel WPM:** restore speed set by the Speed pot.\n**Set WPM:** force speed to the selected value regardless of position of speed knob.\n**Set Key:** close CW output for selected time in seconds.\n**Set Wait:** wait selected seconds during playback.",
+      "page": 36
+    },
+    {
+      "type": "p",
+      "text": "**Jump to:** used for looping a message or calling another message\n**Delay:** sets the delay in seconds before looping or calling another message",
+      "page": 36
+    },
+    {
+      "type": "p",
+      "text": "**Test:** plays a message without storing it\n**Store:** saves one message to microKEYER II memory",
+      "page": 36
+    },
+    {
+      "type": "p",
+      "text": "**Store All:** saves all messages to microKEYER II memory",
+      "page": 36
+    },
+    {
+      "type": "p",
+      "text": "**Load from File:** loads all messages from file\n**Save to File:** saves all messages to file",
+      "page": 36
+    },
+    {
+      "type": "p",
+      "text": "Messages can also be saved and replayed using an external keyboard or numeric keypad attached to the **PS/2** jack. See: External Keyboard.",
+      "page": 36
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Messages are not saved or loaded with Presets",
+      "page": 36
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "id": "fsk-messages-tab",
+      "text": "FSK MESSAGES TAB",
+      "page": 37
+    },
+    {
+      "type": "p",
+      "text": "On this tab you can define nine FSK messages of up to 50 characters each which are stored in EEPROM. Each memory may have a programmable repeat delay and/or call another memory.",
+      "page": 37
+    },
+    {
+      "type": "figure",
+      "src": "figures/p37-1.png",
+      "alt": "Router FSK Messages tab with nine message memories and CR & LF, Figure, Letter, Blank, BEL, Store All, Load from File and Save to File buttons.",
+      "page": 37
+    },
+    {
+      "type": "p",
+      "text": "Commands which may be included in a memory are:",
+      "page": 37
+    },
+    {
+      "type": "p",
+      "text": "**CR & LF:** Insert Carriage Return/Line Feed\n**Figure:** Insert special Figure character\n**Letter:** Insert special Letter character\n**Blank:** Insert special Blank character\n**Letter:** Insert special Bell character",
+      "page": 37
+    },
+    {
+      "type": "p",
+      "text": "**Jump to:** used for looping a message or calling another message\n**Delay:** sets the delay in seconds before looping or calling another message",
+      "page": 37
+    },
+    {
+      "type": "p",
+      "text": "**Store:** saves one message to microKEYER II memory\n**Store All:** saves all messages to microKEYER II memory",
+      "page": 37
+    },
+    {
+      "type": "p",
+      "text": "**Load from File:** loads all messages from file\n**Save to File:** saves all messages to file",
+      "page": 37
+    },
+    {
+      "type": "p",
+      "text": "Messages can also be saved and replayed using an external keyboard attached to the **PS/2** jack. See: External Keyboard.",
+      "page": 37
+    },
+    {
+      "type": "note",
+      "tone": "note",
+      "label": "NOTE",
+      "text": "Messages are not saved or loaded with Presets",
+      "page": 37
+    },
+    {
+      "type": "p",
+      "text": "DVK TAB microKEYER II allows recording and playing an unlimited number of messages (limited only by the capacity of the computer hard drive) - nine voice messages per bank. Banks can be managed with Rename, Add and Remove buttons. **Rename** to rename the current bank, **Add** to create a new bank, and **Remove** to delete the current bank. Bank selection is provided by **Bank** box.",
+      "page": 38
+    },
+    {
+      "type": "figure",
+      "src": "figures/p38-1.png",
+      "alt": "DVK bank selection with nine messages and Record and Play buttons.",
+      "page": 38
+    },
+    {
+      "type": "p",
+      "text": "Each memory may repeat with a programmable delay (loop) or can be chained with another memory using external keyboard or keypad.",
+      "page": 38
+    },
+    {
+      "type": "p",
+      "text": "While a DVK message is being recorded or played microKEYER II uses the DVK mixer settings. When recording or playback is done, the settings in the Audio Mixer are restored. DVK mixer settings are not stored with presets but in the message banks. This means each bank can have its own levels (slider position). It also allows each bank to be configured for the voice of a different operator if microKEYER II is used in a club station or other multi-operator situation.",
+      "page": 38
+    },
+    {
+      "type": "p",
+      "text": "DVK memories can be recorded or played under logger control if your logger supports microHAM Control Protocol.",
+      "page": 38
+    },
+    {
+      "type": "figure",
+      "src": "figures/p38-2.png",
+      "alt": "DVK REC MIC and TX audio devices with their level sliders, and On Air Recording.",
+      "page": 38
+    },
+    {
+      "type": "p",
+      "text": "Under Windows 2000 or XP, Router DVK uses the sound card defined on the Audio Mixer Tab.",
+      "page": 38
+    },
+    {
+      "type": "p",
+      "text": "**For Vista and Windows 7 , 8, 8.1, 10**, select:",
+      "page": 38
+    },
+    {
+      "type": "p",
+      "text": "**REC MIC:** “Headset Microphone (microHAM CODEC)”",
+      "page": 38
+    },
+    {
+      "type": "p",
+      "text": "**TX:** “Headset Earphone (microHAM CODEC)”",
+      "page": 38
+    },
+    {
+      "type": "p",
+      "text": "**REC MIC** slider adjusts microphone level during message recording.",
+      "page": 38
+    },
+    {
+      "type": "p",
+      "text": "**TX:** The Left Master/Wave controls operate the same as the TX VOICE/DIGITAL controls on the Audio Mixer tab. There will be only a single MASTER control under Windows Vista.",
+      "page": 38
+    },
+    {
+      "type": "p",
+      "text": "If \"**On Air Recording**\" box is checked, the microphone is connected to both the sound card and the transceiver input while messages are being recorded. On Air Recording is not available in Windows Vista and above.",
+      "page": 38
+    },
+    {
+      "type": "p",
+      "text": "**DO NOT** use the foot switch or microphone PTT when recording.",
+      "page": 38
+    }
+  ],
+  "accepted": [
+    "…will sound as [cancel wpm] restore speed set…",
+    "…the speed pot [set wpm] force speed to…",
+    "…of speed knob [set key] close cw output…",
+    "…time in seconds [set wait wait] selected seconds during…",
+    "…calling another message [delay] sets the delay…",
+    "…without storing it [store] saves one message…",
+    "…return line feed [figure] insert special figure…",
+    "…special figure character [letter] insert special letter…",
+    "…special letter character [blank] insert special blank…",
+    "…special blank character [letter] insert special bell…",
+    "…calling another message [delay] sets the delay…",
+    "…microkeyer ii memory [store all] saves all messages…"
+  ]
+}

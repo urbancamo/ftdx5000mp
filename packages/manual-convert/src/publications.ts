@@ -2,7 +2,7 @@
 // The publication itself (title, edition, publisher) is described in packages/library/src/publications.ts.
 import { publicationById, type Publication } from '@ftdx5000/library/publications';
 import { openPdf, type Pdf, type PdfInfo } from './pdf.ts';
-import { CAT_SECTIONS, OM_SECTIONS, SCU17_SECTIONS, DMU_SECTIONS, SM_SECTIONS, TS_SECTIONS, type SectionSpec } from './sections.ts';
+import { CAT_SECTIONS, OM_SECTIONS, SCU17_SECTIONS, DMU_SECTIONS, MK2_SECTIONS, MK3_SECTIONS, SM_SECTIONS, TS_SECTIONS, type SectionSpec } from './sections.ts';
 
 export interface PdfPublication extends PdfInfo {
   id: string;
@@ -59,6 +59,24 @@ export const PDF_PUBLICATIONS: PdfPublication[] = [
       '\uf081': '①', '\uf082': '②', '\uf083': '③', '\uf084': '④', '\uf085': '⑤', '\uf086': '⑥', '\uf087': '⑦', '\uf088': '⑧', '\uf089': '⑨', '\uf08a': '⑩',
     },
     sections: DMU_SECTIONS,
+  },
+  {
+    id: 'micro-keyer-iii',
+    pdf: 'MK3_English_Manual.pdf',
+    printedOffset: 0,
+    furniture: [/^\s*microHAM © \d{4}\s+All rights reserved\s*$/, /^\s*\d{1,2}\s*$/],
+    symbols: { '\uf0fc': '✓' },
+    runningHeader: false,
+    sections: MK3_SECTIONS,
+  },
+  {
+    id: 'micro-keyer-ii',
+    pdf: 'MK2_English_Manual.pdf',
+    printedOffset: 0,
+    furniture: [/^\s*microHAM © \d{4}\s+All rights reserved\s*$/, /^\s*\d{1,2}\s*$/],
+    symbols: { '\uf0fc': '✓' },
+    runningHeader: false,
+    sections: MK2_SECTIONS,
   },
   {
     // Parts lists are converted by parts.ts and drawings by layouts.ts; these are the text sections.
