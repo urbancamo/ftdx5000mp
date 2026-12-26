@@ -31,7 +31,7 @@ ignored `work/` folders. Update it or delete it once it is out of date.
 
 ## DMU-2000 Technical Supplement (2026-12-26)
 
-- On branch `add-dmu-2000-service-manual`, not released. **Awaiting human review** (`reviewed: false`): please check
+- Released in v0.18.0 (2026-12-26), before review. **Awaiting human review** (`reviewed: false`): please check
   the drawings' crops by eye.
 - Publishing it and its PDF was the owner's decision (2026-12-26).
 
