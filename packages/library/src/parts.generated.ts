@@ -35,8 +35,15 @@ import u31 from '../content/vl-1000-supplement/parts/vl-1000-display.json' with 
 import u32 from '../content/vl-1000-supplement/parts/vl-1000-line-filter.json' with { type: 'json' };
 import u33 from '../content/vl-1000-supplement/parts/vl-1000-sensor.json' with { type: 'json' };
 import u34 from '../content/vl-1000-supplement/parts/vl-1000-relay.json' with { type: 'json' };
+import u35 from '../content/dmu-2000-supplement/parts/dmu-2000-memory.json' with { type: 'json' };
+import u36 from '../content/dmu-2000-supplement/parts/dmu-2000-scp.json' with { type: 'json' };
+import u37 from '../content/dmu-2000-supplement/parts/dmu-2000-connect-a.json' with { type: 'json' };
+import u38 from '../content/dmu-2000-supplement/parts/dmu-2000-connect-b.json' with { type: 'json' };
+import u39 from '../content/dmu-2000-supplement/parts/dmu-2000-interface.json' with { type: 'json' };
+import u40 from '../content/dmu-2000-supplement/parts/dmu-2000-sw.json' with { type: 'json' };
 import layouts from '../content/technical-supplement/layouts/layouts.json' with { type: 'json' };
 import amplifierLayouts from '../content/vl-1000-supplement/layouts/layouts.json' with { type: 'json' };
+import dmuLayouts from '../content/dmu-2000-supplement/layouts/layouts.json' with { type: 'json' };
 
-export const PARTS_LISTS = [u0, u1, u2, u3, u4, u5, u6, u7, u8, u9, u10, u11, u12, u13, u14, u15, u16, u17, u18, u19, u20, u21, u22, u23, u24, u25, u26, u27, u28, u29, u30, u31, u32, u33, u34] as unknown as PartsList[];
-export const LAYOUTS = [...layouts, ...amplifierLayouts] as unknown as Layout[];
+export const PARTS_LISTS = [u0, u1, u2, u3, u4, u5, u6, u7, u8, u9, u10, u11, u12, u13, u14, u15, u16, u17, u18, u19, u20, u21, u22, u23, u24, u25, u26, u27, u28, u29, u30, u31, u32, u33, u34, u35, u36, u37, u38, u39, u40] as unknown as PartsList[];
+export const LAYOUTS = [...layouts, ...amplifierLayouts, ...dmuLayouts] as unknown as Layout[];

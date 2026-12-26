@@ -1,0 +1,52 @@
+{
+  "id": "dmu-2000-supplement/layout-memory",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000-supplement/layout-memory",
+    "title": "DMU-2000 Technical Supplement — MEMORY Unit Parts Layout",
+    "container": {
+      "title": "DMU-2000 Technical Supplement (EAE96X90A)",
+      "url": "/library/dmu-2000-supplement"
+    }
+  },
+  "path": [
+    "Parts Layouts"
+  ],
+  "pages": [
+    10
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p010.png": {
+      "page": 10,
+      "box": [
+        36,
+        51,
+        521,
+        728
+      ],
+      "dpi": 220
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "memory-unit-parts-layout",
+      "text": "MEMORY-UNIT Parts Layout",
+      "page": 10
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p010.png",
+      "alt": "DMU-2000 Technical Supplement drawing: MEMORY-UNIT Parts Layout",
+      "page": 10
+    }
+  ]
+}

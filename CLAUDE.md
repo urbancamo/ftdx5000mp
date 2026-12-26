@@ -7,7 +7,7 @@ Project guidance for AI agents working in this repository.
 The **FTDX5000MP Information Repository**: information on the Yaesu **FTDX5000** series (FTDX5000, FTDX5000D,
 FTDX5000MP) HF transceiver. Yaesu's publications, and microHAM's manuals for two station interfaces, are converted into a **library** on the web site (today the operating
 manual, the CAT operation reference, the SM-5000 Station Monitor manual, the SCU-17 USB Interface manual (the pages
-that apply to the FTDX5000), the DMU-2000 Data Management Unit manual, the VL-1000 amplifier and VP-1000 power supply manuals with the VL-1000
+that apply to the FTDX5000), the DMU-2000 Data Management Unit manual and its Technical Supplement, the VL-1000 amplifier and VP-1000 power supply manuals with the VL-1000
 Technical Supplement, the micro KEYER III and microKEYER II manuals and the Technical Supplement), with search across all of them and a public "Ask"
 feature where Claude answers questions from a search index of that content, citing and hyperlinking every source.
 
@@ -45,8 +45,8 @@ A pnpm + Turborepo monorepo, the same framework as `~/code/sorcerers-cave`:
 - The service manual's parts lists and board layouts are not sections: `content/technical-supplement/parts` and
   `layouts` (from `manual-convert/src/parts.ts` and `layouts.ts`), types in `@ftdx5000/library/parts`, pages under
   `/parts`. Its exploded views and diagrams are ordinary sections of drawings (`manual-convert/src/diagrams.ts`).
-  The VL-1000 Technical Supplement's drawings come from `vl1000-drawings.ts`, and its parts share `/parts` as
-  `vl-1000-<unit>`. See `docs/requirements/convert-manual/service-manual-plan.md` (published with its PDF by the owner's decision, 2026-12-07).
+  The VL-1000 and DMU-2000 Technical Supplements' drawings come from `supplement-drawings.ts`, and their parts share
+  `/parts` as `vl-1000-<unit>` and `dmu-2000-<unit>`. See `docs/requirements/convert-manual/service-manual-plan.md` (published with its PDF by the owner's decision, 2026-12-07).
 - Links from names in the operating manual's, SM-5000 manual's, SCU-17 manual's, DMU-2000 manual's, VL-1000 publications', microHAM keyer manuals' and Technical Supplement's text (the publications in `LINKED`, `links/record.ts`) (menu items, page references, controls, connectors, indications, accessories, features, modes;
   `docs/requirements/hyperlink/`) are a record
   beside the content, never markup inside it: `manual-convert/src/links/` finds them (one `Category` per kind of thing,
@@ -70,7 +70,7 @@ pnpm test          # all packages via turbo
 pnpm typecheck
 pnpm check         # typecheck + tests + verify every converted section; run before committing
 # conversion (packages/manual-convert; see docs/requirements/convert-manual/trial-report.md). Each command takes an
-# optional publication id (operating-manual, cat-reference, station-monitor, scu-17, dmu-2000, vl-1000, vp-1000, vl-1000-supplement, micro-keyer-iii, micro-keyer-ii, technical-supplement) then slugs; with none it runs over every publication.
+# optional publication id (operating-manual, cat-reference, station-monitor, scu-17, dmu-2000, vl-1000, vp-1000, vl-1000-supplement, dmu-2000-supplement, micro-keyer-iii, micro-keyer-ii, technical-supplement) then slugs; with none it runs over every publication.
 pnpm --filter @ftdx5000/manual-convert extract [pub] [slug…]   # page text + renders into work/<pub>/
 pnpm --filter @ftdx5000/manual-convert crop [pub] [slug…]      # cut figures from the PDF
 pnpm --filter @ftdx5000/manual-convert verify [pub] [slug…]    # check sections against the PDF text layer

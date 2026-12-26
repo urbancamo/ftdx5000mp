@@ -1,0 +1,8 @@
+[
+{"unit":"dmu-2000-memory","page":10,"sides":[],"lots":[1,null],"image":"figures/drawing-p010.png"},
+{"unit":"dmu-2000-scp","page":11,"sides":[],"lots":[1,null],"image":"figures/drawing-p011.png"},
+{"unit":"dmu-2000-connect-a","page":12,"sides":[],"lots":[1,null],"image":"figures/drawing-p012.png"},
+{"unit":"dmu-2000-connect-b","page":13,"sides":[],"lots":[1,null],"image":"figures/drawing-p013.png"},
+{"unit":"dmu-2000-interface","page":14,"sides":[],"lots":[1,null],"image":"figures/drawing-p014.png"},
+{"unit":"dmu-2000-sw","page":15,"sides":[],"lots":[1,null],"image":"figures/drawing-p015.png"}
+]

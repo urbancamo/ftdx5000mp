@@ -136,10 +136,11 @@ export function partsDocument(list: PartsList): Document & { pages: number[] } {
 export const unitOf = (list: PartsList): string => list.id.slice(list.id.indexOf('/parts-') + '/parts-'.length);
 
 /** The board's name in its own manual's section slugs: the amplifier's units are prefixed to keep addresses apart. */
-export const boardSlug = (unit: string): string => unit.replace(/^vl-1000-/, '');
+export const boardSlug = (unit: string): string => unit.replace(/^(vl-1000|dmu-2000)-/, '');
 
-/** What tells a board of another radio's from the transceiver's of the same name: "VL-1000 " or nothing. */
-export const radioOf = (list: PartsList): string => (list.collection === 'vl-1000-supplement' ? 'VL-1000 ' : '');
+const RADIOS: Record<string, string> = { 'vl-1000-supplement': 'VL-1000 ', 'dmu-2000-supplement': 'DMU-2000 ' };
+/** What tells another unit's board from the transceiver's of the same name: "VL-1000 " or nothing. */
+export const radioOf = (list: PartsList): string => RADIOS[list.collection] ?? '';
 
 export interface FoundPart { unit: string; ref: string; row: Part }
 

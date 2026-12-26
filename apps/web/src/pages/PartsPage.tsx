@@ -8,10 +8,11 @@ import { NotFoundPage } from "./NotFoundPage";
 
 export const partPath = (unit: string, ref: string) => `/parts/${unit}/${ref}`;
 
-/** The two Technical Supplements, and what each one's boards are headed. */
+/** The Technical Supplements, and what each one's boards are headed. */
 const SUPPLEMENTS = [
   { id: "technical-supplement", heading: "Board units" },
   { id: "vl-1000-supplement", heading: "VL-1000 board units" },
+  { id: "dmu-2000-supplement", heading: "DMU-2000 board units" },
 ];
 
 /** Every board's parts list, and a lookup by reference or part number. */
@@ -27,7 +28,7 @@ export function PartsPage() {
   return (
     <article className="prose parts">
       <h1>Parts</h1>
-      <p className="lede">Every part in the parts lists of the FTDX5000 and VL-1000 service manuals. Look one up to see what it is and where it sits on its board.</p>
+      <p className="lede">Every part in the parts lists of the FTDX5000, VL-1000 and DMU-2000 service manuals. Look one up to see what it is and where it sits on its board.</p>
       <form role="search" className="searchbox inline-search" onSubmit={submit}>
         <input type="search" name="q" key={q} defaultValue={q} placeholder="Reference (Q1010) or part number (G3070298)" aria-label="Find a part" />
       </form>

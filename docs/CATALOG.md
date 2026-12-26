@@ -18,6 +18,7 @@ All PDFs and images in `docs/assets/` are stored with Git LFS.
 | `ts` | FTDX5000 Series Technical Supplement (service manual) | Vertex Standard Co., Ltd. (Yaesu) | EH036H90C | © 2011 | 282 | [`yaesu_ftdx5000_sm.pdf`](assets/yaesu_ftdx5000_sm.pdf) |
 | `scu17` | SCU-17 USB Interface Unit Instruction Manual | Yaesu Musen Co., Ltd. | EAK21X704, 1801R-ES | 2018 | 36 | [`SCU-17_EAK21X704_1801R-ES.pdf`](assets/SCU-17_EAK21X704_1801R-ES.pdf) |
 | `dmu2000` | DMU-2000 Data Management Unit Operating Manual | Vertex Standard Co., Ltd. | EAE96X105 | © 2010 | 56 | [`DMU-2000_USA_EXP_OM_ENG_EAE96X105.pdf`](assets/DMU-2000_USA_EXP_OM_ENG_EAE96X105.pdf) |
+| `dmu2000sm` | DMU-2000 Data Management Unit Technical Supplement (service manual) | Vertex Standard Co., Ltd. | EAE96X90A | © 2006 | 21 | [`FT-2000_DMU-2000_serv_2006.pdf`](assets/FT-2000_DMU-2000_serv_2006.pdf) |
 | `mk3` | micro KEYER III manual | microHAM | Version 1.2 | © 2025 | 69 | [`MK3_English_Manual.pdf`](assets/MK3_English_Manual.pdf) |
 | `mk2` | microKEYER II manual | microHAM | Version 8.0 | © 2016 (1 March 2016) | 55 | [`MK2_English_Manual.pdf`](assets/MK2_English_Manual.pdf) |
 | `vl1000` | VL-1000 Linear Amplifier Operating Manual | Yaesu Musen Co., Ltd. | E08971000 (9708B-0K) | © 1997 | 18 | [`vl1000um.pdf`](assets/vl1000um.pdf) |
@@ -128,6 +129,15 @@ rights reserved. No portion of this manual may be reproduced without the permiss
 PDF is marked as not allowing changes. Published, with the PDF offered for download, by the owner's decision
 (2026-12-13).
 Attribution: *Vertex Standard Co., Ltd., VL-1000 Technical Supplement (E08979100), p. N.*
+
+**`dmu2000sm` — DMU-2000 Technical Supplement.** *Status: in use: converted 2026-12-26
+(`packages/library/content/dmu-2000-supplement`), awaiting human review.* The service manual for the DMU-2000:
+supplied parts, specifications, exploded view, connection and circuit diagrams, parts layouts and parts lists. Text
+layer present; printed page = PDF page. Printed: “©2006 VERTEX STANDARD CO., LTD.” The PDF is marked as not allowing
+copying or changes (`pdfinfo`: `copy:no`), and our copy carries a third party's stamp, “Downloaded by
+RadioAmateur.EU”, on pages 1, 2, 4, 6, 11 and 15: it is kept out of the converted drawings but is in the PDF. The
+repository is public; published, with the PDF offered for download, by the owner's decision (2026-12-26).
+Attribution: *Vertex Standard Co., Ltd., DMU-2000 Technical Supplement (EAE96X90A), p. N.*
 
 ## Online sources
 

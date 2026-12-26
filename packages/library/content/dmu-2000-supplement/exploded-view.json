@@ -1,0 +1,60 @@
+{
+  "id": "dmu-2000-supplement/exploded-view",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000-supplement/exploded-view",
+    "title": "DMU-2000 Technical Supplement — Exploded View",
+    "container": {
+      "title": "DMU-2000 Technical Supplement (EAE96X90A)",
+      "url": "/library/dmu-2000-supplement"
+    }
+  },
+  "path": [
+    "Mechanical Drawings"
+  ],
+  "pages": [
+    2
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p002.png": {
+      "page": 2,
+      "box": [
+        51,
+        57,
+        1140,
+        805
+      ],
+      "blank": [
+        [
+          46,
+          86,
+          99,
+          246
+        ]
+      ],
+      "dpi": 220
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "exploded-views-mechanical-parts",
+      "text": "Exploded Views & Mechanical Parts",
+      "page": 2
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p002.png",
+      "alt": "DMU-2000 Technical Supplement drawing: Exploded Views & Mechanical Parts",
+      "page": 2
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "dmu-2000-supplement/layout-sw",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000-supplement/layout-sw",
+    "title": "DMU-2000 Technical Supplement — SW Unit Parts Layout",
+    "container": {
+      "title": "DMU-2000 Technical Supplement (EAE96X90A)",
+      "url": "/library/dmu-2000-supplement"
+    }
+  },
+  "path": [
+    "Parts Layouts"
+  ],
+  "pages": [
+    15
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p015.png": {
+      "page": 15,
+      "box": [
+        215,
+        141,
+        383,
+        465
+      ],
+      "dpi": 220
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "sw-unit-parts-layout",
+      "text": "SW-UNIT Parts Layout",
+      "page": 15
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p015.png",
+      "alt": "DMU-2000 Technical Supplement drawing: SW-UNIT Parts Layout",
+      "page": 15
+    }
+  ]
+}

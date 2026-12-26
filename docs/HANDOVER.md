@@ -29,6 +29,12 @@ ignored `work/` folders. Update it or delete it once it is out of date.
 - Live since `v0.13.0` (2026-12-12; owner: "release it", before review). Reviewed by the owner 2026-12-13.
 - The chunker now indexes a heading with only a drawing under it (six new chunks).
 
+## DMU-2000 Technical Supplement (2026-12-26)
+
+- On branch `add-dmu-2000-service-manual`, not released. **Awaiting human review** (`reviewed: false`): please check
+  the drawings' crops by eye.
+- Publishing it and its PDF was the owner's decision (2026-12-26).
+
 ## VL-1000 amplifier manuals (2026-12-13)
 
 - VL-1000 operating manual, VP-1000 sheet and VL-1000 Technical Supplement, converted. **Awaiting human review**

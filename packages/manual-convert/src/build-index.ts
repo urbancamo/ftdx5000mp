@@ -55,9 +55,9 @@ writeFileSync(outlineOut, [
 ].join('\n'));
 console.log(`wrote the outline to ${outlineOut}`);
 
-// The parts lists and their layout drawings (the two Technical Supplements), in one module: bundled by Convex, and
+// The parts lists and their layout drawings (the Technical Supplements), in one module: bundled by Convex, and
 // loaded by the web app only when the parts pages are opened.
-const units = ['technical-supplement', 'vl-1000-supplement'].flatMap((pub) => readdirSync(join(contentDir(pub), 'parts'))
+const units = ['technical-supplement', 'vl-1000-supplement', 'dmu-2000-supplement'].flatMap((pub) => readdirSync(join(contentDir(pub), 'parts'))
   .filter((f) => f.endsWith('.json'))
   .map((f) => ({ pub, file: f, page: (JSON.parse(readFileSync(join(contentDir(pub), 'parts', f), 'utf8')) as { pages: number[] }).pages[0]! }))
   .sort((a, b) => a.page - b.page)); // each manual's order
@@ -68,9 +68,10 @@ writeFileSync(partsOut, [
   ...units.map((u, i) => `import u${i} from '../content/${u.pub}/parts/${u.file}' with { type: 'json' };`),
   "import layouts from '../content/technical-supplement/layouts/layouts.json' with { type: 'json' };",
   "import amplifierLayouts from '../content/vl-1000-supplement/layouts/layouts.json' with { type: 'json' };",
+  "import dmuLayouts from '../content/dmu-2000-supplement/layouts/layouts.json' with { type: 'json' };",
   '',
   `export const PARTS_LISTS = [${units.map((_, i) => `u${i}`).join(', ')}] as unknown as PartsList[];`,
-  'export const LAYOUTS = [...layouts, ...amplifierLayouts] as unknown as Layout[];',
+  'export const LAYOUTS = [...layouts, ...amplifierLayouts, ...dmuLayouts] as unknown as Layout[];',
   '',
 ].join('\n'));
 console.log(`wrote ${units.length} parts lists to ${partsOut}`);

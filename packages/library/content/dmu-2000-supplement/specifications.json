@@ -1,0 +1,44 @@
+{
+  "id": "dmu-2000-supplement/specifications",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000-supplement",
+  "attribution": {
+    "author": { "name": "Vertex Standard Co., Ltd.", "url": "https://www.yaesu.com" },
+    "url": "/library/dmu-2000-supplement/specifications",
+    "title": "DMU-2000 Technical Supplement — Supplied Parts and Specifications",
+    "container": { "title": "DMU-2000 Technical Supplement (EAE96X90A)", "url": "/library/dmu-2000-supplement" }
+  },
+  "path": [],
+  "pages": [1],
+  "reviewed": false,
+  "figures": {},
+  "blocks": [
+    { "type": "heading", "level": 2, "id": "supplied-parts", "text": "Supplied Parts", "page": 1 },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "SCOPE Unit (p/n: CS1898001) .......... 1 pc",
+        "CF Card(128 MB) (p/n: Q9000855) .......... 1 pc",
+        "AC Power Cord .......... 1 pc\n(p/n: T9017882: USA / T9013285: Europe / T9013283A: Australia)",
+        "Connection Cable (p/n: T9101560) .......... 1 pc",
+        "3.15A Spare Fuse (p/n: Q00000096) .......... 1 pc",
+        "Screws ASM3X6NI (p/n: U03306002) .......... 4 pcs"
+      ],
+      "page": 1
+    },
+    { "type": "heading", "level": 2, "id": "specifications", "text": "Specifications", "page": 1 },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Supply Voltage: 100 VAC ~ 240 VAC, 50/60 Hz (Universal)",
+        "Power Consumption (Approx.): 50 VA",
+        "Dimensions (WxHxD): 3.9” x 5.3” x 13.8” (100 x 135 x 350 mm)",
+        "Weight (Approx.): 6.8 lbs (3.1 kg)"
+      ],
+      "page": 1
+    }
+  ]
+}

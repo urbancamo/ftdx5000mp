@@ -1,0 +1,61 @@
+{
+  "id": "dmu-2000-supplement/circuit-memory",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000-supplement/circuit-memory",
+    "title": "DMU-2000 Technical Supplement — MEMORY Unit Circuit Diagram",
+    "container": {
+      "title": "DMU-2000 Technical Supplement (EAE96X90A)",
+      "url": "/library/dmu-2000-supplement"
+    }
+  },
+  "path": [
+    "Circuit Diagrams"
+  ],
+  "pages": [
+    4
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p004.png": {
+      "page": 4,
+      "box": [
+        118,
+        80,
+        1070,
+        782
+      ],
+      "blank": [
+        [
+          73,
+          437,
+          126,
+          598
+        ]
+      ],
+      "dpi": 300,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "memory-unit-circuit-diagram",
+      "text": "MEMORY-UNIT Circuit Diagram",
+      "page": 4
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p004.png",
+      "alt": "DMU-2000 Technical Supplement drawing: MEMORY-UNIT Circuit Diagram",
+      "page": 4
+    }
+  ]
+}

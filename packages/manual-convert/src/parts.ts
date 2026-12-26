@@ -1,6 +1,7 @@
 // The Technical Supplements' parts lists, read from word positions: every page headed "REF DESCRIPTION VALUE …" uses
 // the same column offsets from its REF heading, a different set in each manual.
-// Usage: node src/parts.ts → content/technical-supplement/parts/ and content/vl-1000-supplement/parts/
+// The DMU-2000's runs its boards on from page to page, each headed "*** MEMORY-UNIT ***".
+// Usage: node src/parts.ts → content/{technical-supplement,vl-1000-supplement,dmu-2000-supplement}/parts/
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { citationTitle, publicationById } from '@ftdx5000/library/publications';
@@ -25,7 +26,12 @@ export const VL_PARTS: PartsFormat = {
     ['partNumber', 335], ['version', 390]],
   headed: [['lot', 'LOT.', -8]],
 };
+export const DMU_PARTS: PartsFormat = {
+  columns: [['ref', -12], ['description', 26], ['value', 112], ['rating', 160], ['tolerance', 198], ['maker', 226],
+    ['partNumber', 322], ['version', 374], ['lot', 420], ['side', 446], ['grid', 470]],
+};
 const REF = /^[A-Z]{1,3}\d{4}$/;
+const BOARD = /^\*\*\* (.+)-UNIT \*\*\*$/;
 
 /** Words grouped into printed lines, top to bottom, each left to right. */
 function lines(words: Word[]): Word[][] {
@@ -67,6 +73,28 @@ export function parsePartsPage(words: Word[], page: number, format = FTDX_PARTS)
   return { unit, parts, skipped };
 }
 
+/** A page whose boards are headed within the table, carrying on `current` from the page before. */
+export function parseRunningPage(words: Word[], page: number, current: string, format: PartsFormat): { units: { unit: string; parts: Part[] }[]; current: string; skipped: string[] } {
+  const units: { unit: string; parts: Part[] }[] = [], skipped: string[] = [];
+  const head = lines(words).find((l) => /^REF\.?$/.test(l[0]?.text ?? ''));
+  if (!head) return { units, current, skipped };
+  let segment: Word[] = [];
+  const flush = () => {
+    const r = parsePartsPage([...head, ...segment], page, format);
+    if (r.parts.length) units.push({ unit: current, parts: r.parts });
+    // Without its title line, the heading row is the first line read: it is not a skipped one.
+    skipped.push(...r.skipped);
+    segment = [];
+  };
+  for (const line of lines(words)) {
+    if (line[0]!.y0 <= head[0]!.y0 + 3) continue;
+    const board = BOARD.exec(line.map((w) => w.text).join(' '))?.[1];
+    if (board) { flush(); current = board; } else segment.push(...line);
+  }
+  flush();
+  return { units, current, skipped };
+}
+
 export const unitSlug = (unit: string): string => unit.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 /** Each manual's lists: its PDF, its page count, its layout, and what keeps its units' addresses apart. */
@@ -74,6 +102,7 @@ const MANUALS = [
   { id: 'technical-supplement', pdf: 'yaesu_ftdx5000_sm.pdf', pages: 282, format: FTDX_PARTS, prefix: '' },
   // The amplifier has boards of the same names as the transceiver's.
   { id: 'vl-1000-supplement', pdf: 'vl1000_vp1000sm.pdf', pages: 132, format: VL_PARTS, prefix: 'vl-1000-' },
+  { id: 'dmu-2000-supplement', pdf: 'FT-2000_DMU-2000_serv_2006.pdf', pages: 21, format: DMU_PARTS, prefix: 'dmu-2000-', running: true },
 ];
 
 if (import.meta.url === `file://${process.argv[1]}`) {
@@ -82,14 +111,23 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     const pdf = openPdf({ pdf: manual.pdf, printedOffset: 0 });
     const units = new Map<string, { pages: number[]; parts: Part[] }>();
     const skipped: string[] = [];
+    let board = '';
     for (let page = 1; page <= manual.pages; page++) {
-      const r = parsePartsPage(pdf.pageWords(page), page, manual.format);
-      if (!r.parts.length) continue;
-      const u = units.get(r.unit) ?? { pages: [], parts: [] };
-      u.pages.push(page);
-      u.parts.push(...r.parts);
-      units.set(r.unit, u);
-      skipped.push(...r.skipped.map((s) => `p.${page}: ${s}`));
+      let found: { unit: string; parts: Part[] }[], left: string[];
+      if (manual.running) {
+        const r = parseRunningPage(pdf.pageWords(page), page, board, manual.format);
+        [found, left, board] = [r.units, r.skipped, r.current];
+      } else {
+        const r = parsePartsPage(pdf.pageWords(page), page, manual.format);
+        [found, left] = [r.parts.length ? [r] : [], r.parts.length ? r.skipped : []];
+      }
+      for (const { unit, parts } of found) {
+        const u = units.get(unit) ?? { pages: [], parts: [] };
+        if (!u.pages.includes(page)) u.pages.push(page);
+        u.parts.push(...parts);
+        units.set(unit, u);
+      }
+      skipped.push(...left.map((s) => `p.${page}: ${s}`));
     }
     const dir = join(contentDir(pub.id), 'parts');
     mkdirSync(dir, { recursive: true });

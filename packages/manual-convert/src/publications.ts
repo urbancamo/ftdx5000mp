@@ -2,7 +2,7 @@
 // The publication itself (title, edition, publisher) is described in packages/library/src/publications.ts.
 import { publicationById, type Publication } from '@ftdx5000/library/publications';
 import { openPdf, type Pdf, type PdfInfo } from './pdf.ts';
-import { CAT_SECTIONS, OM_SECTIONS, SCU17_SECTIONS, DMU_SECTIONS, MK2_SECTIONS, MK3_SECTIONS, SM_SECTIONS, TS_SECTIONS, VL1000_SECTIONS, VP1000_SECTIONS, VLSM_SECTIONS, type SectionSpec } from './sections.ts';
+import { CAT_SECTIONS, OM_SECTIONS, SCU17_SECTIONS, DMU_SECTIONS, MK2_SECTIONS, MK3_SECTIONS, SM_SECTIONS, TS_SECTIONS, DMUSM_SECTIONS, VL1000_SECTIONS, VP1000_SECTIONS, VLSM_SECTIONS, type SectionSpec } from './sections.ts';
 
 export interface PdfPublication extends PdfInfo {
   id: string;
@@ -59,6 +59,15 @@ export const PDF_PUBLICATIONS: PdfPublication[] = [
       '\uf081': '①', '\uf082': '②', '\uf083': '③', '\uf084': '④', '\uf085': '⑤', '\uf086': '⑥', '\uf087': '⑦', '\uf088': '⑧', '\uf089': '⑨', '\uf08a': '⑩',
     },
     sections: DMU_SECTIONS,
+  },
+  {
+    // Parts lists are converted by parts.ts and drawings by supplement-drawings.ts; this is the text section.
+    id: 'dmu-2000-supplement',
+    pdf: 'FT-2000_DMU-2000_serv_2006.pdf',
+    printedOffset: 0,
+    furniture: [/^\s*\d{1,2}\s*$/],
+    runningHeader: false,
+    sections: DMUSM_SECTIONS,
   },
   {
     id: 'vl-1000',

@@ -1,0 +1,4 @@
+{"id":"dmu-2000-supplement/parts-dmu-2000-sw","collection":"dmu-2000-supplement","attribution":{"author":{"name":"Vertex Standard Co., Ltd.","url":"https://www.yaesu.com"},"url":"/parts/dmu-2000-sw","title":"DMU-2000 Technical Supplement — SW Unit Parts List","container":{"title":"DMU-2000 Technical Supplement (EAE96X90A)","url":"/library/dmu-2000-supplement"}},"unit":"SW","pages":[21],"parts":[
+{"ref":"J9951","description":"CONNECTOR","maker":"SB20-02WS","partNumber":"P0090609","lot":"1-","page":21},
+{"ref":"S9951","description":"PUSH SWITCH","maker":"SPPH410100","partNumber":"N4090151","lot":"1-","page":21}
+]}

@@ -1,0 +1,5 @@
+{"id":"dmu-2000-supplement/parts-dmu-2000-connect-b","collection":"dmu-2000-supplement","attribution":{"author":{"name":"Vertex Standard Co., Ltd.","url":"https://www.yaesu.com"},"url":"/parts/dmu-2000-connect-b","title":"DMU-2000 Technical Supplement — CONNECT-B Unit Parts List","container":{"title":"DMU-2000 Technical Supplement (EAE96X90A)","url":"/library/dmu-2000-supplement"}},"unit":"CONNECT-B","pages":[21],"parts":[
+{"ref":"J9881","description":"CONNECTOR","maker":"MX345GLB","partNumber":"P1091008","lot":"1-","page":21},
+{"ref":"J9883","description":"CONNECTOR","maker":"MX345GLB","partNumber":"P1091008","lot":"1-","page":21},
+{"ref":"JP9881","description":"WIRE ASSY","maker":"AH010H","partNumber":"T9207193B","lot":"1-","page":21}
+]}
