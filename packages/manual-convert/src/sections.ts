@@ -332,6 +332,10 @@ export interface DrawingPage {
   sub?: string;
   kind: 'view' | 'circuit' | 'layout' | 'list';
   box?: [number, number, number, number];
+  /** Something on our copy of the page that is not the publisher's: kept out of the picture. */
+  stamp?: [number, number, number, number];
+  /** Labelled in colours that fade in grey. */
+  colour?: true;
 }
 export interface DrawingSection { slug: string; title: string; path: string[]; pages: DrawingPage[] }
 
@@ -411,3 +415,38 @@ export const VLSM_DRAWINGS: DrawingSection[] = [
   const alignment = VLSM_SECTIONS.pop()!;
   VLSM_SECTIONS.push(...drawings.slice(0, 2), alignment, ...drawings.slice(2));
 }
+
+// DMU-2000 Technical Supplement (EAE96X90A). Printed pages are PDF pages. Its parts lists (pp. 16–21) are read by
+// parts.ts.
+export const DMUSM_SECTIONS: SectionSpec[] = [
+  { slug: 'specifications', title: 'Supplied Parts and Specifications', path: [], printed: [1, 1] },
+];
+
+/** The download stamp on some pages of our copy, [x0, y0, x1, y1] in points: left out of the drawings. */
+const STAMPS: Record<number, [number, number, number, number]> = {
+  2: [46, 86, 99, 246], 4: [73, 437, 126, 598], 6: [1042, 472, 1095, 633], 11: [993, 570, 1046, 731], 15: [224, 521, 383, 576],
+};
+const dmu = (page: number, title: string, kind: DrawingPage['kind']): DrawingPage => ({ page, title, kind, stamp: STAMPS[page] });
+
+/** Each board's slug and name, and the pages of its circuit diagram and parts layout. */
+const DMU_BOARDS: [string, string, number, number][] = [
+  ['memory', 'MEMORY Unit', 4, 10], ['scp', 'SCOPE (SCP) Unit', 5, 11], ['connect-a', 'CONNECT-A Unit', 6, 12],
+  ['connect-b', 'CONNECT-B Unit', 7, 13], ['interface', 'INTERFACE Unit', 8, 14], ['sw', 'SW Unit', 9, 15],
+];
+const printedName = (name: string) => name.replace('SCOPE (SCP) Unit', 'SCOPE (SCP)-UNIT').replace(' Unit', '-UNIT');
+
+export const DMUSM_DRAWINGS: DrawingSection[] = [
+  { slug: 'exploded-view', title: 'Exploded View', path: ['Mechanical Drawings'], pages: [{ ...dmu(2, 'Exploded Views & Mechanical Parts', 'view'), colour: true }] },
+  { slug: 'connection-diagram', title: 'Connection Diagram', path: [], pages: [dmu(3, 'Connection Diagram', 'view')] },
+  ...DMU_BOARDS.map(([unit, name, page]): DrawingSection => ({
+    slug: `circuit-${unit}`, title: `${name} Circuit Diagram`, path: ['Circuit Diagrams'],
+    pages: [dmu(page, `${printedName(name)} Circuit Diagram`, 'circuit')],
+  })),
+  // Page 12 is the CONNECT-A board's layout, though it is headed "Circuit Diagram" (errata.md).
+  ...DMU_BOARDS.map(([unit, name, , page]): DrawingSection => ({
+    slug: `layout-${unit}`, title: `${name} Parts Layout`, path: ['Parts Layouts'],
+    pages: [dmu(page, `${printedName(name)} ${page === 12 ? 'Circuit Diagram' : 'Parts Layout'}`, 'layout')],
+  })),
+];
+DMUSM_SECTIONS.push(...DMUSM_DRAWINGS.map((d): SectionSpec => ({ slug: d.slug, title: d.title, path: d.path, printed: [d.pages[0]!.page, d.pages[0]!.page] })));
+

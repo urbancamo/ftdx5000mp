@@ -376,6 +376,13 @@ describe("parts", () => {
     expect([...container.querySelectorAll(".attribution")].map((a) => a.textContent).join()).toContain("VL-1000 Technical Supplement");
   });
 
+  it("name the DMU-2000's boards as its own, and show their layout drawing", async () => {
+    const { container } = at("/parts/dmu-2000-sw/S9951", <PartPage />, "parts/:unit/:ref");
+    await loaded(container);
+    expect(container.querySelector(".breadcrumb")?.textContent).toContain("DMU-2000 SW Unit");
+    expect(container.querySelector(".drawing img")?.getAttribute("src")).toBe("/library/dmu-2000-supplement/figures/drawing-p015.png");
+  });
+
   it("are offered above the search results for a reference", async () => {
     const { container } = at("/search?q=Q1010", <PartHits q="Q1010" />, "search");
     await waitFor(() => expect(container.querySelector(".part-matches a")?.getAttribute("href")).toBe("/parts/trx/Q1010"), { timeout: 10_000 });

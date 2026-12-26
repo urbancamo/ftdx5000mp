@@ -1,0 +1,53 @@
+{
+  "id": "dmu-2000-supplement/circuit-sw",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000-supplement/circuit-sw",
+    "title": "DMU-2000 Technical Supplement — SW Unit Circuit Diagram",
+    "container": {
+      "title": "DMU-2000 Technical Supplement (EAE96X90A)",
+      "url": "/library/dmu-2000-supplement"
+    }
+  },
+  "path": [
+    "Circuit Diagrams"
+  ],
+  "pages": [
+    9
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p009.png": {
+      "page": 9,
+      "box": [
+        114,
+        125,
+        474,
+        521
+      ],
+      "dpi": 300,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "sw-unit-circuit-diagram",
+      "text": "SW-UNIT Circuit Diagram",
+      "page": 9
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p009.png",
+      "alt": "DMU-2000 Technical Supplement drawing: SW-UNIT Circuit Diagram",
+      "page": 9
+    }
+  ]
+}

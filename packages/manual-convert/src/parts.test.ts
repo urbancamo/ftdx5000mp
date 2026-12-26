@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { parsePartsPage, VL_PARTS } from './parts.ts';
+import { DMU_PARTS, parsePartsPage, parseRunningPage, VL_PARTS } from './parts.ts';
 import { partType } from '../../library/src/parts.ts';
 import type { Word } from './pdf.ts';
 
@@ -25,6 +25,27 @@ describe('parsePartsPage', () => {
     ]);
     // Board assemblies have no reference; nothing else on the page is dropped silently.
     expect(skipped).toEqual(['PCB with Components CS2071701 USA']);
+  });
+});
+
+describe('parseRunningPage', () => {
+  // Positions as on the DMU-2000 supplement's printed page 20 (the REF header at x 53).
+  const running = [
+    ...line(33, [42, 'Parts'], [83, 'List']),
+    ...line(69, [53, 'REF'], [96, 'DESCRIPTION'], [485, 'LOT']),
+    ...line(81, [48, 'R'], [56, '7100'], [84, 'CHIP'], [105, 'RES.'], [172, '100'], [220, '1/16W'], [258, '5%'], [284, 'RMC1/16'], [386, 'J24185101'], [488, '1-']),
+    ...line(91, [283, '***'], [295, 'CONNECT-A-UNIT'], [354, '***']),
+    ...line(101, [84, 'PCB'], [386, 'CB3756001']),
+    ...line(111, [48, 'L'], [56, '6136'], [84, 'CHIP'], [105, 'RES.'], [437, 'W/O'], [451, 'CE'], [488, '1-']),
+  ];
+
+  it('gives each row to the board heading above it, carrying the last page’s board on', () => {
+    const { units, current, skipped } = parseRunningPage(running, 20, 'SCP', DMU_PARTS);
+    expect(units.map((u) => [u.unit, u.parts.map((p) => p.ref)])).toEqual([['SCP', ['R7100']], ['CONNECT-A', ['L6136']]]);
+    expect(units[0]!.parts[0]).toMatchObject({ description: 'CHIP RES.', value: '100', rating: '1/16W', tolerance: '5%', maker: 'RMC1/16', partNumber: 'J24185101', lot: '1-' });
+    expect(units[1]!.parts[0]!.version).toBe('W/O CE');
+    expect(current).toBe('CONNECT-A');
+    expect(skipped).toEqual(['PCB CB3756001']);
   });
 });
 

@@ -24,6 +24,7 @@ for (const [pub, file] of [
   ["vl-1000", "vl1000um.pdf"],
   ["vp-1000", "vp1000um.pdf"],
   ["vl-1000-supplement", "vl1000_vp1000sm.pdf"],
+  ["dmu-2000-supplement", "FT-2000_DMU-2000_serv_2006.pdf"],
 ]) {
   // A Git LFS pointer is a few hundred bytes: publishing one would offer a broken file.
   if (statSync(`${assets}${file}`).size < 10_000) throw new Error(`${file} is not downloaded: run git lfs pull`);

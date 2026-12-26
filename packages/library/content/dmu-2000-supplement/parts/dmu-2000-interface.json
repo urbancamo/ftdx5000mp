@@ -1,0 +1,20 @@
+{"id":"dmu-2000-supplement/parts-dmu-2000-interface","collection":"dmu-2000-supplement","attribution":{"author":{"name":"Vertex Standard Co., Ltd.","url":"https://www.yaesu.com"},"url":"/parts/dmu-2000-interface","title":"DMU-2000 Technical Supplement — INTERFACE Unit Parts List","container":{"title":"DMU-2000 Technical Supplement (EAE96X90A)","url":"/library/dmu-2000-supplement"}},"unit":"INTERFACE","pages":[21],"parts":[
+{"ref":"C9907","description":"CHIP CAP.","value":"0.01uF","rating":"50V","tolerance":"B","maker":"GRM188B11H103KA01D","partNumber":"K22174823","lot":"1-","page":21},
+{"ref":"J9901","description":"CONNECTOR","maker":"M50-08-30-434S R41-0599M","partNumber":"P1091132","lot":"1-","page":21},
+{"ref":"J9902","description":"CONNECTOR","maker":"SB20-03WS","partNumber":"P0090610","lot":"1-","page":21},
+{"ref":"J9903","description":"CONNECTOR","maker":"B2P-VH","partNumber":"P0091266","lot":"1-","page":21},
+{"ref":"J9906","description":"CONNECTOR","maker":"SB20-02WS","partNumber":"P0090609","lot":"1-","page":21},
+{"ref":"J9907","description":"CONNECTOR","maker":"SB20-02WS","partNumber":"P0090609","lot":"1-","page":21},
+{"ref":"J9908","description":"CONNECTOR","maker":"SB20-04WS","partNumber":"P0090611","lot":"1-","page":21},
+{"ref":"J9910","description":"CONNECTOR","maker":"B2P-VH","partNumber":"P0091266","lot":"1-","page":21},
+{"ref":"Q9901","description":"TRANSISTOR","maker":"DTC144EK T146","partNumber":"G3070033","lot":"1-","page":21},
+{"ref":"Q9902","description":"TRANSISTOR","maker":"DTC144EK T146","partNumber":"G3070033","lot":"1-","page":21},
+{"ref":"Q9905","description":"TRANSISTOR","maker":"DTA144EK T146","partNumber":"G3070069","lot":"1-","page":21},
+{"ref":"R9901","description":"CHIP RES.","value":"0","rating":"1/16W","tolerance":"5%","maker":"RMC1/16 000JATP","partNumber":"J24185000","lot":"1-","page":21},
+{"ref":"R9902","description":"CHIP RES.","value":"0","rating":"1/16W","tolerance":"5%","maker":"RMC1/16 000JATP","partNumber":"J24185000","lot":"1-","page":21},
+{"ref":"R9903","description":"CHIP RES.","value":"0","rating":"1/16W","tolerance":"5%","maker":"RMC1/16 000JATP","partNumber":"J24185000","lot":"1-","page":21},
+{"ref":"R9904","description":"CHIP RES.","value":"0","rating":"1/16W","tolerance":"5%","maker":"RMC1/16 000JATP","partNumber":"J24185000","lot":"1-","page":21},
+{"ref":"R9905","description":"CHIP RES.","value":"0","rating":"1/16W","tolerance":"5%","maker":"RMC1/16 000JATP","partNumber":"J24185000","lot":"1-","page":21},
+{"ref":"R9906","description":"CHIP RES.","value":"0","rating":"1/16W","tolerance":"5%","maker":"RMC1/16 000JATP","partNumber":"J24185000","lot":"1-","page":21},
+{"ref":"R9909","description":"CHIP RES.","value":"0","rating":"1/16W","tolerance":"5%","maker":"RMC1/16 000JATP","partNumber":"J24185000","lot":"1-","page":21}
+]}

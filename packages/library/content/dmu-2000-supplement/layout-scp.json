@@ -1,0 +1,60 @@
+{
+  "id": "dmu-2000-supplement/layout-scp",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000-supplement/layout-scp",
+    "title": "DMU-2000 Technical Supplement — SCOPE (SCP) Unit Parts Layout",
+    "container": {
+      "title": "DMU-2000 Technical Supplement (EAE96X90A)",
+      "url": "/library/dmu-2000-supplement"
+    }
+  },
+  "path": [
+    "Parts Layouts"
+  ],
+  "pages": [
+    11
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p011.png": {
+      "page": 11,
+      "box": [
+        66,
+        85,
+        1108,
+        798
+      ],
+      "blank": [
+        [
+          993,
+          570,
+          1046,
+          731
+        ]
+      ],
+      "dpi": 220
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "scope-scp-unit-parts-layout",
+      "text": "SCOPE (SCP)-UNIT Parts Layout",
+      "page": 11
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p011.png",
+      "alt": "DMU-2000 Technical Supplement drawing: SCOPE (SCP)-UNIT Parts Layout",
+      "page": 11
+    }
+  ]
+}

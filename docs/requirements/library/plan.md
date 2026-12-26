@@ -81,7 +81,7 @@
 
 - `vl-1000` (operating manual, 11 sections), `vp-1000` (power supply sheet, 2 sections) and `vl-1000-supplement`
   (service manual, E08979100), added 2026-12-13. All three PDFs are offered for download (owner's choice).
-- The supplement's text sections are converted as usual. Its drawings are made by `manual-convert/src/vl1000-drawings.ts`
+- The supplement's text sections are converted as usual. Its drawings are made by `manual-convert/src/supplement-drawings.ts`
   from the list in `sections.ts` (`VLSM_DRAWINGS`): titles given by hand, scanned pages cropped by hand.
 - Parts lists: `parts.ts` reads both supplements, each with its own column positions. The amplifier's boards are
   `vl-1000-<unit>` in addresses, because it has boards of the same names as the transceiver's. Its lists give no grid
@@ -89,6 +89,17 @@
 - Not transcribed, shown as printed: the VP-1000 supply boards PB1 and PB2 (scans) and the ANT-SW, Connector, Jack and
   Filter unit parts lists (drawn as outlines). Their parts cannot be looked up.
 - Linked with `itself: 'accessory/vl-1000'`.
+
+## DMU-2000 Technical Supplement
+
+- `dmu-2000-supplement` (EAE96X90A, added 2026-12-26). The PDF is offered for download (owner's choice).
+- One text section (p. 1). Its drawings come from `supplement-drawings.ts` (`DMUSM_DRAWINGS`), which now makes both
+  this and the VL-1000 supplement's. The download stamp on our copy is left out of the drawings (`STAMPS`).
+- Its parts lists run on from page to page, each board headed `*** MEMORY-UNIT ***`: `parts.ts` reads them with
+  `parseRunningPage`. Boards are `dmu-2000-<unit>` in addresses. No grid squares are given.
+- `verify` reports as missing only drawing labels and, on p. 1, the cover's title block and company addresses.
+  The exploded view's part numbers and screw list are in its drawing only, so search does not find them.
+- Not in `LINKED`: its little text names nothing on the transceiver.
 
 ## Backend
 

@@ -1,0 +1,53 @@
+{
+  "id": "dmu-2000-supplement/circuit-connect-b",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000-supplement/circuit-connect-b",
+    "title": "DMU-2000 Technical Supplement — CONNECT-B Unit Circuit Diagram",
+    "container": {
+      "title": "DMU-2000 Technical Supplement (EAE96X90A)",
+      "url": "/library/dmu-2000-supplement"
+    }
+  },
+  "path": [
+    "Circuit Diagrams"
+  ],
+  "pages": [
+    7
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p007.png": {
+      "page": 7,
+      "box": [
+        79,
+        167,
+        459,
+        398
+      ],
+      "dpi": 300,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "connect-b-unit-circuit-diagram",
+      "text": "CONNECT-B-UNIT Circuit Diagram",
+      "page": 7
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p007.png",
+      "alt": "DMU-2000 Technical Supplement drawing: CONNECT-B-UNIT Circuit Diagram",
+      "page": 7
+    }
+  ]
+}

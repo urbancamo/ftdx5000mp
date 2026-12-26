@@ -1,0 +1,61 @@
+{
+  "id": "dmu-2000-supplement/circuit-connect-a",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000-supplement/circuit-connect-a",
+    "title": "DMU-2000 Technical Supplement — CONNECT-A Unit Circuit Diagram",
+    "container": {
+      "title": "DMU-2000 Technical Supplement (EAE96X90A)",
+      "url": "/library/dmu-2000-supplement"
+    }
+  },
+  "path": [
+    "Circuit Diagrams"
+  ],
+  "pages": [
+    6
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p006.png": {
+      "page": 6,
+      "box": [
+        63,
+        89,
+        1110,
+        754
+      ],
+      "blank": [
+        [
+          1042,
+          472,
+          1095,
+          633
+        ]
+      ],
+      "dpi": 300,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "connect-a-unit-circuit-diagram",
+      "text": "CONNECT-A-UNIT Circuit Diagram",
+      "page": 6
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p006.png",
+      "alt": "DMU-2000 Technical Supplement drawing: CONNECT-A-UNIT Circuit Diagram",
+      "page": 6
+    }
+  ]
+}

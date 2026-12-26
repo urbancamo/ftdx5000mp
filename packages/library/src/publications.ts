@@ -75,6 +75,18 @@ export const PUBLICATIONS: Publication[] = [
     description: 'The optional DMU-2000 Data Management Unit and its external monitor: world clock, spectrum and audio scopes, log book, temperature and SWR, rotator control, memory list and menu files.',
   },
   {
+    id: 'dmu-2000-supplement',
+    catalogId: 'dmu2000sm',
+    title: 'DMU-2000 Technical Supplement',
+    shortTitle: 'DMU-2000 Technical Supplement',
+    edition: 'EAE96X90A',
+    year: 2006,
+    publisher: VERTEX_STANDARD,
+    description: 'The service manual for the DMU-2000 Data Management Unit: supplied parts, specifications, exploded view, connection and circuit diagrams, parts layouts and the parts lists of its boards.',
+    partsUrl: '/parts',
+    pdf: { url: '/library/dmu-2000-supplement/FT-2000_DMU-2000_serv_2006.pdf', size: '1.5 MB' },
+  },
+  {
     id: 'cat-reference',
     catalogId: 'cat',
     title: 'FTDX5000 Series CAT Operation Reference Book',

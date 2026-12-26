@@ -78,3 +78,13 @@ publishing a note.
 | Supplement, p. 15 | Alignment, preparation | “during most all procedures” | during almost all procedures |
 | Supplement, p. 17 | Forward ALC adjustment | “control to that the output power is 1000 Watts” | so that |
 | Supplement, pp. 16–17 | PA Unit idling current | The procedure sets VR5003 to 210 mA and VR5004 to 400 mA; the drawing “PA Unit Alignment Points” labels them 610 mA and 800 mA (the same as VR5001 and VR5002) | unclear: the meter reads the running total, so the procedure's 210, 400, 610, 800 mA may be the steps and the drawing wrong. Check with Yaesu or a bench before relying on either |
+
+## DMU-2000 Technical Supplement
+
+| Printed page | Section / block | As printed | Probably meant |
+|---|---|---|---|
+| 12 | Page title | “CONNECT-A-UNIT Circuit Diagram” over the board drawings | Parts Layout (the circuit diagram is p. 6). The section is listed under Parts Layouts with the heading as printed. |
+| 16 | MEMORY parts list, Q6251 | “24LC02BTI/SN(Ã°ËßÝ¸Þ)” | garbled Japanese text in the bracket, printed this way |
+| 18 | SCP parts list, FB7001–FB7005 | “CHIP COI” | CHIP COIL |
+| 20 | SCP parts list | “BALUN TRANSFOMERS” | TRANSFORMERS |
+| 1 | Specifications, weight | “6.8 lbs (3.1 kg)” (the DMU-2000 Operating Manual, p. 5, says 5.9 lbs / 2.7 kg) | unclear; possibly with and without the supplied parts. Both are shown as printed. |

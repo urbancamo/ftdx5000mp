@@ -1,0 +1,52 @@
+{
+  "id": "dmu-2000-supplement/layout-connect-b",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000-supplement/layout-connect-b",
+    "title": "DMU-2000 Technical Supplement — CONNECT-B Unit Parts Layout",
+    "container": {
+      "title": "DMU-2000 Technical Supplement (EAE96X90A)",
+      "url": "/library/dmu-2000-supplement"
+    }
+  },
+  "path": [
+    "Parts Layouts"
+  ],
+  "pages": [
+    13
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p013.png": {
+      "page": 13,
+      "box": [
+        206,
+        89,
+        390,
+        516
+      ],
+      "dpi": 220
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "connect-b-unit-parts-layout",
+      "text": "CONNECT-B-UNIT Parts Layout",
+      "page": 13
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p013.png",
+      "alt": "DMU-2000 Technical Supplement drawing: CONNECT-B-UNIT Parts Layout",
+      "page": 13
+    }
+  ]
+}

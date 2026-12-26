@@ -1,0 +1,51 @@
+{
+  "id": "dmu-2000-supplement/connection-diagram",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000-supplement/connection-diagram",
+    "title": "DMU-2000 Technical Supplement — Connection Diagram",
+    "container": {
+      "title": "DMU-2000 Technical Supplement (EAE96X90A)",
+      "url": "/library/dmu-2000-supplement"
+    }
+  },
+  "path": [],
+  "pages": [
+    3
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p003.png": {
+      "page": 3,
+      "box": [
+        48,
+        65,
+        1145,
+        794
+      ],
+      "dpi": 300,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "connection-diagram",
+      "text": "Connection Diagram",
+      "page": 3
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p003.png",
+      "alt": "DMU-2000 Technical Supplement drawing: Connection Diagram",
+      "page": 3
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "dmu-2000-supplement/layout-interface",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000-supplement/layout-interface",
+    "title": "DMU-2000 Technical Supplement — INTERFACE Unit Parts Layout",
+    "container": {
+      "title": "DMU-2000 Technical Supplement (EAE96X90A)",
+      "url": "/library/dmu-2000-supplement"
+    }
+  },
+  "path": [
+    "Parts Layouts"
+  ],
+  "pages": [
+    14
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p014.png": {
+      "page": 14,
+      "box": [
+        174,
+        80,
+        433,
+        721
+      ],
+      "dpi": 220
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "interface-unit-parts-layout",
+      "text": "INTERFACE-UNIT Parts Layout",
+      "page": 14
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p014.png",
+      "alt": "DMU-2000 Technical Supplement drawing: INTERFACE-UNIT Parts Layout",
+      "page": 14
+    }
+  ]
+}

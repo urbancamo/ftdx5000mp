@@ -1,0 +1,53 @@
+{
+  "id": "dmu-2000-supplement/circuit-interface",
+  "source": "manual",
+  "authority": "official",
+  "collection": "dmu-2000-supplement",
+  "attribution": {
+    "author": {
+      "name": "Vertex Standard Co., Ltd.",
+      "url": "https://www.yaesu.com"
+    },
+    "url": "/library/dmu-2000-supplement/circuit-interface",
+    "title": "DMU-2000 Technical Supplement — INTERFACE Unit Circuit Diagram",
+    "container": {
+      "title": "DMU-2000 Technical Supplement (EAE96X90A)",
+      "url": "/library/dmu-2000-supplement"
+    }
+  },
+  "path": [
+    "Circuit Diagrams"
+  ],
+  "pages": [
+    8
+  ],
+  "reviewed": false,
+  "figures": {
+    "figures/drawing-p008.png": {
+      "page": 8,
+      "box": [
+        213,
+        186,
+        967,
+        643
+      ],
+      "dpi": 300,
+      "gray": true
+    }
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "id": "interface-unit-circuit-diagram",
+      "text": "INTERFACE-UNIT Circuit Diagram",
+      "page": 8
+    },
+    {
+      "type": "figure",
+      "src": "figures/drawing-p008.png",
+      "alt": "DMU-2000 Technical Supplement drawing: INTERFACE-UNIT Circuit Diagram",
+      "page": 8
+    }
+  ]
+}
